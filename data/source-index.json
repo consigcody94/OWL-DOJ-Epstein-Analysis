@@ -1,9 +1,10 @@
 {
   "metadata": {
-    "version": "2026-05-source-refresh-deep-audit",
-    "updated": "2026-05-25T19:34:36-04:00",
+    "version": "2026-07-github-source-review",
+    "updated": "2026-07-09T00:00:00-04:00",
     "methodology": "Official records first. Credible journalism and video transcripts are context only and labelled separately from court/DOJ/FBI/Congress records. Redactions and contact records are not treated as proof of wrongdoing.",
-    "as_of": "2026-05-25 EDT"
+    "as_of": "2026-07-09 EDT",
+    "external_review_as_of": "2026-07-09"
   },
   "official_sources": [
     {
@@ -80,6 +81,197 @@
       "hrefs_observed": 8184,
       "page_sum_observed": 29439,
       "folders_observed": 12
+    }
+  ],
+  "external_sources": [
+    {
+      "id": "github-topic-epstein-files",
+      "title": "GitHub topic: epstein-files",
+      "maintainer": "GitHub topic index",
+      "source_type": "repository discovery index",
+      "url": "https://github.com/topics/epstein-files?o=desc&s=forks",
+      "last_checked": "2026-07-09",
+      "observed_repositories": 35,
+      "observed_languages": "Python 19, HTML 4, TypeScript 4, Dart 1, JavaScript 1, Jupyter Notebook 1, PHP 1, RenderScript 1",
+      "evidence_role": "Discovery only",
+      "summary": "Topic page used to identify related public tools, archives, RAG demos, downloaders, and visualization projects. It is not a primary document source.",
+      "use_case": "Find related tooling and compare processing approaches before deciding whether a repository deserves closer review.",
+      "cautions": [
+        "Repository descriptions are maintainer supplied.",
+        "Fork/star order is not evidence quality.",
+        "Review code, licenses, data provenance, and citations before using outputs."
+      ],
+      "tags": ["topic index", "tool discovery", "external"]
+    },
+    {
+      "id": "full-epstein-index-github",
+      "title": "FULL_EPSTEIN_INDEX repository",
+      "maintainer": "theelderemo",
+      "source_type": "independent dataset index",
+      "url": "https://github.com/theelderemo/FULL_EPSTEIN_INDEX",
+      "last_checked": "2026-07-09",
+      "stars_observed": 47,
+      "forks_observed": 4,
+      "license": "MIT",
+      "evidence_role": "Cross-reference index",
+      "summary": "README describes a unified public-release archive covering House Oversight documents, DOJ disclosures, flight logs, contact books, multimedia evidence, FBI releases, and other government-body releases.",
+      "use_case": "Use as a discovery index for finding raw files and possible OCR text, then verify claims against the original release or file image.",
+      "cautions": [
+        "README warns that OCR creates noise and mistakes.",
+        "Contains unverified allegations and raw witness statements.",
+        "Maintainer says to cross-reference original raw files.",
+        "Not an official U.S. government service."
+      ],
+      "tags": ["dataset", "index", "ocr caveat", "sensitive"]
+    },
+    {
+      "id": "full-epstein-index-huggingface",
+      "title": "FULL_EPSTEIN_INDEX Hugging Face dataset",
+      "maintainer": "theelderemo / Hugging Face",
+      "source_type": "dataset mirror",
+      "url": "https://huggingface.co/datasets/theelderemo/FULL_EPSTEIN_INDEX",
+      "last_checked": "2026-07-09",
+      "rows_observed": 8530,
+      "format": "CSV / auto-converted Parquet",
+      "license": "MIT",
+      "evidence_role": "Search/OCR comparison",
+      "summary": "Dataset page shows a text dataset with an observed 8.53k rows and CSV format. It is useful for search and OCR comparison, not as a standalone proof layer.",
+      "use_case": "Candidate source for local indexing, duplicate checks, OCR normalization, and file-id lookup when paired with original PDF review.",
+      "cautions": [
+        "Dataset text may contain OCR errors.",
+        "Do not use dataset snippets as final evidence without file-level verification.",
+        "Sensitive material requires privacy and victim-dignity handling."
+      ],
+      "tags": ["hugging face", "csv", "ocr text", "search"]
+    },
+    {
+      "id": "full-epstein-index-raw-drive",
+      "title": "FULL_EPSTEIN_INDEX raw file folder",
+      "maintainer": "theelderemo",
+      "source_type": "raw-file mirror",
+      "url": "https://drive.google.com/drive/folders/18tIY9QEGUZe0q_AFAxoPnnVBCWbqHm2p?usp=drive_link",
+      "last_checked": "2026-07-09",
+      "evidence_role": "Mirror for file retrieval",
+      "summary": "Raw file folder linked by the FULL_EPSTEIN_INDEX README. The README describes it as including releases from government bodies across timelines.",
+      "use_case": "Use only as a retrieval mirror when official portals are slow, blocked, or reorganized; retain original file IDs and provenance.",
+      "cautions": [
+        "Mirror organization may differ from official source pages.",
+        "Confirm file IDs, redactions, and release context against the issuing agency when possible.",
+        "Avoid mirroring sensitive raw material into the public site."
+      ],
+      "tags": ["raw files", "mirror", "provenance check"]
+    },
+    {
+      "id": "ankitnayak-epsteinfiles-rag",
+      "title": "EpsteinFiles-RAG",
+      "maintainer": "AnkitNayak-dev",
+      "source_type": "RAG pipeline",
+      "url": "https://github.com/AnkitNayak-dev/EpsteinFiles-RAG",
+      "last_checked": "2026-07-09",
+      "stars_observed": 378,
+      "updated_observed": "2026-02-14",
+      "language": "Python",
+      "evidence_role": "Tooling reference",
+      "summary": "GitHub topic entry describes a RAG pipeline built on the Epstein Files 20K dataset from Hugging Face.",
+      "use_case": "Compare retrieval architecture, citation handling, and pitfalls before adding any local Q&A feature.",
+      "cautions": [
+        "RAG answers are not evidence unless they point back to verified documents.",
+        "Dataset lineage differs from OWL's official-source-first index."
+      ],
+      "tags": ["rag", "python", "retrieval"]
+    },
+    {
+      "id": "stonesalltheway-epstein-pipeline",
+      "title": "Epstein-Pipeline",
+      "maintainer": "stonesalltheway1",
+      "source_type": "document processing pipeline",
+      "url": "https://github.com/stonesalltheway1/Epstein-Pipeline",
+      "last_checked": "2026-07-09",
+      "stars_observed": 118,
+      "updated_observed": "2026-04-12",
+      "language": "Python",
+      "evidence_role": "Processing reference",
+      "summary": "Topic entry describes a pipeline to download OCR, extract entities, deduplicate, and export documents from DOJ releases.",
+      "use_case": "Review for ideas around deduplication, entity extraction, and export structure.",
+      "cautions": [
+        "Entity extraction can over-link names and mentions.",
+        "Deduped outputs need a trace back to the original file path."
+      ],
+      "tags": ["ocr", "entities", "dedupe", "doj"]
+    },
+    {
+      "id": "abhisumatk-epstein-files-rag",
+      "title": "Epstein_Files_RAG",
+      "maintainer": "AbhisumatK",
+      "source_type": "RAG exploration platform",
+      "url": "https://github.com/AbhisumatK/Epstein_Files_RAG",
+      "last_checked": "2026-07-09",
+      "stars_observed": 49,
+      "updated_observed": "2026-05-29",
+      "language": "Python",
+      "evidence_role": "Tooling reference",
+      "summary": "Topic entry describes an open-source RAG platform for exploring unsealed Epstein court documents.",
+      "use_case": "Compare user-facing search patterns and citation display with OWL's cautious source labels.",
+      "cautions": [
+        "Do not promote generated answers without document citations.",
+        "Review whether the corpus is court-only, DOJ-only, or mixed before comparing results."
+      ],
+      "tags": ["rag", "court documents", "search"]
+    },
+    {
+      "id": "prizmatik666-epstein-ripper",
+      "title": "epstein-ripper",
+      "maintainer": "prizmatik666",
+      "source_type": "DOJ PDF downloader",
+      "url": "https://github.com/prizmatik666/epstein-ripper",
+      "last_checked": "2026-07-09",
+      "stars_observed": 4,
+      "updated_observed": "2026-04-25",
+      "language": "Python",
+      "evidence_role": "Retrieval tool reference",
+      "summary": "Topic entry describes a tool for downloading PDF files from the DOJ website and Epstein datasets.",
+      "use_case": "Review only for retrieval mechanics and rate-limit-aware download patterns.",
+      "cautions": [
+        "Do not repeatedly probe DOJ endpoints from the public site.",
+        "Downloader outputs still need source ledgers and checksums."
+      ],
+      "tags": ["download", "pdf", "doj"]
+    },
+    {
+      "id": "division-labs-epstein-maxwell-analysis",
+      "title": "epstein-maxwell-analysis",
+      "maintainer": "division-labs",
+      "source_type": "citation-forward analysis",
+      "url": "https://github.com/division-labs/epstein-maxwell-analysis",
+      "last_checked": "2026-07-09",
+      "updated_observed": "2026-02-01",
+      "language": "Python",
+      "evidence_role": "Method comparison",
+      "summary": "Topic entry describes computational social science, legal informatics, and criminal network analysis with primary EFTA document citations.",
+      "use_case": "Review citation discipline, network-method caveats, and terminology before borrowing any analytical pattern.",
+      "cautions": [
+        "Network methods can imply relationships stronger than the documents support.",
+        "Any imported claim needs direct EFTA citation review."
+      ],
+      "tags": ["network analysis", "citations", "method"]
+    },
+    {
+      "id": "division-labs-epstein-maxwell-netviz",
+      "title": "epstein-maxwell-netviz",
+      "maintainer": "division-labs",
+      "source_type": "interactive visualization",
+      "url": "https://github.com/division-labs/epstein-maxwell-netviz",
+      "last_checked": "2026-07-09",
+      "updated_observed": "2026-01-07",
+      "language": "HTML",
+      "evidence_role": "Visualization reference",
+      "summary": "Topic entry describes D3 document similarity and entity relationship visualizations using TF-IDF, community detection, filtering, search, and overlays.",
+      "use_case": "Compare visualization approaches with OWL's current network caveats and filters.",
+      "cautions": [
+        "Similarity networks are navigational aids, not findings.",
+        "Entity overlays require source-level confirmation before claims."
+      ],
+      "tags": ["d3", "network", "tf-idf", "visualization"]
     }
   ],
   "credible_reporting": [

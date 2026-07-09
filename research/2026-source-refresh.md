@@ -33,3 +33,13 @@ Updated: 2026-07-09
 - The submitted link `https://www.youtube.com/watch?v=nVaxZseEc` was not processed because the video id appears truncated.
 - The media UI now renders a video review board with queue filters, risk labels, next verification steps, and timestamp-theme summaries.
 - Expanded triage plan: `research/2026-video-review-board.md`.
+
+## July 2026 GitHub and dataset source review
+
+Updated: 2026-07-09
+
+- Added an external source-review layer for the GitHub `epstein-files` topic page, FULL_EPSTEIN_INDEX, its Hugging Face dataset, its raw-file folder, and selected repository/tooling references.
+- The site now treats these as discovery, OCR comparison, downloader, RAG, and visualization references rather than primary evidence.
+- FULL_EPSTEIN_INDEX is specifically labelled with its own OCR-noise, unverified-material, privacy, and non-official-source cautions.
+- GitHub topic repository counts, stars, forks, and update dates are displayed as context only, not quality scores.
+- New implementation note: `research/2026-github-source-review.md`.

@@ -142,7 +142,8 @@ function escapeHtml(value) {
 function getSourceIndexById() {
     const official = state.sourceIndex.official_sources || [];
     const reporting = state.sourceIndex.credible_reporting || [];
-    return [...official, ...reporting].reduce((index, source) => {
+    const external = state.sourceIndex.external_sources || [];
+    return [...official, ...reporting, ...external].reduce((index, source) => {
         if (source.id) index[source.id] = source;
         return index;
     }, {});
@@ -179,45 +180,86 @@ function renderDocumentLink(documentId, label = documentId) {
 // SOURCE DASHBOARD / MEDIA BRIEFING
 // ===========================================
 function renderSourceDashboard() {
-    const grid = document.getElementById('officialSourcesGrid');
-    if (!grid) return;
+    const officialGrid = document.getElementById('officialSourcesGrid');
+    const externalGrid = document.getElementById('externalSourcesGrid');
+    if (!officialGrid && !externalGrid) return;
 
     const sources = state.sourceIndex.official_sources || [];
-    if (!sources.length) {
-        grid.innerHTML = '<div class="loading-card">Source index unavailable.</div>';
-        return;
+    if (officialGrid) {
+        officialGrid.innerHTML = sources.length
+            ? sources.map(source => renderSourceCard(source)).join('')
+            : '<div class="loading-card">Source index unavailable.</div>';
     }
 
-    grid.innerHTML = sources.map(source => `
-        <a class="source-card clickable-source-card" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer" aria-label="Open source: ${escapeHtml(source.title)}">
-            <div class="source-card-topline">
-                <span class="source-agency">${escapeHtml(source.agency)}</span>
-                <span class="confidence-pill">${escapeHtml(source.source_type)}</span>
-            </div>
-            <h3>${escapeHtml(source.title)}</h3>
-            <p>${escapeHtml(source.summary)}</p>
-            ${source.access_note ? `<p class="source-note">${escapeHtml(source.access_note)}</p>` : ''}
-            <div class="source-meta">
-                ${source.published ? `<span>Published: ${escapeHtml(source.published)}</span>` : ''}
-                ${source.last_modified ? `<span>Modified: ${escapeHtml(source.last_modified)}</span>` : ''}
-                ${source.last_checked ? `<span>Checked: ${escapeHtml(source.last_checked)}</span>` : ''}
-                ${source.indexed_entries_observed ? `<span>Indexed: ${formatNumber(source.indexed_entries_observed)}</span>` : ''}
-                ${source.hrefs_observed ? `<span>Links: ${formatNumber(source.hrefs_observed)}</span>` : ''}
-                ${source.page_sum_observed ? `<span>Pages parsed: ${formatNumber(source.page_sum_observed)}</span>` : ''}
-                ${source.folders_observed ? `<span>Folders: ${formatNumber(source.folders_observed)}</span>` : ''}
-            </div>
-            ${source.mirrors?.length ? `<div class="source-meta"><span>Mirrors: ${source.mirrors.map((mirror, index) => `<span class="source-mirror-link" data-url="${escapeHtml(mirror)}">Mirror ${index + 1}</span>`).join(' · ')}</span></div>` : ''}
-            <span class="source-link">Open source ↗</span>
-        </a>
-    `).join('');
+    const externalSources = state.sourceIndex.external_sources || [];
+    if (externalGrid) {
+        externalGrid.innerHTML = externalSources.length
+            ? externalSources.map(source => renderSourceCard(source, { external: true })).join('')
+            : '<div class="loading-card">External source review unavailable.</div>';
+    }
 
-    grid.querySelectorAll('.source-mirror-link').forEach(link => {
+    document.querySelectorAll('.source-mirror-link').forEach(link => {
         link.addEventListener('click', (event) => {
             event.preventDefault();
             event.stopPropagation();
             window.open(link.dataset.url, '_blank', 'noopener,noreferrer');
         });
     });
+}
+
+function renderSourceCard(source, options = {}) {
+    const owner = source.agency || source.maintainer || source.outlet || 'Source';
+    const sourceType = source.source_type || source.evidence_role || 'source';
+    const cardClass = options.external ? 'source-card clickable-source-card external-source-card' : 'source-card clickable-source-card';
+    const metaItems = buildSourceMetaItems(source);
+    const cautions = (source.cautions || []).slice(0, 3);
+    const tags = (source.tags || []).slice(0, 5);
+
+    return `
+        <a class="${cardClass}" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer" aria-label="Open source: ${escapeHtml(source.title)}">
+            <div class="source-card-topline">
+                <span class="source-agency">${escapeHtml(owner)}</span>
+                <span class="confidence-pill">${escapeHtml(sourceType)}</span>
+            </div>
+            <h3>${escapeHtml(source.title)}</h3>
+            <p>${escapeHtml(source.summary)}</p>
+            ${source.evidence_role ? `<p class="source-role"><strong>Role:</strong> ${escapeHtml(source.evidence_role)}</p>` : ''}
+            ${source.use_case ? `<p class="source-use"><strong>Use:</strong> ${escapeHtml(source.use_case)}</p>` : ''}
+            ${source.access_note ? `<p class="source-note">${escapeHtml(source.access_note)}</p>` : ''}
+            ${cautions.length ? `
+                <ul class="source-caution-list" aria-label="Handling rules">
+                    ${cautions.map(caution => `<li>${escapeHtml(caution)}</li>`).join('')}
+                </ul>
+            ` : ''}
+            <div class="source-meta">
+                ${metaItems.map(item => `<span>${escapeHtml(item)}</span>`).join('')}
+            </div>
+            ${source.observed_languages ? `<p class="source-note source-language-note">${escapeHtml(source.observed_languages)}</p>` : ''}
+            ${tags.length ? `<div class="source-tags">${tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join('')}</div>` : ''}
+            ${source.mirrors?.length ? `<div class="source-meta"><span>Mirrors: ${source.mirrors.map((mirror, index) => `<span class="source-mirror-link" data-url="${escapeHtml(mirror)}">Mirror ${index + 1}</span>`).join(' / ')}</span></div>` : ''}
+            <span class="source-link">Open source -&gt;</span>
+        </a>
+    `;
+}
+
+function buildSourceMetaItems(source) {
+    return [
+        source.published ? `Published: ${source.published}` : '',
+        source.last_modified ? `Modified: ${source.last_modified}` : '',
+        source.last_checked ? `Checked: ${source.last_checked}` : '',
+        source.updated_observed ? `Updated: ${source.updated_observed}` : '',
+        source.language ? `Language: ${source.language}` : '',
+        source.format ? `Format: ${source.format}` : '',
+        source.license ? `License: ${source.license}` : '',
+        source.indexed_entries_observed ? `Indexed: ${formatNumber(source.indexed_entries_observed)}` : '',
+        source.hrefs_observed ? `Links: ${formatNumber(source.hrefs_observed)}` : '',
+        source.page_sum_observed ? `Pages parsed: ${formatNumber(source.page_sum_observed)}` : '',
+        source.folders_observed ? `Folders: ${formatNumber(source.folders_observed)}` : '',
+        source.observed_repositories ? `Repos observed: ${formatNumber(source.observed_repositories)}` : '',
+        source.rows_observed ? `Rows observed: ${formatNumber(source.rows_observed)}` : '',
+        source.stars_observed ? `Stars observed: ${formatNumber(source.stars_observed)}` : '',
+        source.forks_observed ? `Forks observed: ${formatNumber(source.forks_observed)}` : ''
+    ].filter(Boolean);
 }
 
 function renderVideoBriefing() {

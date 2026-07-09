@@ -166,6 +166,7 @@ function buildStaticSearchItems() {
         ['Section', 'Network graph', 'Relationship visualization with inference caution', '#network'],
         ['Section', 'Evidence vault', 'Flight, payment, testimony, physical evidence', '#evidence'],
         ['Section', 'Video review board', 'YouTube transcript notes, risk filters, AP, CNN, ABC, release videos', '#media-briefing'],
+        ['Section', 'External source review', 'FULL_EPSTEIN_INDEX, Hugging Face dataset, GitHub topic repos, tooling caveats', '#source-dashboard'],
         ['Section', 'Release timeline', 'DOJ library, House Oversight, FBI FOIA, AP updates', '#release-timeline']
     ];
 
@@ -174,6 +175,14 @@ function buildStaticSearchItems() {
         title: source.title,
         description: `${source.agency} • ${source.source_type}`,
         text: `${source.title} ${source.agency} ${source.source_type} ${source.summary}`,
+        action: () => window.open(source.url, '_blank', 'noopener')
+    }));
+
+    const externalSources = (window.state?.sourceIndex?.external_sources || []).map(source => ({
+        type: 'External Source',
+        title: source.title,
+        description: `${source.maintainer || 'External'} • ${source.source_type || source.evidence_role || 'source'}`,
+        text: `${source.title} ${source.maintainer || ''} ${source.source_type || ''} ${source.evidence_role || ''} ${source.summary || ''} ${source.use_case || ''} ${(source.tags || []).join(' ')}`,
         action: () => window.open(source.url, '_blank', 'noopener')
     }));
 
@@ -194,6 +203,7 @@ function buildStaticSearchItems() {
             action: () => document.querySelector(hash)?.scrollIntoView({ behavior: 'smooth' })
         })),
         ...officialSources,
+        ...externalSources,
         ...videos
     ];
 }
