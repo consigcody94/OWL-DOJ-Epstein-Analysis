@@ -161,7 +161,7 @@ async function searchCommands(query, resultsContainer) {
 function buildStaticSearchItems() {
     const sections = [
         ['Section', 'Official source dashboard', 'DOJ, FBI, Congress, redactions, confidence labels', '#source-dashboard'],
-        ['Section', 'Analysis finding', 'Verdict, statutes, charges, legal analysis', '#verdict'],
+        ['Section', 'Legal evidence posture', 'Court-proven core, statutes, charges, and source-separated analysis', '#verdict'],
         ['Section', 'Persons of interest', 'People, filters, dossiers, document counts', '#persons'],
         ['Section', 'Network graph', 'Relationship visualization with inference caution', '#network'],
         ['Section', 'Evidence vault', 'Flight, payment, testimony, physical evidence', '#evidence'],

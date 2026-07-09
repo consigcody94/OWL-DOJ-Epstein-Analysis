@@ -49,6 +49,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderVideoBriefing();
     renderReleaseTimeline();
     rewriteStaticEftaLinks();
+    linkInlineEftaReferences();
     renderPersons();
     renderTimeline();
     animateEvidenceBars();
@@ -201,7 +202,13 @@ function renderDocumentLink(documentId, label = documentId) {
 
 function rewriteStaticEftaLinks() {
     document.querySelectorAll('a.efta-source, a[data-efta-id]').forEach(link => {
-        const eftaId = link.dataset.eftaId || link.textContent || link.getAttribute('href') || '';
+        const localContext = link.closest('.coded-term-card, .scandal-card, .accordion-item, .evidence-card, li, article, section');
+        const eftaId = [
+            link.dataset.eftaId,
+            link.textContent,
+            link.getAttribute('href'),
+            localContext?.textContent
+        ].find(value => normalizeEftaDocumentId(value)) || '';
         const backupUrl = getGithubBackupDocumentUrl(eftaId);
         if (!backupUrl) return;
 
@@ -212,8 +219,58 @@ function rewriteStaticEftaLinks() {
         link.href = backupUrl;
         link.rel = 'noopener noreferrer';
         link.target = '_blank';
-        link.title = `Open ${normalizeEftaDocumentId(eftaId).toUpperCase()} in GitHub backup`;
+        const normalizedLabel = normalizeEftaDocumentId(eftaId).toUpperCase();
+        link.title = `Open ${normalizedLabel} in GitHub backup`;
+        if (/DOJ disclosure index|FBI|Official source/i.test(link.textContent || '')) {
+            link.textContent = `GitHub backup: ${normalizedLabel}`;
+        }
         link.classList.add('github-backup-link');
+    });
+}
+
+function linkInlineEftaReferences() {
+    const root = document.getElementById('main-content');
+    if (!root || root.dataset.eftaLinked === 'true') return;
+    root.dataset.eftaLinked = 'true';
+
+    const eftaPattern = /\bEFTA\s*0*\d{4,}\b/g;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode(node) {
+            if (!eftaPattern.test(node.nodeValue || '')) return NodeFilter.FILTER_REJECT;
+            eftaPattern.lastIndex = 0;
+            const parent = node.parentElement;
+            if (!parent) return NodeFilter.FILTER_REJECT;
+            if (parent.closest('a, button, script, style, textarea, input, select, .document-ref-link, .github-backup-link')) {
+                return NodeFilter.FILTER_REJECT;
+            }
+            return NodeFilter.FILTER_ACCEPT;
+        }
+    });
+
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+
+    nodes.forEach(node => {
+        const text = node.nodeValue || '';
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+
+        text.replace(eftaPattern, (match, offset) => {
+            fragment.append(document.createTextNode(text.slice(lastIndex, offset)));
+            const link = document.createElement('a');
+            link.className = 'inline-efta-link github-backup-link';
+            link.href = getGithubBackupDocumentUrl(match);
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.title = `Open ${normalizeEftaDocumentId(match).toUpperCase()} in GitHub backup`;
+            link.textContent = match;
+            fragment.append(link);
+            lastIndex = offset + match.length;
+            return match;
+        });
+
+        fragment.append(document.createTextNode(text.slice(lastIndex)));
+        node.parentNode.replaceChild(fragment, node);
     });
 }
 
@@ -1028,6 +1085,9 @@ function populateDossierDocuments(person = state.currentDossierPerson) {
                             <div>
                                 <strong>${escapeHtml(doc.title || doc.id || 'Referenced document')}</strong>
                                 <small>${escapeHtml(doc.type || 'source')} ${doc.id ? ` / ${escapeHtml(doc.id)}` : ''}</small>
+                                ${doc.source_posture ? `<small>${escapeHtml(doc.source_posture)}</small>` : ''}
+                                ${doc.claim_status ? `<p class="document-claim-status">${escapeHtml(doc.claim_status)}</p>` : ''}
+                                ${doc.notes ? `<p class="document-claim-status">${escapeHtml(doc.notes)}</p>` : ''}
                             </div>
                             ${renderDocumentLink(doc.url || doc.source_url || doc.id, doc.id || 'Open source')}
                         </li>
@@ -1052,6 +1112,14 @@ function populateDossierDocuments(person = state.currentDossierPerson) {
                             ${item.significance ? `<small>${escapeHtml(item.significance)}</small>` : ''}
                         </blockquote>
                     `).join('')}
+                </div>
+            ` : ''}
+            ${person.source_review_todos?.length ? `
+                <div class="dossier-source-todo-list">
+                    <h4>Source review TODOs</h4>
+                    <ul>
+                        ${person.source_review_todos.map(item => `<li>${escapeHtml(item)}</li>`).join('')}
+                    </ul>
                 </div>
             ` : ''}
         </div>
@@ -1255,7 +1323,8 @@ function buildDossierTimeline(person) {
         ['Key action', person.key_actions],
         ['Role / case context', person.role_in_enterprise || person.role_in_case ? arrayify(person.role_in_enterprise || person.role_in_case) : []],
         ['Testimony', person.testimony],
-        ['Convicted charge', person.charges_convicted]
+        ['Convicted charge', person.charges_convicted],
+        ['Source review TODO', person.source_review_todos]
     ].forEach(([type, values], groupIndex) => {
         (values || []).forEach((item, index) => {
             const dateInfo = getTimelineDateInfo(item);

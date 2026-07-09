@@ -302,6 +302,60 @@
         "FBI report citing 'credible' source claimed Trump 'compromised by Israel'",
         "DOJ statement Dec 23: 'untrue and sensationalist claims made against President Trump...submitted to FBI right before 2020 election. To be clear: the claims are unfounded and false'"
       ],
+      "key_evidence": [
+        {
+          "quote": "Documented photo file tied to Trump, Epstein, Maxwell, and Melania was temporarily removed from the release site and restored after review.",
+          "source": "Time reporting on DOJ source-management update, Dec. 22, 2025",
+          "document_id": "EFTA00000468",
+          "significance": "Source-management and image-context anchor; image presence is not proof of wrongdoing."
+        },
+        {
+          "quote": "Flight-record review reported Trump appearing on Epstein aircraft records at least eight times between 1993 and 1996.",
+          "source": "Time and Guardian reporting on Jan. 7, 2020 internal email / flight-record review",
+          "document_id": "EFTA00016732",
+          "significance": "Flight-log anchor; passenger presence is documented context, not a criminal finding."
+        },
+        {
+          "quote": "January 2020 complaint file is treated as an unverified allegation and kept separate from documented travel, photos, and official-source context.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00019101",
+          "significance": "Allegation-review anchor; do not present as proven fact without corroborating records."
+        }
+      ],
+      "key_documents": [
+        {
+          "id": "EFTA00000468",
+          "title": "Trump / Epstein / Maxwell photo file",
+          "type": "image / release-management context",
+          "source_posture": "GitHub backup document",
+          "claim_status": "Context only; no wrongdoing implied."
+        },
+        {
+          "id": "EFTA00016732",
+          "title": "Internal email / Epstein flight-record review",
+          "type": "email / flight-log context",
+          "source_posture": "GitHub backup document",
+          "claim_status": "Flight-record context; passenger presence is not a criminal finding."
+        },
+        {
+          "id": "EFTA00019101",
+          "title": "January 2020 Jane Doe complaint file",
+          "type": "complaint / unverified allegation",
+          "source_posture": "GitHub backup document",
+          "claim_status": "Unverified allegation; keep separate from proven facts."
+        }
+      ],
+      "timeline": {
+        "flight_record_window": "1993-1996",
+        "transparency_act_signed": "2025-11-19",
+        "photo_file_restored": "2025-12-21",
+        "december_release_context": "2025-12-23"
+      },
+      "source_review_todos": [
+        "Pin page/image views for all remaining Trump-related document references before adding claim-level findings.",
+        "Separate verified flight/photo context from unverified FBI tips and fake or disputed documents.",
+        "Add exact page anchors for EFTA00016732 and EFTA00019101 after image-level review."
+      ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"

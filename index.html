@@ -61,13 +61,13 @@
     <nav class="mission-nav" aria-label="Primary investigation navigation">
         <a href="#hero" class="mission-nav-brand" aria-label="OWL Analysis System home"><span class="brand-mark">OWL</span></a>
         <div class="mission-nav-links">
-            <a href="#capabilities">Method</a>
             <a href="#source-dashboard">Sources</a>
-            <a href="#verdict">Analysis</a>
             <a href="#persons">Dossiers</a>
             <a href="#evidence">Evidence</a>
+            <a href="#verdict">Analysis</a>
             <a href="#media-briefing">Media</a>
             <a href="#timeline">Timeline</a>
+            <a href="#capabilities">Method</a>
         </div>
         <button class="nav-command-hint" type="button" onclick="toggleCommandPalette()" aria-label="Open command palette">⌘K Search</button>
     </nav>
@@ -103,6 +103,83 @@
     <!-- HERO SECTION -->
     <section class="hero" id="hero">
         <div class="hero-content">
+            <div class="evidence-command-shell">
+                <div class="hero-copy evidence-hero-copy">
+                    <div class="hero-eyebrow">DOJ Epstein files - source-labeled public-record analysis</div>
+                    <h1 class="hero-title">
+                        <span class="desktop-title">Epstein public-record analysis, rebuilt around source-backed evidence.</span>
+                        <span class="mobile-title">Source-backed Epstein records.</span>
+                    </h1>
+                    <p class="hero-subtitle">Important findings, disputed claims, dossier timelines, and GitHub-backed document links stay visible at the top.</p>
+                    <div class="hero-actions" aria-label="Primary actions">
+                        <a href="#source-dashboard" class="hero-action hero-action-primary">Open source dashboard</a>
+                        <a href="#persons" class="hero-action hero-action-secondary">Review dossiers</a>
+                    </div>
+                </div>
+
+                <div class="priority-evidence-board" aria-label="Priority evidence board">
+                    <div class="board-topline">
+                        <span class="source-radar-label">Priority evidence board</span>
+                        <strong>Most important work first</strong>
+                    </div>
+                    <a href="#verdict" class="priority-row priority-row-hot">
+                        <span class="priority-rank">01</span>
+                        <div>
+                            <h2>Court-proven trafficking core</h2>
+                            <p>Epstein and Maxwell records, victim testimony, NPA history, federal statutes, and court outcomes are separated from wider association claims.</p>
+                        </div>
+                        <span class="priority-status">Court record</span>
+                    </a>
+                    <a href="#source-dashboard" class="priority-row">
+                        <span class="priority-rank">02</span>
+                        <div>
+                            <h2>Document gaps and audit queue</h2>
+                            <p>3.53M+ minimum page surface, 8,175 archive document cards, 29,439 parsed archive pages, and redaction constraints are tracked as source state.</p>
+                        </div>
+                        <span class="priority-status">Audit live</span>
+                    </a>
+                    <a href="#media-briefing" class="priority-row priority-row-caution">
+                        <span class="priority-rank">03</span>
+                        <div>
+                            <h2>High-risk media claims</h2>
+                            <p>Video and creator claims stay in a verification board until exact documents, pages, image files, or court records support them.</p>
+                        </div>
+                        <span class="priority-status">Caution</span>
+                    </a>
+                    <a href="#persons" class="priority-row">
+                        <span class="priority-rank">04</span>
+                        <div>
+                            <h2>People dossier timelines</h2>
+                            <p>Every dossier carries chronology, confidence labels, source-reference counts, and TODOs for exact page/image pinning.</p>
+                        </div>
+                        <span class="priority-status">43 dossiers</span>
+                    </a>
+                </div>
+
+                <aside class="source-backup-rail" aria-label="GitHub backup document shortcuts">
+                    <div class="source-backup-header">
+                        <span class="source-radar-label">GitHub backup rail</span>
+                        <p>Document file links prefer the public GitHub backup. Official portals remain provenance, not the default browsing path.</p>
+                    </div>
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer">
+                        <strong>All documents index</strong>
+                        <span>8,175 observed document cards</span>
+                    </a>
+                    <a href="https://epstein-docs.github.io/document/efta00009550/" target="_blank" rel="noopener noreferrer">
+                        <strong>EFTA00009550</strong>
+                        <span>Epstein core evidence anchor</span>
+                    </a>
+                    <a href="https://epstein-docs.github.io/document/efta00027850/" target="_blank" rel="noopener noreferrer">
+                        <strong>EFTA00027850</strong>
+                        <span>Maxwell conviction anchor</span>
+                    </a>
+                    <a href="https://epstein-docs.github.io/document/efta00000468/" target="_blank" rel="noopener noreferrer">
+                        <strong>EFTA00000468</strong>
+                        <span>Trump photo/source-management anchor</span>
+                    </a>
+                </aside>
+            </div>
+
             <div class="hero-layout">
                 <div class="hero-copy">
                     <div class="hero-eyebrow">DOJ Epstein files · source-labeled public-record analysis</div>
@@ -147,16 +224,16 @@
                     <span class="hero-stat-label">Archive pages parsed</span>
                 </div>
                 <div class="hero-stat">
-                    <span class="hero-stat-value" data-target="100">0</span>
-                    <span class="hero-stat-label">Protected victims</span>
+                    <span class="hero-stat-value" data-target="43">0</span>
+                    <span class="hero-stat-label">Dossier timelines</span>
                 </div>
                 <div class="hero-stat">
                     <span class="hero-stat-value" data-target="8184">0</span>
-                    <span class="hero-stat-label">Document links</span>
+                    <span class="hero-stat-label">Backup links audited</span>
                 </div>
                 <div class="hero-stat">
                     <span class="hero-stat-value" data-target="6">0</span>
-                    <span class="hero-stat-label">Aircraft</span>
+                    <span class="hero-stat-label">Aircraft in index</span>
                 </div>
             </div>
 
@@ -169,24 +246,24 @@
                 <a href="#source-dashboard">Review new source audit →</a>
             </div>
 
-            <div class="verdict-banner">PUBLIC RECORD REVIEW: OFFICIAL SOURCES, CONTEXT, LEADS, AND OPEN QUESTIONS</div>
+            <div class="verdict-banner">PUBLIC RECORD REVIEW: COURT-PROVEN FACTS, DOCUMENTED CONTEXT, LEADS, AND OPEN QUESTIONS</div>
 
             <div class="capability-strip" aria-label="Case review method summary">
-                <div><strong>Collect</strong><span>DOJ, FBI, court, congressional, archive records</span></div>
-                <div><strong>Compare</strong><span>documents, media context, timelines, entities</span></div>
-                <div><strong>Verify</strong><span>source class, legal posture, confidence</span></div>
-                <div><strong>Flag</strong><span>unsupported claims, redactions, next checks</span></div>
+                <div><strong>Source</strong><span>File IDs, release hubs, archive mirrors, and local briefs</span></div>
+                <div><strong>Rank</strong><span>Court record, official source, reporting, media lead, inference</span></div>
+                <div><strong>Pin</strong><span>Exact documents, pages, dates, images, and notes</span></div>
+                <div><strong>Caution</strong><span>Living-person claims and redactions stay clearly labeled</span></div>
             </div>
 
             <div class="hero-explore-map" aria-label="Explore investigation sections">
-                <a href="#capabilities"><span>01</span> Method</a>
-                <a href="#source-dashboard"><span>02</span> Source audit</a>
-                <a href="#persons"><span>03</span> Dossiers</a>
-                <a href="#network"><span>04</span> Network</a>
-                <a href="#evidence"><span>05</span> Evidence vault</a>
+                <a href="#source-dashboard"><span>01</span> Source audit</a>
+                <a href="#persons"><span>02</span> Dossiers</a>
+                <a href="#evidence"><span>03</span> Evidence vault</a>
+                <a href="#media-briefing"><span>04</span> Video board</a>
+                <a href="#capabilities"><span>05</span> Method</a>
             </div>
         </div>
-        <a class="scroll-indicator" href="#capabilities" aria-label="Scroll to case review method">
+        <a class="scroll-indicator" href="#source-dashboard" aria-label="Scroll to source dashboard">
             <span class="scroll-indicator-text">Scroll to explore</span>
             <span class="scroll-indicator-rail" aria-hidden="true"><span></span></span>
         </a>
@@ -356,11 +433,11 @@
 
         <!-- VERDICT SECTION -->
         <section id="verdict" class="verdict-section">
-            <h2 class="verdict-heading">OWL ANALYSIS FINDING: GUILTY ON ALL COUNTS</h2>
+            <h2 class="verdict-heading">Court-proven core and legal evidence posture</h2>
             <p class="verdict-description">
-                This is an independent legal-analysis finding based on the public corpus, not a new court verdict.
-                It applies federal criminal-law standards to DOJ/EFTA materials while separating official records,
-                court-proven facts, credible reporting, and researcher inference.
+                This section keeps criminal-law analysis tied to public records. Epstein and Maxwell court outcomes,
+                victim testimony, NPA history, statutory elements, and official records are separated from association
+                signals, unverified allegations, reporting, and researcher inference.
             </p>
             <div class="charges-grid">
                 <article class="charge-card">
@@ -369,7 +446,7 @@
                     <div class="evidence-bar">
                         <div class="evidence-bar-fill" data-width="100"></div>
                     </div>
-                    <div class="verdict-badge">GUILTY - OVERWHELMING</div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
                 </article>
                 <article class="charge-card">
                     <div class="charge-statute">18 U.S.C. § 2423</div>
@@ -377,7 +454,7 @@
                     <div class="evidence-bar">
                         <div class="evidence-bar-fill" data-width="100"></div>
                     </div>
-                    <div class="verdict-badge">GUILTY - OVERWHELMING</div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
                 </article>
                 <article class="charge-card">
                     <div class="charge-statute">18 U.S.C. § 371</div>
@@ -385,7 +462,7 @@
                     <div class="evidence-bar">
                         <div class="evidence-bar-fill" data-width="85"></div>
                     </div>
-                    <div class="verdict-badge">GUILTY - STRONG</div>
+                    <div class="verdict-badge">LEGAL ANALYSIS</div>
                 </article>
                 <article class="charge-card">
                     <div class="charge-statute">18 U.S.C. § 2422</div>
@@ -393,7 +470,7 @@
                     <div class="evidence-bar">
                         <div class="evidence-bar-fill" data-width="100"></div>
                     </div>
-                    <div class="verdict-badge">GUILTY - OVERWHELMING</div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
                 </article>
             </div>
         </section>
