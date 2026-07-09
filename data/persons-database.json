@@ -419,6 +419,33 @@
           "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00022329.md",
           "page_anchor": "OCR markdown page EFTA00022329; subject Voicemails from Civilian possibly about Epstein",
           "significance": "Unverified foreign-caller lead; source-review only."
+        },
+        {
+          "quote": "An August 2020 SDNY press-clips email collects public coverage of Trump's Epstein-death comments and Maxwell remarks.",
+          "source": "GitHub OCR backup of SDNY press clips, Aug. 4, 2020",
+          "document_id": "EFTA00021168",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00021168.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00021168.md",
+          "page_anchor": "OCR markdown page EFTA00021168; subject SDNY Press Clippings, August 4, 2020",
+          "significance": "Press-clips context only; does not establish any underlying claim."
+        },
+        {
+          "quote": "A 2023 FBI online tip from Mark Epstein alleged Trump authorized Jeffrey Epstein's murder.",
+          "source": "GitHub OCR backup of FBI NTOC2023 online tip",
+          "document_id": "EFTA00038986",
+          "source_file_path": "VOL00008/IMAGES/0011/EFTA00038986.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0011/EFTA00038986.md",
+          "page_anchor": "OCR markdown page EFTA00038986; subject NTOC2023 - ETIP; date 2023-02-23",
+          "significance": "Unverified allegation/tip; no corroboration in this anchor and not a finding."
+        },
+        {
+          "quote": "A Reuters clipping about Prince Andrew cooperation notes Epstein had socialized with Trump and Clinton.",
+          "source": "GitHub OCR backup of Reuters clipping",
+          "document_id": "EFTA00014243",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00014243.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014243.md",
+          "page_anchor": "OCR markdown page EFTA00014243; Reuters Prince Andrew cooperation clipping",
+          "significance": "Association/media context only; not evidence of wrongdoing."
         }
       ],
       "key_documents": [
@@ -630,6 +657,83 @@
           "page_anchor": "OCR markdown page EFTA00030071; subject Gail Collins on Epstein and Acosta; date 2019-10-18",
           "claim_status": "Duplicate/media-reference context only; not primary evidence.",
           "notes": "Verified raw OCR fetch; overlaps with the Acosta/Epstein opinion-clipping context already pinned at EFTA00018174."
+        },
+        {
+          "id": "EFTA00021168",
+          "title": "SDNY press clips on Epstein death comments and Maxwell remarks",
+          "type": "press clips / Trump public-comments context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00021168.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00021168.md",
+          "page_anchor": "OCR markdown page EFTA00021168; subject SDNY Press Clippings, August 4, 2020",
+          "claim_status": "Press-clips context only; does not prove the claims being reported.",
+          "notes": "Verified raw OCR fetch; collects coverage of Trump's Epstein-death comments and Maxwell remarks."
+        },
+        {
+          "id": "EFTA00030901",
+          "title": "Duplicate forwarded civilian voicemail note",
+          "type": "civilian voicemail / duplicate unverified lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0007/EFTA00030901.md",
+          "source_file_path": "VOL00008/IMAGES/0007/EFTA00030901.md",
+          "page_anchor": "OCR markdown page EFTA00030901; subject RE: Voicemails from Civilian in Australia; date 2020-08-10",
+          "claim_status": "Duplicate unverified foreign-caller lead; not promoted to a finding.",
+          "notes": "Verified raw OCR fetch; duplicate/parallel copy of the civilian voicemail lead pinned at EFTA00022329."
+        },
+        {
+          "id": "EFTA00038986",
+          "title": "FBI NTOC2023 online tip alleging Epstein murder authorization",
+          "type": "FBI online tip / unverified allegation",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0011/EFTA00038986.md",
+          "source_file_path": "VOL00008/IMAGES/0011/EFTA00038986.md",
+          "page_anchor": "OCR markdown page EFTA00038986; subject NTOC2023 - ETIP; date 2023-02-23",
+          "claim_status": "Unverified allegation/tip; no corroboration in this anchor and no claim-level finding added.",
+          "notes": "Verified raw OCR fetch; tip submitted by Mark Epstein alleged President Trump authorized Jeffrey Epstein's murder."
+        },
+        {
+          "id": "EFTA00018155",
+          "title": "New York Times indictment clipping",
+          "type": "media clipping / Acosta-Trump cabinet context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018155.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018155.md",
+          "page_anchor": "OCR markdown page EFTA00018155; subject NEW YORK TIMES; Epstein; date 2019-07-08",
+          "claim_status": "Media-reference context only; Acosta cabinet context is not a Trump conduct finding.",
+          "notes": "Verified raw OCR fetch; summarizes indictment/seizure context and notes Acosta was then Trump's labor secretary."
+        },
+        {
+          "id": "EFTA00023984",
+          "title": "Attorney General Barr remarks after Epstein death",
+          "type": "DOJ remarks clipping / administration context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0005/EFTA00023984.md",
+          "source_file_path": "VOL00008/IMAGES/0005/EFTA00023984.md",
+          "page_anchor": "OCR markdown page EFTA00023984; Barr FOP remarks; date 2019-08-12",
+          "claim_status": "Administration-context record; not evidence of Trump conduct.",
+          "notes": "Verified raw OCR fetch; Barr said the case would continue against anyone complicit and made a separate law-enforcement-support remark about serving under President Trump."
+        },
+        {
+          "id": "EFTA00014243",
+          "title": "Reuters clipping on Prince Andrew cooperation",
+          "type": "media clipping / association context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014243.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00014243.md",
+          "page_anchor": "OCR markdown page EFTA00014243; Reuters Prince Andrew cooperation clipping",
+          "claim_status": "Media-reference association context only; not evidence of wrongdoing.",
+          "notes": "Verified raw OCR fetch; says Epstein had socialized with high-profile figures including Trump and Clinton."
+        },
+        {
+          "id": "EFTA00014263",
+          "title": "Duplicate Reuters clipping on Prince Andrew cooperation",
+          "type": "media clipping / duplicate association context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014263.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00014263.md",
+          "page_anchor": "OCR markdown page EFTA00014263; duplicate Reuters Prince Andrew cooperation clipping",
+          "claim_status": "Duplicate media-reference association context only; not evidence of wrongdoing.",
+          "notes": "Verified raw OCR fetch; parallel copy of EFTA00014243."
         }
       ],
       "timeline": {
@@ -642,7 +746,7 @@
         "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips, media clippings, Google Alerts, and fake or disputed documents.",
         "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the newly pinned secondary media/context/tip anchors when available.",
-        "Classify the remaining 255 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
+        "Classify the remaining 248 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",

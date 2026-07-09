@@ -28,14 +28,27 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 | EFTA00019249 | `VOL00008/IMAGES/0003/EFTA00019249.md` in `pdennis/epstein_markdown` | Washington Post opinion clipping | Media-reference association context only. |
 | EFTA00030071 | `VOL00008/IMAGES/0007/EFTA00030071.md` in `pdennis/epstein_markdown` | Second NYT/Gail Collins Acosta-Epstein clipping | Duplicate/media-reference context only; overlaps with EFTA00018174. |
 
+## Verified third-batch anchors
+
+| ID | Verified backup path | Anchor type | Handling |
+| --- | --- | --- | --- |
+| EFTA00021168 | `VOL00008/IMAGES/0004/EFTA00021168.md` in `pdennis/epstein_markdown` | SDNY press clips on Epstein-death comments and Maxwell remarks | Press-clips context only; does not prove the claims being reported. |
+| EFTA00030901 | `VOL00008/IMAGES/0007/EFTA00030901.md` in `pdennis/epstein_markdown` | Duplicate forwarded civilian voicemail note | Duplicate unverified foreign-caller lead; pairs with EFTA00022329. |
+| EFTA00038986 | `VOL00008/IMAGES/0011/EFTA00038986.md` in `pdennis/epstein_markdown` | FBI NTOC2023 online tip alleging Epstein murder authorization | Unverified allegation/tip; no corroboration in this anchor and no finding added. |
+| EFTA00018155 | `VOL00008/IMAGES/0003/EFTA00018155.md` in `pdennis/epstein_markdown` | NYT indictment clipping | Case context; mentions Acosta as Trump's labor secretary. |
+| EFTA00023984 | `VOL00008/IMAGES/0005/EFTA00023984.md` in `pdennis/epstein_markdown` | Attorney General Barr remarks after Epstein death | Administration context; not evidence of Trump conduct. |
+| EFTA00014243 | `VOL00008/IMAGES/0002/EFTA00014243.md` in `pdennis/epstein_markdown` | Reuters Prince Andrew cooperation clipping | Association/media context only; not evidence of wrongdoing. |
+| EFTA00014263 | `VOL00008/IMAGES/0002/EFTA00014263.md` in `pdennis/epstein_markdown` | Duplicate Reuters Prince Andrew cooperation clipping | Duplicate association/media context; parallel copy of EFTA00014243. |
+
 ## Current dossier state
 
 - Local source refs: 274.
 - Promoted/primary anchors before this pass: 5.
 - Verified backup paths after the first pass: 11.
 - Verified backup paths after the second pass: 19.
-- The fourteen secondary anchors are intentionally classified as context/leads, not evidence findings.
-- The next pass should classify the remaining 255 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
+- Verified backup paths after the third pass: 26.
+- The twenty-one secondary anchors are intentionally classified as context/leads, not evidence findings.
+- The next pass should classify the remaining 248 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
 
 ## Remaining work
 
