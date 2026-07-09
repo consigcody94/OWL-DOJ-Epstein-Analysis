@@ -70,7 +70,7 @@
             <a href="#timeline">Timeline</a>
             <a href="#capabilities">Method</a>
         </div>
-        <button class="nav-command-hint" type="button" onclick="toggleCommandPalette()" aria-label="Open command palette">⌘K Search</button>
+        <button class="nav-command-hint" type="button" onclick="toggleCommandPalette()" aria-label="Open command palette">Search</button>
     </nav>
 
     <!-- Intro Overlay -->
@@ -106,12 +106,11 @@
         <div class="hero-content">
             <div class="evidence-command-shell">
                 <div class="hero-copy evidence-hero-copy">
-                    <div class="hero-eyebrow">DOJ Epstein files - source-labeled public-record analysis</div>
                     <h1 class="hero-title">
-                        <span class="desktop-title">Epstein public-record analysis, rebuilt around source-backed evidence.</span>
-                        <span class="mobile-title">Source-backed Epstein records.</span>
+                        <span class="desktop-title">Epstein public-record command center.</span>
+                        <span class="mobile-title">Epstein records command center.</span>
                     </h1>
-                    <p class="hero-subtitle">Court-proven core material, pinned document anchors, source-heavy dossiers, and unfinished review queues stay visible at the top.</p>
+                    <p class="hero-subtitle">Court-proven core material, GitHub-backed document anchors, every-person dossier timelines, and unfinished review queues stay visible at the top.</p>
                     <div class="hero-actions" aria-label="Primary actions">
                         <a href="#case-command" class="hero-action hero-action-primary">Open command center</a>
                         <a href="#persons" class="hero-action hero-action-secondary">Review dossiers</a>
@@ -127,7 +126,7 @@
                         <span class="priority-rank">01</span>
                         <div>
                             <h2>Court-proven trafficking core</h2>
-                            <p>Epstein and Maxwell records, victim testimony, NPA history, federal statutes, and court outcomes are separated from wider association claims.</p>
+                            <p>Epstein and Maxwell records, victim testimony, NPA history, statutes, and court outcomes are separated from wider association claims.</p>
                         </div>
                         <span class="priority-status">Court record</span>
                     </a>
@@ -151,7 +150,7 @@
                         <span class="priority-rank">04</span>
                         <div>
                             <h2>People dossier timelines</h2>
-                            <p>Every dossier carries chronology, confidence labels, source-reference counts, and TODOs for exact page/image pinning.</p>
+                            <p>Every dossier carries chronology, confidence labels, source-reference counts, and open work for exact page/image pinning.</p>
                         </div>
                         <span class="priority-status">43 dossiers</span>
                     </a>
@@ -166,51 +165,21 @@
                         <strong>All documents index</strong>
                         <span>8,175 observed document cards</span>
                     </a>
-                    <a href="https://epstein-docs.github.io/document/efta00009550/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00009550">
                         <strong>EFTA00009550</strong>
                         <span>Epstein core evidence anchor</span>
                     </a>
-                    <a href="https://epstein-docs.github.io/document/efta00027850/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00027850">
                         <strong>EFTA00027850</strong>
                         <span>Maxwell conviction anchor</span>
                     </a>
-                    <a href="https://epstein-docs.github.io/document/efta00000468/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00000468">
                         <strong>EFTA00000468</strong>
                         <span>Trump photo/source-management anchor</span>
                     </a>
                 </aside>
             </div>
 
-            <div class="hero-layout">
-                <div class="hero-copy">
-                    <div class="hero-eyebrow">DOJ Epstein files · source-labeled public-record analysis</div>
-                    <h1 class="hero-title">OWL analysis of the Epstein public-record corpus.</h1>
-                    <p class="hero-subtitle">This site organizes DOJ, FBI, court, congressional, archive, and transcript-backed context into a cautious review surface: what is official, what is reported, what is inferred, and what still needs verification.</p>
-                    <div class="hero-actions" aria-label="Primary actions">
-                        <a href="#source-dashboard" class="hero-action hero-action-primary">Review sources</a>
-                        <a href="#media-briefing" class="hero-action hero-action-secondary">Open video board</a>
-                    </div>
-                </div>
-                <div class="hero-side-stack">
-                    <div class="hero-video-card" aria-label="OWL cinematic video">
-                        <video class="hero-contained-video" muted playsinline autoplay loop preload="metadata" poster="assets/owl-cinematic-poster.jpg?v=20260525-video">
-                            <source src="assets/owl-cinematic-logo.mp4?v=20260525-video" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="hero-command-card" aria-label="Methodology summary">
-                        <div class="hero-command-topline"><span></span><span></span><span></span></div>
-                        <p class="hero-command-label">SOURCE REVIEW STACK</p>
-                        <h2>Built around the records, not around rumor.</h2>
-                        <ul>
-                            <li>Find and normalize records across agencies, courts, archives, and media.</li>
-                            <li>Map people, companies, assets, aircraft, addresses, and communications.</li>
-                            <li>Separate provable facts from leads, allegations, and open questions.</li>
-                        </ul>
-                        <div class="hero-command-footer">Epstein public records · official sources first · media context labeled</div>
-                    </div>
-                </div>
-            </div>
-            
             <div class="hero-stats" id="heroStats">
                 <div class="hero-stat">
                     <span class="hero-stat-value" data-target="3533295" data-suffix="+">0</span>
@@ -238,15 +207,6 @@
                 </div>
             </div>
 
-            <div class="hero-freshness-alert" aria-label="Fresh corpus update">
-                <div>
-                    <span class="source-radar-label">Fresh corpus update · May 25, 2026</span>
-                    <h2>Not just 3.5M anymore: 3.53M+ minimum page surface, 8,175 archive document cards, redaction constraints, and 8,184 audited links.</h2>
-                    <p>The old 3.5M headline is now treated as DOJ’s baseline floor — not the whole research surface. New source-ledger metrics from the Epstein Archive mirror and House Oversight release are surfaced immediately below so the update is impossible to miss.</p>
-                </div>
-                <a href="#source-dashboard">Review new source audit →</a>
-            </div>
-
             <div class="verdict-banner">PUBLIC RECORD REVIEW: COURT-PROVEN FACTS, DOCUMENTED CONTEXT, LEADS, AND OPEN QUESTIONS</div>
 
             <div class="capability-strip" aria-label="Case review method summary">
@@ -257,14 +217,14 @@
             </div>
 
             <div class="hero-explore-map" aria-label="Explore investigation sections">
-                <a href="#source-dashboard"><span>01</span> Source audit</a>
-                <a href="#persons"><span>02</span> Dossiers</a>
-                <a href="#evidence"><span>03</span> Evidence vault</a>
+                <a href="#case-command"><span>01</span> Command center</a>
+                <a href="#source-dashboard"><span>02</span> Source audit</a>
+                <a href="#persons"><span>03</span> Dossiers</a>
                 <a href="#media-briefing"><span>04</span> Video board</a>
                 <a href="#capabilities"><span>05</span> Method</a>
             </div>
         </div>
-        <a class="scroll-indicator" href="#source-dashboard" aria-label="Scroll to source dashboard">
+        <a class="scroll-indicator" href="#case-command" aria-label="Scroll to command center">
             <span class="scroll-indicator-text">Scroll to explore</span>
             <span class="scroll-indicator-rail" aria-hidden="true"><span></span></span>
         </a>
@@ -298,6 +258,9 @@
                 <aside id="sourceDebtBoard" class="source-debt-board" aria-live="polite">
                     <div class="loading-card">Loading review queue...</div>
                 </aside>
+            </div>
+            <div id="dossierProgressMatrix" class="dossier-progress-matrix" aria-live="polite">
+                <div class="loading-card">Loading every-dossier progress map...</div>
             </div>
         </section>
 
@@ -388,6 +351,10 @@
                 <h3>Documents first. Claims second. Conclusions last.</h3>
                 <p>The site keeps official records, reporting, transcript notes, and researcher inference visibly separated. That makes the archive easier to inspect without turning redactions, contacts, or speculation into findings.</p>
                 <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer">Open Epstein Archive document index →</a>
+            </div>
+
+            <div id="githubBackupBoard" class="github-backup-board" aria-live="polite">
+                <div class="loading-card">Loading GitHub backup status...</div>
             </div>
 
             <div class="source-status-grid freshness-grid" aria-label="Fresh corpus audit and new information">

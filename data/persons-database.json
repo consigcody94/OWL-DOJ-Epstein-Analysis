@@ -307,30 +307,45 @@
           "quote": "Documented photo file tied to Trump, Epstein, Maxwell, and Melania was temporarily removed from the release site and restored after review.",
           "source": "Time reporting on DOJ source-management update, Dec. 22, 2025",
           "document_id": "EFTA00000468",
+          "source_file_path": "VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "backup_url": "https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "page_anchor": "single-page PDF; PDF /Count marker verified as 1",
           "significance": "Source-management and image-context anchor; image presence is not proof of wrongdoing."
         },
         {
           "quote": "Flight-record review reported Trump appearing on Epstein aircraft records at least eight times between 1993 and 1996.",
           "source": "Time and Guardian reporting on Jan. 7, 2020 internal email / flight-record review",
           "document_id": "EFTA00016732",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016732.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md",
+          "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
           "significance": "Flight-log anchor; passenger presence is documented context, not a criminal finding."
         },
         {
           "quote": "January 2020 complaint file is treated as an unverified allegation and kept separate from documented travel, photos, and official-source context.",
           "source": "Time reporting on Dec. 23, 2025 release",
           "document_id": "EFTA00019101",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019101.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md",
+          "page_anchor": "OCR markdown internal marker EFTA00019103; complaint paragraph 17",
           "significance": "Allegation-review anchor; do not present as proven fact without corroborating records."
         },
         {
           "quote": "October 2020 FBI case-file material includes a redacted rape allegation involving Trump and Epstein.",
           "source": "Time reporting on Dec. 23, 2025 release",
           "document_id": "EFTA00020518",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020517.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md",
+          "page_anchor": "OCR markdown file EFTA00020517.md; internal page marker EFTA00020518",
           "significance": "Unverified allegation-review anchor; names are redacted and the site should not treat the allegation as established fact."
         },
         {
           "quote": "Another FBI case-file reference mentions an allegation that Trump hosted a party for sex workers.",
           "source": "Time reporting on Dec. 23, 2025 release",
           "document_id": "EFTA00020508",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020508.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
+          "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
           "significance": "Unverified allegation-review anchor; use only as a source-hunting lead until file-level review is complete."
         }
       ],
@@ -340,35 +355,55 @@
           "title": "Trump / Epstein / Maxwell photo file",
           "type": "image / release-management context",
           "source_posture": "GitHub backup document",
-          "claim_status": "Context only; no wrongdoing implied."
+          "url": "https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "source_file_path": "VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "page_anchor": "single-page PDF; PDF /Count marker verified as 1",
+          "claim_status": "Context only; no wrongdoing implied.",
+          "notes": "GitHub backup path verified after epstein-docs /document/efta00000468 returned 404."
         },
         {
           "id": "EFTA00016732",
           "title": "Internal email / Epstein flight-record review",
           "type": "email / flight-log context",
           "source_posture": "GitHub backup document",
-          "claim_status": "Flight-record context; passenger presence is not a criminal finding."
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016732.md",
+          "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
+          "claim_status": "Flight-record context; passenger presence is not a criminal finding.",
+          "notes": "GitHub OCR backup verified; referenced image path in markdown was not available at the obvious raw URL."
         },
         {
           "id": "EFTA00019101",
           "title": "January 2020 Jane Doe complaint file",
           "type": "complaint / unverified allegation",
           "source_posture": "GitHub backup document",
-          "claim_status": "Unverified allegation; keep separate from proven facts."
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019101.md",
+          "page_anchor": "OCR markdown internal marker EFTA00019103; complaint paragraph 17",
+          "claim_status": "Unverified allegation; keep separate from proven facts.",
+          "notes": "Complaint text spans internal page markers EFTA00019101-EFTA00019110 in OCR backup."
         },
         {
           "id": "EFTA00020518",
           "title": "October 2020 FBI case file with redacted rape allegation",
           "type": "FBI case file / unverified allegation",
           "source_posture": "GitHub backup document",
-          "claim_status": "Unverified allegation; names redacted; no claim-level finding added."
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020517.md",
+          "page_anchor": "OCR markdown file EFTA00020517.md; internal page marker EFTA00020518",
+          "claim_status": "Unverified allegation; names redacted; no claim-level finding added.",
+          "notes": "No clean EFTA00020518.pdf GitHub path surfaced in search; the verified OCR backup is the adjacent EFTA00020517 markdown containing an internal EFTA00020518 page marker."
         },
         {
           "id": "EFTA00020508",
           "title": "FBI case file with party allegation reference",
           "type": "FBI case file / unverified allegation",
           "source_posture": "GitHub backup document",
-          "claim_status": "Unverified allegation lead; requires file-level review before any finding."
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020508.md",
+          "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
+          "claim_status": "Unverified allegation lead; requires file-level review before any finding.",
+          "notes": "GitHub OCR backup verified."
         }
       ],
       "timeline": {
@@ -378,9 +413,9 @@
         "december_release_context": "2025-12-23"
       },
       "source_review_todos": [
-        "Pin page/image views for all remaining Trump-related document references before adding claim-level findings.",
+        "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips and fake or disputed documents.",
-        "Add exact page anchors for EFTA00016732, EFTA00019101, EFTA00020518, and EFTA00020508 after image-level review.",
+        "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, and EFTA00020508 when available.",
         "Review older standalone Trump-page EFTA IDs as secondary leads before treating them as dossier evidence."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",

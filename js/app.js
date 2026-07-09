@@ -50,6 +50,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderSourceDashboard();
     renderVideoBriefing();
     renderReleaseTimeline();
+    tagExploratoryLeadSections();
     rewriteStaticEftaLinks();
     linkInlineEftaReferences();
     renderPersons();
@@ -172,8 +173,16 @@ function getGithubBackupDocumentUrl(documentId) {
     if (!normalizedId) return '';
 
     const archiveSource = getSourceIndexById()['epstein-archive-all-documents'] || {};
-    const pattern = archiveSource.document_url_pattern || 'https://epstein-docs.github.io/document/{normalized_efta_id}/';
-    return pattern.replace('{normalized_efta_id}', normalizedId);
+    const overrides = archiveSource.document_url_overrides || {};
+    const overrideUrl = overrides[normalizedId.toUpperCase()] || overrides[normalizedId] || overrides[String(documentId || '').trim()];
+    if (overrideUrl) return overrideUrl;
+
+    const pattern = archiveSource.document_url_pattern;
+    if (pattern && archiveSource.document_url_pattern_verified !== false) {
+        return pattern.replace('{normalized_efta_id}', normalizedId);
+    }
+
+    return archiveSource.url || 'https://epstein-docs.github.io/all-documents/';
 }
 
 function resolveDocumentUrl(documentId) {
@@ -355,7 +364,8 @@ function renderCaseCommandCenter() {
     const lanesEl = document.getElementById('caseCommandLanes');
     const completionEl = document.getElementById('dossierCompletionBoard');
     const debtEl = document.getElementById('sourceDebtBoard');
-    if (!metricsEl && !lanesEl && !completionEl && !debtEl) return;
+    const matrixEl = document.getElementById('dossierProgressMatrix');
+    if (!metricsEl && !lanesEl && !completionEl && !debtEl && !matrixEl) return;
 
     const persons = state.persons || [];
     const exactDocuments = persons.reduce((sum, person) => sum + getPinnedDocumentCount(person), 0);
@@ -439,6 +449,10 @@ function renderCaseCommandCenter() {
         `;
     }
 
+    if (matrixEl) {
+        renderDossierProgressMatrix(matrixEl, persons);
+    }
+
     const section = document.getElementById('case-command');
     if (section && section.dataset.bound !== 'true') {
         section.addEventListener('click', event => {
@@ -497,13 +511,56 @@ function renderSourceDebtRow(person) {
     `;
 }
 
+function renderDossierProgressMatrix(container, persons) {
+    if (!container) return;
+    const maxRefs = Math.max(1, ...persons.map(person => Number(person.document_count || 0)));
+    const rows = persons.map(person => {
+        const refs = Number(person.document_count || 0);
+        const anchors = getTotalAnchorCount(person);
+        const timeline = getDossierTimelineCount(person);
+        const progress = Math.min(100, Math.round(((anchors ? 38 : 0) + Math.min(timeline, 10) * 4 + Math.min(refs / maxRefs, 1) * 22)));
+        const status = getReviewDebtLabel(person);
+        return `
+            <button type="button" class="dossier-progress-row" data-open-dossier="${escapeHtml(person.id)}" style="--dossier-progress:${progress}%">
+                <span class="dossier-progress-name">
+                    <strong>${escapeHtml(person.name)}</strong>
+                    <small>${escapeHtml(person.role || 'Dossier')}</small>
+                </span>
+                <span class="dossier-progress-metrics">
+                    <b>${formatNumber(refs)}</b><small>refs</small>
+                    <b>${formatNumber(anchors)}</b><small>anchors</small>
+                    <b>${formatNumber(timeline)}</b><small>timeline</small>
+                </span>
+                <span class="dossier-progress-track" aria-hidden="true"><i></i></span>
+                <span class="dossier-progress-status">${escapeHtml(status)}</span>
+            </button>
+        `;
+    }).join('');
+
+    container.innerHTML = `
+        <div class="dossier-progress-heading">
+            <div>
+                <p class="source-radar-label">Every-dossier progress map</p>
+                <h3>All people stay in the work queue until anchors, pages, images, and timelines are pinned.</h3>
+            </div>
+            <span>${formatNumber(persons.length)} dossiers</span>
+        </div>
+        <div class="dossier-progress-table" role="list">
+            ${rows}
+        </div>
+    `;
+}
+
 // ===========================================
 // SOURCE DASHBOARD / MEDIA BRIEFING
 // ===========================================
 function renderSourceDashboard() {
     const officialGrid = document.getElementById('officialSourcesGrid');
     const externalGrid = document.getElementById('externalSourcesGrid');
-    if (!officialGrid && !externalGrid) return;
+    const backupBoard = document.getElementById('githubBackupBoard');
+    if (!officialGrid && !externalGrid && !backupBoard) return;
+
+    renderGithubBackupBoard(backupBoard);
 
     const sources = state.sourceIndex.official_sources || [];
     if (officialGrid) {
@@ -525,6 +582,66 @@ function renderSourceDashboard() {
             event.stopPropagation();
             window.open(link.dataset.url, '_blank', 'noopener,noreferrer');
         });
+    });
+}
+
+function renderGithubBackupBoard(container) {
+    if (!container) return;
+
+    const archive = getSourceIndexById()['epstein-archive-all-documents'] || {};
+    const overrides = archive.document_url_overrides || {};
+    const overrideEntries = Object.entries(overrides);
+    const verifiedPattern = archive.document_url_pattern_verified !== false;
+    const sampleEntries = overrideEntries.slice(0, 5);
+
+    container.innerHTML = `
+        <div class="github-backup-copy">
+            <p class="source-radar-label">GitHub backup routing</p>
+            <h3>Document links prefer verified backup files before falling back to the archive index.</h3>
+            <p>${escapeHtml(archive.document_url_pattern_note || 'When exact backup files are known, OWL routes directly to them; otherwise it keeps the broader document index visible for discovery.')}</p>
+        </div>
+        <div class="github-backup-metrics">
+            <div><strong>${formatNumber(overrideEntries.length)}</strong><span>verified overrides</span></div>
+            <div><strong>${verifiedPattern ? 'on' : 'off'}</strong><span>direct pattern</span></div>
+            <div><strong>${archive.last_checked ? escapeHtml(archive.last_checked) : 'pending'}</strong><span>last checked</span></div>
+        </div>
+        ${sampleEntries.length ? `
+            <div class="github-backup-files" aria-label="Verified backup file examples">
+                ${sampleEntries.map(([id, url]) => `
+                    <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
+                        <strong>${escapeHtml(id)}</strong>
+                        <span>${escapeHtml(url.replace(/^https?:\/\/(raw\.)?githubusercontent\.com\//, '').replace(/^https?:\/\/github\.com\//, ''))}</span>
+                    </a>
+                `).join('')}
+            </div>
+        ` : ''}
+    `;
+}
+
+function tagExploratoryLeadSections() {
+    const exploratorySections = [
+        'coded-language',
+        'secret-societies',
+        'cross-scandal',
+        'recruitment-pipeline',
+        'pr-machine',
+        'cipher-diary',
+        'death-coverup',
+        'the-redacted',
+        'network-expands'
+    ];
+
+    exploratorySections.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        if (!section || section.querySelector('.exploratory-lead-banner')) return;
+        section.classList.add('exploratory-lead-section');
+        section.insertAdjacentHTML('afterbegin', `
+            <div class="exploratory-lead-banner">
+                <span>Exploratory lead module</span>
+                <strong>Use for research direction, not standalone proof.</strong>
+                <p>Promote anything from this section only after exact files, pages, images, court records, or source transcripts are pinned.</p>
+            </div>
+        `);
     });
 }
 

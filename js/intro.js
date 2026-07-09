@@ -12,7 +12,12 @@
         if (!overlay) return;
 
         const forceIntro = new URLSearchParams(window.location.search).has('intro');
-        const permanentlySkipped = !forceIntro && localStorage.getItem(INTRO_SKIP_KEY) === 'true';
+        if (!forceIntro) {
+            hideIntro(true);
+            return;
+        }
+
+        const permanentlySkipped = localStorage.getItem(INTRO_SKIP_KEY) === 'true';
         const seenThisSession = !forceIntro && sessionStorage.getItem(INTRO_SESSION_KEY) === 'true';
 
         if (permanentlySkipped || seenThisSession || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

@@ -198,6 +198,26 @@
             color: var(--muted);
         }
 
+        .source-detail {
+            display: grid;
+            gap: 0.35rem;
+            margin: 0.8rem 0;
+            padding: 0.75rem;
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 8px;
+            background: rgba(0, 0, 0, 0.18);
+            color: var(--soft);
+            font-size: 0.86rem;
+        }
+
+        .source-detail strong {
+            color: var(--text);
+            font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.72rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
         .doc-main ul {
             margin: 0.7rem 0 0;
             padding-left: 1.1rem;
@@ -288,7 +308,7 @@
                 </div>
                 <div class="stats" aria-label="Trump source review metrics">
                     <div class="stat"><strong>274</strong><span class="stat-label">local source refs</span></div>
-                    <div class="stat"><strong>5</strong><span class="stat-label">pinned EFTA anchors</span></div>
+                    <div class="stat"><strong>5</strong><span class="stat-label">verified backup paths</span></div>
                     <div class="stat"><strong>1993-1996</strong><span class="stat-label">reported flight-record window</span></div>
                 </div>
             </div>
@@ -303,7 +323,7 @@
         <section aria-labelledby="pinned-documents">
             <div class="section-heading">
                 <h2 id="pinned-documents">Pinned document anchors</h2>
-                <p>These are the Trump-related EFTA IDs currently promoted from the research queue into the dossier. Links open the GitHub-backed public document pages.</p>
+                <p>These are the Trump-related EFTA IDs currently promoted from the research queue into the dossier. Links open verified GitHub backup files or OCR pages when available.</p>
             </div>
 
             <div class="doc-grid">
@@ -315,13 +335,18 @@
                     <div class="doc-main">
                         <h3>Trump / Epstein / Maxwell photo file</h3>
                         <p>Photo/source-management anchor. Reporting says the file was temporarily removed for review and restored after DOJ determined no Epstein victims were depicted in the photograph.</p>
+                        <div class="source-detail">
+                            <strong>Verified backup path</strong>
+                            <span>VOL00001/IMAGES/0001/EFTA00000468.pdf</span>
+                            <span>Page anchor: single-page PDF; local PDF structure shows /Count 1.</span>
+                        </div>
                         <ul>
                             <li>Status: documented image and release-management context.</li>
                             <li>Use: show what the release file contains and how DOJ handled it.</li>
                             <li>Do not use: proof of wrongdoing from image presence alone.</li>
                         </ul>
                         <div class="actions">
-                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00000468/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button primary" href="https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf" target="_blank" rel="noopener noreferrer">Open GitHub backup PDF</a>
                             <a class="button" href="https://time.com/7342104/epstein-files-trump-doj-redactions-backlash/" target="_blank" rel="noopener noreferrer">Source reporting</a>
                         </div>
                     </div>
@@ -335,13 +360,18 @@
                     <div class="doc-main">
                         <h3>Internal email / Epstein flight-record review</h3>
                         <p>Flight-record anchor. Reporting describes a Jan. 7, 2020 email saying Trump appeared on Epstein aircraft records at least eight times between 1993 and 1996, including some flights where Maxwell or possible witnesses were present.</p>
+                        <div class="source-detail">
+                            <strong>Verified backup path</strong>
+                            <span>VOL00008/IMAGES/0002/EFTA00016732.md</span>
+                            <span>Page anchor: OCR markdown page EFTA00016732; subject line RE: Epstein flight records.</span>
+                        </div>
                         <ul>
                             <li>Status: documented travel-record context.</li>
                             <li>Use: anchor the eight-flight claim to a file ID.</li>
                             <li>Do not use: passenger presence as a criminal finding.</li>
                         </ul>
                         <div class="actions">
-                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00016732/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button primary" href="https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md" target="_blank" rel="noopener noreferrer">Open GitHub OCR</a>
                             <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
                         </div>
                     </div>
@@ -355,13 +385,18 @@
                     <div class="doc-main">
                         <h3>January 2020 Jane Doe complaint file</h3>
                         <p>Allegation-review anchor. Reporting says the complaint describes alleged Epstein/Maxwell abuse and includes an alleged 1994 introduction to Trump. The page keeps this separate from documented travel and image records.</p>
+                        <div class="source-detail">
+                            <strong>Verified backup path</strong>
+                            <span>VOL00008/IMAGES/0003/EFTA00019101.md</span>
+                            <span>Page anchor: internal marker EFTA00019103; complaint paragraph 17.</span>
+                        </div>
                         <ul>
                             <li>Status: unverified allegation file.</li>
                             <li>Use: exact source lead for further review.</li>
                             <li>Do not use: established fact or finding without corroboration.</li>
                         </ul>
                         <div class="actions">
-                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00019101/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button primary" href="https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md" target="_blank" rel="noopener noreferrer">Open GitHub OCR</a>
                             <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
                         </div>
                     </div>
@@ -375,13 +410,18 @@
                     <div class="doc-main">
                         <h3>October 2020 FBI case file with redacted rape allegation</h3>
                         <p>Allegation-review anchor. Reporting says this case file contains a redacted rape allegation involving Trump and Epstein. Names and context are redacted, so it remains a source lead only.</p>
+                        <div class="source-detail">
+                            <strong>Verified backup path</strong>
+                            <span>VOL00008/IMAGES/0004/EFTA00020517.md</span>
+                            <span>Page anchor: source file is EFTA00020517.md; internal page marker is EFTA00020518.</span>
+                        </div>
                         <ul>
                             <li>Status: unverified allegation file with redactions.</li>
                             <li>Use: identify the file for page/image review.</li>
                             <li>Do not use: claim-level finding or accusation in the main evidence layer.</li>
                         </ul>
                         <div class="actions">
-                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00020518/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button primary" href="https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md" target="_blank" rel="noopener noreferrer">Open GitHub OCR</a>
                             <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
                         </div>
                     </div>
@@ -395,13 +435,18 @@
                     <div class="doc-main">
                         <h3>FBI case file with party allegation reference</h3>
                         <p>Allegation-review anchor. Reporting describes another FBI case-file reference that mentions an allegation involving Trump hosting a party for sex workers. This is not promoted beyond source-review status.</p>
+                        <div class="source-detail">
+                            <strong>Verified backup path</strong>
+                            <span>VOL00008/IMAGES/0004/EFTA00020508.md</span>
+                            <span>Page anchor: OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09.</span>
+                        </div>
                         <ul>
                             <li>Status: unverified allegation lead.</li>
                             <li>Use: keep the exact file ID visible for review assignment.</li>
                             <li>Do not use: unsupported inference about criminal conduct.</li>
                         </ul>
                         <div class="actions">
-                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00020508/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button primary" href="https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md" target="_blank" rel="noopener noreferrer">Open GitHub OCR</a>
                             <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
                         </div>
                     </div>
@@ -412,33 +457,33 @@
         <section aria-labelledby="review-queue">
             <div class="section-heading">
                 <h2 id="review-queue">Secondary review queue</h2>
-                <p>Older IDs from this page remain discoverable, but are demoted until file-level image/page checks confirm what they show.</p>
+                <p>Older IDs from this page remain discoverable, but are demoted until GitHub backup file paths and file-level image/page checks confirm what they show.</p>
             </div>
 
             <div class="review-list">
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00028716/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00028716&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00028716</strong>
-                    <span>Legacy flight-record memo lead; compare against EFTA00016732 before citing.</span>
+                    <span>Legacy flight-record memo lead; find a verified GitHub file path and compare against EFTA00016732 before citing.</span>
                 </a>
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00028308/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00028308&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00028308</strong>
-                    <span>Legacy 2002 quote/media-reference lead; needs page verification.</span>
+                    <span>Legacy 2002 quote/media-reference lead; needs GitHub backup path and page verification.</span>
                 </a>
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00029524/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00029524&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00029524</strong>
-                    <span>Legacy Maxwell/Trump background lead; needs source-image confirmation.</span>
+                    <span>Legacy Maxwell/Trump background lead; needs source-image confirmation from a verified backup file.</span>
                 </a>
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00018441/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00018441&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00018441</strong>
-                    <span>Legacy media-compilation lead; do not treat as primary evidence.</span>
+                    <span>Legacy media-compilation lead; do not treat as primary evidence without a verified backup file.</span>
                 </a>
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00032589/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00032589&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00032589</strong>
-                    <span>Acosta/NPA controversy media lead; useful for context only.</span>
+                    <span>Acosta/NPA controversy media lead; useful for context only after backup-path review.</span>
                 </a>
-                <a class="review-item" href="https://epstein-docs.github.io/document/efta00018174/" target="_blank" rel="noopener noreferrer">
+                <a class="review-item" href="https://github.com/search?q=EFTA00018174&type=code" target="_blank" rel="noopener noreferrer">
                     <strong>EFTA00018174</strong>
-                    <span>Trump/Acosta public-defense media lead; needs page check.</span>
+                    <span>Trump/Acosta public-defense media lead; needs GitHub backup path and page check.</span>
                 </a>
             </div>
         </section>
