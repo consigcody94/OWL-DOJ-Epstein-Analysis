@@ -165,7 +165,7 @@ function buildStaticSearchItems() {
         ['Section', 'Persons of interest', 'People, filters, dossiers, document counts', '#persons'],
         ['Section', 'Network graph', 'Relationship visualization with inference caution', '#network'],
         ['Section', 'Evidence vault', 'Flight, payment, testimony, physical evidence', '#evidence'],
-        ['Section', 'Media briefing', 'YouTube transcripts, AP, CNN, ABC, release videos', '#media-briefing'],
+        ['Section', 'Video review board', 'YouTube transcript notes, risk filters, AP, CNN, ABC, release videos', '#media-briefing'],
         ['Section', 'Release timeline', 'DOJ library, House Oversight, FBI FOIA, AP updates', '#release-timeline']
     ];
 

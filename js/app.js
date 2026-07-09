@@ -11,6 +11,7 @@ const state = {
     statistics: {},
     sourceIndex: {},
     videoIndex: {},
+    videoFilter: 'all',
     filteredPersons: [],
     currentFilter: 'all',
     searchQuery: '',
@@ -229,21 +230,147 @@ function renderVideoBriefing() {
         return;
     }
 
-    grid.innerHTML = videos.map(video => `
-        <a class="video-card clickable-source-card" href="${escapeHtml(video.url)}" target="_blank" rel="noopener noreferrer" aria-label="Watch or verify: ${escapeHtml(video.title)}">
-            <div class="video-thumb" aria-hidden="true">▶</div>
+    renderVideoBriefingStats(videos);
+    renderVideoFilters(videos);
+
+    const filteredVideos = state.videoFilter === 'all'
+        ? videos
+        : videos.filter(video => video.briefing_group === state.videoFilter);
+
+    if (!filteredVideos.length) {
+        grid.innerHTML = '<div class="loading-card">No video entries match this filter.</div>';
+        return;
+    }
+
+    grid.innerHTML = filteredVideos.map(video => {
+        const referencePath = video.notes_path || video.transcript_path || '';
+        const referenceLabel = video.notes_path ? 'Open notes' : 'Open transcript';
+        const themes = (video.key_themes || []).slice(0, 4);
+        const timelineThemes = (video.timeline_themes || []).slice(0, 5);
+        const checklist = (video.verification_checklist || []).slice(0, 4);
+        const riskClass = `risk-${String(video.risk_level || 'medium').toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+        return `
+        <article class="video-card clickable-source-card ${riskClass}" aria-label="Video briefing: ${escapeHtml(video.title)}">
+            <div class="video-thumb" aria-hidden="true">&#9658;</div>
             <div class="video-body">
-                <span class="confidence-pill media-pill">${escapeHtml(video.source_type)}</span>
+                <div class="video-pill-row">
+                    <span class="confidence-pill media-pill">${escapeHtml(video.source_type)}</span>
+                    ${video.risk_level ? `<span class="confidence-pill video-risk-pill">${escapeHtml(video.risk_level)} risk</span>` : ''}
+                    ${video.source_confidence ? `<span class="confidence-pill video-confidence-pill">${escapeHtml(video.source_confidence)}</span>` : ''}
+                </div>
                 <h3>${escapeHtml(video.title)}</h3>
                 <p>${escapeHtml(video.why_it_matters)}</p>
-                <div class="source-meta">
-                    <span>Uploaded: ${escapeHtml(video.upload_date)}</span>
-                    <span>Transcript: ${escapeHtml(video.transcript_path)}</span>
+                ${themes.length ? `<div class="video-tags">${themes.map(theme => `<span>${escapeHtml(theme)}</span>`).join('')}</div>` : ''}
+                <div class="video-research-grid">
+                    ${video.review_priority ? `<div><span>Priority</span><strong>${escapeHtml(video.review_priority)}</strong></div>` : ''}
+                    ${video.next_step ? `<div><span>Next check</span><strong>${escapeHtml(video.next_step)}</strong></div>` : ''}
                 </div>
-                <span class="source-link">Watch / verify ↗</span>
+                ${timelineThemes.length ? `
+                    <details class="video-detail-panel">
+                        <summary>Transcript themes</summary>
+                        <ul>
+                            ${timelineThemes.map(theme => `<li>${escapeHtml(theme)}</li>`).join('')}
+                        </ul>
+                    </details>
+                ` : ''}
+                ${checklist.length ? `
+                    <details class="video-detail-panel">
+                        <summary>Verification checklist</summary>
+                        <ul>
+                            ${checklist.map(item => `<li>${escapeHtml(item)}</li>`).join('')}
+                        </ul>
+                    </details>
+                ` : ''}
+                <div class="source-meta">
+                    ${video.channel ? `<span>Channel: ${escapeHtml(video.channel)}</span>` : ''}
+                    <span>Uploaded: ${escapeHtml(video.upload_date)}</span>
+                    ${video.duration ? `<span>Duration: ${escapeHtml(video.duration)}</span>` : ''}
+                    ${video.caption_status ? `<span>Status: ${escapeHtml(video.caption_status)}</span>` : ''}
+                </div>
+                <div class="video-actions">
+                    <a class="source-link" href="${escapeHtml(video.url)}" target="_blank" rel="noopener noreferrer">Watch / verify &rarr;</a>
+                    ${referencePath ? `<a class="source-link video-note-link" href="${escapeHtml(referencePath)}" target="_blank" rel="noopener noreferrer">${referenceLabel} &rarr;</a>` : ''}
+                </div>
             </div>
-        </a>
+        </article>
+    `;
+    }).join('');
+}
+
+function renderVideoBriefingStats(videos) {
+    const stats = document.getElementById('videoBriefingStats');
+    if (!stats) return;
+
+    const captioned = videos.filter(video => /caption|transcript/i.test(`${video.caption_status || ''} ${video.transcript_path || ''}`)).length;
+    const highRisk = videos.filter(video => ['high', 'critical'].includes(String(video.risk_level || '').toLowerCase())).length;
+    const needsInput = videos.filter(video => video.briefing_group === 'needs-input').length;
+    const groups = new Set(videos.map(video => video.briefing_group).filter(Boolean)).size;
+
+    stats.innerHTML = `
+        <article class="video-stat-card">
+            <span>Total entries</span>
+            <strong>${formatNumber(videos.length)}</strong>
+            <p>Video records in the briefing board.</p>
+        </article>
+        <article class="video-stat-card">
+            <span>Caption-backed</span>
+            <strong>${formatNumber(captioned)}</strong>
+            <p>Entries with retrieved captions or existing transcript files.</p>
+        </article>
+        <article class="video-stat-card video-stat-alert">
+            <span>High-sensitivity</span>
+            <strong>${formatNumber(highRisk)}</strong>
+            <p>Needs exact source handling before evidence use.</p>
+        </article>
+        <article class="video-stat-card">
+            <span>Research queues</span>
+            <strong>${formatNumber(groups)}</strong>
+            <p>Filters separate context, leads, and blocked items.</p>
+        </article>
+        ${needsInput ? `<article class="video-stat-card video-stat-blocked"><span>Needs input</span><strong>${formatNumber(needsInput)}</strong><p>One submitted URL appears truncated.</p></article>` : ''}
+    `;
+}
+
+function renderVideoFilters(videos) {
+    const filterBar = document.getElementById('videoFilterBar');
+    if (!filterBar) return;
+
+    const labels = {
+        all: 'All',
+        'official-context': 'Official Context',
+        'visual-leads': 'Visual Leads',
+        'network-leads': 'Network Leads',
+        'science-leads': 'Science Leads',
+        'high-sensitivity': 'High Sensitivity',
+        'living-person': 'Living Person',
+        'historical-context': 'Historical',
+        'cultural-commentary': 'Commentary',
+        'context-only': 'Context Only',
+        'needs-input': 'Needs Input'
+    };
+
+    const groupCounts = videos.reduce((counts, video) => {
+        const group = video.briefing_group || 'context-only';
+        counts[group] = (counts[group] || 0) + 1;
+        return counts;
+    }, { all: videos.length });
+
+    const groups = ['all', ...Object.keys(groupCounts)
+        .filter(group => group !== 'all')
+        .sort((a, b) => (labels[a] || a).localeCompare(labels[b] || b))];
+
+    filterBar.innerHTML = groups.map(group => `
+        <button class="video-filter-btn ${state.videoFilter === group ? 'active' : ''}" type="button" data-video-filter="${escapeHtml(group)}">
+            ${escapeHtml(labels[group] || group)} <span>${formatNumber(groupCounts[group])}</span>
+        </button>
     `).join('');
+
+    filterBar.querySelectorAll('[data-video-filter]').forEach(button => {
+        button.addEventListener('click', () => {
+            state.videoFilter = button.dataset.videoFilter || 'all';
+            renderVideoBriefing();
+        });
+    });
 }
 
 function renderReleaseTimeline() {

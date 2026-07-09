@@ -22,3 +22,14 @@ This brief records the source-refresh inputs used by the OWL site update. It pri
 ## Video transcript acquisition
 
 A GitHub copy of `youtube-transcript-api` was cloned to `/Users/cody/tools/youtube-transcript-api`; transcripts were fetched into `research/transcripts/`.
+
+## July 2026 video briefing update
+
+Updated: 2026-07-09
+
+- User-submitted YouTube links were processed with `yt-dlp` for metadata and available captions.
+- New site entries publish caption-derived notes only, not full third-party transcripts.
+- Creator-led videos are labelled as media context, commentary, or unverified leads unless an official record independently supports a claim.
+- The submitted link `https://www.youtube.com/watch?v=nVaxZseEc` was not processed because the video id appears truncated.
+- The media UI now renders a video review board with queue filters, risk labels, next verification steps, and timestamp-theme summaries.
+- Expanded triage plan: `research/2026-video-review-board.md`.

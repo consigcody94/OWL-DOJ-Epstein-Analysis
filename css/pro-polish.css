@@ -686,7 +686,7 @@ main > section,
   }
 }
 
-/* Private investigation advertisement positioning */
+/* Case review method positioning */
 .capability-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -848,7 +848,7 @@ main > section,
   }
 }
 
-/* Readability bump for the advertisement pass */
+/* Readability bump for the case review pass */
 .hero-subtitle {
   font-size: clamp(1.14rem, 1.65vw, 1.42rem) !important;
   color: rgba(232,235,242,0.86) !important;

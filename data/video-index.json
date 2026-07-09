@@ -1,10 +1,457 @@
 {
   "metadata": {
-    "updated": "2026-05-25",
-    "transcriber": "youtube-transcript-api cloned from https://github.com/jdepoix/youtube-transcript-api into /Users/cody/tools/youtube-transcript-api",
-    "note": "Transcripts are used as contextual media summaries, not primary evidence."
+    "updated": "2026-07-09",
+    "transcriber": "yt-dlp 2026.07.04 was used to fetch YouTube metadata and available captions for the July 2026 batch; public site entries publish summary notes only, not full third-party transcripts.",
+    "note": "Video material is contextual media research, not primary evidence. Full captions should not be republished without rights clearance.",
+    "board_note": "The media briefing now treats videos as a triage board: context, leads, verification tasks, and risk labels are rendered separately from primary evidence."
   },
   "videos": [
+    {
+      "id": "ELqpPs9GC0I",
+      "title": "US Congress LIVE: Whitehouse Accuses DOJ Of Epstein Cover-Up, Targets Blanche Over Trump Docs",
+      "url": "https://www.youtube.com/watch?v=ELqpPs9GC0I",
+      "channel": "Hook Global",
+      "upload_date": "2026-07-08",
+      "duration": "2:55:40",
+      "notes_path": "research/transcripts/ELqpPs9GC0I-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "July 2026 congressional-oversight context around DOJ handling of Epstein-file disclosures, Trump-related document disputes, and Todd Blanche scrutiny.",
+      "key_themes": [
+        "DOJ oversight",
+        "congressional hearing",
+        "disclosure compliance",
+        "Trump-document controversy"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "media/hearing context; verify against official transcript",
+      "briefing_group": "official-context",
+      "risk_level": "medium",
+      "review_priority": "Official transcript check",
+      "next_step": "Match the hearing coverage to an official Senate transcript, committee video, DOJ filing, or court docket entry before citing any claim.",
+      "timeline_themes": [
+        "DOJ response posture and oversight frustration",
+        "Committee process and court-facing obligations",
+        "Todd Blanche scrutiny and document-handling questions",
+        "Institutional-trust arguments around disclosure compliance"
+      ],
+      "verification_checklist": [
+        "Official hearing transcript",
+        "Committee video or agenda",
+        "DOJ response record",
+        "Relevant court docket entries"
+      ]
+    },
+    {
+      "id": "vbh2_N1XSGs",
+      "title": "The Billionaire Spy Behind Jeffrey Epstein | The Truth About Robert Maxwell",
+      "url": "https://www.youtube.com/watch?v=vbh2_N1XSGs",
+      "channel": "Will Sexton",
+      "upload_date": "2026-07-08",
+      "duration": "26:17",
+      "notes_path": "research/transcripts/vbh2_N1XSGs-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Background narrative on Robert Maxwell, intelligence allegations, PROMIS software, and Ghislaine Maxwell context that may generate source-review leads.",
+      "key_themes": [
+        "Robert Maxwell",
+        "PROMIS",
+        "intelligence allegations",
+        "family context"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "interpretive context; corroboration required",
+      "briefing_group": "historical-context",
+      "risk_level": "medium",
+      "review_priority": "Source isolation",
+      "next_step": "Separate Robert Maxwell biography, PROMIS claims, and intelligence allegations into individually sourced notes.",
+      "timeline_themes": [
+        "Robert Maxwell background and publishing influence",
+        "PROMIS software and intelligence-history allegations",
+        "Ghislaine Maxwell family context",
+        "Narrative-control framing"
+      ],
+      "verification_checklist": [
+        "Credible Robert Maxwell biography",
+        "Court or investigative records",
+        "PROMIS reporting sources",
+        "Declassified or archival records"
+      ]
+    },
+    {
+      "id": "UU-irl12W40",
+      "title": "The EPSTEIN Photos TOO EXTREME For Mainstream Media...",
+      "url": "https://www.youtube.com/watch?v=UU-irl12W40&t=3s",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-07-08",
+      "duration": "21:42",
+      "notes_path": "research/transcripts/UU-irl12W40-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Photo-focused creator walkthrough that can be used to identify underlying EFTA images requiring direct verification.",
+      "key_themes": [
+        "released photos",
+        "visual verification",
+        "EFTA image leads",
+        "media coverage"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "creator interpretation; source images required",
+      "briefing_group": "visual-leads",
+      "risk_level": "high",
+      "review_priority": "Image provenance",
+      "next_step": "Identify the exact EFTA image or official release item behind each visual claim before linking it to a person or location.",
+      "timeline_themes": [
+        "Recent photo-release walkthrough",
+        "Visual comparison and uncertainty",
+        "Names, locations, and image-caption questions",
+        "Need for original source-image verification"
+      ],
+      "verification_checklist": [
+        "Exact EFTA image id",
+        "Original release page",
+        "Caption or metadata",
+        "Independent visual confirmation"
+      ]
+    },
+    {
+      "id": "3yQHl6yc8Pc",
+      "title": "The \"EPSTEIN\" Club: The Most Disturbing Deep Dive On Youtube",
+      "url": "https://www.youtube.com/watch?v=3yQHl6yc8Pc&t=1s",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-07-02",
+      "duration": "1:44:31",
+      "notes_path": "research/transcripts/3yQHl6yc8Pc-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Long-form lead map around The Box nightclub, Maxwell social circles, elite-service firms, and nightlife-network claims.",
+      "key_themes": [
+        "The Box",
+        "Ghislaine Maxwell",
+        "nightlife networks",
+        "elite services"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "creator synthesis; source-by-source review required",
+      "briefing_group": "network-leads",
+      "risk_level": "high",
+      "review_priority": "Entity map triage",
+      "next_step": "Turn nightlife and elite-service claims into a source queue: venue, person, company, date, and source class.",
+      "timeline_themes": [
+        "The Box and elite nightlife framing",
+        "Maxwell social-circle claims",
+        "Andre Balazs, Simon Hammerstein, and venue-adjacent references",
+        "Quintessentially and wider elite-service leads",
+        "Celebrity and media-network commentary"
+      ],
+      "verification_checklist": [
+        "Primary emails or photos",
+        "Venue/company records",
+        "Credible reporting",
+        "Living-person caution label"
+      ]
+    },
+    {
+      "id": "TlktvzGmH2A",
+      "title": "I'm Back At Epstein's House... MAJOR ANNOUNCEMENT!",
+      "url": "https://www.youtube.com/watch?v=TlktvzGmH2A",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-07-01",
+      "duration": "2:19",
+      "notes_path": "research/transcripts/TlktvzGmH2A-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Short creator/on-location update included for completeness; no primary evidence claim extracted from the clip.",
+      "key_themes": [
+        "creator update",
+        "on-location context"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "context only",
+      "briefing_group": "context-only",
+      "risk_level": "low",
+      "review_priority": "Completeness marker",
+      "next_step": "Keep this as a batch-completeness entry unless a companion upload provides records or source references.",
+      "timeline_themes": [
+        "On-location creator update",
+        "Announcement-style context",
+        "No extracted evidence claim"
+      ],
+      "verification_checklist": [
+        "Companion source links",
+        "Follow-up upload",
+        "No standalone evidence use"
+      ]
+    },
+    {
+      "id": "3IlAHhG7eOw",
+      "title": "BREAKING: Graves Found At Epstein's ZORRO RANCH?",
+      "url": "https://www.youtube.com/watch?v=3IlAHhG7eOw",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-06-17",
+      "duration": "17:17",
+      "notes_path": "research/transcripts/3IlAHhG7eOw-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "High-sensitivity Zorro Ranch allegation that should remain an unverified lead unless official search or forensic records corroborate it.",
+      "key_themes": [
+        "Zorro Ranch",
+        "unverified lead",
+        "property imagery",
+        "official corroboration needed"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "unverified creator allegation",
+      "briefing_group": "high-sensitivity",
+      "risk_level": "critical",
+      "review_priority": "Official corroboration required",
+      "next_step": "Do not state or imply that graves were found unless law-enforcement, forensic, court, or official search records support it.",
+      "timeline_themes": [
+        "Zorro Ranch burial allegation",
+        "Anonymous or redacted-source uncertainty",
+        "Property imagery and grave-like feature discussion",
+        "Limits of what can be concluded without official search records"
+      ],
+      "verification_checklist": [
+        "Official search warrant or return",
+        "Law-enforcement statement",
+        "Forensic record",
+        "Property survey or imagery provenance"
+      ]
+    },
+    {
+      "id": "e982BdiZcj0",
+      "title": "The ORIGINAL Jeffrey EPSTEIN: The Story They Buried",
+      "url": "https://www.youtube.com/watch?v=e982BdiZcj0",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-06-11",
+      "duration": "36:26",
+      "notes_path": "research/transcripts/e982BdiZcj0-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Comparative historical abuse-network context centered on Clarence Osborne, Spartacus references, and record-erasure concerns.",
+      "key_themes": [
+        "Clarence Osborne",
+        "comparative history",
+        "Spartacus",
+        "institutional failure"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "non-Epstein context; separate verification required",
+      "briefing_group": "historical-context",
+      "risk_level": "medium",
+      "review_priority": "Keep analogies separate",
+      "next_step": "Use the historical material only as comparative context; do not merge it into Epstein findings without direct source overlap.",
+      "timeline_themes": [
+        "Clarence Osborne background",
+        "Historical network and publication references",
+        "Spartacus and guest-house discussion",
+        "Public-memory and record-erasure argument"
+      ],
+      "verification_checklist": [
+        "Independent historical sources",
+        "Court or police records",
+        "Archive citations",
+        "Clear non-Epstein label"
+      ]
+    },
+    {
+      "id": "WcHbtV2-Up0",
+      "title": "The EPSTEIN FILE Trump DOES NOT WANT YOU TO SEE...",
+      "url": "https://www.youtube.com/watch?v=WcHbtV2-Up0",
+      "channel": "The Conspiracy Files",
+      "upload_date": "2026-05-22",
+      "duration": "7:44",
+      "notes_path": "research/transcripts/WcHbtV2-Up0-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Trump/Epstein birthday-book and photo controversy that requires exact EFTA-source and living-person caution labels.",
+      "key_themes": [
+        "Trump",
+        "birthday book",
+        "photo comparison",
+        "living-person caution"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "media note; verify with EFTA source",
+      "briefing_group": "living-person",
+      "risk_level": "high",
+      "review_priority": "Living-person caution",
+      "next_step": "Pin every Trump/photo/birthday-book claim to exact source documents and public-denial or litigation records.",
+      "timeline_themes": [
+        "Trump-related file and photo claims",
+        "Decor and location comparison",
+        "Birthday-book controversy",
+        "Lawsuit and public-denial context"
+      ],
+      "verification_checklist": [
+        "Exact EFTA source",
+        "Birthday-book source record",
+        "Court or lawsuit record",
+        "Denial/response context"
+      ]
+    },
+    {
+      "id": "yEwhMcVZ4ZM",
+      "title": "Hollywood Knew...",
+      "url": "https://www.youtube.com/watch?v=yEwhMcVZ4ZM&t=3473s&pp=0gcJCU8LAYcqIYzv",
+      "channel": "Mind Unveiled",
+      "upload_date": "2026-03-03",
+      "duration": "3:33:32",
+      "notes_path": "research/transcripts/yEwhMcVZ4ZM-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Interpretive cultural-analysis video linking Epstein-file research, Hollywood networks, and film symbolism; useful only as a source-hunting queue.",
+      "key_themes": [
+        "Hollywood",
+        "film symbolism",
+        "Epstein-file references",
+        "interpretive analysis"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "commentary; do not treat symbolism as evidence",
+      "briefing_group": "cultural-commentary",
+      "risk_level": "medium",
+      "review_priority": "Separate symbolism from sources",
+      "next_step": "Extract only document-backed names or EFTA references; keep film symbolism clearly labelled as commentary.",
+      "timeline_themes": [
+        "Hollywood and Epstein-file framing",
+        "Extended film-symbolism analysis",
+        "Cloning and eugenics themes in media",
+        "Broader intelligence and secret-society commentary"
+      ],
+      "verification_checklist": [
+        "Named EFTA references",
+        "Credible reporting on Hollywood links",
+        "Separate commentary label",
+        "No symbolic inference as evidence"
+      ]
+    },
+    {
+      "id": "uUzit1XXuLs",
+      "title": "Epstein uploaded consciousness...",
+      "url": "https://www.youtube.com/watch?v=uUzit1XXuLs",
+      "channel": "Mind Unveiled",
+      "upload_date": "2026-02-20",
+      "duration": "44:50",
+      "notes_path": "research/transcripts/uUzit1XXuLs-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Lead map around Epstein's interest in consciousness, longevity, mind/body research, and related science/philanthropy circles.",
+      "key_themes": [
+        "consciousness",
+        "longevity",
+        "science networks",
+        "EFTA references"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "interpretive transcript notes; verify EFTA references",
+      "briefing_group": "science-leads",
+      "risk_level": "high",
+      "review_priority": "EFTA reference extraction",
+      "next_step": "Build a document-backed list of researchers, conferences, and funding links before using any science-network claim.",
+      "timeline_themes": [
+        "Immortality and consciousness framing",
+        "Mind/body and named-researcher discussion",
+        "Science philanthropy and conference leads",
+        "Investigative implications and uncertainty"
+      ],
+      "verification_checklist": [
+        "EFTA ids",
+        "Conference records",
+        "Foundation/funding records",
+        "Named-person response context"
+      ]
+    },
+    {
+      "id": "YxH9dv1Z9QY",
+      "title": "So Epstein led a Secret Society...",
+      "url": "https://www.youtube.com/watch?v=YxH9dv1Z9QY",
+      "channel": "Mind Unveiled",
+      "upload_date": "2026-02-14",
+      "duration": "52:13",
+      "notes_path": "research/transcripts/YxH9dv1Z9QY-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "Interpretive network-lead map around clubs, elite circles, Wexner, island architecture, and alleged inner-circle structures.",
+      "key_themes": [
+        "secret societies",
+        "elite clubs",
+        "Wexner",
+        "network leads"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "commentary; source-by-source verification required",
+      "briefing_group": "network-leads",
+      "risk_level": "high",
+      "review_priority": "Graph-edge verification",
+      "next_step": "Convert every asserted relationship into an explicit edge with source class, confidence, and caution language.",
+      "timeline_themes": [
+        "Secret-network and club framing",
+        "Science, elite organizations, and technology-linked claims",
+        "Wexner, island, and high-profile network allegations",
+        "Temple, ritual, and esoteric-architecture claims",
+        "Intelligence, blackmail, and control themes"
+      ],
+      "verification_checklist": [
+        "Specific EFTA ids",
+        "Relationship source document",
+        "Graph confidence label",
+        "Legal-status disclaimer"
+      ]
+    },
+    {
+      "id": "IyEt8h1elEw",
+      "title": "Epstein's AI Baby Farms...",
+      "url": "https://www.youtube.com/watch?v=IyEt8h1elEw&t=1s",
+      "channel": "Mind Unveiled",
+      "upload_date": "2026-02-11",
+      "duration": "40:21",
+      "notes_path": "research/transcripts/IyEt8h1elEw-notes.md",
+      "caption_status": "captions retrieved; notes only",
+      "why_it_matters": "High-sensitivity genetics, biotech, and reproductive-technology lead map that requires primary-document support for every claim.",
+      "key_themes": [
+        "genetics",
+        "biotech",
+        "reproductive technology",
+        "science-network claims"
+      ],
+      "source_type": "caption-derived media notes",
+      "source_confidence": "interpretive; primary documents required",
+      "briefing_group": "science-leads",
+      "risk_level": "critical",
+      "review_priority": "High-sensitivity claim control",
+      "next_step": "Treat genetics and reproductive-technology claims as leads only until primary documents establish the who, what, when, and source class.",
+      "timeline_themes": [
+        "Genetics and reproductive-technology framing",
+        "Science infrastructure and funding claims",
+        "Biotech network interpretation",
+        "High-sensitivity allegations requiring official support"
+      ],
+      "verification_checklist": [
+        "Primary documents",
+        "Medical/science records",
+        "Named-entity verification",
+        "High-sensitivity language review"
+      ]
+    },
+    {
+      "id": "nVaxZseEc",
+      "title": "Unprocessed YouTube link (truncated video id)",
+      "url": "https://www.youtube.com/watch?v=nVaxZseEc",
+      "channel": "Unavailable",
+      "upload_date": "unavailable",
+      "duration": "unavailable",
+      "notes_path": "research/transcripts/nVaxZseEc-unprocessed.md",
+      "caption_status": "not processed; truncated id",
+      "why_it_matters": "The submitted id is only nine characters; resend the full eleven-character YouTube id or full URL to process this video.",
+      "key_themes": [
+        "needs corrected URL"
+      ],
+      "source_type": "unprocessed link",
+      "source_confidence": "not processed",
+      "briefing_group": "needs-input",
+      "risk_level": "blocked",
+      "review_priority": "Correct URL needed",
+      "next_step": "Resend the full YouTube URL or full eleven-character id.",
+      "timeline_themes": [
+        "Not processed because the submitted video id appears truncated"
+      ],
+      "verification_checklist": [
+        "Full URL",
+        "Metadata retrieval",
+        "Caption availability"
+      ]
+    },
     {
       "id": "yAgcKZ5MYHA",
       "title": "CNN: DOJ withheld more Epstein files than law requires",
@@ -12,7 +459,21 @@
       "upload_date": "2025-12-20",
       "transcript_path": "research/transcripts/yAgcKZ5MYHA.txt",
       "why_it_matters": "Redaction and withholding debate around the EFTA release process.",
-      "source_type": "media transcript"
+      "source_type": "media transcript",
+      "source_confidence": "media context only",
+      "briefing_group": "official-context",
+      "risk_level": "low",
+      "review_priority": "Media-context reference",
+      "next_step": "Use as a release-process explainer and verify any document-count or withholding claims against DOJ/Congress sources.",
+      "timeline_themes": [
+        "EFTA release-process criticism",
+        "Redaction and withholding debate"
+      ],
+      "verification_checklist": [
+        "DOJ disclosure hub",
+        "Congressional source",
+        "Original reporting"
+      ]
     },
     {
       "id": "VmeGX0-R54I",
@@ -21,7 +482,21 @@
       "upload_date": "2025-12-19",
       "transcript_path": "research/transcripts/VmeGX0-R54I.txt",
       "why_it_matters": "Authoritative short explainer around the statutory deadline.",
-      "source_type": "media transcript"
+      "source_type": "media transcript",
+      "source_confidence": "media context only",
+      "briefing_group": "official-context",
+      "risk_level": "low",
+      "review_priority": "Deadline explainer",
+      "next_step": "Use as background for statutory timing, then cite the law or DOJ release page for primary support.",
+      "timeline_themes": [
+        "DOJ deadline explanation",
+        "Release mechanics"
+      ],
+      "verification_checklist": [
+        "Statutory deadline",
+        "DOJ release page",
+        "AP source context"
+      ]
     },
     {
       "id": "ougk5liAA30",
@@ -30,7 +505,21 @@
       "upload_date": "2025-12-19",
       "transcript_path": "research/transcripts/ougk5liAA30.txt",
       "why_it_matters": "Context on release timing, scope, and public expectations.",
-      "source_type": "media transcript"
+      "source_type": "media transcript",
+      "source_confidence": "media context only",
+      "briefing_group": "official-context",
+      "risk_level": "low",
+      "review_priority": "Release-timing context",
+      "next_step": "Use for public-expectation context only; anchor claims to DOJ and House Oversight records.",
+      "timeline_themes": [
+        "Release timing",
+        "Scope and public expectations"
+      ],
+      "verification_checklist": [
+        "DOJ release page",
+        "House Oversight release",
+        "CNN source context"
+      ]
     },
     {
       "id": "MwIX3njcTOs",
@@ -39,7 +528,22 @@
       "upload_date": "2025-12-19",
       "transcript_path": "research/transcripts/MwIX3njcTOs.txt",
       "why_it_matters": "Mainstream coverage of expected document volume.",
-      "source_type": "media transcript"
+      "source_type": "media transcript",
+      "source_confidence": "media context only",
+      "briefing_group": "official-context",
+      "risk_level": "low",
+      "review_priority": "Document-volume context",
+      "next_step": "Verify document-volume and source-origin statements against DOJ and House Oversight publication pages.",
+      "timeline_themes": [
+        "Expected release volume",
+        "House Oversight estate materials",
+        "DOJ/FBI possession context"
+      ],
+      "verification_checklist": [
+        "DOJ page count",
+        "House Oversight release",
+        "ABC source context"
+      ]
     },
     {
       "id": "uaVfiXJ8yl4",
@@ -48,7 +552,20 @@
       "upload_date": "2025-12-24",
       "transcript_path": "research/transcripts/uaVfiXJ8yl4.txt",
       "why_it_matters": "Secondary coverage after initial release period.",
-      "source_type": "media transcript"
+      "source_type": "media transcript",
+      "source_confidence": "media context only",
+      "briefing_group": "official-context",
+      "risk_level": "low",
+      "review_priority": "Post-release context",
+      "next_step": "Use as secondary coverage after matching release descriptions to official DOJ source pages.",
+      "timeline_themes": [
+        "Post-release coverage",
+        "New-document summary"
+      ],
+      "verification_checklist": [
+        "DOJ release page",
+        "Local reporting context"
+      ]
     }
   ]
 }
