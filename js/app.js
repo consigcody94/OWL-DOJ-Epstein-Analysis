@@ -12,6 +12,7 @@ const state = {
     sourceIndex: {},
     videoIndex: {},
     videoFilter: 'all',
+    currentDossierPerson: null,
     filteredPersons: [],
     currentFilter: 'all',
     searchQuery: '',
@@ -47,6 +48,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderSourceDashboard();
     renderVideoBriefing();
     renderReleaseTimeline();
+    rewriteStaticEftaLinks();
     renderPersons();
     renderTimeline();
     animateEvidenceBars();
@@ -153,27 +155,66 @@ function getSourceUrlById(sourceId) {
     return getSourceIndexById()[sourceId]?.url || '';
 }
 
+function normalizeEftaDocumentId(documentId) {
+    const raw = String(documentId || '').trim();
+    const match = raw.match(/EFTA\s*\[.*?\]|EFTA\s*\d+/i);
+    if (!match || /\[.*?\]/.test(match[0])) return '';
+    const digits = match[0].replace(/[^0-9]/g, '');
+    if (!digits) return '';
+    return `efta${digits}`;
+}
+
+function getGithubBackupDocumentUrl(documentId) {
+    const normalizedId = normalizeEftaDocumentId(documentId);
+    if (!normalizedId) return '';
+
+    const archiveSource = getSourceIndexById()['epstein-archive-all-documents'] || {};
+    const pattern = archiveSource.document_url_pattern || 'https://epstein-docs.github.io/document/{normalized_efta_id}/';
+    return pattern.replace('{normalized_efta_id}', normalizedId);
+}
+
 function resolveDocumentUrl(documentId) {
     const id = String(documentId || '').trim();
-    if (!id || id.toLowerCase() === 'various') return getSourceUrlById('doj-disclosures') || 'https://www.justice.gov/epstein/doj-disclosures';
+    if (!id || id.toLowerCase() === 'various') return getSourceUrlById('epstein-archive-all-documents') || 'https://epstein-docs.github.io/all-documents/';
+
+    const backupUrl = getGithubBackupDocumentUrl(id);
+    if (backupUrl) return backupUrl;
     if (/^https?:\/\//i.test(id)) return id;
 
     const sample = (state.sourceIndex.fbi_foia_sample_files || []).find(file => file.file_id === id);
     if (sample?.url) return sample.url;
 
-    // Exact DOJ/FBI PDF paths vary by disclosure category. When the data only carries an
-    // EFTA ID, link to the official DOJ disclosure hub instead of inventing a brittle URL.
+    // Exact DOJ/FBI PDF paths vary by disclosure category. When the data only carries a
+    // broad release marker, link to the GitHub-backed public archive index for browsing.
     if (/^EFTA\d+/i.test(id) || /^EFTA\[/i.test(id) || id === 'NPA') {
-        return getSourceUrlById('doj-disclosures') || 'https://www.justice.gov/epstein/doj-disclosures';
+        return getSourceUrlById('epstein-archive-all-documents') || 'https://epstein-docs.github.io/all-documents/';
     }
 
-    return getSourceUrlById('doj-epstein-library') || 'https://www.justice.gov/epstein';
+    return getSourceUrlById('epstein-archive-all-documents') || 'https://epstein-docs.github.io/all-documents/';
 }
 
 function renderDocumentLink(documentId, label = documentId) {
     const url = resolveDocumentUrl(documentId);
     if (!url) return escapeHtml(label);
-    return `<a class="document-ref-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="Open referenced source for ${escapeHtml(documentId)}">${escapeHtml(label)} ↗</a>`;
+    return `<a class="document-ref-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="Open GitHub backup document for ${escapeHtml(documentId)}">${escapeHtml(label)} ↗</a>`;
+}
+
+function rewriteStaticEftaLinks() {
+    document.querySelectorAll('a.efta-source, a[data-efta-id]').forEach(link => {
+        const eftaId = link.dataset.eftaId || link.textContent || link.getAttribute('href') || '';
+        const backupUrl = getGithubBackupDocumentUrl(eftaId);
+        if (!backupUrl) return;
+
+        const originalHref = link.getAttribute('href') || '';
+        if (originalHref && !link.dataset.originalSourceUrl) {
+            link.dataset.originalSourceUrl = originalHref;
+        }
+        link.href = backupUrl;
+        link.rel = 'noopener noreferrer';
+        link.target = '_blank';
+        link.title = `Open ${normalizeEftaDocumentId(eftaId).toUpperCase()} in GitHub backup`;
+        link.classList.add('github-backup-link');
+    });
 }
 
 // ===========================================
@@ -817,6 +858,7 @@ function setupEventListeners() {
 function openDossier(personId) {
     const person = state.persons.find(p => p.id === personId);
     if (!person) return;
+    state.currentDossierPerson = person;
 
     const overlay = document.getElementById('dossierOverlay');
     const photo = document.getElementById('dossierPhoto');
@@ -843,8 +885,16 @@ function openDossier(personId) {
     // Set badges
     badges.innerHTML = getStatusBadge(person.status);
 
-    // Populate overview panel
+    document.querySelectorAll('.dossier-panel').forEach(panel => {
+        panel.removeAttribute('data-loaded');
+    });
+
+    // Populate all panels from the same active person record.
     populateDossierOverview(person);
+    populateDossierDocuments(person);
+    populateDossierConnections(person);
+    populateDossierTimeline(person);
+    switchDossierTab('overview');
 
     // Show overlay
     overlay.classList.add('active');
@@ -955,6 +1005,392 @@ function populateDossierOverview(person) {
 
     html += '</div>';
     panel.innerHTML = html;
+}
+
+function populateDossierDocuments(person = state.currentDossierPerson) {
+    const panel = document.getElementById('dossierDocumentsPanel');
+    if (!panel || !person) return;
+
+    const documents = person.key_documents || [];
+    const evidence = person.key_evidence || [];
+
+    panel.innerHTML = `
+        <div class="dossier-panel-stack">
+            <div class="dossier-panel-heading">
+                <span class="source-radar-label">Document review</span>
+                <h3>${escapeHtml(person.name)} source references</h3>
+                <p>Document IDs and evidence excerpts are shown as review anchors. Counts are source-reference signals, not proof by themselves.</p>
+            </div>
+            ${documents.length ? `
+                <ul class="dossier-document-list dossier-document-list-detailed">
+                    ${documents.map(doc => `
+                        <li>
+                            <div>
+                                <strong>${escapeHtml(doc.title || doc.id || 'Referenced document')}</strong>
+                                <small>${escapeHtml(doc.type || 'source')} ${doc.id ? ` / ${escapeHtml(doc.id)}` : ''}</small>
+                            </div>
+                            ${renderDocumentLink(doc.url || doc.source_url || doc.id, doc.id || 'Open source')}
+                        </li>
+                    `).join('')}
+                </ul>
+            ` : `
+                <div class="dossier-empty-state">
+                    <strong>No specific document IDs are attached yet.</strong>
+                    <p>This dossier still carries ${formatNumber(person.document_count || 0)} source refs in the local index. The next research pass should pin exact file IDs, pages, or images before adding claim-level findings.</p>
+                </div>
+            `}
+            ${evidence.length ? `
+                <div class="dossier-evidence-list">
+                    <h4>Evidence excerpts to verify</h4>
+                    ${evidence.map(item => `
+                        <blockquote>
+                            <p>&ldquo;${escapeHtml(item.quote)}&rdquo;</p>
+                            <cite>
+                                ${escapeHtml(item.source || 'source pending')}
+                                ${item.document_id ? ` / ${renderDocumentLink(item.document_id, item.document_id)}` : ''}
+                            </cite>
+                            ${item.significance ? `<small>${escapeHtml(item.significance)}</small>` : ''}
+                        </blockquote>
+                    `).join('')}
+                </div>
+            ` : ''}
+        </div>
+    `;
+
+    panel.setAttribute('data-loaded', 'true');
+}
+
+function populateDossierConnections(person = state.currentDossierPerson) {
+    const panel = document.getElementById('dossierConnectionsPanel');
+    if (!panel || !person) return;
+
+    const groups = [
+        ['Tags', person.tags],
+        ['Role in enterprise / case', person.role_in_enterprise || person.role_in_case ? arrayify(person.role_in_enterprise || person.role_in_case) : []],
+        ['Key actions', person.key_actions],
+        ['Key facts', person.key_facts],
+        ['Testimony', person.testimony],
+        ['Charges convicted', person.charges_convicted]
+    ].filter(([, values]) => values && values.length);
+
+    panel.innerHTML = `
+        <div class="dossier-panel-stack">
+            <div class="dossier-panel-heading">
+                <span class="source-radar-label">Connection review</span>
+                <h3>How this dossier is connected in the local index</h3>
+                <p>Connections are navigation aids. A tag, contact, mention, flight-log appearance, or email reference is not treated as proof of wrongdoing.</p>
+            </div>
+            ${groups.length ? `
+                <div class="dossier-connection-grid">
+                    ${groups.map(([label, values]) => `
+                        <article>
+                            <h4>${escapeHtml(label)}</h4>
+                            <ul>
+                                ${values.map(value => `<li>${escapeHtml(value)}</li>`).join('')}
+                            </ul>
+                        </article>
+                    `).join('')}
+                </div>
+            ` : `
+                <div class="dossier-empty-state">
+                    <strong>No structured connection tags beyond role/status yet.</strong>
+                    <p>Next pass: attach this person to specific documents, entities, properties, aircraft, or communications where the source record supports it.</p>
+                </div>
+            `}
+            ${person.context || person.notes ? `
+                <div class="dossier-context-note">
+                    ${person.context ? `<p><strong>Context:</strong> ${escapeHtml(person.context)}</p>` : ''}
+                    ${person.notes ? `<p><strong>Notes:</strong> ${escapeHtml(person.notes)}</p>` : ''}
+                </div>
+            ` : ''}
+        </div>
+    `;
+
+    panel.setAttribute('data-loaded', 'true');
+}
+
+function populateDossierTimeline(person = state.currentDossierPerson) {
+    const panel = document.getElementById('dossierTimelinePanel');
+    if (!panel || !person) return;
+
+    const events = buildDossierTimeline(person);
+    const datedCount = events.filter(event => event.date_quality !== 'needs-source-date').length;
+    const todoCount = events.filter(event => event.date_quality === 'needs-source-date').length;
+
+    panel.innerHTML = `
+        <div class="dossier-panel-stack">
+            <div class="dossier-panel-heading">
+                <span class="source-radar-label">Person timeline</span>
+                <h3>${escapeHtml(person.name)} chronology</h3>
+                <p>${formatNumber(events.length)} timeline entries generated from the current dossier data: ${formatNumber(datedCount)} dated/date-range entries and ${formatNumber(todoCount)} source-date TODOs.</p>
+            </div>
+            <div class="dossier-timeline-summary" aria-label="Timeline summary">
+                <div><span>Total entries</span><strong>${formatNumber(events.length)}</strong></div>
+                <div><span>Dated entries</span><strong>${formatNumber(datedCount)}</strong></div>
+                <div><span>Needs source-date check</span><strong>${formatNumber(todoCount)}</strong></div>
+            </div>
+            <ol class="dossier-timeline-list">
+                ${events.map(event => `
+                    <li class="dossier-timeline-event ${escapeHtml(event.date_quality)}">
+                        <div class="dossier-timeline-date">
+                            <span>${escapeHtml(event.date_label)}</span>
+                            <small>${escapeHtml(event.type)}</small>
+                        </div>
+                        <div class="dossier-timeline-card">
+                            <div class="dossier-timeline-card-topline">
+                                <h4>${escapeHtml(event.title)}</h4>
+                                <span>${escapeHtml(event.confidence)}</span>
+                            </div>
+                            <p>${escapeHtml(event.description)}</p>
+                            ${event.source ? `<small>${escapeHtml(event.source)}</small>` : ''}
+                            ${event.document_id ? `<div class="timeline-source-link">${renderDocumentLink(event.document_id, event.document_id)}</div>` : ''}
+                        </div>
+                    </li>
+                `).join('')}
+            </ol>
+            <div class="dossier-context-note">
+                <p><strong>Next research pass:</strong> replace generic review items with exact dates, file IDs, page numbers, and source images where available. Undated relationship, role, or note entries stay visible so the missing work is easy to assign.</p>
+            </div>
+        </div>
+    `;
+
+    panel.setAttribute('data-loaded', 'true');
+}
+
+function buildDossierTimeline(person) {
+    const events = [];
+    const addEvent = (event) => {
+        if (!event?.title || !event.description) return;
+        const dateInfo = getTimelineDateInfo(event.date || event.text || event.description);
+        const dateLabel = event.date_label || dateInfo.label || 'Needs source date';
+        events.push({
+            title: event.title,
+            description: event.description,
+            source: event.source || '',
+            document_id: event.document_id || '',
+            type: event.type || 'Review item',
+            confidence: event.confidence || (dateInfo.quality === 'needs-source-date' ? 'Needs date check' : 'Dossier-derived'),
+            date_label: dateLabel,
+            date_quality: event.date_quality || dateInfo.quality,
+            sort_key: event.sort_key || dateInfo.sort || 99999999
+        });
+    };
+
+    Object.entries(person.timeline || {}).forEach(([key, value]) => {
+        addEvent({
+            date: value,
+            date_label: value,
+            type: 'Recorded timeline',
+            confidence: 'Structured dossier date',
+            title: formatTimelineKey(key),
+            description: `${formatTimelineKey(key)} recorded for ${person.name}.`
+        });
+    });
+
+    if (person.conviction_date) {
+        addEvent({
+            date: person.conviction_date,
+            date_label: person.conviction_date,
+            type: 'Court outcome',
+            confidence: 'Structured dossier date',
+            title: 'Conviction date',
+            description: `${person.name} conviction date recorded in the dossier.${person.sentence ? ` Sentence listed as ${person.sentence}.` : ''}`
+        });
+    }
+
+    if (person.death_date && !person.timeline?.death) {
+        addEvent({
+            date: person.death_date,
+            date_label: person.death_date,
+            type: 'Biographical',
+            confidence: 'Structured dossier date',
+            title: 'Death date',
+            description: `${person.name} death date recorded in the dossier.`
+        });
+    }
+
+    if (person.relationship_period) {
+        addEvent({
+            date: person.relationship_period,
+            date_label: person.relationship_period,
+            type: 'Relationship period',
+            confidence: 'Structured dossier period',
+            title: 'Relationship period',
+            description: `${person.name} relationship period recorded as ${person.relationship_period}.`
+        });
+    }
+
+    (person.key_evidence || []).forEach((evidence, index) => {
+        const dateInfo = getTimelineDateInfo(`${evidence.source || ''} ${evidence.quote || ''}`);
+        addEvent({
+            date: dateInfo.label,
+            date_label: dateInfo.label || 'Needs source date',
+            date_quality: dateInfo.quality,
+            sort_key: dateInfo.sort || 70000000 + index,
+            type: 'Evidence excerpt',
+            confidence: evidence.document_id ? 'Document-linked excerpt' : 'Excerpt needs file check',
+            title: evidence.significance || `Evidence excerpt ${index + 1}`,
+            description: evidence.quote || evidence.source || 'Evidence excerpt requires source review.',
+            source: evidence.source || '',
+            document_id: evidence.document_id || ''
+        });
+    });
+
+    (person['2026_revelations'] || []).forEach((item, index) => {
+        const dateInfo = getTimelineDateInfo(item);
+        addEvent({
+            date: dateInfo.label,
+            date_label: dateInfo.label || '2026 release note',
+            date_quality: dateInfo.quality === 'needs-source-date' ? 'needs-source-date' : dateInfo.quality,
+            sort_key: dateInfo.sort || 80000000 + index,
+            type: '2026 disclosure',
+            confidence: dateInfo.quality === 'needs-source-date' ? 'Needs source-date check' : 'Date extracted from note',
+            title: summarizeTimelineText(item),
+            description: item
+        });
+    });
+
+    [
+        ['Key fact', person.key_facts],
+        ['Key action', person.key_actions],
+        ['Role / case context', person.role_in_enterprise || person.role_in_case ? arrayify(person.role_in_enterprise || person.role_in_case) : []],
+        ['Testimony', person.testimony],
+        ['Convicted charge', person.charges_convicted]
+    ].forEach(([type, values], groupIndex) => {
+        (values || []).forEach((item, index) => {
+            const dateInfo = getTimelineDateInfo(item);
+            addEvent({
+                date: dateInfo.label,
+                date_label: dateInfo.label || 'Needs source date',
+                date_quality: dateInfo.quality,
+                sort_key: dateInfo.sort || 90000000 + (groupIndex * 100) + index,
+                type,
+                confidence: dateInfo.quality === 'needs-source-date' ? 'Needs source-date check' : 'Date extracted from note',
+                title: summarizeTimelineText(item),
+                description: item
+            });
+        });
+    });
+
+    if (person.context) {
+        const dateInfo = getTimelineDateInfo(person.context);
+        addEvent({
+            date: dateInfo.label,
+            date_label: dateInfo.label || 'Context note',
+            date_quality: dateInfo.quality,
+            sort_key: dateInfo.sort || 95000000,
+            type: 'Context',
+            confidence: dateInfo.quality === 'needs-source-date' ? 'Needs source-date check' : 'Date extracted from note',
+            title: 'Context note',
+            description: person.context
+        });
+    }
+
+    if (person.notes) {
+        const dateInfo = getTimelineDateInfo(person.notes);
+        addEvent({
+            date: dateInfo.label,
+            date_label: dateInfo.label || 'Notes / caution',
+            date_quality: dateInfo.quality,
+            sort_key: dateInfo.sort || 96000000,
+            type: 'Caution',
+            confidence: 'Dossier note',
+            title: 'Caution note',
+            description: person.notes
+        });
+    }
+
+    addEvent({
+        date_label: 'Current index',
+        date_quality: 'needs-source-date',
+        sort_key: 99000000,
+        type: 'Research TODO',
+        confidence: 'Coverage gap',
+        title: 'Pin exact source chronology',
+        description: `Review ${formatNumber(person.document_count || 0)} source refs for exact file IDs, dates, pages, and document images connected to ${person.name}.`
+    });
+
+    return dedupeTimelineEvents(events).sort((a, b) => a.sort_key - b.sort_key || a.title.localeCompare(b.title));
+}
+
+function getTimelineDateInfo(value) {
+    const text = String(value || '').trim();
+    if (!text) return { label: '', sort: 0, quality: 'needs-source-date' };
+
+    const iso = text.match(/\b(19|20)\d{2}-\d{2}-\d{2}\b/);
+    if (iso) return { label: iso[0], sort: Number(iso[0].replace(/-/g, '')), quality: 'exact-date' };
+
+    const monthNames = '(January|February|March|April|May|June|July|August|September|October|November|December|Jan\\.?|Feb\\.?|Mar\\.?|Apr\\.?|Jun\\.?|Jul\\.?|Aug\\.?|Sept\\.?|Sep\\.?|Oct\\.?|Nov\\.?|Dec\\.?)';
+    const monthDayYear = text.match(new RegExp(`\\b${monthNames}\\s+\\d{1,2},\\s*(19|20)\\d{2}\\b`, 'i'));
+    if (monthDayYear) return { label: monthDayYear[0], sort: sortFromDateLabel(monthDayYear[0]), quality: 'exact-date' };
+
+    const monthYear = text.match(new RegExp(`\\b${monthNames}\\s+(19|20)\\d{2}\\b`, 'i'));
+    if (monthYear) return { label: monthYear[0], sort: sortFromDateLabel(monthYear[0]), quality: 'month-year' };
+
+    const yearRange = text.match(/\b((?:19|20)\d{2})\s*[-–]\s*((?:19|20)?\d{2})\b/);
+    if (yearRange) {
+        const end = yearRange[2].length === 2 ? `${yearRange[1].slice(0, 2)}${yearRange[2]}` : yearRange[2];
+        return { label: `${yearRange[1]}-${end}`, sort: Number(yearRange[1]) * 10000, quality: 'date-range' };
+    }
+
+    const year = text.match(/\b(19|20)\d{2}\b/);
+    if (year) return { label: year[0], sort: Number(year[0]) * 10000, quality: 'year' };
+
+    const monthDay = text.match(new RegExp(`\\b${monthNames}\\s+\\d{1,2}\\b`, 'i'));
+    if (monthDay) return { label: monthDay[0], sort: 85000000 + sortFromDateLabel(monthDay[0]), quality: 'needs-year' };
+
+    return { label: '', sort: 0, quality: 'needs-source-date' };
+}
+
+function sortFromDateLabel(label) {
+    const text = String(label || '').replace(/\./g, '');
+    const months = {
+        january: 1, jan: 1,
+        february: 2, feb: 2,
+        march: 3, mar: 3,
+        april: 4, apr: 4,
+        may: 5,
+        june: 6, jun: 6,
+        july: 7, jul: 7,
+        august: 8, aug: 8,
+        september: 9, sept: 9, sep: 9,
+        october: 10, oct: 10,
+        november: 11, nov: 11,
+        december: 12, dec: 12
+    };
+    const year = Number((text.match(/\b(19|20)\d{2}\b/) || ['0'])[0]);
+    const monthMatch = text.match(/[A-Za-z]+/);
+    const month = monthMatch ? months[monthMatch[0].toLowerCase()] || 1 : 1;
+    const day = Number((text.match(/\b\d{1,2}\b/) || ['1'])[0]);
+    return (year || 0) * 10000 + month * 100 + day;
+}
+
+function summarizeTimelineText(text) {
+    const value = String(text || '').trim();
+    if (value.length <= 72) return value;
+    return `${value.slice(0, 69).trim()}...`;
+}
+
+function formatTimelineKey(key) {
+    return String(key || '')
+        .replace(/_/g, ' ')
+        .replace(/\b\w/g, char => char.toUpperCase());
+}
+
+function arrayify(value) {
+    if (Array.isArray(value)) return value;
+    if (value == null || value === '') return [];
+    return [String(value)];
+}
+
+function dedupeTimelineEvents(events) {
+    const seen = new Set();
+    return events.filter(event => {
+        const key = `${event.date_label}|${event.title}|${event.description}`.toLowerCase();
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+    });
 }
 
 // ===========================================

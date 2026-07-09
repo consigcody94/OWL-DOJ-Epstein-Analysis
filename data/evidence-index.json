@@ -92,7 +92,7 @@
         "confidence": "official release index",
         "title": "FBI FOIA Files",
         "date": "2025-2026",
-        "excerpt": "DOJ-hosted FBI FOIA PDFs are indexed as primary public-record sources. The browser links out instead of mirroring sensitive files.",
+        "excerpt": "FBI FOIA file IDs are kept as public-record provenance. Browsing links prefer the GitHub-backed Epstein Archive pages instead of direct FBI/DOJ PDF URLs, while official URLs remain in the source ledger for verification.",
         "local_path": "research/2026-source-refresh.md",
         "source_url": "https://www.justice.gov/epstein/doj-disclosures/foia-federal-bureau-investigation-fbi",
         "document_ids": [

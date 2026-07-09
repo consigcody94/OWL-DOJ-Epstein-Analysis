@@ -68,44 +68,25 @@ function switchDossierTab(tabName) {
 function loadDocumentsPanel() {
     const panel = document.getElementById('dossierDocumentsPanel');
     if (!panel || panel.hasAttribute('data-loaded')) return;
-    
-    // Get current person from the dossier
-    const personName = document.getElementById('dossierName').textContent;
-    
-    panel.innerHTML = `
-        <div style="text-align: center; padding: 2rem; color: var(--text-secondary);">
-            <p>Document references for ${personName} are embedded throughout the 3.5M+ official-page corpus and linked archive indexes.</p>
-            <p style="margin-top: 1rem;">Key documents are listed in the Overview tab.</p>
-        </div>
-    `;
-    
-    panel.setAttribute('data-loaded', 'true');
+    if (typeof populateDossierDocuments === 'function') {
+        populateDossierDocuments(window.state?.currentDossierPerson);
+    }
 }
 
 function loadConnectionsPanel() {
     const panel = document.getElementById('dossierConnectionsPanel');
     if (!panel || panel.hasAttribute('data-loaded')) return;
-    
-    panel.innerHTML = `
-        <div style="text-align: center; padding: 2rem; color: var(--text-secondary);">
-            <p>View the Network Visualization section to explore connections between all persons of interest.</p>
-        </div>
-    `;
-    
-    panel.setAttribute('data-loaded', 'true');
+    if (typeof populateDossierConnections === 'function') {
+        populateDossierConnections(window.state?.currentDossierPerson);
+    }
 }
 
 function loadTimelinePanel() {
     const panel = document.getElementById('dossierTimelinePanel');
     if (!panel || panel.hasAttribute('data-loaded')) return;
-    
-    panel.innerHTML = `
-        <div style="text-align: center; padding: 2rem; color: var(--text-secondary);">
-            <p>Individual timelines are being developed. See the Timeline section for key events.</p>
-        </div>
-    `;
-    
-    panel.setAttribute('data-loaded', 'true');
+    if (typeof populateDossierTimeline === 'function') {
+        populateDossierTimeline(window.state?.currentDossierPerson);
+    }
 }
 
 function closeDossier() {

@@ -75,9 +75,11 @@
       "agency": "Epstein Archive / public-document index",
       "source_type": "independent archive index",
       "url": "https://epstein-docs.github.io/all-documents/",
+      "github_repository_url": "https://github.com/epstein-docs/epstein-docs.github.io",
+      "document_url_pattern": "https://epstein-docs.github.io/document/{normalized_efta_id}/",
       "last_checked": "2026-05-25",
       "indexed_entries_observed": 8175,
-      "summary": "Independent public-document index observed with 8,175 document cards, 8,184 total links, and 29,439 pages summed from cards during the May 25 deep refresh. OWL links it for discovery/cross-reference coverage while keeping official DOJ/FBI/Congress records and court records as primary sources for claims.",
+      "summary": "Independent GitHub Pages public-document backup observed with 8,175 document cards, 8,184 total links, and 29,439 pages summed from cards during the May 25 deep refresh. OWL uses this backup for document browsing while keeping official DOJ/FBI/Congress records and court records as provenance sources for claims.",
       "hrefs_observed": 8184,
       "page_sum_observed": 29439,
       "folders_observed": 12
@@ -374,11 +376,13 @@
   "fbi_foia_sample_files": [
     {
       "file_id": "EFTA02849279",
-      "url": "https://www.justice.gov/epstein/files/Freedom%20of%20Information%20Act%20%28FOIA%29/Federal%20Bureau%20of%20Investigation%20%28FBI%29/EFTA02849279.pdf"
+      "url": "https://epstein-docs.github.io/document/efta02849279/",
+      "official_url": "https://www.justice.gov/epstein/files/Freedom%20of%20Information%20Act%20%28FOIA%29/Federal%20Bureau%20of%20Investigation%20%28FBI%29/EFTA02849279.pdf"
     },
     {
       "file_id": "EFTA02850658",
-      "url": "https://www.justice.gov/epstein/files/Freedom%20of%20Information%20Act%20%28FOIA%29/Federal%20Bureau%20of%20Investigation%20%28FBI%29/EFTA02850658.pdf"
+      "url": "https://epstein-docs.github.io/document/efta02850658/",
+      "official_url": "https://www.justice.gov/epstein/files/Freedom%20of%20Information%20Act%20%28FOIA%29/Federal%20Bureau%20of%20Investigation%20%28FBI%29/EFTA02850658.pdf"
     }
   ],
   "corpus_metrics": {

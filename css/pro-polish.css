@@ -466,6 +466,194 @@ main > section,
   margin-top: auto !important;
 }
 
+.dossier-panel-stack {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.dossier-panel-heading h3 {
+  margin: 0.35rem 0 0.35rem !important;
+  color: var(--owl-text) !important;
+  font-size: clamp(1.15rem, 2vw, 1.45rem) !important;
+  line-height: 1.2 !important;
+}
+
+.dossier-panel-heading p,
+.dossier-context-note p {
+  margin: 0 !important;
+  color: rgba(208,214,224,0.74) !important;
+  line-height: 1.55 !important;
+}
+
+.dossier-empty-state,
+.dossier-context-note,
+.dossier-evidence-list blockquote,
+.dossier-connection-grid article,
+.dossier-timeline-card,
+.dossier-timeline-summary > div {
+  border: 1px solid rgba(255,255,255,0.085) !important;
+  border-radius: 16px !important;
+  background: rgba(255,255,255,0.042) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.045) inset !important;
+}
+
+.dossier-empty-state,
+.dossier-context-note {
+  padding: 1rem !important;
+}
+
+.dossier-document-list-detailed li {
+  align-items: center;
+}
+
+.dossier-document-list-detailed strong,
+.dossier-evidence-list h4,
+.dossier-connection-grid h4,
+.dossier-timeline-card h4 {
+  color: var(--owl-text) !important;
+  font-weight: 590 !important;
+}
+
+.dossier-document-list-detailed small,
+.dossier-evidence-list small,
+.dossier-evidence-list cite,
+.dossier-timeline-card small {
+  display: block;
+  color: rgba(208,214,224,0.62) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.72rem !important;
+  line-height: 1.45 !important;
+}
+
+.dossier-evidence-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.dossier-evidence-list blockquote {
+  margin: 0 !important;
+  padding: 1rem !important;
+  border-left: 3px solid var(--owl-indigo-2) !important;
+}
+
+.dossier-evidence-list p {
+  margin: 0 0 0.55rem !important;
+  color: rgba(247,248,248,0.78) !important;
+  line-height: 1.55 !important;
+}
+
+.dossier-connection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 0.8rem;
+}
+
+.dossier-connection-grid article {
+  padding: 1rem !important;
+}
+
+.dossier-connection-grid ul {
+  margin: 0.65rem 0 0 !important;
+  padding-left: 1rem !important;
+  display: grid;
+  gap: 0.42rem;
+  color: rgba(208,214,224,0.74) !important;
+  line-height: 1.45 !important;
+}
+
+.dossier-timeline-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.dossier-timeline-summary > div {
+  padding: 0.85rem 1rem !important;
+}
+
+.dossier-timeline-summary span,
+.dossier-timeline-date small,
+.dossier-timeline-card-topline span {
+  display: block;
+  color: rgba(208,214,224,0.58) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.66rem !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase;
+}
+
+.dossier-timeline-summary strong {
+  display: block;
+  margin-top: 0.18rem;
+  color: var(--owl-text) !important;
+  font-size: 1.35rem !important;
+}
+
+.dossier-timeline-list {
+  list-style: none;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.dossier-timeline-event {
+  display: grid;
+  grid-template-columns: minmax(104px, 150px) minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: stretch;
+}
+
+.dossier-timeline-date {
+  padding: 0.85rem 0.95rem;
+  border-radius: 16px;
+  background: rgba(154,167,255,0.10);
+  border: 1px solid rgba(154,167,255,0.16);
+  color: var(--owl-text);
+}
+
+.dossier-timeline-date span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.dossier-timeline-event.needs-source-date .dossier-timeline-date,
+.dossier-timeline-event.needs-year .dossier-timeline-date {
+  background: rgba(215,180,106,0.10);
+  border-color: rgba(215,180,106,0.2);
+}
+
+.dossier-timeline-card {
+  padding: 0.95rem 1rem !important;
+}
+
+.dossier-timeline-card-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.dossier-timeline-card h4 {
+  margin: 0 !important;
+  font-size: 0.98rem !important;
+  line-height: 1.25 !important;
+}
+
+.dossier-timeline-card p {
+  margin: 0 !important;
+  color: rgba(208,214,224,0.78) !important;
+  line-height: 1.55 !important;
+}
+
+.timeline-source-link {
+  margin-top: 0.55rem;
+}
+
 .badge,
 .status-badge,
 .source-confidence-badge,
@@ -962,6 +1150,15 @@ main > section,
 
   .source-caution-list {
     font-size: 0.82rem !important;
+  }
+
+  .dossier-timeline-summary,
+  .dossier-timeline-event {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-timeline-card-topline {
+    display: grid;
   }
 }
 

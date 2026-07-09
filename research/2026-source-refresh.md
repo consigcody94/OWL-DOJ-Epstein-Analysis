@@ -43,3 +43,13 @@ Updated: 2026-07-09
 - FULL_EPSTEIN_INDEX is specifically labelled with its own OCR-noise, unverified-material, privacy, and non-official-source cautions.
 - GitHub topic repository counts, stars, forks, and update dates are displayed as context only, not quality scores.
 - New implementation note: `research/2026-github-source-review.md`.
+
+## July 2026 dossier timeline expansion
+
+Updated: 2026-07-09
+
+- Every person dossier now gets a Timeline tab generated from structured dates, evidence source dates, 2026 disclosure notes, key facts, key actions, case roles, context, and caution notes.
+- Undated items are not hidden; they render as source-date TODOs so the next research pass is visible.
+- Documents and Connections tabs now populate from the active person record instead of showing generic placeholders.
+- EFTA document links now prefer the GitHub-backed Epstein Archive route (`https://epstein-docs.github.io/document/{normalized_efta_id}/`) for browsing, while official DOJ/FBI URLs stay in the source ledger as provenance.
+- Implementation and research plan: `research/2026-dossier-timeline-plan.md`.
