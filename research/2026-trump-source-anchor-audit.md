@@ -40,6 +40,20 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 | EFTA00014243 | `VOL00008/IMAGES/0002/EFTA00014243.md` in `pdennis/epstein_markdown` | Reuters Prince Andrew cooperation clipping | Association/media context only; not evidence of wrongdoing. |
 | EFTA00014263 | `VOL00008/IMAGES/0002/EFTA00014263.md` in `pdennis/epstein_markdown` | Duplicate Reuters Prince Andrew cooperation clipping | Duplicate association/media context; parallel copy of EFTA00014243. |
 
+## Verified fourth-batch anchors
+
+| ID | Verified backup path | Anchor type | Handling |
+| --- | --- | --- | --- |
+| EFTA00008599 | `DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md` in `pdennis/epstein_markdown` | Grand-jury presentation / phone-message slip context | High-signal source anchor; shows a message-slip name line, not wrongdoing. |
+| EFTA00016590 | `VOL00008/IMAGES/0002/EFTA00016590.md` in `pdennis/epstein_markdown` | Address-book witness note | High-signal contact-book context; contact listing is not conduct evidence. |
+| EFTA00013640 | `VOL00008/IMAGES/0001/EFTA00013640.md` in `pdennis/epstein_markdown` | 2002 New York Magazine profile clipping | Media/social-context anchor only. |
+| EFTA00030115 | `VOL00008/IMAGES/0007/EFTA00030115.md` in `pdennis/epstein_markdown` | FOIA fee-waiver explanation | Requester framing; not an investigative finding. |
+| EFTA00030118 | `VOL00008/IMAGES/0007/EFTA00030118.md` in `pdennis/epstein_markdown` | Duplicate FOIA fee-waiver explanation | Duplicate requester framing; pairs with EFTA00030115. |
+| EFTA00010750 | `VOL00008/IMAGES/0001/EFTA00010750.md` in `pdennis/epstein_markdown` | External Apollo / Epstein / Kushner email-chain lead | Speculative external email; classify as received lead only. |
+| EFTA00013359 | `VOL00008/IMAGES/0001/EFTA00013359.md` in `pdennis/epstein_markdown` | DOJ OPR executive summary | Official Acosta/NPA context; Trump relevance is Acosta nomination/confirmation. |
+| EFTA00023059 | `VOL00008/IMAGES/0004/EFTA00023059.md` in `pdennis/epstein_markdown` | Duplicate DOJ OPR executive-summary copy | Duplicate official-context anchor. |
+| EFTA00011475 | `VOL00008/IMAGES/0001/EFTA00011475.md` in `pdennis/epstein_markdown` | Exhibit copy of DOJ OPR executive summary | Duplicate official-context anchor. |
+
 ## Current dossier state
 
 - Local source refs: 274.
@@ -47,8 +61,9 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 - Verified backup paths after the first pass: 11.
 - Verified backup paths after the second pass: 19.
 - Verified backup paths after the third pass: 26.
-- The twenty-one secondary anchors are intentionally classified as context/leads, not evidence findings.
-- The next pass should classify the remaining 248 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
+- Verified backup paths after the fourth pass: 35.
+- The twenty-eight secondary anchors are intentionally classified as context/leads, not evidence findings; EFTA00008599 and EFTA00016590 are surfaced as higher-signal context cards but still do not upgrade any claim to wrongdoing.
+- The next pass should classify the remaining 239 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
 
 ## Remaining work
 

@@ -446,6 +446,33 @@
           "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014243.md",
           "page_anchor": "OCR markdown page EFTA00014243; Reuters Prince Andrew cooperation clipping",
           "significance": "Association/media context only; not evidence of wrongdoing."
+        },
+        {
+          "quote": "A grand-jury presentation OCR page includes a phone-message slip line for M. Donald Trump.",
+          "source": "GitHub OCR backup of United States v. Jeffrey Epstein June 18, 2019 presentation",
+          "document_id": "EFTA00008599",
+          "source_file_path": "DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "page_anchor": "OCR markdown file EFTA00008599; Trump name appears in the phone-message slip section following early GM_GJ_SDNY image/page markers",
+          "significance": "Message-slip context; shows a name/phone-message record in presentation material, not wrongdoing."
+        },
+        {
+          "quote": "A witness/contact-book note says Donald Trump's name appeared in Epstein and Maxwell address books with contact information fields.",
+          "source": "GitHub OCR backup of address-book witness note",
+          "document_id": "EFTA00016590",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016590.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016590.md",
+          "page_anchor": "OCR markdown page EFTA00016590; address-book recollection section",
+          "significance": "Contact-book context; establishes a source anchor for address-book presence, not conduct."
+        },
+        {
+          "quote": "A 2002 profile clipping names Donald Trump among Epstein's social circle.",
+          "source": "GitHub OCR backup of New York Magazine / Landon Thomas Jr. profile clipping",
+          "document_id": "EFTA00013640",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00013640.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013640.md",
+          "page_anchor": "OCR markdown page EFTA00013640; article title Jeffrey Epstein: International Moneyman of Mystery",
+          "significance": "Media/social-context anchor only; not evidence of wrongdoing."
         }
       ],
       "key_documents": [
@@ -470,6 +497,28 @@
           "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
           "claim_status": "Flight-record context; passenger presence is not a criminal finding.",
           "notes": "GitHub OCR backup verified; referenced image path in markdown was not available at the obvious raw URL."
+        },
+        {
+          "id": "EFTA00008599",
+          "title": "United States v. Jeffrey Epstein grand-jury presentation",
+          "type": "presentation / phone-message context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "source_file_path": "DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "page_anchor": "OCR markdown file EFTA00008599; Trump name appears in the phone-message slip section following early GM_GJ_SDNY image/page markers",
+          "claim_status": "Message-slip context; name appearance does not imply wrongdoing.",
+          "notes": "Verified raw OCR fetch; document is a June 18, 2019 presentation and includes an OCR phone-message slip line for M. Donald Trump."
+        },
+        {
+          "id": "EFTA00016590",
+          "title": "Address-book witness note naming Donald Trump",
+          "type": "witness note / contact-book context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016590.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016590.md",
+          "page_anchor": "OCR markdown page EFTA00016590; witness recollection of Epstein/Maxwell address books",
+          "claim_status": "Contact-book context; contact listing is not evidence of criminal conduct.",
+          "notes": "Verified raw OCR fetch; witness recollection says Donald Trump's name appeared in address books used at Epstein properties."
         },
         {
           "id": "EFTA00019101",
@@ -734,6 +783,83 @@
           "page_anchor": "OCR markdown page EFTA00014263; duplicate Reuters Prince Andrew cooperation clipping",
           "claim_status": "Duplicate media-reference association context only; not evidence of wrongdoing.",
           "notes": "Verified raw OCR fetch; parallel copy of EFTA00014243."
+        },
+        {
+          "id": "EFTA00013640",
+          "title": "New York Magazine profile clipping",
+          "type": "media clipping / social-context profile",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013640.md",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00013640.md",
+          "page_anchor": "OCR markdown page EFTA00013640; title Jeffrey Epstein: International Moneyman of Mystery",
+          "claim_status": "Media/social-context anchor only; not evidence of wrongdoing.",
+          "notes": "Verified raw OCR fetch; profile lists Donald Trump among Epstein's social circle."
+        },
+        {
+          "id": "EFTA00030115",
+          "title": "FOIA request fee-waiver statement",
+          "type": "FOIA request / public-interest framing",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0007/EFTA00030115.md",
+          "source_file_path": "VOL00008/IMAGES/0007/EFTA00030115.md",
+          "page_anchor": "OCR markdown page EFTA00030115; fee-waiver explanation section",
+          "claim_status": "Requester framing only; not an investigative finding.",
+          "notes": "Verified raw OCR fetch; requester cites open-source reporting about Epstein ties to Clinton, Trump, Prince Andrew, and other figures."
+        },
+        {
+          "id": "EFTA00030118",
+          "title": "Duplicate FOIA request fee-waiver statement",
+          "type": "FOIA request / duplicate public-interest framing",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0007/EFTA00030118.md",
+          "source_file_path": "VOL00008/IMAGES/0007/EFTA00030118.md",
+          "page_anchor": "OCR markdown page EFTA00030118; fee-waiver explanation section",
+          "claim_status": "Requester framing only; duplicate/parallel copy.",
+          "notes": "Verified raw OCR fetch; repeats the public-interest framing seen at EFTA00030115."
+        },
+        {
+          "id": "EFTA00010750",
+          "title": "External Apollo / Epstein / Kushner email-chain lead",
+          "type": "external email / speculative financial-network lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00010750.md",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00010750.md",
+          "page_anchor": "OCR markdown page EFTA00010750; subject F1: Apollo-Epstein-Kushner connection",
+          "claim_status": "External speculation lead; not primary evidence.",
+          "notes": "Verified raw OCR fetch; useful only to classify a received email-chain lead and keep it out of findings."
+        },
+        {
+          "id": "EFTA00013359",
+          "title": "DOJ OPR executive summary on Epstein NPA review",
+          "type": "OPR report / Acosta appointment context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013359.md",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00013359.md",
+          "page_anchor": "OCR markdown page EFTA00013359; OPR executive summary, November 2020",
+          "claim_status": "Official-context anchor; Trump relevance is Acosta nomination/confirmation context, not conduct evidence.",
+          "notes": "Verified raw OCR fetch; records that President Trump nominated Alexander Acosta as Secretary of Labor in 2017."
+        },
+        {
+          "id": "EFTA00023059",
+          "title": "Duplicate DOJ OPR executive summary copy",
+          "type": "OPR report / duplicate Acosta appointment context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00023059.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00023059.md",
+          "page_anchor": "OCR markdown page EFTA00023059; exhibit copy of OPR executive summary",
+          "claim_status": "Duplicate official-context anchor; not conduct evidence.",
+          "notes": "Verified raw OCR fetch; duplicate OPR executive-summary copy with the Acosta nomination passage."
+        },
+        {
+          "id": "EFTA00011475",
+          "title": "Exhibit copy of DOJ OPR executive summary",
+          "type": "OPR report / duplicate exhibit context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00011475.md",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00011475.md",
+          "page_anchor": "OCR markdown page EFTA00011475; Exhibit B OPR executive summary",
+          "claim_status": "Duplicate official-context anchor; not conduct evidence.",
+          "notes": "Verified raw OCR fetch; exhibit copy repeats the Acosta nomination passage."
         }
       ],
       "timeline": {
@@ -746,7 +872,7 @@
         "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips, media clippings, Google Alerts, and fake or disputed documents.",
         "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the newly pinned secondary media/context/tip anchors when available.",
-        "Classify the remaining 248 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
+        "Classify the remaining 239 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
