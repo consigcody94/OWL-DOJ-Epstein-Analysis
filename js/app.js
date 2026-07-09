@@ -44,7 +44,9 @@ const ROLE_COLORS = {
 // ===========================================
 document.addEventListener('DOMContentLoaded', async () => {
     await loadData();
+    moveMethodSectionDown();
     renderHeroStats();
+    renderCaseCommandCenter();
     renderSourceDashboard();
     renderVideoBriefing();
     renderReleaseTimeline();
@@ -65,7 +67,7 @@ async function loadData() {
         // Load persons database
         const personsResponse = await fetch('data/persons-database.json');
         const personsData = await personsResponse.json();
-        state.persons = personsData.persons || [];
+        state.persons = sortPersonsForReview(personsData.persons || []);
         state.filteredPersons = [...state.persons];
 
         // Load statistics
@@ -272,6 +274,227 @@ function linkInlineEftaReferences() {
         fragment.append(document.createTextNode(text.slice(lastIndex)));
         node.parentNode.replaceChild(fragment, node);
     });
+}
+
+function moveMethodSectionDown() {
+    const capabilities = document.getElementById('capabilities');
+    const releaseTimeline = document.getElementById('release-timeline');
+    if (!capabilities || !releaseTimeline || capabilities.dataset.moved === 'true') return;
+    releaseTimeline.insertAdjacentElement('afterend', capabilities);
+    capabilities.dataset.moved = 'true';
+}
+
+function isExactEftaDocumentId(documentId) {
+    return /^EFTA\s*0*\d{4,}$/i.test(String(documentId || '').trim());
+}
+
+function getPinnedDocumentCount(person) {
+    return (person.key_documents || []).filter(doc => isExactEftaDocumentId(doc.id || doc.document_id)).length;
+}
+
+function getEvidenceAnchorCount(person) {
+    return (person.key_evidence || []).filter(item => isExactEftaDocumentId(item.document_id)).length;
+}
+
+function getTotalAnchorCount(person) {
+    return getPinnedDocumentCount(person) + getEvidenceAnchorCount(person);
+}
+
+function hasSourceRefCoverage(person) {
+    return Number(person.document_count || 0) > 0 || (person.key_evidence || []).length > 0 || (person.key_documents || []).length > 0;
+}
+
+function getDossierTimelineCount(person) {
+    return buildDossierTimeline(person).length;
+}
+
+function getDossierPriorityScore(person) {
+    const docCount = Number(person.document_count || 0);
+    let score = Math.log10(docCount + 1) * 1200;
+    score += getPinnedDocumentCount(person) * 4200;
+    score += getEvidenceAnchorCount(person) * 1800;
+    score += Math.min(getDossierTimelineCount(person), 12) * 220;
+
+    if (person.id === 'epstein') score += 50000;
+    if (person.id === 'maxwell') score += 47000;
+    if (getPinnedDocumentCount(person) === 0 && docCount >= 100) score += 3200;
+    if ((person.source_review_todos || []).length) score += 1200;
+
+    return score;
+}
+
+function sortPersonsForReview(persons) {
+    return [...persons].sort((a, b) => {
+        const scoreDelta = getDossierPriorityScore(b) - getDossierPriorityScore(a);
+        if (scoreDelta) return scoreDelta;
+        return String(a.name || '').localeCompare(String(b.name || ''));
+    });
+}
+
+function getReviewDebtLabel(person) {
+    const docCount = Number(person.document_count || 0);
+    const anchorCount = getTotalAnchorCount(person);
+    if (!docCount && !anchorCount) return 'Needs source discovery';
+    if (!anchorCount) return 'Needs exact IDs';
+    if (!getPinnedDocumentCount(person)) return 'Needs document cards';
+    return 'Anchors started';
+}
+
+function personMatchesFilter(person, category) {
+    if (category === 'all') return true;
+    if (category === 'pinned') return getTotalAnchorCount(person) > 0;
+    if (category === 'needs-id') return hasSourceRefCoverage(person) && getPinnedDocumentCount(person) === 0;
+
+    const roleCategory = getRoleCategory(person.role);
+    const tags = person.tags || [];
+    return roleCategory === category || tags.includes(category);
+}
+
+function renderCaseCommandCenter() {
+    const metricsEl = document.getElementById('caseCommandMetrics');
+    const lanesEl = document.getElementById('caseCommandLanes');
+    const completionEl = document.getElementById('dossierCompletionBoard');
+    const debtEl = document.getElementById('sourceDebtBoard');
+    if (!metricsEl && !lanesEl && !completionEl && !debtEl) return;
+
+    const persons = state.persons || [];
+    const exactDocuments = persons.reduce((sum, person) => sum + getPinnedDocumentCount(person), 0);
+    const evidenceAnchors = persons.reduce((sum, person) => sum + getEvidenceAnchorCount(person), 0);
+    const timelineEntries = persons.reduce((sum, person) => sum + getDossierTimelineCount(person), 0);
+    const anchoredPeople = persons.filter(person => getTotalAnchorCount(person) > 0);
+    const needsExactIds = persons.filter(person => hasSourceRefCoverage(person) && getPinnedDocumentCount(person) === 0);
+    const completionPercent = persons.length ? Math.round((anchoredPeople.length / persons.length) * 100) : 0;
+
+    if (metricsEl) {
+        metricsEl.innerHTML = [
+            ['Dossiers', formatNumber(persons.length), 'All people currently in the local index'],
+            ['Pinned EFTA anchors', formatNumber(exactDocuments + evidenceAnchors), 'Exact document IDs attached to dossiers'],
+            ['Timeline entries', formatNumber(timelineEntries), 'Generated chronology items across all dossiers'],
+            ['Need exact IDs', formatNumber(needsExactIds.length), 'Source-heavy dossiers without pinned document cards']
+        ].map(([label, value, detail]) => `
+            <article class="case-metric-card">
+                <span>${escapeHtml(label)}</span>
+                <strong>${escapeHtml(value)}</strong>
+                <p>${escapeHtml(detail)}</p>
+            </article>
+        `).join('');
+    }
+
+    const courtCore = persons.filter(person => ['epstein', 'maxwell'].includes(person.id));
+    const pinnedAnchors = persons
+        .filter(person => getTotalAnchorCount(person) > 0 && !['epstein', 'maxwell'].includes(person.id))
+        .slice(0, 6);
+    const heavyDebt = needsExactIds
+        .slice()
+        .sort((a, b) => Number(b.document_count || 0) - Number(a.document_count || 0))
+        .slice(0, 8);
+
+    if (lanesEl) {
+        lanesEl.innerHTML = [
+            {
+                label: 'Court-proven core',
+                detail: 'Convictions, charges, statutes, and core victim-testimony context stay separated from association claims.',
+                people: courtCore
+            },
+            {
+                label: 'Pinned anchor dossiers',
+                detail: 'People with exact EFTA document IDs or excerpt anchors already attached.',
+                people: pinnedAnchors
+            },
+            {
+                label: 'Source-heavy ID queue',
+                detail: 'Large reference surfaces that need exact file IDs, pages, and images before stronger findings.',
+                people: heavyDebt
+            }
+        ].map(lane => renderCaseLane(lane)).join('');
+    }
+
+    if (completionEl) {
+        completionEl.innerHTML = `
+            <div class="completion-ring" style="--completion:${completionPercent}%">
+                <strong>${completionPercent}%</strong>
+                <span>anchored</span>
+            </div>
+            <div class="completion-copy">
+                <p class="source-radar-label">Dossier completion</p>
+                <h3>${formatNumber(anchoredPeople.length)} of ${formatNumber(persons.length)} dossiers have at least one pinned anchor.</h3>
+                <p>Every dossier now has a generated timeline path, but many still need exact document cards, page numbers, images, and source excerpts before the site can call them finished.</p>
+            </div>
+            <div class="completion-steps">
+                <div><span>Exact document cards</span><strong>${formatNumber(exactDocuments)}</strong></div>
+                <div><span>Evidence anchors</span><strong>${formatNumber(evidenceAnchors)}</strong></div>
+                <div><span>Open ID queues</span><strong>${formatNumber(needsExactIds.length)}</strong></div>
+            </div>
+        `;
+    }
+
+    if (debtEl) {
+        debtEl.innerHTML = `
+            <p class="source-radar-label">Next research queue</p>
+            <h3>Finish these first.</h3>
+            <p class="source-debt-copy">Sorted by source-reference weight and missing exact document anchors.</p>
+            <div class="source-debt-list">
+                ${heavyDebt.map(person => renderSourceDebtRow(person)).join('')}
+            </div>
+        `;
+    }
+
+    const section = document.getElementById('case-command');
+    if (section && section.dataset.bound !== 'true') {
+        section.addEventListener('click', event => {
+            const trigger = event.target.closest('[data-open-dossier]');
+            if (!trigger) return;
+            event.preventDefault();
+            openDossier(trigger.dataset.openDossier);
+        });
+        section.dataset.bound = 'true';
+    }
+}
+
+function renderCaseLane(lane) {
+    return `
+        <article class="case-lane">
+            <div class="case-lane-heading">
+                <h3>${escapeHtml(lane.label)}</h3>
+                <p>${escapeHtml(lane.detail)}</p>
+            </div>
+            <div class="case-lane-list">
+                ${lane.people.length ? lane.people.map(person => renderCasePersonRow(person)).join('') : '<p class="case-lane-empty">No dossiers in this lane yet.</p>'}
+            </div>
+        </article>
+    `;
+}
+
+function renderCasePersonRow(person) {
+    const pinnedCount = getPinnedDocumentCount(person);
+    const anchorCount = getTotalAnchorCount(person);
+    const timelineCount = getDossierTimelineCount(person);
+    return `
+        <button type="button" class="case-person-row" data-open-dossier="${escapeHtml(person.id)}">
+            <span>
+                <strong>${escapeHtml(person.name)}</strong>
+                <small>${escapeHtml(person.role || 'Dossier')}</small>
+            </span>
+            <span class="case-person-meta">
+                <b>${formatNumber(person.document_count || 0)}</b> refs
+                <b>${formatNumber(anchorCount)}</b> anchors
+                <b>${formatNumber(timelineCount)}</b> timeline
+            </span>
+            <em>${escapeHtml(pinnedCount ? 'Open dossier' : getReviewDebtLabel(person))}</em>
+        </button>
+    `;
+}
+
+function renderSourceDebtRow(person) {
+    return `
+        <button type="button" class="source-debt-row" data-open-dossier="${escapeHtml(person.id)}">
+            <span>
+                <strong>${escapeHtml(person.name)}</strong>
+                <small>${escapeHtml(getReviewDebtLabel(person))}</small>
+            </span>
+            <b>${formatNumber(person.document_count || 0)}</b>
+        </button>
+    `;
 }
 
 // ===========================================
@@ -602,6 +825,18 @@ function createPersonCard(person) {
     const cautionNote = getPersonCautionNote(person);
     const sourcePill = `<span class="badge source-confidence-badge">${escapeHtml(sourceLabel)}</span>`;
     const cautionHtml = cautionNote ? `<p class="person-source-note">${escapeHtml(cautionNote)}</p>` : '';
+    const anchorCount = getTotalAnchorCount(person);
+    const timelineCount = getDossierTimelineCount(person);
+    const reviewDebt = getReviewDebtLabel(person);
+    const reviewState = getPinnedDocumentCount(person) > 0 ? 'is-started' : 'needs-work';
+    card.setAttribute('data-review', reviewState);
+    const reviewStripHtml = `
+        <div class="person-review-strip" aria-label="Dossier review status">
+            <span><strong>${formatNumber(anchorCount)}</strong><small>Anchors</small></span>
+            <span><strong>${formatNumber(timelineCount)}</strong><small>Timeline</small></span>
+            <span class="person-review-state ${reviewState}">${escapeHtml(reviewDebt)}</span>
+        </div>
+    `;
 
     if (isFeatured) {
         card.innerHTML = `
@@ -623,6 +858,7 @@ function createPersonCard(person) {
                 </div>
                 ${quoteHtml}
                 ${cautionHtml}
+                ${reviewStripHtml}
                 <a href="#" class="view-dossier" data-person-id="${safeId}">
                     View Dossier →
                 </a>
@@ -652,6 +888,7 @@ function createPersonCard(person) {
             </div>
             ${quoteHtml}
             ${cautionHtml}
+            ${reviewStripHtml}
             <a href="#" class="view-dossier" data-person-id="${safeId}">
                 View Dossier →
             </a>
@@ -730,32 +967,13 @@ function getDocCountPercentage(count) {
 // ===========================================
 function filterPersons(category) {
     state.currentFilter = category;
-    
-    if (category === 'all') {
-        state.filteredPersons = [...state.persons];
-    } else {
-        state.filteredPersons = state.persons.filter(person => {
-            const roleCategory = getRoleCategory(person.role);
-            const tags = person.tags || [];
-            
-            return roleCategory === category || tags.includes(category);
-        });
-    }
-    
+    state.filteredPersons = state.persons.filter(person => personMatchesFilter(person, category));
     applySearch();
 }
 
 function applySearch() {
     // First apply category filter
-    if (state.currentFilter === 'all') {
-        state.filteredPersons = [...state.persons];
-    } else {
-        state.filteredPersons = state.persons.filter(person => {
-            const roleCategory = getRoleCategory(person.role);
-            const tags = person.tags || [];
-            return roleCategory === state.currentFilter || tags.includes(state.currentFilter);
-        });
-    }
+    state.filteredPersons = state.persons.filter(person => personMatchesFilter(person, state.currentFilter));
 
     // Then apply search query
     if (state.searchQuery) {

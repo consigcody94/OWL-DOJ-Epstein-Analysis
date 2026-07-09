@@ -3,407 +3,463 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donald Trump - Document References | OWL Analysis</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <title>Donald Trump Source Review | OWL Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-primary: #0a0a0f;
-            --bg-secondary: #12121a;
-            --bg-card: #1a1a24;
-            --bg-hover: #22222e;
-            --accent-blue: #3b82f6;
-            --accent-purple: #8b5cf6;
-            --accent-red: #ef4444;
-            --accent-green: #10b981;
-            --accent-amber: #f59e0b;
-            --accent-cyan: #06b6d4;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
-            --border: #2d2d3a;
+            --bg: #060708;
+            --panel: #101316;
+            --panel-2: #171b20;
+            --line: rgba(255, 255, 255, 0.11);
+            --text: #f7f8f8;
+            --muted: #a9b0bd;
+            --soft: #707987;
+            --cyan: #7bd9e6;
+            --amber: #d7b46a;
+            --red: #ff6b6b;
+            --green: #6ee7a8;
         }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        * { box-sizing: border-box; }
+
         body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg-primary);
-            color: var(--text-primary);
+            margin: 0;
+            background:
+                linear-gradient(180deg, rgba(123, 217, 230, 0.07), transparent 22rem),
+                linear-gradient(135deg, rgba(215, 180, 106, 0.08), transparent 28rem),
+                var(--bg);
+            color: var(--text);
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             line-height: 1.6;
-            min-height: 100vh;
         }
+
+        a { color: var(--cyan); text-decoration: none; }
+        a:hover { color: var(--amber); }
+
+        .shell {
+            width: min(1180px, calc(100% - 2rem));
+            margin: 0 auto;
+        }
+
         .header {
-            background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
-            border-bottom: 1px solid var(--border);
-            padding: 2rem;
+            padding: 2rem 0 1.25rem;
+            border-bottom: 1px solid var(--line);
         }
-        .header-content {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .back-link {
-            color: var(--accent-blue);
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-bottom: 1rem;
-        }
-        .back-link:hover { text-decoration: underline; }
-        .person-title {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-        .person-subtitle {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-        }
-        .stats-row {
-            display: flex;
-            gap: 2rem;
-            margin-top: 1.5rem;
-            flex-wrap: wrap;
-        }
-        .stat {
-            background: var(--bg-card);
-            padding: 1rem 1.5rem;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-        }
-        .stat-value {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--accent-cyan);
-            font-family: 'JetBrains Mono', monospace;
-        }
+
+        .back-link,
+        .label,
+        .doc-id,
+        .pill,
         .stat-label {
-            font-size: 0.875rem;
-            color: var(--text-muted);
+            font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
         }
-        .main {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem;
+
+        .back-link {
+            display: inline-flex;
+            margin-bottom: 1.6rem;
+            font-size: 0.78rem;
         }
-        .section-title {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--border);
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(280px, 0.42fr);
+            gap: 1.2rem;
+            align-items: end;
         }
-        .document-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            margin-bottom: 1.5rem;
-            overflow: hidden;
-            transition: all 0.3s;
+
+        h1 {
+            max-width: 780px;
+            margin: 0 0 0.8rem;
+            font-size: clamp(2.3rem, 6vw, 5.4rem);
+            line-height: 0.96;
+            letter-spacing: -0.04em;
         }
-        .document-card:hover {
-            border-color: var(--accent-blue);
-            box-shadow: 0 10px 40px rgba(59, 130, 246, 0.1);
+
+        .subtitle {
+            max-width: 760px;
+            margin: 0;
+            color: var(--muted);
+            font-size: clamp(1rem, 1.7vw, 1.2rem);
         }
-        .doc-header {
-            background: var(--bg-secondary);
-            padding: 1rem 1.5rem;
-            border-bottom: 1px solid var(--border);
+
+        .stats {
+            display: grid;
+            gap: 0.7rem;
+        }
+
+        .stat {
+            padding: 0.9rem 1rem;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.045);
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 1.45rem;
+            line-height: 1;
+        }
+
+        .stat-label {
+            display: block;
+            margin-top: 0.35rem;
+            color: var(--soft);
+            font-size: 0.68rem;
+        }
+
+        main { padding: 1.4rem 0 3rem; }
+
+        .notice {
+            margin: 0 0 1.2rem;
+            padding: 1rem;
+            border: 1px solid rgba(215, 180, 106, 0.28);
+            border-radius: 8px;
+            background: rgba(215, 180, 106, 0.075);
+            color: rgba(247, 248, 248, 0.88);
+        }
+
+        .notice strong { color: var(--amber); }
+
+        .section-heading {
             display: flex;
             justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
             gap: 1rem;
+            align-items: end;
+            margin: 1.8rem 0 0.9rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid var(--line);
         }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.35rem, 3vw, 2rem);
+            letter-spacing: -0.03em;
+        }
+
+        .section-heading p {
+            max-width: 520px;
+            margin: 0;
+            color: var(--soft);
+            font-size: 0.9rem;
+        }
+
+        .doc-grid {
+            display: grid;
+            gap: 0.9rem;
+        }
+
+        .document-card {
+            display: grid;
+            grid-template-columns: minmax(150px, 0.28fr) minmax(0, 1fr);
+            gap: 1rem;
+            padding: 1rem;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.058), rgba(255, 255, 255, 0.025));
+        }
+
+        .document-card.context { border-color: rgba(123, 217, 230, 0.28); }
+        .document-card.allegation { border-color: rgba(255, 107, 107, 0.26); }
+
+        .doc-side {
+            display: grid;
+            align-content: start;
+            gap: 0.65rem;
+        }
+
         .doc-id {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1rem;
-            font-weight: 600;
-            color: var(--accent-blue);
+            color: var(--cyan);
+            font-size: 0.78rem;
         }
-        .doc-type {
-            padding: 0.25rem 0.75rem;
-            background: var(--accent-red);
-            color: white;
-            border-radius: 9999px;
-            font-size: 0.75rem;
-            font-weight: 500;
+
+        .pill {
+            width: fit-content;
+            padding: 0.28rem 0.55rem;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 0.64rem;
         }
-        .doc-body {
-            padding: 1.5rem;
+
+        .context .pill { color: var(--green); border-color: rgba(110, 231, 168, 0.32); }
+        .allegation .pill { color: var(--red); border-color: rgba(255, 107, 107, 0.32); }
+
+        .doc-main h3 {
+            margin: 0 0 0.45rem;
+            font-size: 1.12rem;
+            line-height: 1.25;
         }
-        .doc-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 0.75rem;
+
+        .doc-main p {
+            margin: 0 0 0.7rem;
+            color: var(--muted);
         }
-        .doc-description {
-            color: var(--text-secondary);
-            margin-bottom: 1rem;
+
+        .doc-main ul {
+            margin: 0.7rem 0 0;
+            padding-left: 1.1rem;
+            color: var(--muted);
         }
-        .doc-excerpt {
-            background: var(--bg-secondary);
-            border-left: 4px solid var(--accent-amber);
-            padding: 1rem 1.5rem;
-            margin: 1rem 0;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.875rem;
-            color: var(--text-secondary);
-            white-space: pre-wrap;
-            overflow-x: auto;
-        }
-        .doc-excerpt .highlight {
-            background: rgba(251, 191, 36, 0.3);
-            color: var(--accent-amber);
-            padding: 0 0.25rem;
-            border-radius: 2px;
-        }
-        .doc-meta {
+
+        .doc-main li { margin: 0.25rem 0; }
+
+        .actions {
             display: flex;
-            gap: 1.5rem;
             flex-wrap: wrap;
-            font-size: 0.875rem;
-            color: var(--text-muted);
-            margin-top: 1rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--border);
+            gap: 0.55rem;
+            margin-top: 0.9rem;
         }
-        .context-note {
-            background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
-            border: 1px solid var(--accent-red);
-            border-radius: 12px;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 38px;
+            padding: 0.55rem 0.75rem;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            font-weight: 600;
+            color: var(--text);
         }
-        .context-note h3 {
-            color: var(--accent-red);
-            margin-bottom: 0.5rem;
+
+        .button.primary {
+            color: #071012;
+            background: var(--cyan);
+            border-color: transparent;
         }
+
+        .review-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+            gap: 0.75rem;
+        }
+
+        .review-item {
+            padding: 0.9rem;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .review-item strong {
+            display: block;
+            margin-bottom: 0.35rem;
+            color: var(--text);
+        }
+
+        .review-item span {
+            display: block;
+            color: var(--soft);
+            font-size: 0.88rem;
+        }
+
         .footer {
-            background: var(--bg-secondary);
-            border-top: 1px solid var(--border);
-            padding: 2rem;
+            padding: 2rem 0;
+            border-top: 1px solid var(--line);
+            color: var(--soft);
             text-align: center;
-            color: var(--text-muted);
-            margin-top: 3rem;
         }
-        .footer a { color: var(--accent-blue); text-decoration: none; }
+
+        @media (max-width: 780px) {
+            .hero-grid,
+            .document-card {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading {
+                display: grid;
+            }
+        }
     </style>
 </head>
 <body>
     <header class="header">
-        <div class="header-content">
-            <a href="../index.html" class="back-link">← Back to Main Explorer</a>
-            <h1 class="person-title">Donald Trump</h1>
-            <p class="person-subtitle">45th & 47th President of the United States (Current)</p>
-            <div class="stats-row">
-                <div class="stat">
-                    <div class="stat-value">137</div>
-                    <div class="stat-label">Documents</div>
+        <div class="shell">
+            <a href="../index.html" class="back-link">Back to main explorer</a>
+            <div class="hero-grid">
+                <div>
+                    <p class="label" style="color: var(--cyan); margin: 0 0 0.8rem;">Living-person source review</p>
+                    <h1>Donald Trump source anchors</h1>
+                    <p class="subtitle">Document IDs and excerpts are review anchors. Flight logs, photos, complaints, and FBI tips are separated by source posture so counts or mentions do not become proof by themselves.</p>
                 </div>
-                <div class="stat">
-                    <div class="stat-value">8+</div>
-                    <div class="stat-label">Flight Log Entries</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">1993-1996</div>
-                    <div class="stat-label">Flight Period</div>
+                <div class="stats" aria-label="Trump source review metrics">
+                    <div class="stat"><strong>274</strong><span class="stat-label">local source refs</span></div>
+                    <div class="stat"><strong>5</strong><span class="stat-label">pinned EFTA anchors</span></div>
+                    <div class="stat"><strong>1993-1996</strong><span class="stat-label">reported flight-record window</span></div>
                 </div>
             </div>
         </div>
     </header>
 
-    <main class="main">
-        <div class="context-note">
-            <h3>Context Note</h3>
-            <p>Donald Trump appears in 137 DOJ documents primarily in the context of flight logs, social connections, and media references.
-            Documents indicate Trump flew on Epstein's aircraft at least 8 times between 1993-1996. Trump publicly distanced himself
-            from Epstein in 2019, stating he "was not a fan" and had a "falling out" years earlier. His Labor Secretary Alexander Acosta
-            resigned over the Epstein NPA controversy.</p>
+    <main class="shell">
+        <div class="notice">
+            <strong>Handling rule:</strong> this page does not allege criminal conduct from a photo, a flight-log appearance, a media clipping, a complaint, or an FBI tip. Allegation files stay marked as unverified until page/image review and corroborating records support a claim-level finding.
         </div>
 
-        <h2 class="section-title">Key Document References</h2>
+        <section aria-labelledby="pinned-documents">
+            <div class="section-heading">
+                <h2 id="pinned-documents">Pinned document anchors</h2>
+                <p>These are the Trump-related EFTA IDs currently promoted from the research queue into the dossier. Links open the GitHub-backed public document pages.</p>
+            </div>
 
-        <!-- EFTA00028716 -->
-        <div class="document-card" id="EFTA00028716">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00028716</span>
-                <span class="doc-type">DOJ INTERNAL MEMO</span>
-            </div>
-            <div class="doc-body">
-                <h3 class="doc-title">Flight Records Analysis - DOJ Situational Awareness Memo</h3>
-                <p class="doc-description">
-                    Internal DOJ memo regarding flight records showing Trump's travel on Epstein's aircraft, including
-                    trips with family members and Maxwell's presence.
-                </p>
-                <div class="doc-excerpt">For your situational awareness, wanted to let you know that the flight records
-we received yesterday reflect that Donald <span class="highlight">Trump</span> traveled on Epstein's
-private jet many more times than previously has been reported (or that we
-were aware), including during the period we would expect to charge in a
-Maxwell case. In particular, he is listed as a passenger on at least eight
-flights between 1993 and 1996, including at least four flights on which
-Maxwell was also present. He is listed as having traveled with, among others
-and at various times, Marla Maples, his daughter Tiffany, and his son Eric.</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: Internal DOJ Communication</span>
-                    <span>Significance: Documents 8+ flights with Epstein, 4+ with Maxwell present</span>
-                </div>
-            </div>
-        </div>
+            <div class="doc-grid">
+                <article class="document-card context" id="EFTA00000468">
+                    <div class="doc-side">
+                        <span class="doc-id">EFTA00000468</span>
+                        <span class="pill">image context</span>
+                    </div>
+                    <div class="doc-main">
+                        <h3>Trump / Epstein / Maxwell photo file</h3>
+                        <p>Photo/source-management anchor. Reporting says the file was temporarily removed for review and restored after DOJ determined no Epstein victims were depicted in the photograph.</p>
+                        <ul>
+                            <li>Status: documented image and release-management context.</li>
+                            <li>Use: show what the release file contains and how DOJ handled it.</li>
+                            <li>Do not use: proof of wrongdoing from image presence alone.</li>
+                        </ul>
+                        <div class="actions">
+                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00000468/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button" href="https://time.com/7342104/epstein-files-trump-doj-redactions-backlash/" target="_blank" rel="noopener noreferrer">Source reporting</a>
+                        </div>
+                    </div>
+                </article>
 
-        <!-- EFTA00028308 -->
-        <div class="document-card" id="EFTA00028308">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00028308</span>
-                <span class="doc-type">MEDIA REFERENCE</span>
-            </div>
-            <div class="doc-body">
-                <h3 class="doc-title">2002 New York Magazine Quote</h3>
-                <p class="doc-description">
-                    Document containing Trump's 2002 public statement about Epstein that was widely reported after Epstein's arrest.
-                </p>
-                <div class="doc-excerpt">In 2002, Mr. <span class="highlight">Trump</span> described Mr. Epstein as "a terrific guy."
+                <article class="document-card context" id="EFTA00016732">
+                    <div class="doc-side">
+                        <span class="doc-id">EFTA00016732</span>
+                        <span class="pill">flight-record context</span>
+                    </div>
+                    <div class="doc-main">
+                        <h3>Internal email / Epstein flight-record review</h3>
+                        <p>Flight-record anchor. Reporting describes a Jan. 7, 2020 email saying Trump appeared on Epstein aircraft records at least eight times between 1993 and 1996, including some flights where Maxwell or possible witnesses were present.</p>
+                        <ul>
+                            <li>Status: documented travel-record context.</li>
+                            <li>Use: anchor the eight-flight claim to a file ID.</li>
+                            <li>Do not use: passenger presence as a criminal finding.</li>
+                        </ul>
+                        <div class="actions">
+                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00016732/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
+                        </div>
+                    </div>
+                </article>
 
-"He's a lot of fun to be with," Mr. <span class="highlight">Trump</span> told New York Magazine.
-"It is even said that he likes beautiful women as much as I do, and
-many of them are on the younger side."</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: Media Documentation</span>
-                    <span>Date: 2002 Quote</span>
-                    <span>Significance: Trump's public characterization of Epstein</span>
-                </div>
-            </div>
-        </div>
+                <article class="document-card allegation" id="EFTA00019101">
+                    <div class="doc-side">
+                        <span class="doc-id">EFTA00019101</span>
+                        <span class="pill">unverified complaint</span>
+                    </div>
+                    <div class="doc-main">
+                        <h3>January 2020 Jane Doe complaint file</h3>
+                        <p>Allegation-review anchor. Reporting says the complaint describes alleged Epstein/Maxwell abuse and includes an alleged 1994 introduction to Trump. The page keeps this separate from documented travel and image records.</p>
+                        <ul>
+                            <li>Status: unverified allegation file.</li>
+                            <li>Use: exact source lead for further review.</li>
+                            <li>Do not use: established fact or finding without corroboration.</li>
+                        </ul>
+                        <div class="actions">
+                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00019101/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
+                        </div>
+                    </div>
+                </article>
 
-        <!-- EFTA00029524 -->
-        <div class="document-card" id="EFTA00029524">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00029524</span>
-                <span class="doc-type">BACKGROUND DOCUMENT</span>
-            </div>
-            <div class="doc-body">
-                <h3 class="doc-title">Maxwell-Trump Pre-Epstein Connection</h3>
-                <p class="doc-description">
-                    Document detailing Maxwell family connections showing Trump's prior relationship with Robert Maxwell.
-                </p>
-                <div class="doc-excerpt">The Maxwells were active in both British and American social circles,
-and the family apparently had ties to <span class="highlight">Trump</span> before even Epstein did:
-a 1989 clipping from the St. Louis Post-Dispatch lists <span class="highlight">Trump</span> as a
-guest on Robert Maxwell's yacht, the aptly named Lady Ghislaine.</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: Background Investigation</span>
-                    <span>Date: 1989 Reference</span>
-                    <span>Significance: Pre-Epstein Maxwell connection</span>
-                </div>
-            </div>
-        </div>
+                <article class="document-card allegation" id="EFTA00020518">
+                    <div class="doc-side">
+                        <span class="doc-id">EFTA00020518</span>
+                        <span class="pill">unverified FBI tip</span>
+                    </div>
+                    <div class="doc-main">
+                        <h3>October 2020 FBI case file with redacted rape allegation</h3>
+                        <p>Allegation-review anchor. Reporting says this case file contains a redacted rape allegation involving Trump and Epstein. Names and context are redacted, so it remains a source lead only.</p>
+                        <ul>
+                            <li>Status: unverified allegation file with redactions.</li>
+                            <li>Use: identify the file for page/image review.</li>
+                            <li>Do not use: claim-level finding or accusation in the main evidence layer.</li>
+                        </ul>
+                        <div class="actions">
+                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00020518/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
+                        </div>
+                    </div>
+                </article>
 
-        <!-- EFTA00018441 -->
-        <div class="document-card" id="EFTA00018441">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00018441</span>
-                <span class="doc-type">MEDIA COMPILATION</span>
+                <article class="document-card allegation" id="EFTA00020508">
+                    <div class="doc-side">
+                        <span class="doc-id">EFTA00020508</span>
+                        <span class="pill">unverified FBI tip</span>
+                    </div>
+                    <div class="doc-main">
+                        <h3>FBI case file with party allegation reference</h3>
+                        <p>Allegation-review anchor. Reporting describes another FBI case-file reference that mentions an allegation involving Trump hosting a party for sex workers. This is not promoted beyond source-review status.</p>
+                        <ul>
+                            <li>Status: unverified allegation lead.</li>
+                            <li>Use: keep the exact file ID visible for review assignment.</li>
+                            <li>Do not use: unsupported inference about criminal conduct.</li>
+                        </ul>
+                        <div class="actions">
+                            <a class="button primary" href="https://epstein-docs.github.io/document/efta00020508/" target="_blank" rel="noopener noreferrer">Open GitHub backup</a>
+                            <a class="button" href="https://time.com/7342332/trump-epstein-files-release-latest-maxwell/" target="_blank" rel="noopener noreferrer">Source reporting</a>
+                        </div>
+                    </div>
+                </article>
             </div>
-            <div class="doc-body">
-                <h3 class="doc-title">News Coverage - Elite Connections</h3>
-                <p class="doc-description">
-                    Compilation of news articles documenting Epstein's high-profile connections and trial updates.
-                </p>
-                <div class="doc-excerpt">Epstein — onetime friend of the rich and powerful, including current
-President Donald <span class="highlight">Trump</span> and past President Bill Clinton — learned
-Wednesday that he will not face trial until at least next June.</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: News Coverage</span>
-                    <span>Significance: Media documentation of Trump-Epstein connection</span>
-                </div>
-            </div>
-        </div>
+        </section>
 
-        <!-- EFTA00032589 -->
-        <div class="document-card" id="EFTA00032589">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00032589</span>
-                <span class="doc-type">ACOSTA SCANDAL</span>
+        <section aria-labelledby="review-queue">
+            <div class="section-heading">
+                <h2 id="review-queue">Secondary review queue</h2>
+                <p>Older IDs from this page remain discoverable, but are demoted until file-level image/page checks confirm what they show.</p>
             </div>
-            <div class="doc-body">
-                <h3 class="doc-title">Labor Secretary Acosta - NPA Controversy</h3>
-                <p class="doc-description">
-                    Documents relating to Trump's Labor Secretary Alexander Acosta and his role in the 2008 Epstein plea deal.
-                </p>
-                <div class="doc-excerpt"><span class="highlight">Trump</span>'s labor secretary Alex Acosta at center of Epstein scandal
-after agreeing to sweetheart deal</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: Media Documentation</span>
-                    <span>Significance: Links Trump administration to NPA controversy</span>
-                </div>
-            </div>
-        </div>
 
-        <!-- EFTA00018174 -->
-        <div class="document-card" id="EFTA00018174">
-            <div class="doc-header">
-                <span class="doc-id">EFTA00018174</span>
-                <span class="doc-type">MEDIA ANALYSIS</span>
+            <div class="review-list">
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00028716/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00028716</strong>
+                    <span>Legacy flight-record memo lead; compare against EFTA00016732 before citing.</span>
+                </a>
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00028308/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00028308</strong>
+                    <span>Legacy 2002 quote/media-reference lead; needs page verification.</span>
+                </a>
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00029524/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00029524</strong>
+                    <span>Legacy Maxwell/Trump background lead; needs source-image confirmation.</span>
+                </a>
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00018441/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00018441</strong>
+                    <span>Legacy media-compilation lead; do not treat as primary evidence.</span>
+                </a>
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00032589/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00032589</strong>
+                    <span>Acosta/NPA controversy media lead; useful for context only.</span>
+                </a>
+                <a class="review-item" href="https://epstein-docs.github.io/document/efta00018174/" target="_blank" rel="noopener noreferrer">
+                    <strong>EFTA00018174</strong>
+                    <span>Trump/Acosta public-defense media lead; needs page check.</span>
+                </a>
             </div>
-            <div class="doc-body">
-                <h3 class="doc-title">Trump Defense of Acosta</h3>
-                <p class="doc-description">
-                    Media coverage documenting Trump's defense of Labor Secretary Acosta during the Epstein scandal.
-                </p>
-                <div class="doc-excerpt">Ever since the Epstein scandal arose, <span class="highlight">Trump</span> has been defending Acosta,
-stressing what an "excellent" job he's doing. After all, the president
-told reporters, "our economy is so good, our unemployment numbers are
-at record lows."</div>
-                <div class="doc-meta">
-                    <span>Source: DataSet_8/VOL00008</span>
-                    <span>Type: Media Coverage</span>
-                    <span>Significance: Trump's public defense of Acosta</span>
-                </div>
-            </div>
-        </div>
+        </section>
 
-        <h2 class="section-title" style="margin-top: 3rem;">Additional Document References</h2>
-        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
-            The following documents also contain references to Donald Trump. Click to view details.
-        </p>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem;">
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032947</span></div>
-                <div class="doc-body"><p class="doc-description">Legal news compilation with Trump references</p></div>
+        <section aria-labelledby="next-work">
+            <div class="section-heading">
+                <h2 id="next-work">Remaining source work</h2>
+                <p>This page is not complete until every promoted claim has page/image anchors and each old lead is either verified, demoted, or removed.</p>
             </div>
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032976</span></div>
-                <div class="doc-body"><p class="doc-description">DOJ case materials</p></div>
+            <div class="notice">
+                Next pass: open each GitHub backup document image, record page numbers or image positions, attach exact excerpts, and keep allegation files out of findings unless independent corroboration exists.
             </div>
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032913</span></div>
-                <div class="doc-body"><p class="doc-description">FOIA suit documentation</p></div>
-            </div>
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032918</span></div>
-                <div class="doc-body"><p class="doc-description">Judicial confirmation references</p></div>
-            </div>
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032922</span></div>
-                <div class="doc-body"><p class="doc-description">New York cases summary</p></div>
-            </div>
-            <div class="document-card" style="cursor: pointer;">
-                <div class="doc-header"><span class="doc-id">EFTA00032897</span></div>
-                <div class="doc-body"><p class="doc-description">U.S. Attorney transition documents</p></div>
-            </div>
-        </div>
+        </section>
     </main>
 
     <footer class="footer">
-        <p>
-            <strong>OWL Analysis System</strong> | Document Reference Page<br>
+        <div class="shell">
+            <strong>OWL Analysis System</strong><br>
             <a href="../index.html">Return to Main Explorer</a> |
-            <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">View on GitHub</a>
-        </p>
+            <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">View repository</a>
+        </div>
     </footer>
 </body>
 </html>

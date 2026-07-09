@@ -61,6 +61,7 @@
     <nav class="mission-nav" aria-label="Primary investigation navigation">
         <a href="#hero" class="mission-nav-brand" aria-label="OWL Analysis System home"><span class="brand-mark">OWL</span></a>
         <div class="mission-nav-links">
+            <a href="#case-command">Command</a>
             <a href="#source-dashboard">Sources</a>
             <a href="#persons">Dossiers</a>
             <a href="#evidence">Evidence</a>
@@ -110,9 +111,9 @@
                         <span class="desktop-title">Epstein public-record analysis, rebuilt around source-backed evidence.</span>
                         <span class="mobile-title">Source-backed Epstein records.</span>
                     </h1>
-                    <p class="hero-subtitle">Important findings, disputed claims, dossier timelines, and GitHub-backed document links stay visible at the top.</p>
+                    <p class="hero-subtitle">Court-proven core material, pinned document anchors, source-heavy dossiers, and unfinished review queues stay visible at the top.</p>
                     <div class="hero-actions" aria-label="Primary actions">
-                        <a href="#source-dashboard" class="hero-action hero-action-primary">Open source dashboard</a>
+                        <a href="#case-command" class="hero-action hero-action-primary">Open command center</a>
                         <a href="#persons" class="hero-action hero-action-secondary">Review dossiers</a>
                     </div>
                 </div>
@@ -271,6 +272,34 @@
 
     <!-- MAIN CONTENT -->
     <main id="main-content">
+
+        <!-- CASE COMMAND CENTER -->
+        <section id="case-command" class="case-command-section" aria-labelledby="case-command-title">
+            <div class="section-header case-command-header">
+                <div class="eyebrow">Command center</div>
+                <h2 id="case-command-title" class="section-title">Important work stays on top.</h2>
+                <p class="section-subtitle">
+                    This board separates court-proven core material, pinned document anchors, source-heavy dossiers,
+                    and unfinished file/page review so the site reads like a live case file instead of a flat archive.
+                </p>
+            </div>
+
+            <div id="caseCommandMetrics" class="case-command-metrics" aria-live="polite">
+                <div class="loading-card">Loading case metrics...</div>
+            </div>
+
+            <div class="case-command-layout">
+                <div id="caseCommandLanes" class="case-command-lanes" aria-live="polite">
+                    <div class="loading-card">Loading priority lanes...</div>
+                </div>
+                <aside id="dossierCompletionBoard" class="dossier-completion-board" aria-live="polite">
+                    <div class="loading-card">Loading dossier completion...</div>
+                </aside>
+                <aside id="sourceDebtBoard" class="source-debt-board" aria-live="polite">
+                    <div class="loading-card">Loading review queue...</div>
+                </aside>
+            </div>
+        </section>
 
         <!-- CASE REVIEW METHOD SECTION -->
         <section id="capabilities" class="capabilities-section">
@@ -479,8 +508,8 @@
         <section id="persons" class="persons-section">
             <div class="section-header">
                 <div class="eyebrow">Dossier index</div>
-                <h2 class="section-title"><span class="person-count" id="personCount">43</span> Confidence-labeled dossiers</h2>
-                <p class="section-subtitle">This is not a list of accusations. Each dossier now carries a timeline tab that separates dated records, disclosure notes, context, and source-date TODOs.</p>
+                <h2 class="section-title"><span class="person-count" id="personCount">43</span> prioritized dossier queue</h2>
+                <p class="section-subtitle">This is not a list of accusations. Cards are sorted by review importance and show anchors, timeline entries, and remaining source-ID work.</p>
             </div>
 
             <!-- Filter Bar -->
@@ -493,6 +522,8 @@
                     <button class="filter-tab" data-filter="defense">Defense</button>
                     <button class="filter-tab" data-filter="staff">Staff</button>
                     <button class="filter-tab" data-filter="political">Political</button>
+                    <button class="filter-tab" data-filter="pinned">Pinned IDs</button>
+                    <button class="filter-tab" data-filter="needs-id">Needs IDs</button>
                 </div>
                 <div class="search-box">
                     <span class="search-icon">🔍</span>

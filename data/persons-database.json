@@ -320,6 +320,18 @@
           "source": "Time reporting on Dec. 23, 2025 release",
           "document_id": "EFTA00019101",
           "significance": "Allegation-review anchor; do not present as proven fact without corroborating records."
+        },
+        {
+          "quote": "October 2020 FBI case-file material includes a redacted rape allegation involving Trump and Epstein.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00020518",
+          "significance": "Unverified allegation-review anchor; names are redacted and the site should not treat the allegation as established fact."
+        },
+        {
+          "quote": "Another FBI case-file reference mentions an allegation that Trump hosted a party for sex workers.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00020508",
+          "significance": "Unverified allegation-review anchor; use only as a source-hunting lead until file-level review is complete."
         }
       ],
       "key_documents": [
@@ -343,6 +355,20 @@
           "type": "complaint / unverified allegation",
           "source_posture": "GitHub backup document",
           "claim_status": "Unverified allegation; keep separate from proven facts."
+        },
+        {
+          "id": "EFTA00020518",
+          "title": "October 2020 FBI case file with redacted rape allegation",
+          "type": "FBI case file / unverified allegation",
+          "source_posture": "GitHub backup document",
+          "claim_status": "Unverified allegation; names redacted; no claim-level finding added."
+        },
+        {
+          "id": "EFTA00020508",
+          "title": "FBI case file with party allegation reference",
+          "type": "FBI case file / unverified allegation",
+          "source_posture": "GitHub backup document",
+          "claim_status": "Unverified allegation lead; requires file-level review before any finding."
         }
       ],
       "timeline": {
@@ -354,7 +380,8 @@
       "source_review_todos": [
         "Pin page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips and fake or disputed documents.",
-        "Add exact page anchors for EFTA00016732 and EFTA00019101 after image-level review."
+        "Add exact page anchors for EFTA00016732, EFTA00019101, EFTA00020518, and EFTA00020508 after image-level review.",
+        "Review older standalone Trump-page EFTA IDs as secondary leads before treating them as dossier evidence."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
