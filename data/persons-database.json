@@ -473,6 +473,33 @@
           "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013640.md",
           "page_anchor": "OCR markdown page EFTA00013640; article title Jeffrey Epstein: International Moneyman of Mystery",
           "significance": "Media/social-context anchor only; not evidence of wrongdoing."
+        },
+        {
+          "quote": "A court flight-log exhibit lists JE, Donald Trump, Marla, Tiffany, and a nanny on 1990s flight-log rows.",
+          "source": "GitHub OCR backup of flight log released in United States v. Maxwell",
+          "document_id": "MAXWELL-FLIGHT-LOG-B",
+          "source_file_path": "misc/B. Flight Log Released in US v. Maxwell, 1.20-cr-00330 (SDNY 2020).md",
+          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/misc/B.%20Flight%20Log%20Released%20in%20US%20v.%20Maxwell%2C%201.20-cr-00330%20%28SDNY%202020%29.md",
+          "page_anchor": "OCR markdown flight-log rows 516-517; DCA-TEB and TEB-JFK legs",
+          "significance": "Court-exhibit flight-log context; passenger listing is not a criminal finding."
+        },
+        {
+          "quote": "A deposition transcript excerpt says Donald Trump had been to Jeffrey Epstein's home and was seen there.",
+          "source": "GitHub OCR backup of lawsuit filing exhibit",
+          "document_id": "LAWSUIT-001-04",
+          "source_file_path": "foia_and_lawsuits/lawsuits/001-04.md",
+          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/001-04.md",
+          "page_anchor": "Case 1:17-mc-00025-RWS Document 1-4; deposition page 517",
+          "significance": "Deposition-context anchor; establishes a witnessed home-visit statement, not wrongdoing."
+        },
+        {
+          "quote": "A lawsuit filing says Trump was among people Edwards intended to subpoena, while stating those named had no connection with the allegations.",
+          "source": "GitHub OCR backup of lawsuit filing",
+          "document_id": "LAWSUIT-010-17",
+          "source_file_path": "foia_and_lawsuits/lawsuits/010-17.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/foia_and_lawsuits/lawsuits/010-17.md",
+          "page_anchor": "OCR markdown paragraphs 38-39",
+          "significance": "Legal-process context; subpoena target status is not evidence of misconduct."
         }
       ],
       "key_documents": [
@@ -497,6 +524,28 @@
           "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
           "claim_status": "Flight-record context; passenger presence is not a criminal finding.",
           "notes": "GitHub OCR backup verified; referenced image path in markdown was not available at the obvious raw URL."
+        },
+        {
+          "id": "MAXWELL-FLIGHT-LOG-B",
+          "title": "Flight log released in United States v. Maxwell",
+          "type": "court exhibit / flight-log context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/misc/B.%20Flight%20Log%20Released%20in%20US%20v.%20Maxwell%2C%201.20-cr-00330%20%28SDNY%202020%29.md",
+          "source_file_path": "misc/B. Flight Log Released in US v. Maxwell, 1.20-cr-00330 (SDNY 2020).md",
+          "page_anchor": "OCR markdown flight-log rows 516-517; DCA-TEB and TEB-JFK legs",
+          "claim_status": "Court-exhibit flight-log context; passenger listing is not evidence of criminal conduct.",
+          "notes": "Verified raw OCR fetch; rows list JE, Donald Trump, Marla, Tiffany, and a nanny on consecutive flight-log entries."
+        },
+        {
+          "id": "LAWSUIT-001-04",
+          "title": "Deposition exhibit mentioning Trump at Epstein's home",
+          "type": "deposition exhibit / home-visit context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/001-04.md",
+          "source_file_path": "foia_and_lawsuits/lawsuits/001-04.md",
+          "page_anchor": "Case 1:17-mc-00025-RWS Document 1-4; deposition page 517",
+          "claim_status": "Deposition-context anchor; witnessed presence is not a criminal finding.",
+          "notes": "Verified raw OCR fetch; excerpt says Donald Trump had been to Jeffrey Epstein's home and was seen there."
         },
         {
           "id": "EFTA00008599",
@@ -860,6 +909,94 @@
           "page_anchor": "OCR markdown page EFTA00011475; Exhibit B OPR executive summary",
           "claim_status": "Duplicate official-context anchor; not conduct evidence.",
           "notes": "Verified raw OCR fetch; exhibit copy repeats the Acosta nomination passage."
+        },
+        {
+          "id": "FOIA-EPSTEIN-PART-01",
+          "title": "FBI FOIA Part 01 Palm Beach Post clipping",
+          "type": "FOIA markdown / media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/foia/Epstein%20Part%2001.md",
+          "source_file_path": "foia_and_lawsuits/foia/Epstein Part 01.md",
+          "page_anchor": "OCR markdown clipping titled Mystery money man faces soliciting charge",
+          "claim_status": "Media/social-context clipping; not primary evidence of conduct.",
+          "notes": "Verified raw OCR fetch; Palm Beach Post clipping says Epstein had socialized with Donald Trump, Bill Clinton, and Kevin Spacey."
+        },
+        {
+          "id": "FBI-EPSTEIN-PART-01",
+          "title": "FBI docs Part 01 duplicate clipping",
+          "type": "FBI markdown / duplicate media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/fbi%20docs/Jeffrey%20Epstein%20Part%2001%20of%2008.md",
+          "source_file_path": "fbi docs/Jeffrey Epstein Part 01 of 08.md",
+          "page_anchor": "OCR markdown clipping titled Mystery money man faces soliciting charge",
+          "claim_status": "Duplicate media/social-context clipping.",
+          "notes": "Verified raw OCR fetch; duplicate of the FOIA Part 01 Palm Beach Post socialized-with clipping."
+        },
+        {
+          "id": "FOIA-EPSTEIN-PART-03",
+          "title": "FBI FOIA Part 03 pending-case clipping",
+          "type": "FOIA markdown / media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/foia/Epstein%20Part%2003.md",
+          "source_file_path": "foia_and_lawsuits/foia/Epstein Part 03.md",
+          "page_anchor": "OCR markdown clipping headed FBI: We still have a pending case",
+          "claim_status": "Media/case-context clipping; not primary evidence of Trump conduct.",
+          "notes": "Verified raw OCR fetch; clipping says Epstein's friends included Donald Trump while describing Palm Beach/FBI case context."
+        },
+        {
+          "id": "FBI-EPSTEIN-PART-03",
+          "title": "FBI docs Part 03 duplicate pending-case clipping",
+          "type": "FBI markdown / duplicate media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/fbi%20docs/Jeffrey%20Epstein%20Part%2003%20of%2008.md",
+          "source_file_path": "fbi docs/Jeffrey Epstein Part 03 of 08.md",
+          "page_anchor": "OCR markdown clipping headed FBI: We still have a pending case",
+          "claim_status": "Duplicate media/case-context clipping.",
+          "notes": "Verified raw OCR fetch; duplicate of the FOIA Part 03 pending-case clipping."
+        },
+        {
+          "id": "FBI-EPSTEIN-PART-03-1",
+          "title": "FBI docs Part 03-1 duplicate pending-case clipping",
+          "type": "FBI markdown / duplicate media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/fbi%20docs/Jeffrey%20Epstein%20Part%2003%20of%2008-1.md",
+          "source_file_path": "fbi docs/Jeffrey Epstein Part 03 of 08-1.md",
+          "page_anchor": "OCR markdown clipping headed FBI: We still have a pending case",
+          "claim_status": "Duplicate media/case-context clipping.",
+          "notes": "Verified raw OCR fetch; second duplicate of the FOIA Part 03 pending-case clipping."
+        },
+        {
+          "id": "LAWSUIT-010-17",
+          "title": "Lawsuit filing listing intended subpoenas",
+          "type": "lawsuit filing / legal-process context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/010-17.md",
+          "source_file_path": "foia_and_lawsuits/lawsuits/010-17.md",
+          "page_anchor": "OCR markdown paragraphs 38-39",
+          "claim_status": "Legal-process context; intended subpoena target status is not evidence of wrongdoing.",
+          "notes": "Verified raw OCR fetch; filing says Edwards intended to subpoena Trump, Dershowitz, Clinton, Mottola, and Copperfield while stating those individuals had no connection to the allegations."
+        },
+        {
+          "id": "FOIA-EPSTEIN-PART-17-REDACTED",
+          "title": "FOIA Part 17 duplicate Palm Beach Post clipping",
+          "type": "FOIA markdown / duplicate media clipping",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/foia/Epstein%20Part%2017%20(Redacted).md",
+          "source_file_path": "foia_and_lawsuits/foia/Epstein Part 17 (Redacted).md",
+          "page_anchor": "OCR markdown clipping titled Mystery money man faces soliciting charge",
+          "claim_status": "Duplicate media/social-context clipping.",
+          "notes": "Verified raw OCR fetch; duplicate Palm Beach Post socialized-with clipping in a later FOIA part."
+        },
+        {
+          "id": "CERT-PETITION-2025-24",
+          "title": "2025 certiorari petition with Acosta nomination context",
+          "type": "court filing / Acosta-NPA context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/20250424150144637_24-__PetitionForWritOfCertiorari.md",
+          "source_file_path": "foia_and_lawsuits/lawsuits/20250424150144637_24-__PetitionForWritOfCertiorari.md",
+          "page_anchor": "OCR markdown petition discussion of Acosta nomination and confirmation",
+          "claim_status": "Court-filing context; Trump relevance is Acosta appointment context.",
+          "notes": "Verified raw OCR fetch; repeats the Acosta nomination/confirmation context in a court filing."
         }
       ],
       "timeline": {
@@ -872,7 +1009,7 @@
         "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips, media clippings, Google Alerts, and fake or disputed documents.",
         "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the newly pinned secondary media/context/tip anchors when available.",
-        "Classify the remaining 239 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
+        "Classify the remaining 229 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",

@@ -54,6 +54,21 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 | EFTA00023059 | `VOL00008/IMAGES/0004/EFTA00023059.md` in `pdennis/epstein_markdown` | Duplicate DOJ OPR executive-summary copy | Duplicate official-context anchor. |
 | EFTA00011475 | `VOL00008/IMAGES/0001/EFTA00011475.md` in `pdennis/epstein_markdown` | Exhibit copy of DOJ OPR executive summary | Duplicate official-context anchor. |
 
+## Verified fifth-batch anchors
+
+| ID | Verified backup path | Anchor type | Handling |
+| --- | --- | --- | --- |
+| MAXWELL-FLIGHT-LOG-B | `misc/B. Flight Log Released in US v. Maxwell, 1.20-cr-00330 (SDNY 2020).md` in `pdennis/epstein_markdown` | Court flight-log exhibit | High-signal flight-log context; passenger listing is not wrongdoing. |
+| LAWSUIT-001-04 | `foia_and_lawsuits/lawsuits/001-04.md` in `pdennis/epstein_markdown` | Deposition exhibit / home-visit context | High-signal legal-record context; witnessed presence is not misconduct evidence. |
+| FOIA-EPSTEIN-PART-01 | `foia_and_lawsuits/foia/Epstein Part 01.md` in `pdennis/epstein_markdown` | Palm Beach Post clipping | Media/social-context anchor only. |
+| FBI-EPSTEIN-PART-01 | `fbi docs/Jeffrey Epstein Part 01 of 08.md` in `pdennis/epstein_markdown` | Duplicate Palm Beach Post clipping | Duplicate media context. |
+| FOIA-EPSTEIN-PART-03 | `foia_and_lawsuits/foia/Epstein Part 03.md` in `pdennis/epstein_markdown` | Pending-case clipping | Media/case-context anchor only. |
+| FBI-EPSTEIN-PART-03 | `fbi docs/Jeffrey Epstein Part 03 of 08.md` in `pdennis/epstein_markdown` | Duplicate pending-case clipping | Duplicate media context. |
+| FBI-EPSTEIN-PART-03-1 | `fbi docs/Jeffrey Epstein Part 03 of 08-1.md` in `pdennis/epstein_markdown` | Second duplicate pending-case clipping | Duplicate media context. |
+| LAWSUIT-010-17 | `foia_and_lawsuits/lawsuits/010-17.md` in `pdennis/epstein_markdown` | Lawsuit filing / intended subpoena context | Legal-process context; filing states named individuals had no connection with the allegations. |
+| FOIA-EPSTEIN-PART-17-REDACTED | `foia_and_lawsuits/foia/Epstein Part 17 (Redacted).md` in `pdennis/epstein_markdown` | Duplicate Palm Beach Post clipping | Duplicate media context. |
+| CERT-PETITION-2025-24 | `foia_and_lawsuits/lawsuits/20250424150144637_24-__PetitionForWritOfCertiorari.md` in `pdennis/epstein_markdown` | Certiorari petition / Acosta context | Court-filing context; repeats Acosta nomination/confirmation background. |
+
 ## Current dossier state
 
 - Local source refs: 274.
@@ -62,8 +77,9 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 - Verified backup paths after the second pass: 19.
 - Verified backup paths after the third pass: 26.
 - Verified backup paths after the fourth pass: 35.
-- The twenty-eight secondary anchors are intentionally classified as context/leads, not evidence findings; EFTA00008599 and EFTA00016590 are surfaced as higher-signal context cards but still do not upgrade any claim to wrongdoing.
-- The next pass should classify the remaining 239 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
+- Verified backup paths after the fifth pass: 45.
+- The thirty-six secondary anchors are intentionally classified as context/leads, not evidence findings; EFTA00008599, EFTA00016590, MAXWELL-FLIGHT-LOG-B, and LAWSUIT-001-04 are surfaced as higher-signal context cards but still do not upgrade any claim to wrongdoing.
+- The next pass should classify the remaining 229 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
 
 ## Remaining work
 

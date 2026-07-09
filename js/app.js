@@ -169,11 +169,15 @@ function normalizeEftaDocumentId(documentId) {
 }
 
 function getGithubBackupDocumentUrl(documentId) {
+    const rawId = String(documentId || '').trim();
+    const archiveSource = getSourceIndexById()['epstein-archive-all-documents'] || {};
+    const overrides = archiveSource.document_url_overrides || {};
+    const directOverrideUrl = overrides[rawId] || overrides[rawId.toUpperCase()];
+    if (directOverrideUrl) return directOverrideUrl;
+
     const normalizedId = normalizeEftaDocumentId(documentId);
     if (!normalizedId) return '';
 
-    const archiveSource = getSourceIndexById()['epstein-archive-all-documents'] || {};
-    const overrides = archiveSource.document_url_overrides || {};
     const overrideUrl = overrides[normalizedId.toUpperCase()] || overrides[normalizedId] || overrides[String(documentId || '').trim()];
     if (overrideUrl) return overrideUrl;
 
