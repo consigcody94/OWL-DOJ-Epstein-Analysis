@@ -2,7 +2,7 @@
 
 Updated: 2026-07-09
 
-This note tracks the Trump dossier source-reference pass. The local index still lists 274 Trump source refs; this pass does not finish that universe. It converts six older standalone Trump-page IDs from search-only leads into verified GitHub backup anchors and keeps them out of claim-level findings.
+This note tracks the Trump dossier source-reference pass. The local index still lists 274 Trump source refs; these passes do not finish that universe. They convert older standalone Trump-page IDs from search-only leads into verified GitHub backup anchors and keep them out of claim-level findings unless source posture supports more.
 
 ## Verified secondary anchors
 
@@ -15,13 +15,27 @@ This note tracks the Trump dossier source-reference pass. The local index still 
 | EFTA00032589 | `VOL00008/IMAGES/0008/EFTA00032589.md` in `pdennis/epstein_markdown` | Google Alert / media headlines | Low-weight alert context; not evidence of conduct. |
 | EFTA00018174 | `VOL00008/IMAGES/0003/EFTA00018174.md` in `pdennis/epstein_markdown` | NYT opinion clipping on Acosta/Epstein | Media-reference context only. |
 
+## Verified second-batch anchors
+
+| ID | Verified backup path | Anchor type | Handling |
+| --- | --- | --- | --- |
+| EFTA00016171 | `VOL00008/IMAGES/0002/EFTA00016171.md` in `pdennis/epstein_markdown` | SDNY note-to-file / Cohen lawyers call | Hearsay/no-details lead only; records that Cohen's lawyers said Cohen had heard Trump say things about Epstein but would not provide details. |
+| EFTA00016747 | `VOL00008/IMAGES/0002/EFTA00016747.md` in `pdennis/epstein_markdown` | NY Mag/The Cut Mar-a-Lago video clipping | Media/video context only; not proof of wrongdoing. |
+| EFTA00020493 | `VOL00008/IMAGES/0004/EFTA00020493.md` in `pdennis/epstein_markdown` | FBI NTOC intake / alleged tapes claim | Unverified third-party lead; not evidence that tapes exist or that conduct occurred. |
+| EFTA00022329 | `VOL00008/IMAGES/0004/EFTA00022329.md` in `pdennis/epstein_markdown` | Forwarded civilian voicemail note | Unverified foreign-caller lead; track as received-tip context only. |
+| EFTA00037679 | `VOL00008/IMAGES/0010/EFTA00037679.md` in `pdennis/epstein_markdown` | External Cambridge Analytica / Trump / Royal Family / Epstein-Maxwell email | External speculation lead; not primary evidence. |
+| EFTA00019112 | `VOL00008/IMAGES/0003/EFTA00019112.md` in `pdennis/epstein_markdown` | External email forwarded to Geoffrey Berman | Conspiracy-theory lead; not primary evidence. |
+| EFTA00019249 | `VOL00008/IMAGES/0003/EFTA00019249.md` in `pdennis/epstein_markdown` | Washington Post opinion clipping | Media-reference association context only. |
+| EFTA00030071 | `VOL00008/IMAGES/0007/EFTA00030071.md` in `pdennis/epstein_markdown` | Second NYT/Gail Collins Acosta-Epstein clipping | Duplicate/media-reference context only; overlaps with EFTA00018174. |
+
 ## Current dossier state
 
 - Local source refs: 274.
 - Promoted/primary anchors before this pass: 5.
-- Verified backup paths after this pass: 11.
-- The six new anchors are intentionally classified as secondary context, not evidence findings.
-- The next pass should classify the remaining 263 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
+- Verified backup paths after the first pass: 11.
+- Verified backup paths after the second pass: 19.
+- The fourteen secondary anchors are intentionally classified as context/leads, not evidence findings.
+- The next pass should classify the remaining 255 local refs into primary records, duplicate OCR copies, media clippings, low-weight alerts, and unresolved file leads.
 
 ## Remaining work
 

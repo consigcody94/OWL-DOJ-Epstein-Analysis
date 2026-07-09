@@ -383,6 +383,42 @@
           "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md",
           "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein",
           "significance": "Media-context lead; keep separate from official records and allegations."
+        },
+        {
+          "quote": "A July 2019 SDNY note-to-file records Cohen's lawyers saying Cohen had heard Trump say things about Epstein, while giving no details.",
+          "source": "GitHub OCR backup of SDNY note-to-file, July 17, 2019",
+          "document_id": "EFTA00016171",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016171.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016171.md",
+          "page_anchor": "OCR markdown page EFTA00016171; subject Note to file - Call with Mike Monico",
+          "significance": "Internal note lead only; hearsay/no-details posture, not a claim finding."
+        },
+        {
+          "quote": "A July 2019 NY Mag/The Cut clipping anchors the Mar-a-Lago video context.",
+          "source": "GitHub OCR backup of NY Mag/The Cut clipping email",
+          "document_id": "EFTA00016747",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016747.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016747.md",
+          "page_anchor": "OCR markdown page EFTA00016747; subject RE: NY Mag piece; date 2019-07-17",
+          "significance": "Media/video-context anchor; not evidence of wrongdoing."
+        },
+        {
+          "quote": "An August 2020 FBI NTOC intake records a caller's claim about alleged tapes involving prominent figures including Trump, Clinton, Epstein, and Maxwell.",
+          "source": "GitHub OCR backup of FBI NTOC intake, Aug. 20, 2020",
+          "document_id": "EFTA00020493",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020493.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020493.md",
+          "page_anchor": "OCR markdown page EFTA00020493; date 2020-08-20; internal continuation EFTA00020494",
+          "significance": "Unverified third-party FBI intake lead; do not present as established fact."
+        },
+        {
+          "quote": "An October 2020 forwarded voicemail note says a foreign caller referenced Trump, Jeffrey Epstein, Lisa Marie Presley, and the British Royal Family.",
+          "source": "GitHub OCR backup of forwarded civilian voicemail note",
+          "document_id": "EFTA00022329",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00022329.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00022329.md",
+          "page_anchor": "OCR markdown page EFTA00022329; subject Voicemails from Civilian possibly about Epstein",
+          "significance": "Unverified foreign-caller lead; source-review only."
         }
       ],
       "key_documents": [
@@ -506,6 +542,94 @@
           "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein; date 2019-07-11",
           "claim_status": "Media-reference context only; not primary evidence of conduct.",
           "notes": "Verified OCR fetch; anchors Acosta/NPA commentary and Trump public-defense context."
+        },
+        {
+          "id": "EFTA00016171",
+          "title": "SDNY note-to-file on call with Michael Cohen's lawyers",
+          "type": "internal note / hearsay lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016171.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016171.md",
+          "page_anchor": "OCR markdown page EFTA00016171; subject Note to file - Call with Mike Monico; date 2019-07-17",
+          "claim_status": "Internal note lead; no details supplied and no claim-level finding added.",
+          "notes": "Verified raw OCR fetch; records Cohen's lawyers saying Cohen had heard Trump say things about Epstein but would not give detail."
+        },
+        {
+          "id": "EFTA00016747",
+          "title": "NY Mag/The Cut Mar-a-Lago video clipping",
+          "type": "media clipping / video-context lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016747.md",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016747.md",
+          "page_anchor": "OCR markdown page EFTA00016747; subject RE: NY Mag piece; date 2019-07-17",
+          "claim_status": "Media/video context only; image or video presence is not proof of wrongdoing.",
+          "notes": "Verified raw OCR fetch; points to The Cut/New York Magazine Mar-a-Lago video article."
+        },
+        {
+          "id": "EFTA00020493",
+          "title": "FBI NTOC intake referencing alleged tapes",
+          "type": "FBI NTOC intake / unverified third-party allegation",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020493.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020493.md",
+          "page_anchor": "OCR markdown page EFTA00020493; date 2020-08-20; internal continuation EFTA00020494",
+          "claim_status": "Unverified third-party FBI intake lead; not evidence that tapes exist or that a crime occurred.",
+          "notes": "Verified raw OCR fetch; caller claimed tapes involving prominent figures including Trump, Clinton, Epstein, and Maxwell."
+        },
+        {
+          "id": "EFTA00022329",
+          "title": "Forwarded civilian voicemail note",
+          "type": "civilian voicemail / unverified lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00022329.md",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00022329.md",
+          "page_anchor": "OCR markdown page EFTA00022329; subject Voicemails from Civilian possibly about Epstein",
+          "claim_status": "Unverified foreign-caller lead; not promoted to a finding.",
+          "notes": "Verified raw OCR fetch; note says the caller referenced Trump, Jeffrey Epstein, Lisa Marie Presley, and the British Royal Family."
+        },
+        {
+          "id": "EFTA00037679",
+          "title": "External email on Cambridge Analytica / Trump / Royal Family / Epstein-Maxwell",
+          "type": "external email / low-weight lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0010/EFTA00037679.md",
+          "source_file_path": "VOL00008/IMAGES/0010/EFTA00037679.md",
+          "page_anchor": "OCR markdown page EFTA00037679; subject Cambridge Analytica / Trump / Royal Family / Epstein/Maxwell; date 2020-09-10",
+          "claim_status": "External email/speculation lead; not primary evidence.",
+          "notes": "Verified raw OCR fetch; useful only for tracking received public tips and speculation."
+        },
+        {
+          "id": "EFTA00019112",
+          "title": "External email forwarded to Geoffrey Berman",
+          "type": "external email / conspiracy-theory lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019112.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019112.md",
+          "page_anchor": "OCR markdown page EFTA00019112; internal continuation EFTA00019113-EFTA00019114; date 2020-06-15",
+          "claim_status": "External conspiracy-theory lead; not primary evidence and not a finding.",
+          "notes": "Verified raw OCR fetch; sender is described in the forwarded note as an Epstein/Andrew/others conspiracy theorist."
+        },
+        {
+          "id": "EFTA00019249",
+          "title": "Washington Post opinion clipping on Epstein secrecy",
+          "type": "media clipping / association context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019249.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019249.md",
+          "page_anchor": "OCR markdown page EFTA00019249; Washington Post clipping; date 2019-06-18",
+          "claim_status": "Media-reference context only; association mention is not evidence of wrongdoing.",
+          "notes": "Verified raw OCR fetch; clipping discusses secrecy, NDAs, Acosta, Epstein, and high-profile association context."
+        },
+        {
+          "id": "EFTA00030071",
+          "title": "Second NYT opinion clipping on Acosta and Epstein",
+          "type": "media clipping / duplicate Acosta-Trump context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0007/EFTA00030071.md",
+          "source_file_path": "VOL00008/IMAGES/0007/EFTA00030071.md",
+          "page_anchor": "OCR markdown page EFTA00030071; subject Gail Collins on Epstein and Acosta; date 2019-10-18",
+          "claim_status": "Duplicate/media-reference context only; not primary evidence.",
+          "notes": "Verified raw OCR fetch; overlaps with the Acosta/Epstein opinion-clipping context already pinned at EFTA00018174."
         }
       ],
       "timeline": {
@@ -517,8 +641,8 @@
       "source_review_todos": [
         "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
         "Separate verified flight/photo context from unverified FBI tips, media clippings, Google Alerts, and fake or disputed documents.",
-        "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the six secondary July 2019 media/context anchors when available.",
-        "Classify the remaining 263 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
+        "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the newly pinned secondary media/context/tip anchors when available.",
+        "Classify the remaining 255 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
