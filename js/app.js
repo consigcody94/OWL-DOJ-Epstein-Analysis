@@ -309,6 +309,66 @@ function getTotalAnchorCount(person) {
     return getPinnedDocumentCount(person) + getEvidenceAnchorCount(person);
 }
 
+function getComputedSourceTodos(person) {
+    const todos = [...(person.source_review_todos || [])];
+    const refs = Number(person.document_count || 0);
+    const pinnedDocuments = getPinnedDocumentCount(person);
+    const evidenceAnchors = getEvidenceAnchorCount(person);
+    const timelineKeys = person.timeline ? Object.keys(person.timeline).length : 0;
+
+    if (refs > 0 && !pinnedDocuments) {
+        todos.push(`Pin exact GitHub backup file paths for the ${formatNumber(refs)} local source refs.`);
+    }
+    if (pinnedDocuments > 0 && !evidenceAnchors) {
+        todos.push('Attach evidence excerpts or claim-status notes to the pinned document cards.');
+    }
+    if (!timelineKeys) {
+        todos.push('Add primary dated milestones, then keep auto-generated review events as secondary context.');
+    }
+    if (!todos.length) {
+        todos.push('Keep checking source-image/page anchors before upgrading any claim-level finding.');
+    }
+
+    return [...new Set(todos)];
+}
+
+function getDossierReadiness(person) {
+    const refs = Number(person.document_count || 0);
+    const pinnedDocuments = getPinnedDocumentCount(person);
+    const evidenceAnchors = getEvidenceAnchorCount(person);
+    const timelineEntries = getDossierTimelineCount(person);
+    const todos = getComputedSourceTodos(person);
+    const isCourtCore = person.id === 'epstein' || person.id === 'maxwell';
+
+    let score = refs > 0 ? 10 : 0;
+    score += pinnedDocuments ? 28 : 0;
+    score += Math.min(pinnedDocuments, 5) * 4;
+    score += evidenceAnchors ? 18 : 0;
+    score += Math.min(evidenceAnchors, 4) * 3;
+    score += Math.min(timelineEntries, 8) * 3;
+    score += isCourtCore ? 14 : 0;
+    score -= Math.min(todos.length * 3, 12);
+    score = Math.max(refs ? 8 : 3, Math.min(100, Math.round(score)));
+
+    let stage = 'needs source discovery';
+    if (isCourtCore) stage = 'court core';
+    else if (pinnedDocuments && evidenceAnchors && timelineEntries >= 5) stage = 'anchored timeline';
+    else if (pinnedDocuments && evidenceAnchors) stage = 'anchored evidence';
+    else if (pinnedDocuments) stage = 'file pinned';
+    else if (refs > 0) stage = 'needs exact IDs';
+
+    return {
+        refs,
+        pinnedDocuments,
+        evidenceAnchors,
+        timelineEntries,
+        todos,
+        score,
+        stage,
+        sourceDebtRefs: refs ? Math.max(0, refs - pinnedDocuments) : 0
+    };
+}
+
 function hasSourceRefCoverage(person) {
     return Number(person.document_count || 0) > 0 || (person.key_evidence || []).length > 0 || (person.key_documents || []).length > 0;
 }
@@ -361,11 +421,12 @@ function personMatchesFilter(person, category) {
 
 function renderCaseCommandCenter() {
     const metricsEl = document.getElementById('caseCommandMetrics');
+    const pulseEl = document.getElementById('caseCommandPulse');
     const lanesEl = document.getElementById('caseCommandLanes');
     const completionEl = document.getElementById('dossierCompletionBoard');
     const debtEl = document.getElementById('sourceDebtBoard');
     const matrixEl = document.getElementById('dossierProgressMatrix');
-    if (!metricsEl && !lanesEl && !completionEl && !debtEl && !matrixEl) return;
+    if (!metricsEl && !pulseEl && !lanesEl && !completionEl && !debtEl && !matrixEl) return;
 
     const persons = state.persons || [];
     const exactDocuments = persons.reduce((sum, person) => sum + getPinnedDocumentCount(person), 0);
@@ -374,13 +435,16 @@ function renderCaseCommandCenter() {
     const anchoredPeople = persons.filter(person => getTotalAnchorCount(person) > 0);
     const needsExactIds = persons.filter(person => hasSourceRefCoverage(person) && getPinnedDocumentCount(person) === 0);
     const completionPercent = persons.length ? Math.round((anchoredPeople.length / persons.length) * 100) : 0;
+    const readinessRows = persons.map(person => ({ person, readiness: getDossierReadiness(person) }));
+    const openTodoCount = readinessRows.reduce((sum, row) => sum + row.readiness.todos.length, 0);
+    const sourceDebtRefs = readinessRows.reduce((sum, row) => sum + row.readiness.sourceDebtRefs, 0);
 
     if (metricsEl) {
         metricsEl.innerHTML = [
             ['Dossiers', formatNumber(persons.length), 'All people currently in the local index'],
             ['Pinned EFTA anchors', formatNumber(exactDocuments + evidenceAnchors), 'Exact document IDs attached to dossiers'],
             ['Timeline entries', formatNumber(timelineEntries), 'Generated chronology items across all dossiers'],
-            ['Need exact IDs', formatNumber(needsExactIds.length), 'Source-heavy dossiers without pinned document cards']
+            ['Open review steps', formatNumber(openTodoCount), 'Computed page, image, excerpt, and date checks still visible']
         ].map(([label, value, detail]) => `
             <article class="case-metric-card">
                 <span>${escapeHtml(label)}</span>
@@ -390,13 +454,25 @@ function renderCaseCommandCenter() {
         `).join('');
     }
 
+    if (pulseEl) {
+        renderCaseCommandPulse(pulseEl, persons, {
+            exactDocuments,
+            evidenceAnchors,
+            timelineEntries,
+            anchoredPeople,
+            needsExactIds,
+            sourceDebtRefs,
+            openTodoCount
+        });
+    }
+
     const courtCore = persons.filter(person => ['epstein', 'maxwell'].includes(person.id));
     const pinnedAnchors = persons
         .filter(person => getTotalAnchorCount(person) > 0 && !['epstein', 'maxwell'].includes(person.id))
         .slice(0, 6);
     const heavyDebt = needsExactIds
         .slice()
-        .sort((a, b) => Number(b.document_count || 0) - Number(a.document_count || 0))
+        .sort((a, b) => getDossierReadiness(b).sourceDebtRefs - getDossierReadiness(a).sourceDebtRefs)
         .slice(0, 8);
 
     if (lanesEl) {
@@ -465,6 +541,67 @@ function renderCaseCommandCenter() {
     }
 }
 
+function renderCaseCommandPulse(container, persons, totals) {
+    const archive = getSourceIndexById()['epstein-archive-all-documents'] || {};
+    const overrideCount = Object.keys(archive.document_url_overrides || {}).length;
+    const readinessRows = persons.map(person => ({ person, readiness: getDossierReadiness(person) }));
+    const debtHotlist = readinessRows
+        .filter(row => row.readiness.sourceDebtRefs > 0)
+        .sort((a, b) => b.readiness.sourceDebtRefs - a.readiness.sourceDebtRefs)
+        .slice(0, 5);
+    const bestAnchored = readinessRows
+        .filter(row => row.readiness.pinnedDocuments > 0)
+        .sort((a, b) => b.readiness.score - a.readiness.score)
+        .slice(0, 4);
+    const timelineGaps = readinessRows.filter(row => row.readiness.timelineEntries < 5).length;
+    const percentAnchored = persons.length ? Math.round((totals.anchoredPeople.length / persons.length) * 100) : 0;
+
+    container.innerHTML = `
+        <article class="command-pulse-card command-pulse-card-primary">
+            <div>
+                <p class="source-radar-label">Site-wide finish line</p>
+                <h3>${formatNumber(totals.anchoredPeople.length)} of ${formatNumber(persons.length)} dossiers have pinned anchors; ${formatNumber(totals.needsExactIds.length)} still need exact IDs.</h3>
+                <p>Use this as the working order: court-proven core first, verified backup paths second, source-heavy unpinned dossiers third, media claims last.</p>
+            </div>
+            <div class="pulse-readiness-gauge" style="--completion:${percentAnchored}%">
+                <strong>${percentAnchored}%</strong>
+                <span>anchor coverage</span>
+            </div>
+        </article>
+        <article class="command-pulse-card">
+            <p class="source-radar-label">High-source debt</p>
+            <div class="pulse-hotlist">
+                ${debtHotlist.map(row => `
+                    <button type="button" data-open-dossier="${escapeHtml(row.person.id)}">
+                        <span><strong>${escapeHtml(row.person.name)}</strong><small>${escapeHtml(row.readiness.stage)}</small></span>
+                        <b>${formatNumber(row.readiness.sourceDebtRefs)}</b>
+                    </button>
+                `).join('')}
+            </div>
+        </article>
+        <article class="command-pulse-card">
+            <p class="source-radar-label">Best anchored now</p>
+            <div class="pulse-hotlist pulse-hotlist-anchored">
+                ${bestAnchored.map(row => `
+                    <button type="button" data-open-dossier="${escapeHtml(row.person.id)}">
+                        <span><strong>${escapeHtml(row.person.name)}</strong><small>${formatNumber(row.readiness.pinnedDocuments)} docs / ${formatNumber(row.readiness.evidenceAnchors)} evidence anchors</small></span>
+                        <b>${row.readiness.score}%</b>
+                    </button>
+                `).join('')}
+            </div>
+        </article>
+        <article class="command-pulse-card command-pulse-card-checklist">
+            <p class="source-radar-label">Done means</p>
+            <ul>
+                <li><strong>${formatNumber(overrideCount)}</strong> verified GitHub backup paths are live.</li>
+                <li><strong>${formatNumber(totals.openTodoCount)}</strong> review steps remain visible in dossier modals.</li>
+                <li><strong>${formatNumber(timelineGaps)}</strong> dossiers need richer primary-date timelines.</li>
+                <li><strong>${formatNumber(totals.sourceDebtRefs)}</strong> source refs still need classification or page/image pinning.</li>
+            </ul>
+        </article>
+    `;
+}
+
 function renderCaseLane(lane) {
     return `
         <article class="case-lane">
@@ -483,6 +620,7 @@ function renderCasePersonRow(person) {
     const pinnedCount = getPinnedDocumentCount(person);
     const anchorCount = getTotalAnchorCount(person);
     const timelineCount = getDossierTimelineCount(person);
+    const readiness = getDossierReadiness(person);
     return `
         <button type="button" class="case-person-row" data-open-dossier="${escapeHtml(person.id)}">
             <span>
@@ -493,6 +631,7 @@ function renderCasePersonRow(person) {
                 <b>${formatNumber(person.document_count || 0)}</b> refs
                 <b>${formatNumber(anchorCount)}</b> anchors
                 <b>${formatNumber(timelineCount)}</b> timeline
+                <b>${readiness.score}%</b> triaged
             </span>
             <em>${escapeHtml(pinnedCount ? 'Open dossier' : getReviewDebtLabel(person))}</em>
         </button>
@@ -500,26 +639,26 @@ function renderCasePersonRow(person) {
 }
 
 function renderSourceDebtRow(person) {
+    const readiness = getDossierReadiness(person);
     return `
         <button type="button" class="source-debt-row" data-open-dossier="${escapeHtml(person.id)}">
             <span>
                 <strong>${escapeHtml(person.name)}</strong>
-                <small>${escapeHtml(getReviewDebtLabel(person))}</small>
+                <small>${escapeHtml(readiness.stage)} / ${readiness.score}% triaged</small>
             </span>
-            <b>${formatNumber(person.document_count || 0)}</b>
+            <b>${formatNumber(readiness.sourceDebtRefs)}</b>
         </button>
     `;
 }
 
 function renderDossierProgressMatrix(container, persons) {
     if (!container) return;
-    const maxRefs = Math.max(1, ...persons.map(person => Number(person.document_count || 0)));
     const rows = persons.map(person => {
         const refs = Number(person.document_count || 0);
         const anchors = getTotalAnchorCount(person);
         const timeline = getDossierTimelineCount(person);
-        const progress = Math.min(100, Math.round(((anchors ? 38 : 0) + Math.min(timeline, 10) * 4 + Math.min(refs / maxRefs, 1) * 22)));
-        const status = getReviewDebtLabel(person);
+        const readiness = getDossierReadiness(person);
+        const progress = readiness.score;
         return `
             <button type="button" class="dossier-progress-row" data-open-dossier="${escapeHtml(person.id)}" style="--dossier-progress:${progress}%">
                 <span class="dossier-progress-name">
@@ -532,7 +671,7 @@ function renderDossierProgressMatrix(container, persons) {
                     <b>${formatNumber(timeline)}</b><small>timeline</small>
                 </span>
                 <span class="dossier-progress-track" aria-hidden="true"><i></i></span>
-                <span class="dossier-progress-status">${escapeHtml(status)}</span>
+                <span class="dossier-progress-status">${escapeHtml(readiness.stage)} / ${progress}%</span>
             </button>
         `;
     }).join('');
@@ -946,12 +1085,16 @@ function createPersonCard(person) {
     const timelineCount = getDossierTimelineCount(person);
     const reviewDebt = getReviewDebtLabel(person);
     const reviewState = getPinnedDocumentCount(person) > 0 ? 'is-started' : 'needs-work';
+    const readiness = getDossierReadiness(person);
     card.setAttribute('data-review', reviewState);
+    card.style.setProperty('--dossier-readiness', `${readiness.score}%`);
     const reviewStripHtml = `
         <div class="person-review-strip" aria-label="Dossier review status">
             <span><strong>${formatNumber(anchorCount)}</strong><small>Anchors</small></span>
             <span><strong>${formatNumber(timelineCount)}</strong><small>Timeline</small></span>
             <span class="person-review-state ${reviewState}">${escapeHtml(reviewDebt)}</span>
+            <span class="person-readiness-meter" aria-label="${readiness.score}% triaged"><i></i></span>
+            <span class="person-readiness-label">${readiness.score}% triaged</span>
         </div>
     `;
 
@@ -1320,14 +1463,31 @@ function populateDossierOverview(person) {
     const panel = document.getElementById('dossierOverviewPanel');
     if (!panel) return;
 
-    let html = '<div style="display: flex; flex-direction: column; gap: 1.5rem;">';
+    const readiness = getDossierReadiness(person);
+    const sourceTodos = getComputedSourceTodos(person);
+    let html = '<div class="dossier-overview-stack">';
 
     // Document count and source posture
     html += `
-        <div>
-            <h3 style="color: var(--cyan); margin-bottom: 0.5rem;">Document References</h3>
-            <p style="font-size: 2rem; font-weight: 700;">${formatNumber(person.document_count)}</p>
-            <p class="dossier-source-note"><strong>Source posture:</strong> ${escapeHtml(getPersonSourceLabel(person))}. ${escapeHtml(getPersonCautionNote(person) || 'Primary allegations are tied to court/DOJ records where available; inferences remain labelled.')}</p>
+        <div class="dossier-readiness-snapshot" style="--dossier-readiness:${readiness.score}%">
+            <div class="dossier-readiness-main">
+                <p class="source-radar-label">Dossier readiness</p>
+                <h3>${escapeHtml(readiness.stage)}</h3>
+                <div class="dossier-readiness-bar" aria-hidden="true"><i></i></div>
+                <p class="dossier-source-note"><strong>Source posture:</strong> ${escapeHtml(getPersonSourceLabel(person))}. ${escapeHtml(getPersonCautionNote(person) || 'Primary allegations are tied to court/DOJ records where available; inferences remain labelled.')}</p>
+            </div>
+            <div class="dossier-readiness-score">
+                <strong>${readiness.score}%</strong>
+                <span>triaged</span>
+            </div>
+            <div class="dossier-readiness-grid">
+                <div><span>Source refs</span><strong>${formatNumber(person.document_count || 0)}</strong></div>
+                <div><span>Document cards</span><strong>${formatNumber(readiness.pinnedDocuments)}</strong></div>
+                <div><span>Evidence anchors</span><strong>${formatNumber(readiness.evidenceAnchors)}</strong></div>
+                <div><span>Timeline items</span><strong>${formatNumber(readiness.timelineEntries)}</strong></div>
+                <div><span>Open steps</span><strong>${formatNumber(sourceTodos.length)}</strong></div>
+                <div><span>Source debt</span><strong>${formatNumber(readiness.sourceDebtRefs)}</strong></div>
+            </div>
         </div>
     `;
 
@@ -1405,6 +1565,7 @@ function populateDossierDocuments(person = state.currentDossierPerson) {
 
     const documents = person.key_documents || [];
     const evidence = person.key_evidence || [];
+    const sourceTodos = getComputedSourceTodos(person);
 
     panel.innerHTML = `
         <div class="dossier-panel-stack">
@@ -1449,11 +1610,11 @@ function populateDossierDocuments(person = state.currentDossierPerson) {
                     `).join('')}
                 </div>
             ` : ''}
-            ${person.source_review_todos?.length ? `
+            ${sourceTodos.length ? `
                 <div class="dossier-source-todo-list">
                     <h4>Source review TODOs</h4>
                     <ul>
-                        ${person.source_review_todos.map(item => `<li>${escapeHtml(item)}</li>`).join('')}
+                        ${sourceTodos.map(item => `<li>${escapeHtml(item)}</li>`).join('')}
                     </ul>
                 </div>
             ` : ''}
@@ -1659,7 +1820,7 @@ function buildDossierTimeline(person) {
         ['Role / case context', person.role_in_enterprise || person.role_in_case ? arrayify(person.role_in_enterprise || person.role_in_case) : []],
         ['Testimony', person.testimony],
         ['Convicted charge', person.charges_convicted],
-        ['Source review TODO', person.source_review_todos]
+        ['Source review TODO', getComputedSourceTodos(person)]
     ].forEach(([type, values], groupIndex) => {
         (values || []).forEach((item, index) => {
             const dateInfo = getTimelineDateInfo(item);

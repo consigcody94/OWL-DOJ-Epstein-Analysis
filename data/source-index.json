@@ -84,7 +84,13 @@
         "EFTA00016732": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md",
         "EFTA00019101": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md",
         "EFTA00020518": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md",
-        "EFTA00020508": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md"
+        "EFTA00020508": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
+        "EFTA00028716": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028716.md",
+        "EFTA00028308": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028308.md",
+        "EFTA00029524": "https://github.com/LovenSar/Epstein_case_leaked_OCR_results/blob/main/DataSet%208/VOL00008/IMAGES/0006/EFTA00029524.txt",
+        "EFTA00018441": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018441.md",
+        "EFTA00032589": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0008/EFTA00032589.md",
+        "EFTA00018174": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md"
       },
       "last_checked": "2026-07-09",
       "indexed_entries_observed": 8175,
@@ -112,7 +118,11 @@
         "Fork/star order is not evidence quality.",
         "Review code, licenses, data provenance, and citations before using outputs."
       ],
-      "tags": ["topic index", "tool discovery", "external"]
+      "tags": [
+        "topic index",
+        "tool discovery",
+        "external"
+      ]
     },
     {
       "id": "full-epstein-index-github",
@@ -133,7 +143,12 @@
         "Maintainer says to cross-reference original raw files.",
         "Not an official U.S. government service."
       ],
-      "tags": ["dataset", "index", "ocr caveat", "sensitive"]
+      "tags": [
+        "dataset",
+        "index",
+        "ocr caveat",
+        "sensitive"
+      ]
     },
     {
       "id": "full-epstein-index-huggingface",
@@ -153,7 +168,12 @@
         "Do not use dataset snippets as final evidence without file-level verification.",
         "Sensitive material requires privacy and victim-dignity handling."
       ],
-      "tags": ["hugging face", "csv", "ocr text", "search"]
+      "tags": [
+        "hugging face",
+        "csv",
+        "ocr text",
+        "search"
+      ]
     },
     {
       "id": "full-epstein-index-raw-drive",
@@ -170,7 +190,11 @@
         "Confirm file IDs, redactions, and release context against the issuing agency when possible.",
         "Avoid mirroring sensitive raw material into the public site."
       ],
-      "tags": ["raw files", "mirror", "provenance check"]
+      "tags": [
+        "raw files",
+        "mirror",
+        "provenance check"
+      ]
     },
     {
       "id": "ankitnayak-epsteinfiles-rag",
@@ -189,7 +213,11 @@
         "RAG answers are not evidence unless they point back to verified documents.",
         "Dataset lineage differs from OWL's official-source-first index."
       ],
-      "tags": ["rag", "python", "retrieval"]
+      "tags": [
+        "rag",
+        "python",
+        "retrieval"
+      ]
     },
     {
       "id": "stonesalltheway-epstein-pipeline",
@@ -208,7 +236,12 @@
         "Entity extraction can over-link names and mentions.",
         "Deduped outputs need a trace back to the original file path."
       ],
-      "tags": ["ocr", "entities", "dedupe", "doj"]
+      "tags": [
+        "ocr",
+        "entities",
+        "dedupe",
+        "doj"
+      ]
     },
     {
       "id": "abhisumatk-epstein-files-rag",
@@ -227,7 +260,11 @@
         "Do not promote generated answers without document citations.",
         "Review whether the corpus is court-only, DOJ-only, or mixed before comparing results."
       ],
-      "tags": ["rag", "court documents", "search"]
+      "tags": [
+        "rag",
+        "court documents",
+        "search"
+      ]
     },
     {
       "id": "prizmatik666-epstein-ripper",
@@ -246,7 +283,11 @@
         "Do not repeatedly probe DOJ endpoints from the public site.",
         "Downloader outputs still need source ledgers and checksums."
       ],
-      "tags": ["download", "pdf", "doj"]
+      "tags": [
+        "download",
+        "pdf",
+        "doj"
+      ]
     },
     {
       "id": "division-labs-epstein-maxwell-analysis",
@@ -264,7 +305,11 @@
         "Network methods can imply relationships stronger than the documents support.",
         "Any imported claim needs direct EFTA citation review."
       ],
-      "tags": ["network analysis", "citations", "method"]
+      "tags": [
+        "network analysis",
+        "citations",
+        "method"
+      ]
     },
     {
       "id": "division-labs-epstein-maxwell-netviz",
@@ -282,7 +327,12 @@
         "Similarity networks are navigational aids, not findings.",
         "Entity overlays require source-level confirmation before claims."
       ],
-      "tags": ["d3", "network", "tf-idf", "visualization"]
+      "tags": [
+        "d3",
+        "network",
+        "tf-idf",
+        "visualization"
+      ]
     }
   ],
   "credible_reporting": [

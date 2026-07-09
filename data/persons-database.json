@@ -25,10 +25,10 @@
       ],
       "document_count": 8175,
       "charges": [
-        "18 U.S.C. \u00a7 1591 - Sex Trafficking of Children",
-        "18 U.S.C. \u00a7 2423 - Transportation of Minors",
-        "18 U.S.C. \u00a7 371 - Conspiracy",
-        "18 U.S.C. \u00a7 2422 - Enticement of Minor"
+        "18 U.S.C. § 1591 - Sex Trafficking of Children",
+        "18 U.S.C. § 2423 - Transportation of Minors",
+        "18 U.S.C. § 371 - Conspiracy",
+        "18 U.S.C. § 2422 - Enticement of Minor"
       ],
       "verdict": "GUILTY - All Counts",
       "key_evidence": [
@@ -347,6 +347,42 @@
           "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
           "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
           "significance": "Unverified allegation-review anchor; use only as a source-hunting lead until file-level review is complete."
+        },
+        {
+          "quote": "A second OCR copy of the flight-record email repeats the eight-flight Trump review signal.",
+          "source": "GitHub OCR backup of Jan. 8, 2020 internal email",
+          "document_id": "EFTA00028716",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028716.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028716.md",
+          "page_anchor": "OCR markdown page EFTA00028716; subject line RE: Epstein flight records",
+          "significance": "Duplicate/parallel anchor for flight-record review; compare with EFTA00016732 before citing as separate support."
+        },
+        {
+          "quote": "A July 2019 New York Times clipping preserves the 2002 Trump/Epstein quote as media context.",
+          "source": "GitHub OCR backup of NYT clipping in SDNY/USANYS email",
+          "document_id": "EFTA00028308",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028308.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028308.md",
+          "page_anchor": "Internal marker EFTA00028309 within OCR markdown EFTA00028308-EFTA00028310",
+          "significance": "Media-reference anchor; not primary evidence and not proof of wrongdoing."
+        },
+        {
+          "quote": "A Rolling Stone clipping treats Maxwell as a social-context node and mentions Trump in that background frame.",
+          "source": "GitHub OCR text backup of Rolling Stone clipping",
+          "document_id": "EFTA00029524",
+          "source_file_path": "DataSet 8/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "backup_url": "https://github.com/LovenSar/Epstein_case_leaked_OCR_results/blob/main/DataSet%208/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "page_anchor": "OCR text page 1-2; EFTA00029524 marker between pages",
+          "significance": "Background/social-context lead only; requires source-image review before reuse."
+        },
+        {
+          "quote": "A July 2019 Acosta/Epstein opinion clipping preserves Trump public-defense context around Acosta.",
+          "source": "GitHub OCR backup of NYT opinion clipping",
+          "document_id": "EFTA00018174",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018174.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md",
+          "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein",
+          "significance": "Media-context lead; keep separate from official records and allegations."
         }
       ],
       "key_documents": [
@@ -404,6 +440,72 @@
           "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
           "claim_status": "Unverified allegation lead; requires file-level review before any finding.",
           "notes": "GitHub OCR backup verified."
+        },
+        {
+          "id": "EFTA00028716",
+          "title": "Second copy of internal Epstein flight-record email",
+          "type": "email / duplicate flight-log context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028716.md",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028716.md",
+          "page_anchor": "OCR markdown page EFTA00028716; subject line RE: Epstein flight records; date 2020-01-08",
+          "claim_status": "Duplicate/parallel flight-record context; does not independently prove wrongdoing.",
+          "notes": "Verified via GitHub code search and raw OCR fetch; compare against EFTA00016732 before treating as a separate source."
+        },
+        {
+          "id": "EFTA00028308",
+          "title": "New York Times Epstein indictment clipping",
+          "type": "media clipping / 2002 quote context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028308.md",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028308.md",
+          "page_anchor": "OCR markdown spans EFTA00028308-EFTA00028310; Trump quote appears after internal marker EFTA00028309",
+          "claim_status": "Media-reference context only; not primary evidence of conduct.",
+          "notes": "Verified OCR fetch; anchors a July 8, 2019 NYT clipping summarizing indictment context and the 2002 New York Magazine quote."
+        },
+        {
+          "id": "EFTA00029524",
+          "title": "Rolling Stone Maxwell background clipping",
+          "type": "media clipping / Maxwell-Trump social-context lead",
+          "source_posture": "GitHub backup OCR text",
+          "url": "https://github.com/LovenSar/Epstein_case_leaked_OCR_results/blob/main/DataSet%208/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "source_file_path": "DataSet 8/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "page_anchor": "OCR text page 1-2; EFTA00029524 marker between article pages; subject ROLLING STONE; date 2019-07-10",
+          "claim_status": "Media-reference context only; use for source discovery, not a finding.",
+          "notes": "pdennis markdown fetch was throttled; exact LovenSar OCR text path returned 200 and contains visible page markers."
+        },
+        {
+          "id": "EFTA00018441",
+          "title": "SDNY news clips compilation",
+          "type": "media compilation / background context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018441.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018441.md",
+          "page_anchor": "OCR markdown starts EFTA00018441; subject FW: SDNY News Clips Wednesday, July 31, 2019",
+          "claim_status": "Background clipping; weak Trump relevance and not a Trump-specific allegation.",
+          "notes": "Verified OCR fetch; keeps legacy media-compilation ID pinned but demoted."
+        },
+        {
+          "id": "EFTA00032589",
+          "title": "Google Alert for Michael Cohen / Epstein news coverage",
+          "type": "Google Alert / media-context lead",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0008/EFTA00032589.md",
+          "source_file_path": "VOL00008/IMAGES/0008/EFTA00032589.md",
+          "page_anchor": "OCR markdown page EFTA00032589; subject Google Alert - \"Michael Cohen\"; date 2019-07-08",
+          "claim_status": "Low-weight media-alert context; not primary evidence.",
+          "notes": "Verified OCR fetch; contains broad Trump/Cohen headlines and an Epstein/Acosta headline."
+        },
+        {
+          "id": "EFTA00018174",
+          "title": "New York Times opinion clipping on Acosta and Epstein",
+          "type": "media clipping / Acosta-Trump context",
+          "source_posture": "GitHub backup OCR document",
+          "url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018174.md",
+          "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein; date 2019-07-11",
+          "claim_status": "Media-reference context only; not primary evidence of conduct.",
+          "notes": "Verified OCR fetch; anchors Acosta/NPA commentary and Trump public-defense context."
         }
       ],
       "timeline": {
@@ -414,9 +516,9 @@
       },
       "source_review_todos": [
         "Continue pinning page/image views for all remaining Trump-related document references before adding claim-level findings.",
-        "Separate verified flight/photo context from unverified FBI tips and fake or disputed documents.",
-        "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, and EFTA00020508 when available.",
-        "Review older standalone Trump-page EFTA IDs as secondary leads before treating them as dossier evidence."
+        "Separate verified flight/photo context from unverified FBI tips, media clippings, Google Alerts, and fake or disputed documents.",
+        "Replace OCR-only anchors with source-image/PDF page views for EFTA00016732, EFTA00019101, EFTA00020518, EFTA00020508, and the six secondary July 2019 media/context anchors when available.",
+        "Classify the remaining 263 local Trump source refs into primary records, duplicate copies, media clippings, low-weight alerts, and unresolved file leads."
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
@@ -447,7 +549,7 @@
     },
     {
       "id": "jagland",
-      "name": "Thorbj\u00f8rn Jagland",
+      "name": "Thorbjørn Jagland",
       "role": "Former Prime Minister of Norway",
       "status": "Living",
       "tags": [
@@ -483,7 +585,7 @@
     },
     {
       "id": "lajcak",
-      "name": "Miroslav Laj\u010d\u00e1k",
+      "name": "Miroslav Lajčák",
       "role": "Slovak Politician / Former Foreign Minister",
       "status": "Living",
       "tags": [
@@ -493,7 +595,7 @@
       ],
       "document_count": 41,
       "2026_revelations": [
-        "Emails between Epstein and Laj\u010d\u00e1k discussing 'young women'",
+        "Emails between Epstein and Lajčák discussing 'young women'",
         "Resigned following release of emails"
       ],
       "context": "Resignation suggests damaging content in emails",
@@ -955,7 +1057,7 @@
     {
       "id": "shuliak",
       "name": "Karyna Shuliak",
-      "role": "Last Girlfriend / Fianc\u00e9e",
+      "role": "Last Girlfriend / Fiancée",
       "status": "Living",
       "tags": [
         "associate",
@@ -1099,7 +1201,7 @@
         }
       ],
       "2026_revelations": [
-        "Subject: 'Got a fresh shipment' \u2192 Epstein responds 'me too' with redacted image",
+        "Subject: 'Got a fresh shipment' → Epstein responds 'me too' with redacted image",
         "Attia: 'Please tell me you found that picture online.' Epstein: 'Afraid not.'",
         "Attia: 'You know the biggest problem with becoming friends with you. The life you lead is so outrageous yet I can't tell a soul.'",
         "Attia: 'I go into Jeffrey Epstein withdrawal when I don't see him'",
@@ -1107,8 +1209,8 @@
         "July 11, 2017: Infant son had medical emergency; wife called from ambulance",
         "Stayed in NY for 'important work' instead of going home",
         "2 days later (July 13): coordinating with Epstein: 'Sure. What time?' '9:30' 'Sure, I can come earlier.'",
-        "Stayed in NY 10 days instead of going to family \u2014 some of that time with Epstein",
-        "December 2018 emails show Attia asking 'What's the fallout from the recent story?' after Miami Herald expos\u00e9"
+        "Stayed in NY 10 days instead of going to family — some of that time with Epstein",
+        "December 2018 emails show Attia asking 'What's the fallout from the recent story?' after Miami Herald exposé"
       ],
       "attia_response": {
         "claims": [
@@ -1122,7 +1224,7 @@
           "Continued contact after claimed awareness of crimes"
         ]
       },
-      "book_incident": "Author of 'Outlive' \u2014 July 2017 incident where he stayed in NY with Epstein rather than return to family during medical emergency documented in book",
+      "book_incident": "Author of 'Outlive' — July 2017 incident where he stayed in NY with Epstein rather than return to family during medical emergency documented in book",
       "context": "Longevity medicine doctor who maintained close relationship with Epstein despite 2008 conviction",
       "notes": "Attia's explanations for email content disputed by context and timing of communications."
     },
@@ -1155,7 +1257,7 @@
       "2026_revelations": [
         "EFTA 01992938: Epstein email Oct 20, 2011: 'Last night and this morning fun. Also met some cool people. There's a cool guy kid that you should meet, Christopher P. He is only 23.'",
         "Meeting date: October 20, 2011",
-        "/pol/ (Politically Incorrect board) created: October 23, 2011 \u2014 3 DAYS LATER",
+        "/pol/ (Politically Incorrect board) created: October 23, 2011 — 3 DAYS LATER",
         "Boris to Jeffrey: 'Yes, he is great. I had no clue who he was when we met. He'll be a friend.'",
         "Jeffrey: 'I like Moot a lot. I drove him home. He is very bright.'",
         "Defcon organizer (DarkTangent) clarified: Epstein approached for free badges, was warned away"
