@@ -243,6 +243,25 @@ This timeline documents significant events from the earliest known offenses thro
 
 ---
 
+## 2025–2026: Disclosure Fight (added December 20, 2026)
+
+Events after the criminal cases, drawn from the site's release timeline. Sources and confidence labels are in `data/source-index.json`; open questions are in `research/2026-12-source-refresh.md`.
+
+| Date | Event |
+|------|-------|
+| Nov 19, 2025 | Epstein Files Transparency Act signed |
+| Dec 19, 2025 – Jan 30, 2026 | DOJ releases, ending with about 3.5 million pages published |
+| Mar 5, 2026 | DOJ adds 16 previously withheld pages |
+| Jul 2, 2026 | DOJ tells a court it is withholding about 2.5 million pages |
+| Aug 25, 2026 | Maxwell's habeas petition rejected |
+| Sep 16 – Nov 18, 2026 | Court orders in *Phang v. Blanche* on redactions, FBI notes and foreign-language records; DOJ appeals |
+| Nov 10, 2026 | House Oversight majority staff final report |
+| Dec 1–2, 2026 | Congress passes the Epstein Files Transparency Act II |
+| Dec 16–17, 2026 | Veto, then override; the Act becomes law |
+| Dec 17–18, 2026 | First suits under the new law, by survivors and by Oklahoma |
+
+---
+
 ## Duration Analysis
 
 | Period | Duration | Status |

@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "version": "2026-07-github-source-review",
-    "updated": "2026-07-09T00:00:00-04:00",
+    "version": "2026-12-year-end-refresh",
+    "updated": "2026-12-20T00:00:00-05:00",
     "methodology": "Official records first. Credible journalism and video transcripts are context only and labelled separately from court/DOJ/FBI/Congress records. Redactions and contact records are not treated as proof of wrongdoing.",
-    "as_of": "2026-07-09 EDT",
+    "as_of": "2026-12-20 EST",
     "external_review_as_of": "2026-07-09"
   },
   "official_sources": [
@@ -132,6 +132,46 @@
       "hrefs_observed": 8184,
       "page_sum_observed": 29439,
       "folders_observed": 12
+    },
+    {
+      "id": "house-oversight-final-report",
+      "title": "House Oversight majority staff report: A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations",
+      "agency": "U.S. House Committee on Oversight and Government Reform (majority staff)",
+      "source_type": "official congressional report",
+      "url": "https://oversight.house.gov/release/house-oversight-committee-releases-report-on-the-federal-governments-mishandling-of-epstein-and-maxwell-criminal-investigations/",
+      "published": "2026-11-10",
+      "last_checked": "2026-12-20",
+      "summary": "Majority staff report closing a 15-month investigation with 19 transcribed interviews and depositions. Finds decades of federal failure, faults the 2007 non-prosecution agreement and deficient DOJ redactions, and recommends DOJ re-interview key witnesses and give survivors unredacted access to their own records. It is a majority report; committee Democrats called it incomplete."
+    },
+    {
+      "id": "house-oversight-final-report-pdf",
+      "title": "House Oversight majority staff report (PDF)",
+      "agency": "U.S. House Committee on Oversight and Government Reform (majority staff)",
+      "source_type": "official congressional report",
+      "url": "https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf",
+      "published": "2026-11-10",
+      "last_checked": "2026-12-20",
+      "summary": "Full text of the majority staff report. Not yet read page-by-page for this site; findings here are taken from the committee's own release and news coverage."
+    },
+    {
+      "id": "white-house-victims-bill-of-rights",
+      "title": "White House fact sheet: Epstein Victims Bill of Rights counterproposal",
+      "agency": "The White House",
+      "source_type": "official executive-branch statement",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+      "published": "2026-12-17",
+      "last_checked": "2026-12-20",
+      "summary": "Administration position paper opposing the Epstein Files Transparency Act II as unconstitutional and proposing an alternative with reading-room access for victims. This is an advocacy statement by one party to the dispute, recorded here for its stated position, not as a finding."
+    },
+    {
+      "id": "oklahoma-ag-lawsuit",
+      "title": "Oklahoma Attorney General sues DOJ to force release of withheld Epstein files",
+      "agency": "Oklahoma Office of the Attorney General",
+      "source_type": "official state press release",
+      "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html",
+      "published": "2026-12-18",
+      "last_checked": "2026-12-20",
+      "summary": "First state lawsuit under the Epstein Files Transparency Act II, filed in the Northern District of Oklahoma. Asks the court to order DOJ to identify every withheld or redacted record and release what no lawful exception covers. A complaint states a party's claims; nothing has been decided."
     }
   ],
   "external_sources": [
@@ -414,44 +454,186 @@
       "published": "2026-03-05",
       "updated": "2026-03-06",
       "use": "Supplemental releases/corrections log with uncorroborated-label language."
+    },
+    {
+      "id": "nbc-oig-review",
+      "outlet": "NBC News",
+      "title": "DOJ inspector general to review department's handling of the Epstein files",
+      "url": "https://www.nbcnews.com/politics/justice-department/government-watchdog-review-dojs-handling-epstein-files-rcna342513",
+      "published": "2026-04",
+      "use": "Status of the OIG compliance review. No OIG report had been found published as of this refresh."
+    },
+    {
+      "id": "spokesman-doj-withheld",
+      "outlet": "The Spokesman-Review",
+      "title": "DOJ defends decision to withhold millions of Epstein documents",
+      "url": "https://www.spokesman.com/stories/2026/jul/02/doj-defends-decision-to-withhold-millions-of-epste/",
+      "published": "2026-07-02",
+      "use": "Reporting on DOJ's court filing in Phang v. Blanche: about 3.5 million pages published and about 2.5 million withheld out of roughly 6 million gathered. Figures are DOJ's own approximations."
+    },
+    {
+      "id": "cnbc-maxwell-habeas",
+      "outlet": "CNBC",
+      "title": "Federal judge rejects Ghislaine Maxwell's bid for prison release",
+      "url": "https://www.cnbc.com/2026/08/25/federal-judge-rejects-ghislaine-maxwells-bid-for-prison-release.html",
+      "published": "2026-08-25",
+      "use": "Court outcome on Maxwell's habeas petition."
+    },
+    {
+      "id": "hill-sullivan-september",
+      "outlet": "The Hill",
+      "title": "Judge gives Blanche deadline, warns of possible contempt charges over Epstein files",
+      "url": "https://thehill.com/regulation/court-battles/6095691-doj-epstein-transparency-ruling/",
+      "published": "2026-09-17",
+      "use": "Reporting on Judge Sullivan's September 16 order in Phang v. Blanche. Verify details against the docket."
+    },
+    {
+      "id": "meidas-sullivan-november",
+      "outlet": "MeidasTouch (via Yahoo News)",
+      "title": "Judge orders DOJ to release Epstein FBI notes",
+      "url": "https://www.yahoo.com/news/politics/articles/judge-orders-trump-doj-release-221500198.html",
+      "published": "2026-11-10",
+      "use": "Account of three November 9 orders in Phang v. Blanche. The outlet is affiliated with the plaintiff, so treat it as one party's account and verify against the docket. The underlying allegations are unadjudicated."
+    },
+    {
+      "id": "epsteinwiki-release-tracker",
+      "outlet": "EpsteinWiki",
+      "title": "Epstein Files Release Tracker",
+      "url": "https://epsteinwiki.com/epstein-files-release-tracker/",
+      "published": "2026-12-18",
+      "use": "Independent tracker of releases, withheld pages and court deadlines. Discovery aid only; not an official source."
+    },
+    {
+      "id": "pbs-oversight-report",
+      "outlet": "PBS News",
+      "title": "4 key findings in the Jeffrey Epstein report from GOP-led House Oversight panel",
+      "url": "https://www.pbs.org/newshour/politics/4-key-findings-in-the-jeffrey-epstein-report-from-gop-led-house-oversight-panel",
+      "published": "2026-11-11",
+      "use": "Independent summary of the majority report and the Democratic response."
+    },
+    {
+      "id": "time-efta-ii",
+      "outlet": "TIME",
+      "title": "What's in the new Epstein files bill Congress just passed?",
+      "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/",
+      "published": "2026-12-02",
+      "use": "What the Epstein Files Transparency Act II does and the votes that passed it."
+    },
+    {
+      "id": "nbc-veto-override",
+      "outlet": "NBC News",
+      "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+      "published": "2026-12-17",
+      "use": "Override votes, first lawsuits filed under the new law, and the incoming Oversight chair's document demand."
+    },
+    {
+      "id": "ap-missing-files",
+      "outlet": "Associated Press (via ABC News)",
+      "title": "Deciphering what might be in a new round of Epstein files is no easy task",
+      "url": "https://abcnews.com/US/wireStory/deciphering-new-round-epstein-files-easy-task-139022217",
+      "published": "2026-12-17",
+      "use": "State of the record after the second law, including the New York Times analysis of apparently missing records and its limits."
+    },
+    {
+      "id": "newsnation-zorro",
+      "outlet": "NewsNation",
+      "title": "What Epstein Files Transparency Act II means for New Mexico investigation",
+      "url": "https://www.newsnationnow.com/crime/epstein-transparency-act-new-mexico-zorro-ranch/",
+      "published": "2026-12-16",
+      "use": "New Mexico's reopened Zorro Ranch investigation and its litigation. Civil allegations are not convictions."
     }
   ],
   "release_timeline": [
+    {
+      "date": "2026-12-18",
+      "event": "Oklahoma becomes the first state to sue DOJ under the new law for withheld Epstein records",
+      "source_id": "oklahoma-ag-lawsuit",
+      "confidence": "official state press release / complaint, not a ruling"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Congress overrides the veto (House 415-5, Senate 98-1); the Act becomes law and survivors file the first suits under it the same day",
+      "source_id": "nbc-veto-override",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "White House publishes its counterproposal and calls the new law unconstitutional; the Attorney General says DOJ will challenge parts of it in court",
+      "source_id": "white-house-victims-bill-of-rights",
+      "confidence": "official executive-branch statement"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "President Trump vetoes the Epstein Files Transparency Act II minutes before it would have become law",
+      "source_id": "nbc-veto-override",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "New York Times analysis reports dozens of records referenced in the released files that do not appear in the DOJ library; DOJ disputes it, and one flagged record was later found under a redacted name",
+      "source_id": "ap-missing-files",
+      "confidence": "credible reporting; contested"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "House passes the Epstein Files Transparency Act II 419-4; Senate passes it by unanimous consent the next day",
+      "source_id": "time-efta-ii",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-11-23",
+      "event": "Tracker reports DOJ did not post the handwritten FBI notes by the court deadline; publication remained frozen pending appeal as of mid-December",
+      "source_id": "epsteinwiki-release-tracker",
+      "confidence": "independent tracker; verify against docket"
+    },
+    {
+      "date": "2026-11-10",
+      "event": "House Oversight majority staff releases its final report: federal failures over decades, deficient DOJ redactions, and recommendations for further DOJ investigation",
+      "source_id": "house-oversight-final-report",
+      "confidence": "official congressional majority report"
+    },
+    {
+      "date": "2026-11-09",
+      "event": "Judge Sullivan orders handwritten FBI interview notes published in the DOJ Epstein Library within 14 days, stayed to allow an appeal; the underlying allegations are unadjudicated",
+      "source_id": "meidas-sullivan-november",
+      "confidence": "party-affiliated reporting on a court order; verify against docket"
+    },
+    {
+      "date": "2026-10",
+      "event": "New Mexico files a civil suit against Epstein estate executors Darren Indyke and Richard Kahn; both deny knowingly facilitating his crimes",
+      "source_id": "newsnation-zorro",
+      "confidence": "credible reporting / civil allegations, not findings"
+    },
+    {
+      "date": "2026-09-16",
+      "event": "Judge Sullivan orders DOJ to support disputed victim redactions in three emails, hand over handwritten FBI interview notes for review, and begin reviewing foreign-language records; warns contempt is possible",
+      "source_id": "hill-sullivan-september",
+      "confidence": "credible reporting on a court order"
+    },
+    {
+      "date": "2026-08-25",
+      "event": "Judge Engelmayer rejects Ghislaine Maxwell's habeas petition; she remains in prison on her 20-year sentence",
+      "source_id": "cnbc-maxwell-habeas",
+      "confidence": "court outcome / credible reporting"
+    },
+    {
+      "date": "2026-08",
+      "event": "New Mexico Attorney General sues DOJ for unredacted records needed for the reopened Zorro Ranch criminal investigation",
+      "source_id": "newsnation-zorro",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-07-02",
+      "event": "DOJ court filing in Phang v. Blanche: about 3.5 million pages published, about 2.5 million withheld out of roughly 6 million gathered",
+      "source_id": "spokesman-doj-withheld",
+      "confidence": "credible reporting on a DOJ court filing"
+    },
     {
       "date": "2026-05-25",
       "event": "Deep refresh parsed Epstein Archive all-documents index: 8,175 document cards, 29,439 pages, 12 folders, 1,464 emails, and redaction-sensitive categories surfaced on the homepage",
       "source_id": "epstein-archive-all-documents",
       "confidence": "generated source audit / independent archive index"
-    },
-    {
-      "date": "2025-09-02",
-      "event": "House Oversight released 33,295 pages of DOJ-provided records",
-      "source_id": "house-oversight-release",
-      "confidence": "official congressional release"
-    },
-    {
-      "date": "2025-11-28",
-      "event": "DOJ Epstein Library published",
-      "source_id": "doj-epstein-library",
-      "confidence": "official DOJ portal"
-    },
-    {
-      "date": "2026-01-30",
-      "event": "Large DOJ batch reported; corpus described around 3 million pages",
-      "source_id": "ap-large-batch",
-      "confidence": "credible reporting / DOJ context"
-    },
-    {
-      "date": "2026-02-06",
-      "event": "Members of Congress allowed controlled review of unredacted files",
-      "source_id": "ap-unredacted-congress",
-      "confidence": "credible reporting"
-    },
-    {
-      "date": "2026-03-05",
-      "event": "DOJ supplemental publication of files previously omitted by mistake, with allegations labelled uncorroborated in reporting",
-      "source_id": "ap-supplemental",
-      "confidence": "credible reporting"
     },
     {
       "date": "2026-05-25",
@@ -464,6 +646,48 @@
       "event": "DOJ disclosure index showed April 2026 modification date during source refresh checks",
       "source_id": "doj-disclosures",
       "confidence": "official DOJ page metadata"
+    },
+    {
+      "date": "2026-04",
+      "event": "Pam Bondi is out as Attorney General; acting Attorney General Todd Blanche says DOJ has released all of the Epstein files",
+      "source_id": "time-efta-ii",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-04",
+      "event": "DOJ Office of the Inspector General opens a review of the department's compliance with the Epstein Files Transparency Act; no report found published as of December 20, 2026",
+      "source_id": "nbc-oig-review",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-03-05",
+      "event": "DOJ supplemental publication of files previously omitted by mistake, with allegations labelled uncorroborated in reporting",
+      "source_id": "ap-supplemental",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-02-06",
+      "event": "Members of Congress allowed controlled review of unredacted files",
+      "source_id": "ap-unredacted-congress",
+      "confidence": "credible reporting"
+    },
+    {
+      "date": "2026-01-30",
+      "event": "Large DOJ batch reported; corpus described around 3 million pages",
+      "source_id": "ap-large-batch",
+      "confidence": "credible reporting / DOJ context"
+    },
+    {
+      "date": "2025-11-28",
+      "event": "DOJ Epstein Library published",
+      "source_id": "doj-epstein-library",
+      "confidence": "official DOJ portal"
+    },
+    {
+      "date": "2025-09-02",
+      "event": "House Oversight released 33,295 pages of DOJ-provided records",
+      "source_id": "house-oversight-release",
+      "confidence": "official congressional release"
     }
   ],
   "fbi_foia_sample_files": [
@@ -507,6 +731,14 @@
       "Sealed / protective-order filings",
       "Privacy redactions and non-accused third-party identifiers"
     ],
-    "access_caveat": "Do not repeatedly probe justice.gov after automated blocking; use source ledgers, mirrors, cached indexes, and low-rate user-agent-tagged checks."
+    "access_caveat": "Do not repeatedly probe justice.gov after automated blocking; use source ledgers, mirrors, cached indexes, and low-rate user-agent-tagged checks.",
+    "disclosure_status": {
+      "as_of": "2026-12-20",
+      "doj_pages_published_approx": 3500000,
+      "doj_pages_withheld_approx": 2500000,
+      "doj_pages_gathered_approx": 6000000,
+      "basis": "DOJ's own approximate figures from its July 2, 2026 court filing, as reported. No new bulk DOJ release had been confirmed between that filing and this refresh.",
+      "source_id": "spokesman-doj-withheld"
+    }
   }
 }

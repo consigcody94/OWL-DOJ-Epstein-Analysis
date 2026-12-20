@@ -4,7 +4,7 @@
 
 ### Objective Witness & Legal System
 **Source-Labelled Analysis of United States v. Jeffrey Epstein**
-**Source Refresh: May 25, 2026 — DOJ/FBI/Congress records + transcript-backed media context**
+**Source Refresh: December 20, 2026 — litigation, House Oversight final report, and the Epstein Files Transparency Act II**
 
 <br>
 
@@ -47,6 +47,8 @@
 ---
 
 ## 🎯 Executive Summary
+
+**December 20, 2026 refresh:** no new bulk DOJ release has been confirmed since March. DOJ says it has published about 3.5 million pages and is withholding about 2.5 million of roughly 6 million gathered. The **Epstein Files Transparency Act II** became law on December 17, 2026 over a presidential veto (House 415–5, Senate 98–1), giving survivors, states and members of Congress the right to sue for withheld records; the first suits were filed within two days. The House Oversight majority released its final report on November 10. The site adds a dated update section, 16 timeline events, 15 sources and notes on 11 dossiers. Details and open questions: [research/2026-12-source-refresh.md](./research/2026-12-source-refresh.md).
 
 **May 25, 2026 refresh:** the interactive site now adds a source dashboard for the DOJ Epstein Library, DOJ disclosure index, FBI FOIA records, FBI Vault linkout, House Oversight records, and the Epstein Archive all-documents index; a release/disclosure timeline; transcript-backed recent media context; a source-labelled evidence vault; safer confidence labels; and an exploratory-network disclaimer.
 
@@ -472,6 +474,12 @@ This payment structure establishes the **commercial sex act** element required f
 | **Aug 2019** | Death in custody | Case terminated |
 | **Jul 2020** | Maxwell arrested | Co-conspirator charged |
 | **Dec 2021** | 🟢 **Maxwell convicted** | Enterprise proven |
+| **Nov 2025** | Epstein Files Transparency Act signed | DOJ release required |
+| **Jan 2026** | DOJ's largest release | About 3.5M pages published |
+| **Jul 2026** | DOJ court filing | About 2.5M pages withheld |
+| **Aug 2026** | Maxwell habeas petition rejected | Sentence stands |
+| **Nov 2026** | House Oversight final report | Federal failures documented |
+| **Dec 2026** | 🟢 **Transparency Act II enacted over veto** | Survivors and states can sue for records |
 
 </div>
 
@@ -629,7 +637,7 @@ OWL-DOJ-Epstein-Analysis/
 
 ---
 
-**OWL Analysis System v3.0** | February 2026
+**OWL Analysis System v3.5** | Source refresh December 20, 2026
 
 *Analysis of 3.5M+ DOJ/EFTA baseline pages • Epstein Archive index linked • Verdict: GUILTY on all counts*
 

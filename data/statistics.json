@@ -5,7 +5,8 @@
     "analysis_date": "2026-02-15",
     "jurisdiction": "Federal (SDFL, SDNY)",
     "standard": "Beyond Reasonable Doubt",
-    "source": "DOJ Epstein Files Transparency Act Release - Final (Jan 30, 2026)"
+    "source": "DOJ Epstein Files Transparency Act Release - Final (Jan 30, 2026)",
+    "last_source_refresh": "2026-12-20"
   },
   "document_corpus": {
     "total_documents": 3500000,
@@ -29,7 +30,15 @@
         "dec_23_2025": "~30,000 files",
         "jan_30_2026": "3.5M+ official pages baseline; archive/index surfaces continue expanding research coverage"
       },
-      "review_effort": "500+ attorneys, 4,737 overtime hours, $851,000+ cost"
+      "review_effort": "500+ attorneys, 4,737 overtime hours, $851,000+ cost",
+      "post_release_status": {
+        "as_of": "2026-12-20",
+        "published_pages_approx": 3500000,
+        "withheld_pages_approx": 2500000,
+        "gathered_pages_approx": 6000000,
+        "note": "DOJ's approximate figures from its July 2, 2026 court filing. No new bulk DOJ release confirmed since.",
+        "act_ii": "Epstein Files Transparency Act II became law on 2026-12-17 over a presidential veto"
+      }
     }
   },
   "evidence_statistics": {

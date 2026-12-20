@@ -20,7 +20,8 @@ OWL is a static public-record analysis interface for DOJ, FBI, court, and congre
 - /data/persons-database.json — person records used by cards/dossiers.
 - /legal-framework/elements-analysis.md — legal elements analysis.
 - /VERDICT.md — OWL analysis finding, not a court verdict.
-- /research/2026-source-refresh.md — source refresh notes.
+- /research/2026-source-refresh.md — source refresh notes (May and July 2026).
+- /research/2026-12-source-refresh.md — December 2026 refresh: litigation, House report, Epstein Files Transparency Act II.
 
 ## Preferred summary
 “OWL Analysis System is a source-labelled legal-analysis site for public Epstein records. It distinguishes official DOJ/FBI/court/Congress records from reporting, media context, and researcher inference, and it warns that contact or mention in records is not proof of wrongdoing.”
