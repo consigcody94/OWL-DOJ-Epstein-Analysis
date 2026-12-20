@@ -1,0 +1,2772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OWL Analysis System: source-labelled legal analysis of DOJ, FBI, court, and congressional Epstein records with confidence labels, evidence indexes, and interactive visualizations.">
+    <meta name="keywords" content="DOJ, Epstein, legal analysis, documents, OWL, Epstein Files Transparency Act">
+    <meta name="theme-color" content="#07080c">
+    <title>OWL Analysis System | DOJ Epstein Files</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/owl-metal-logo.svg?v=20260525-sigil">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="OWL Analysis System | DOJ Epstein Files">
+    <meta property="og:description" content="Source-labelled legal analysis of DOJ/FBI/court/Congress Epstein records. Official records first; reporting and inferences clearly separated.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/consigcody94/OWL-DOJ-Epstein-Analysis/master/assets/owl-logo-static.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://owl.phosphor-os.org/">
+
+
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "OWL Analysis of DOJ Epstein Files",
+      "description": "Source-labelled public-record analysis interface for DOJ, FBI, court, and congressional Epstein records. Media and researcher inference are labelled separately from official records.",
+      "url": "https://owl.phosphor-os.org/",
+      "creator": {"@type": "Organization", "name": "Phosphor OS / OWL Analysis System"},
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "keywords": ["Epstein Files Transparency Act", "DOJ records", "FBI FOIA", "legal analysis", "public records"]
+    }
+    </script>
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Leaflet for Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css?v=20260525-brand-fonts">
+    <link rel="stylesheet" href="css/pro-redesign.css?v=20260525-deep-audit">
+    <link rel="stylesheet" href="css/linkability.css?v=20260525-links">
+    <link rel="stylesheet" href="css/layout-fixes.css?v=20260525-video-layout-fix">
+    <link rel="stylesheet" href="css/pro-polish.css?v=20260525-pro-polish">
+</head>
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Mission Navigation -->
+    <nav class="mission-nav" aria-label="Primary investigation navigation">
+        <a href="#hero" class="mission-nav-brand" aria-label="OWL Analysis System home"><span class="brand-mark">OWL</span></a>
+        <div class="mission-nav-links">
+            <a href="#case-command">Command</a>
+            <a href="#source-dashboard">Sources</a>
+            <a href="#persons">Dossiers</a>
+            <a href="#evidence">Evidence</a>
+            <a href="#verdict">Analysis</a>
+            <a href="#media-briefing">Media</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#capabilities">Method</a>
+        </div>
+        <button class="nav-command-hint" type="button" onclick="toggleCommandPalette()" aria-label="Open command palette">Search</button>
+    </nav>
+
+    <!-- Intro Overlay -->
+    <div id="introOverlay" class="intro-overlay" aria-label="OWL Analysis intro animation">
+        <div class="intro-aurora" aria-hidden="true"></div>
+        <div class="intro-content">
+            <div class="intro-copy">
+                <p class="intro-kicker">OWL Analysis System</p>
+                <h2>Official records first.</h2>
+                <p class="intro-subtitle">Initializing source-labeled public-record intelligence workspace.</p>
+            </div>
+            <div class="intro-terminal">
+                <div id="terminalOutput" class="terminal-output"></div>
+            </div>
+            <div class="loading-bar-container" aria-hidden="true">
+                <div id="introProgress" class="loading-bar"></div>
+            </div>
+            <div id="accessGranted" class="access-text">Workspace ready</div>
+        </div>
+        <button id="skipIntro" class="skip-intro" type="button">Skip</button>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Loading OWL Analysis...</p>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="evidence-command-shell">
+                <div class="hero-copy evidence-hero-copy">
+                    <h1 class="hero-title">
+                        <span class="desktop-title">Epstein public-record command center.</span>
+                        <span class="mobile-title">Epstein records command center.</span>
+                    </h1>
+                    <p class="hero-subtitle">Court-proven core material, GitHub-backed document anchors, every-person dossier timelines, and unfinished review queues stay visible at the top.</p>
+                    <div class="hero-actions" aria-label="Primary actions">
+                        <a href="#case-command" class="hero-action hero-action-primary">Open command center</a>
+                        <a href="#year-end-update" class="hero-action hero-action-secondary">December 2026 update</a>
+                        <a href="#persons" class="hero-action hero-action-secondary">Review dossiers</a>
+                    </div>
+                </div>
+
+                <div class="priority-evidence-board" aria-label="Priority evidence board">
+                    <div class="board-topline">
+                        <span class="source-radar-label">Priority evidence board</span>
+                        <strong>Most important work first</strong>
+                    </div>
+                    <a href="#verdict" class="priority-row priority-row-hot">
+                        <span class="priority-rank">01</span>
+                        <div>
+                            <h2>Court-proven trafficking core</h2>
+                            <p>Epstein and Maxwell records, victim testimony, NPA history, statutes, and court outcomes are separated from wider association claims.</p>
+                        </div>
+                        <span class="priority-status">Court record</span>
+                    </a>
+                    <a href="#source-dashboard" class="priority-row">
+                        <span class="priority-rank">02</span>
+                        <div>
+                            <h2>Document gaps and audit queue</h2>
+                            <p>3.53M+ minimum page surface, 8,175 archive document cards, 29,439 parsed archive pages, and redaction constraints are tracked as source state.</p>
+                        </div>
+                        <span class="priority-status">Audit live</span>
+                    </a>
+                    <a href="#media-briefing" class="priority-row priority-row-caution">
+                        <span class="priority-rank">03</span>
+                        <div>
+                            <h2>High-risk media claims</h2>
+                            <p>Video and creator claims stay in a verification board until exact documents, pages, image files, or court records support them.</p>
+                        </div>
+                        <span class="priority-status">Caution</span>
+                    </a>
+                    <a href="#persons" class="priority-row">
+                        <span class="priority-rank">04</span>
+                        <div>
+                            <h2>People dossier timelines</h2>
+                            <p>Every dossier carries chronology, confidence labels, source-reference counts, and open work for exact page/image pinning.</p>
+                        </div>
+                        <span class="priority-status">43 dossiers</span>
+                    </a>
+                </div>
+
+                <aside class="source-backup-rail" aria-label="GitHub backup document shortcuts">
+                    <div class="source-backup-header">
+                        <span class="source-radar-label">GitHub backup rail</span>
+                        <p>Document file links prefer the public GitHub backup. Official portals remain provenance, not the default browsing path.</p>
+                    </div>
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer">
+                        <strong>All documents index</strong>
+                        <span>8,175 observed document cards</span>
+                    </a>
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00009550">
+                        <strong>EFTA00009550</strong>
+                        <span>Epstein core evidence anchor</span>
+                    </a>
+                    <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00027850">
+                        <strong>EFTA00027850</strong>
+                        <span>Maxwell conviction anchor</span>
+                    </a>
+                    <a href="https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf" target="_blank" rel="noopener noreferrer" data-efta-id="EFTA00000468">
+                        <strong>EFTA00000468</strong>
+                        <span>Trump photo/source-management anchor</span>
+                    </a>
+                </aside>
+            </div>
+
+            <div class="hero-stats" id="heroStats">
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="3533295" data-suffix="+">0</span>
+                    <span class="hero-stat-label">Minimum page surface</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="8175">0</span>
+                    <span class="hero-stat-label">Archive docs audited</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="29439">0</span>
+                    <span class="hero-stat-label">Archive pages parsed</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="43">0</span>
+                    <span class="hero-stat-label">Dossier timelines</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="8184">0</span>
+                    <span class="hero-stat-label">Backup links audited</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-target="6">0</span>
+                    <span class="hero-stat-label">Aircraft in index</span>
+                </div>
+            </div>
+
+            <div class="verdict-banner">PUBLIC RECORD REVIEW: COURT-PROVEN FACTS, DOCUMENTED CONTEXT, LEADS, AND OPEN QUESTIONS</div>
+
+            <div class="capability-strip" aria-label="Case review method summary">
+                <div><strong>Source</strong><span>File IDs, release hubs, archive mirrors, and local briefs</span></div>
+                <div><strong>Rank</strong><span>Court record, official source, reporting, media lead, inference</span></div>
+                <div><strong>Pin</strong><span>Exact documents, pages, dates, images, and notes</span></div>
+                <div><strong>Caution</strong><span>Living-person claims and redactions stay clearly labeled</span></div>
+            </div>
+
+            <div class="hero-explore-map" aria-label="Explore investigation sections">
+                <a href="#case-command"><span>01</span> Command center</a>
+                <a href="#source-dashboard"><span>02</span> Source audit</a>
+                <a href="#persons"><span>03</span> Dossiers</a>
+                <a href="#media-briefing"><span>04</span> Video board</a>
+                <a href="#capabilities"><span>05</span> Method</a>
+            </div>
+        </div>
+        <a class="scroll-indicator" href="#case-command" aria-label="Scroll to command center">
+            <span class="scroll-indicator-text">Scroll to explore</span>
+            <span class="scroll-indicator-rail" aria-hidden="true"><span></span></span>
+        </a>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- CASE COMMAND CENTER -->
+        <section id="case-command" class="case-command-section" aria-labelledby="case-command-title">
+            <div class="section-header case-command-header">
+                <div class="eyebrow">Command center</div>
+                <h2 id="case-command-title" class="section-title">Important work stays on top.</h2>
+                <p class="section-subtitle">
+                    This board separates court-proven core material, pinned document anchors, source-heavy dossiers,
+                    and unfinished file/page review so the site reads like a live case file instead of a flat archive.
+                </p>
+            </div>
+
+            <div id="caseCommandMetrics" class="case-command-metrics" aria-live="polite">
+                <div class="loading-card">Loading case metrics...</div>
+            </div>
+
+            <div id="caseCommandPulse" class="case-command-pulse" aria-live="polite">
+                <div class="loading-card">Loading site-wide finish line...</div>
+            </div>
+
+            <div class="case-command-layout">
+                <div id="caseCommandLanes" class="case-command-lanes" aria-live="polite">
+                    <div class="loading-card">Loading priority lanes...</div>
+                </div>
+                <aside id="dossierCompletionBoard" class="dossier-completion-board" aria-live="polite">
+                    <div class="loading-card">Loading dossier completion...</div>
+                </aside>
+                <aside id="sourceDebtBoard" class="source-debt-board" aria-live="polite">
+                    <div class="loading-card">Loading review queue...</div>
+                </aside>
+            </div>
+            <div id="dossierProgressMatrix" class="dossier-progress-matrix" aria-live="polite">
+                <div class="loading-card">Loading every-dossier progress map...</div>
+            </div>
+        </section>
+
+        <!-- DECEMBER 2026 UPDATE SECTION -->
+        <section id="year-end-update" class="source-dashboard-section" aria-labelledby="year-end-update-title">
+            <div class="section-header">
+                <div class="eyebrow">Update · December 20, 2026</div>
+                <h2 id="year-end-update-title" class="section-title">A second transparency law, and no new bulk release yet.</h2>
+                <p class="section-subtitle">
+                    Since the July refresh the story has moved through courts and Congress rather than through a new DOJ document dump.
+                    DOJ says it has published about 3.5 million pages and withheld about 2.5 million. A new law, enacted over a veto on
+                    December 17, gives survivors, states and members of Congress the right to sue for the rest.
+                </p>
+            </div>
+            <div class="source-status-grid freshness-grid" aria-label="December 2026 developments">
+                <article class="source-status-card freshness-card freshness-card-featured">
+                    <span class="source-radar-label">Law · December 17, 2026</span>
+                    <h3>Epstein Files Transparency Act II is law.</h3>
+                    <p>Congress overrode a presidential veto 415–5 in the House and 98–1 in the Senate. The Act lets survivors obtain their own unredacted records, requires DOJ to give state prosecutors unredacted files for investigations, and lets survivors, states and members of Congress sue over withheld records. The Attorney General says DOJ will challenge parts of it in court.</p>
+                    <a href="https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136" target="_blank" rel="noopener noreferrer">Reporting: NBC News →</a>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>~2.5M pages</strong>
+                    <span>Withheld by DOJ out of roughly 6 million gathered, by its own count in a July 2 court filing. DOJ describes them as duplicates, unrelated, privileged or victim-protected. That description is contested in court.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>0 confirmed</strong>
+                    <span>New bulk DOJ releases since the 16 pages added on March 5. Court-ordered FBI interview notes were still unpublished pending appeal as of mid-December, according to an independent tracker.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>137 pages</strong>
+                    <span>House Oversight majority report, November 10: decades of federal failure, deficient DOJ redactions that exposed survivors, and a call for DOJ to re-interview key witnesses. Committee Democrats call it incomplete.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>3 new suits</strong>
+                    <span>Filed under the new law within two days: one survivor suit in Washington, a survivor class action in New York, and the State of Oklahoma. Complaints state claims; none has been decided.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>Still open</strong>
+                    <span>The DOJ inspector general's compliance review, New Mexico's Zorro Ranch criminal investigation and its suits, UK and Norwegian cases, and a newspaper analysis of apparently missing records that DOJ disputes.</span>
+                </article>
+            </div>
+            <div class="osint-manifesto" aria-label="How to read this update">
+                <p class="source-radar-label">Reading this update</p>
+                <h3>Orders, reports and complaints are not findings about people.</h3>
+                <p>Court orders here concern what DOJ must publish, not whether any allegation in a record is true. The congressional report is a majority staff document. Lawsuits and arrests abroad are unresolved. Every item below links to its source in the release timeline.</p>
+                <a href="#release-timeline">Open the dated release timeline →</a>
+                <a href="research/2026-12-source-refresh.md" target="_blank" rel="noopener noreferrer">Read the December source notes →</a>
+            </div>
+        </section>
+
+        <!-- CASE REVIEW METHOD SECTION -->
+        <section id="capabilities" class="capabilities-section">
+            <div class="section-header">
+                <div class="eyebrow">Case review method</div>
+                <h2 class="section-title">The useful work is separating records, context, leads, and claims.</h2>
+                <p class="section-subtitle">
+                    The Epstein record set is noisy: millions of pages, redactions, aliases, flight logs,
+                    court filings, media claims, and public controversy. OWL keeps those layers visible
+                    instead of flattening them into one confidence level.
+                </p>
+            </div>
+
+            <div class="capabilities-grid" aria-label="Case review method">
+                <article class="capability-card capability-card-featured">
+                    <span class="capability-number">01</span>
+                    <h3>Source inventory</h3>
+                    <p>Official DOJ/FBI/Congress records, court materials, archive mirrors, media transcripts, and researcher notes are kept in separate source classes.</p>
+                    <ul>
+                        <li>Source inventories with direct audit links</li>
+                        <li>Redaction and missing-record tracking</li>
+                        <li>Primary-source-first evidence handling</li>
+                    </ul>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-number">02</span>
+                    <h3>Dossiers with confidence labels</h3>
+                    <p>People, companies, locations, and assets are labeled as court-proven, documented context, reported, lead, or unverified.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-number">03</span>
+                    <h3>Network mapping with caveats</h3>
+                    <p>Edges are useful for navigation, but a contact, mention, photo, or flight-log appearance is not treated as proof of wrongdoing.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-number">04</span>
+                    <h3>Timeline reconstruction</h3>
+                    <p>Events are tied back to filings, releases, images, logs, reporting, and archive entries so dates stay reviewable.</p>
+                </article>
+                <article class="capability-card">
+                    <span class="capability-number">05</span>
+                    <h3>Video and media triage</h3>
+                    <p>Submitted videos become risk-labeled research queues: source image checks, official transcript checks, graph-edge checks, and blocked items.</p>
+                </article>
+            </div>
+
+            <div class="investigation-cta-panel" aria-label="Call to action">
+                <div>
+                    <p class="source-radar-label">What this page is</p>
+                    <h3>A source-labeled case file for reviewing the Epstein public-record release surface.</h3>
+                    <p>The goal is not to make every claim louder. The goal is to make each claim easier to audit: source, confidence, legal posture, and next verification step.</p>
+                </div>
+                <a class="hero-action hero-action-primary" href="#source-dashboard">Review the source audit</a>
+            </div>
+        </section>
+
+        <!-- SOURCE DASHBOARD SECTION -->
+        <section id="source-dashboard" class="source-dashboard-section">
+            <div class="section-header">
+                <div class="eyebrow">Source audit</div>
+                <h2 class="section-title">The evidence trail stays visible.</h2>
+                <p class="section-subtitle">
+                    This demo shows how OWL separates DOJ/FBI/Congress records, court-proven facts,
+                    independent archive entries, credible reporting, media transcripts, and researcher inference.
+                    Redactions, omissions, and lead material are handled as review constraints, not shortcuts to conclusions.
+                </p>
+            </div>
+
+            <div class="source-radar" aria-label="Source confidence pipeline overview">
+                <div class="source-radar-orb" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="source-radar-copy">
+                    <p class="source-radar-label">Verification pipeline</p>
+                    <h3>Every claim moves through source class, legal posture, and confidence state before it reaches the interface.</h3>
+                </div>
+                <div class="source-radar-steps">
+                    <div><span>Primary</span><strong>Official records</strong></div>
+                    <div><span>Context</span><strong>Reporting / transcript</strong></div>
+                    <div><span>Output</span><strong>Labeled analysis</strong></div>
+                </div>
+            </div>
+
+            <div class="osint-manifesto" aria-label="OWL source review position statement">
+                <p class="source-radar-label">Review posture</p>
+                <h3>Documents first. Claims second. Conclusions last.</h3>
+                <p>The site keeps official records, reporting, transcript notes, and researcher inference visibly separated. That makes the archive easier to inspect without turning redactions, contacts, or speculation into findings.</p>
+                <a href="https://epstein-docs.github.io/all-documents/" target="_blank" rel="noopener noreferrer">Open Epstein Archive document index →</a>
+            </div>
+
+            <div id="githubBackupBoard" class="github-backup-board" aria-live="polite">
+                <div class="loading-card">Loading GitHub backup status...</div>
+            </div>
+
+            <div class="source-status-grid freshness-grid" aria-label="Fresh corpus audit and new information">
+                <article class="source-status-card freshness-card freshness-card-featured">
+                    <span class="source-radar-label">New in this refresh</span>
+                    <h3>3.53M+ minimum page surface — not a stale 3.5M headline.</h3>
+                    <p>The portal now treats DOJ’s 3.5M+ responsive-page statement as a floor, then visibly layers congressional release pages, independent archive entries, redaction-sensitive categories, and link-audited document cards on top.</p>
+                    <a href="data/epstein-archive-audit-summary.json" target="_blank" rel="noopener noreferrer">Open generated audit JSON →</a>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>8,175</strong>
+                    <span>Epstein Archive document cards observed from the public all-documents index, with 8,184 total page links including navigation.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>29,439</strong>
+                    <span>Pages parsed from the independent archive cards across 12 evidence folders: IMAGES001 through IMAGES012.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>33,295</strong>
+                    <span>House Oversight pages called out separately because the committee described redactions for victim identities and CSAM.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>1,464 emails</strong>
+                    <span>Largest observed document type in the archive index, followed by 1,299 court filings and 985 reports.</span>
+                </article>
+                <article class="source-status-card freshness-card">
+                    <strong>Redaction layer</strong>
+                    <span>Victim-protection, CSAM, grand-jury, sealed/protected filings, and privacy redactions are now surfaced as investigative constraints, not ignored or treated as proof.</span>
+                </article>
+            </div>
+
+            <div class="methodology-grid">
+                <article class="method-card official">
+                    <span class="method-kicker">Primary</span>
+                    <h3>DOJ / FBI / Congress</h3>
+                    <p>Official release hubs, FBI FOIA PDFs, House Oversight disclosures, and court/document IDs are prioritized.</p>
+                </article>
+                <article class="method-card court">
+                    <span class="method-kicker">Legal</span>
+                    <h3>Fact vs. Allegation</h3>
+                    <p>Living persons and sensitive allegations are labeled as court-proven, documented contact, reported, unverified, or no-allegation-of-wrongdoing.</p>
+                </article>
+                <article class="method-card redaction">
+                    <span class="method-kicker">Limits</span>
+                    <h3>Redactions Matter</h3>
+                    <p>Redactions may protect victims, private individuals, CSAM, grand-jury material, or protected records. Redaction is not treated as proof of a claim.</p>
+                </article>
+                <article class="method-card media">
+                    <span class="method-kicker">Context</span>
+                    <h3>Video & Reporting</h3>
+                    <p>Recent news transcripts and AP reporting are used to explain release timing, disputes, and public-record changes.</p>
+                </article>
+            </div>
+
+            <div id="officialSourcesGrid" class="source-grid" aria-live="polite">
+                <div class="loading-card">Loading official source index...</div>
+            </div>
+
+            <div class="external-source-panel" aria-label="External source review queue">
+                <div class="external-source-copy">
+                    <p class="source-radar-label">External datasets and tooling</p>
+                    <h3>Related repos are useful for discovery, search, OCR comparison, and visualization ideas. They are not promoted to primary evidence.</h3>
+                    <p>FULL_EPSTEIN_INDEX, the Hugging Face dataset, and the GitHub topic list are treated as outside indexes. OWL can use them to find files, compare processing approaches, and spot missing work, but claims still need official records, court files, or source images.</p>
+                </div>
+                <a class="source-link external-review-link" href="research/2026-github-source-review.md" target="_blank" rel="noopener noreferrer">Open GitHub source review -></a>
+            </div>
+
+            <div id="externalSourcesGrid" class="source-grid external-source-grid" aria-live="polite">
+                <div class="loading-card">Loading external source review...</div>
+            </div>
+        </section>
+
+        <!-- VERDICT SECTION -->
+        <section id="verdict" class="verdict-section">
+            <h2 class="verdict-heading">Court-proven core and legal evidence posture</h2>
+            <p class="verdict-description">
+                This section keeps criminal-law analysis tied to public records. Epstein and Maxwell court outcomes,
+                victim testimony, NPA history, statutory elements, and official records are separated from association
+                signals, unverified allegations, reporting, and researcher inference.
+            </p>
+            <div class="charges-grid">
+                <article class="charge-card">
+                    <div class="charge-statute">18 U.S.C. § 1591</div>
+                    <div class="charge-name">Sex Trafficking of Children</div>
+                    <div class="evidence-bar">
+                        <div class="evidence-bar-fill" data-width="100"></div>
+                    </div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
+                </article>
+                <article class="charge-card">
+                    <div class="charge-statute">18 U.S.C. § 2423</div>
+                    <div class="charge-name">Transportation of Minors</div>
+                    <div class="evidence-bar">
+                        <div class="evidence-bar-fill" data-width="100"></div>
+                    </div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
+                </article>
+                <article class="charge-card">
+                    <div class="charge-statute">18 U.S.C. § 371</div>
+                    <div class="charge-name">Conspiracy</div>
+                    <div class="evidence-bar">
+                        <div class="evidence-bar-fill" data-width="85"></div>
+                    </div>
+                    <div class="verdict-badge">LEGAL ANALYSIS</div>
+                </article>
+                <article class="charge-card">
+                    <div class="charge-statute">18 U.S.C. § 2422</div>
+                    <div class="charge-name">Enticement of Minor</div>
+                    <div class="evidence-bar">
+                        <div class="evidence-bar-fill" data-width="100"></div>
+                    </div>
+                    <div class="verdict-badge">COURT / DOJ CORE</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PERSONS OF INTEREST SECTION -->
+        <section id="persons" class="persons-section">
+            <div class="section-header">
+                <div class="eyebrow">Dossier index</div>
+                <h2 class="section-title"><span class="person-count" id="personCount">43</span> prioritized dossier queue</h2>
+                <p class="section-subtitle">This is not a list of accusations. Cards are sorted by review importance and show anchors, timeline entries, and remaining source-ID work.</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="principal">Principals</button>
+                    <button class="filter-tab" data-filter="convicted">Convicted</button>
+                    <button class="filter-tab" data-filter="associate">Associates</button>
+                    <button class="filter-tab" data-filter="defense">Defense</button>
+                    <button class="filter-tab" data-filter="staff">Staff</button>
+                    <button class="filter-tab" data-filter="political">Political</button>
+                    <button class="filter-tab" data-filter="pinned">Pinned IDs</button>
+                    <button class="filter-tab" data-filter="needs-id">Needs IDs</button>
+                </div>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="search" class="search-input" id="personSearch" placeholder="Search persons..." aria-label="Search persons">
+                </div>
+            </div>
+
+            <!-- Persons Grid -->
+            <div class="persons-grid" id="personsGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- CODED LANGUAGE SECTION -->
+        <section id="coded-language" class="coded-language-section">
+            <div class="section-header">
+                <div class="eyebrow">Language-pattern review</div>
+                <h2 class="section-title">Language, slang, and signal analysis</h2>
+                <p class="section-subtitle">This module catalogs disputed terms, frequency signals, source caveats, and independent verification links without pretending every pattern is proof.</p>
+            </div>
+
+            <div class="coded-language-disclaimer">
+                ⚠️ <strong>DISCLAIMER:</strong> No FBI bulletin or court record has established these as proven trafficking codes. However, researchers note the frequency and context of usage is anomalous. EFTA document numbers provided for independent verification.
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-tabs">
+                    <button class="category-filter-btn active" data-category="all" onclick="filterByCategory('all')">All</button>
+                    <button class="category-filter-btn" data-category="food" onclick="filterByCategory('food')">Food Terms</button>
+                    <button class="category-filter-btn" data-category="hierarchy" onclick="filterByCategory('hierarchy')">Hierarchy</button>
+                    <button class="category-filter-btn" data-category="other" onclick="filterByCategory('other')">Other</button>
+                </div>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="search" class="search-input" id="codedLanguageSearch" placeholder="Search terms..." aria-label="Search coded terms">
+                </div>
+            </div>
+
+            <div class="coded-terms-grid">
+                <!-- FOOD-RELATED TERMS -->
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Pizza</div>
+                        <div class="term-badge frequency-badge">859+ appearances</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for "girl"</div>
+                    <div class="term-examples">
+                        <div class="term-example">"Let's go for pizza and grape soda again. No one else can understand."</div>
+                        <div class="term-example">"Your Pizza Is YUMMY YUMMY!!"</div>
+                        <div class="term-example">"Yeah, that's the pizza..." (radiating a soft glow)</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Cheese / Cheese Pizza</div>
+                        <div class="term-badge frequency-badge">Multiple refs</div>
+                    </div>
+                    <div class="term-meaning">Alleged "little girl" / "CP" (child pornography)</div>
+                    <div class="term-examples">
+                        <div class="term-example">Used as code on social media per Telegraph 2020 report</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Hotdog</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "boy"</div>
+                    <div class="term-examples">
+                        <div class="term-example">Pattern of usage in communications analyzed by researchers</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Pasta</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "little boy"</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Ice cream</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "male prostitute" or methamphetamine — "ice cream" and "ice" are well-documented slang for crystal meth, particularly in gay party culture (PnP/chemsex scenes). Could also reference male sex workers in that context.</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Walnut</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "person of color"</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Map</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "semen"</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Sauce</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged "orgy"</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Grape soda</div>
+                        <div class="term-badge frequency-badge">Multiple refs</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for adrenochrome — a chemical compound produced by the oxidation of adrenaline, subject of longstanding elite conspiracy theories. Appears alongside "pizza" references in contexts that make no culinary sense.</div>
+                    <div class="term-examples">
+                        <div class="term-example">"Let's go for pizza and grape soda again. No one else can understand"</div>
+                    </div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+                        <a href="https://pubchem.ncbi.nlm.nih.gov/compound/Adrenochrome" target="_blank" class="efta-source" rel="noopener noreferrer">PubChem: Adrenochrome</a>
+                        <a href="https://pubmed.ncbi.nlm.nih.gov/12835103/" target="_blank" class="efta-source" rel="noopener noreferrer">PubMed Study</a>
+                        <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                    </div>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Chinese cookie</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Context unclear</div>
+                    <div class="term-examples">
+                        <div class="term-example">"This is better than a Chinese cookie"</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Cream cheese</div>
+                        <div class="term-badge frequency-badge">High frequency</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for young white girls or babies. One email states "I don't know if cream cheese and baby are on the same level" — Epstein replies "there are millions of babies, very little good vegetable cream cheese." Community researchers note "breastfed babies taste like cream cheese" appeared in a now-removed email.</div>
+                    <div class="term-examples">
+                        <div class="term-example">"I don't know if cream cheese and baby are on the same level" — EFTA 01829017</div>
+                    </div>
+                    <a href="https://epstein-docs.github.io/document/efta01829017/" target="_blank" class="efta-source" rel="noopener noreferrer">EFTA 01829017</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Organic carrots</div>
+                        <div class="term-badge frequency-badge">Multiple refs</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for redheaded/ginger girls. Community researchers note "carrots" frequently appears in messages from girls to Epstein. The specification "organic" and "regular, not babies" in grocery lists suggests coded communication.</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Pecorino Romano</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for Italian girl. Appears in "grocery lists" alongside other suspected coded cheese terms. The hyper-specificity of cheese varieties in non-culinary contexts flagged by researchers.</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Häagen-Dazs chocolate</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Alleged code for Black girl. Brand-specific ice cream references appear in contexts inconsistent with normal food orders.</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Fish / Salmon</div>
+                        <div class="term-badge frequency-badge">Multiple refs</div>
+                    </div>
+                    <div class="term-meaning">Suspected code for human trafficking. Emails discuss "cleaning red stuff and dead fish" (EFTA 02383657) and selling "fish tanks" with "fish" and "coral" where buyer refuses once learning Epstein connection (EFTA 02412564). Appears alongside bagels and cream cheese references.</div>
+                    <div class="term-examples">
+                        <div class="term-example">Buyer refused to purchase "fish tanks" once discovering Epstein connection — EFTA 02412564</div>
+                    </div>
+                    <a href="https://epstein-docs.github.io/document/efta02383657/" target="_blank" class="efta-source" rel="noopener noreferrer">GitHub backup: EFTA 02383657</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">"Same pizza as yesterday"</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">Researchers note requests for "the same pizza from last time" without specifying type/topping — consistent with referring to a person rather than food. "Why not just say the type of pizza?"</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="food">
+                    <div class="term-header">
+                        <div class="term-word">Teeth</div>
+                        <div class="term-badge frequency-badge">Flagged</div>
+                    </div>
+                    <div class="term-meaning">Suspected code word identified by community researchers. Context and usage patterns under investigation.</div>
+                    <a href="https://epstein-docs.github.io/document/efta01868455/" target="_blank" class="efta-source" rel="noopener noreferrer">EFTA 01868455</a>
+                </div>
+
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">"Interesting people"</div>
+                        <div class="term-badge frequency-badge">982 results</div>
+                    </div>
+                    <div class="term-meaning">Appears 982 times across the files. Example: "Just checking in to see if Woody has thought of any interesting people to invite to dinner" (EFTA 02174795). The sheer frequency and vague usage suggests potential coded recruitment language.</div>
+                    <a href="https://epstein-docs.github.io/document/efta02174795/" target="_blank" class="efta-source" rel="noopener noreferrer" data-efta-id="EFTA02174795">EFTA 02174795</a>
+                </div>
+
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">"Massage" / "Learning" / "Effort"</div>
+                        <div class="term-badge frequency-badge">Pervasive</div>
+                    </div>
+                    <div class="term-meaning">Well-established euphemisms in the files. "Massage" = sexual acts. "Learning" = being shown pornographic material or sex techniques. "Doing effort" = sexually pleasing Epstein. "Giving before asking" = sex before payment. "Listening" = complying with sexual demands. Victims wrote 50+ line emails about "making efforts" and "listening" — all about sex.</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <!-- Massage moved to combined "Massage/Learning/Effort" card above -->
+
+                <!-- OTHER CODED TERMS -->
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">Snow White / Disney Princesses</div>
+                        <div class="term-badge frequency-badge">Documented</div>
+                    </div>
+                    <div class="term-meaning">References to young girls</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">Bobby</div>
+                        <div class="term-badge frequency-badge">Recurring</div>
+                    </div>
+                    <div class="term-meaning">Recurring nickname/shorthand flagged by investigators</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">Sacred Space</div>
+                        <div class="term-badge frequency-badge">$10,000 payment</div>
+                    </div>
+                    <div class="term-meaning">Company name</div>
+                    <div class="term-examples">
+                        <div class="term-example">Epstein sent $10,000 for "50 digital detox massage ritual gift certificates, 20 for the various girls"</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="other">
+                    <div class="term-header">
+                        <div class="term-word">Tantra sessions</div>
+                        <div class="term-badge frequency-badge">Multiple refs</div>
+                    </div>
+                    <div class="term-meaning">Young women writing about tantra/kundalini with Epstein</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <!-- HIERARCHY TERMS -->
+                <div class="coded-term-card" data-category="hierarchy">
+                    <div class="term-header">
+                        <div class="term-word">Inner circle</div>
+                        <div class="term-badge hierarchy-badge">Level 1</div>
+                    </div>
+                    <div class="term-meaning">Highest hierarchy level in Epstein's organization</div>
+                    <div class="term-examples">
+                        <div class="term-example">"I was told by my inner circle not to have any communication with him"</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="hierarchy">
+                    <div class="term-header">
+                        <div class="term-word">First circle</div>
+                        <div class="term-badge hierarchy-badge">Level 2</div>
+                    </div>
+                    <div class="term-meaning">Second tier hierarchy level</div>
+                    <div class="term-examples">
+                        <div class="term-example">"Friend of the first circle" (used for Reed Hoffman)</div>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="coded-term-card" data-category="hierarchy">
+                    <div class="term-header">
+                        <div class="term-word">Initiates</div>
+                        <div class="term-badge hierarchy-badge">Level 3</div>
+                    </div>
+                    <div class="term-meaning">Entry-level hierarchy members</div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECRET SOCIETIES & OCCULT SECTION -->
+        <section id="secret-societies" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">Secret Societies & Occult Connections</h2>
+                <p class="section-subtitle">Documented connections to secret societies, occult practices, and esoteric knowledge</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <!-- COMMITTEE OF 300 - TOP TIER -->
+                <div class="accordion-card" data-theme="cyan">
+                    <div class="accordion-header">
+                        <h3>👁️ The Committee of 300 — The Olympians</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Apex of Global Power</h4>
+                            <p><strong>Dr. John Coleman</strong>, former intelligence officer who spent 25 years investigating global power structures, publicly named the <strong>Committee of 300</strong> (also known as "The Olympians") as the ultimate controlling body operating above governments.</p>
+                            <div class="disclaimer-box">
+                                <strong>⚠️ DISCLAIMER:</strong> The information presented here comes from Dr. Coleman's published work and claimed intelligence background. While some claims are verifiable (documented organizations exist), others remain in the realm of conspiracy theory. This section is included for comprehensive analysis of claimed power structures.
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>First Public Naming (1934)</h4>
+                            <blockquote class="victim-quote">
+                                <p><strong>Walter Rathenau</strong> (financial adviser to both the Kaiser AND the Rothschilds, 1934):</p>
+                                <p>"There is a committee of 300 men that rule the world. They are known only to each other and nothing happens without their consent."</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Italian Founding Families ("Fondi")</h4>
+                            <ul>
+                                <li><strong>The Lucatis</strong></li>
+                                <li><strong>The Renatis</strong></li>
+                                <li><strong>The Vulpy Dumiseratis</strong></li>
+                                <li>Coleman claims these families are <strong>wealthier than the Rockefellers</strong></li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Executive Arms & Subordinate Organizations</h4>
+                            <p>According to Coleman, the Committee of 300 operates through several executive bodies:</p>
+                            <ul>
+                                <li><strong>Royal Institute for International Affairs</strong> (Chatham House, London) — Primary executive arm</li>
+                                <li><strong>Club of Rome</strong> — Policy implementation</li>
+                                <li><strong>Mont Pelerin Society</strong> — Economic doctrine</li>
+                                <li><strong>Order of St. John</strong> — Historical continuity</li>
+                                <li><strong>Seni Foundation</strong> — Funding mechanism</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The "Zero Growth" Agenda</h4>
+                            <ul>
+                                <li><strong>Club of Rome</strong> published "Zero Growth" paper allegedly targeting destruction of US middle class</li>
+                                <li><strong>Alexander King</strong> (Club of Rome chairman): "Americans must get used to never having full employment again"</li>
+                                <li>Coleman claims this was a deliberate policy to prevent American economic dominance</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Gorbachev CNN Slip</h4>
+                            <blockquote class="victim-quote">
+                                <p>During a CNN interview, <strong>Mikhail Gorbachev</strong> stated:</p>
+                                <p>"This is being done with approval of the Committee of 300."</p>
+                                <p><em>CNN immediately cut away and never provided a transcript of the interview.</em></p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Coleman's Claims: Control of US Foreign Policy</h4>
+                            <ul>
+                                <li>Every US Secretary of State since 1919 allegedly appointed by the Royal Institute for International Affairs</li>
+                                <li>The Committee operates as a "parallel government" above elected officials</li>
+                                <li>Decisions made by this body supersede national sovereignty</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>🔗 The Epstein Connection</h4>
+                            <p><strong>How does Epstein fit this pattern?</strong></p>
+                            <ul>
+                                <li><strong>Bohemian Grove:</strong> Epstein visited or sent someone to scout Bohemian Grove (EFTA 01877437). Norwegian shipping magnate reported back to Epstein about "understanding the people at the Bohemian Grove"</li>
+                                <li><strong>Intelligence ties:</strong> FBI FD-1023 describes Epstein as running an "Israeli state-sponsored technology collection and extortion operation" — the type of blackmail network that would serve power structures operating above governments</li>
+                                <li><strong>Elite access:</strong> Epstein's documented connections to Trilateral Commission, CFR, Bilderberg, and highest levels of finance, science, and politics mirror the "executive arms" Coleman describes</li>
+                                <li><strong>File redaction:</strong> The massive redaction of Epstein's files mirrors the "parallel government" operating in secrecy that Coleman claims exists</li>
+                                <li><strong>Protection from prosecution:</strong> US attorney told "Epstein was above my pay grade" and "belonged to intelligence" — consistent with protection from a power structure operating above law enforcement</li>
+                            </ul>
+                            <p class="accountability-gap"><strong>Question:</strong> If such a coordinating body exists, would an intelligence-linked blackmail operation targeting global elites serve as an enforcement mechanism?</p>
+                        </div>
+                        
+                        <!-- VISUAL HIERARCHY -->
+                        <div class="accordion-item">
+                            <h4>📊 The Alleged Power Hierarchy</h4>
+                            <div class="power-hierarchy">
+                                <div class="hierarchy-level" data-level="1">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Committee of 300</div>
+                                        <div class="hierarchy-subtitle">"The Olympians"</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="2">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Royal Institute for International Affairs</div>
+                                        <div class="hierarchy-subtitle">Chatham House, London</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="3">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Club of Rome</div>
+                                        <div class="hierarchy-subtitle">Policy Implementation</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="4">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Trilateral Commission</div>
+                                        <div class="hierarchy-subtitle">Regional Coordination</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="5">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Council on Foreign Relations (CFR)</div>
+                                        <div class="hierarchy-subtitle">US Policy Influence</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="6">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Bilderberg Group</div>
+                                        <div class="hierarchy-subtitle">Annual Elite Meetings</div>
+                                    </div>
+                                    <div class="hierarchy-arrow">↓</div>
+                                </div>
+                                <div class="hierarchy-level" data-level="7">
+                                    <div class="hierarchy-box">
+                                        <div class="hierarchy-title">Bohemian Grove</div>
+                                        <div class="hierarchy-subtitle">Elite Networking & Rituals</div>
+                                    </div>
+                                </div>
+                                <div class="hierarchy-note">
+                                    <strong>Note:</strong> Epstein had documented connections to at least 5 of these 7 organizations. His operation appears to have intersected multiple levels of this alleged hierarchy.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECRET SOCIETIES -->
+                <div class="accordion-card" data-theme="cyan">
+                    <div class="accordion-header">
+                        <h3>🔺 Secret Societies</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Zodiac Club (Founded 1868)</h4>
+                            <p>Only 12 members at any time, assigned zodiac signs. Replaced only when someone dies.</p>
+                            <ul>
+                                <li>Members: JP Morgan (Brother Libra, 1903), Bob Hyrie (ran Rothschild Inc), Paul Volcker (Fed Chairman)</li>
+                                <li>Epstein invited via Murray Gell-Mann (Nobel physicist) nomination</li>
+                                <li>1910: At least 2 members traveled to Jekyll Island → wrote blueprint for Federal Reserve</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Trilateral Commission (Founded 1973)</h4>
+                            <p>~390 members from NA, Europe, Asia. Founded by David Rockefeller.</p>
+                            <ul>
+                                <li>Epstein listed membership ON HIS OWN RESUME/BIO</li>
+                                <li>Maxwell emailed: "I'm coming in for the trilateral meetings. We can coordinate some trouble."</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Council on Foreign Relations (CFR)</h4>
+                            <p>Most powerful US foreign policy organization</p>
+                            <ul>
+                                <li>Epstein listed on his own resume</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Bilderberg</h4>
+                            <ul>
+                                <li>Peter Mandelson emailing Epstein directly</li>
+                                <li>Plane rides to Bilderberg meetings in files</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Bohemian Grove</h4>
+                            <ul>
+                                <li>Someone sent Epstein a Bohemian Grove documentary: "I thought of you"</li>
+                                <li><strong>EFTA 01877437:</strong> Morates Scalan (Norwegian shipping magnate): "on my way to California to try to understand about the people at the Bohemian Grove" — reporting back to Epstein</li>
+                                <li><strong>Epstein's direct connection:</strong> Evidence suggests Epstein either personally visited or sent scouts to Bohemian Grove — the elite men's club in California known for secrecy and occult rituals</li>
+                                <li>The Grove operates at the intersection of political, financial, and entertainment power — exactly where Epstein's blackmail network would be most valuable</li>
+                                <li>See Committee of 300 section above for how Bohemian Grove fits into the broader alleged hierarchy</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Other Organizations</h4>
+                            <ul>
+                                <li>Order of the Golden Sphinx - Epstein donated $50,000 to gala</li>
+                                <li>Circle of the Inter Alliance - Paris elite club, in his emails</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Epstein's Own Secret Society</h4>
+                            <p><strong>EFTA 01613019</strong> (iMessage 2017): "Both are welcome to our secret society"</p>
+                            <ul>
+                                <li>Members: Joy Ito, Ed Boyden (MIT neuroscience), Caleb, Bill Heyman (former DARPA head), Jeffrey Ling</li>
+                                <li>Person texting was redacted but identifiable as Melanie Walker (Gates Foundation exec, WEF, former DARPA adviser)</li>
+                                <li><strong>EFTA 0193035</strong> (March 2013): Epstein to Boris Nikolic (Gates' science adviser) proposing turning the Giving Pledge into "a secret fraternity"</li>
+                                <li>"The actual initiation ceremony is shrouded in mystery. It may take several hours and involve chanting, robes, blindfolds, and candlelight."</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- THE HIERARCHY -->
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>📊 The Hierarchy</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Four-Level Topkapi System</h4>
+                            <p><strong>EFTA June 2011:</strong> Epstein designing "four levels of Topkapi ideas: initiates, favorites, beliefs, principle"</p>
+                            <p>Topkapi Palace hierarchy: Novice → Trainee → Favorite → Chief → Consort</p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Harem Structure</h4>
+                            <ul>
+                                <li>Marina responds: "By the way, what are the levels at Jeffrey's Harem?"</li>
+                                <li>Epstein quotes Mozart's "The Abduction from the Seraglio" (opera about women held captive in a harem)</li>
+                                <li>"The harem meant protection for those inside, from those outside" — same language as secret societies</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Access Levels</h4>
+                            <ul>
+                                <li>"I was told by my inner circle not to have any communication with him. And if I did, I would be in deep trouble."</li>
+                                <li>"Mike was a part of our inner circle"</li>
+                                <li>Access codes for getting past gates</li>
+                                <li>"Reed Hoffman, friend of the first circle"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OCCULT PRACTICES -->
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>🔮 Occult Practices</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Aleister Crowley / OTO</h4>
+                            <ul>
+                                <li>Epstein purchased: "Modern Sex Magick: Secrets of Erotic Spirituality" (contains Crowley's sex magic instructions)</li>
+                                <li>"Secrets of Western Tantra" by Christopher S. Hyatt (co-founded Theic Order of the Golden Dawn)</li>
+                                <li>Preface mentions "The Aeon of the Child" — Crowley's concept</li>
+                                <li>David Hanson (creator of Sophia robot) — CV page 10: "OTO Active 2010 to present"</li>
+                                <li>Hanson's CV page 7: 1995 art project "Kabbalah Labyrinth with Nodes of Sensual Delight"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Kabbalah Magic — The Practical Kabbalah</h4>
+                            <p>Kabbalah is defined as <strong>"a magical system based on esoteric doctrines"</strong> — where "esoteric" means "within," referring to inner, hidden knowledge. The practical application of Kabbalah involves complex ritual practices that practitioners believe can channel spiritual power.</p>
+                            
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Core Teachings & Practices</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>Central Doctrine:</strong> Unity of all things — "Shema Israel Adonai Elohim Adonai Echad" ("The Eternal is One")</li>
+                                        <li><strong>Laws of Correspondence:</strong> Connection between spiritual and material realms</li>
+                                        <li><strong>The Tree of Life:</strong> The foundational diagram of Kabbalah — representing the human body itself as a map of divine emanations</li>
+                                        <li><strong>Ritual Practices:</strong> Prayers, chanting, invocations, pentagrams (both invoking and banishing)</li>
+                                        <li><strong>Torah as Foundation:</strong> Without understanding the law (Torah), spiritual practice becomes dangerous — like attempting surgery without medical training</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>The Zohar — Hidden Teachings</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <blockquote class="victim-quote" style="background: rgba(138, 43, 226, 0.1); border-left: 3px solid #8a2be2;">
+                                        <p>"The written Torah is clothed in garments which consist of worldly stories. The uninitiated sees only this garment but fails to comprehend what is beneath."</p>
+                                        <p><em>— The Zohar</em></p>
+                                    </blockquote>
+                                    <ul>
+                                        <li>The Zohar teaches that scripture has multiple layers — outer literal meaning and inner esoteric truth</li>
+                                        <li>Only those initiated into the mysteries can perceive the hidden teachings</li>
+                                        <li>Divine language deliberately not in correct order — to prevent misuse by the unprepared</li>
+                                        <li><strong>EFTA 01820876:</strong> David Gelernter (Yale) quotes the Zohar to Epstein: "Man, genuine man, exists only at the moment of sexual union"</li>
+                                        <li>Epstein sexualizes it: "focusing on the negative spaces between the Hebrew letters. Much more erotic"</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Shekinah (שכינה) — The Mourning Spirit</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <p>In Kabbalistic doctrine, <strong>Shekinah</strong> represents the divine feminine presence — the Glory of God that descended to dwell with humanity.</p>
+                                    <ul>
+                                        <li>The written word of Torah = the outer garment of Shekinah (Glory)</li>
+                                        <li>She wears black = mourning, exiled from her bridegroom (the divine mind)</li>
+                                        <li>Separated and waiting for reunion in the "upper room"</li>
+                                        <li>Through divine meditation and practice, initiates "strip sober garments" and "adorn with radiant garments" — unveiling the mysteries of Kabbalah</li>
+                                        <li>The goal: mystical union — "consummation in the upper room"</li>
+                                        <li>Biblical parallel: 2 Corinthians 11:2 — "I have espoused you to one husband, to present you as a chaste virgin to Christ"</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Mark Fischer — Epstein's Kabbalah Teacher</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>EFTA 02428208</strong> (March 10, 2010): Mark Fischer teaching Epstein Kabbalistic doctrine during chemo treatment</li>
+                                        <li>Fischer taught: "A Jewish soul has a very different structure... You can't fix an Aston Martin with a Ford pickup truck tool set"</li>
+                                        <li>Standard Tanya doctrine (foundational text of Chabad Lubavitch Hasidism)</li>
+                                        <li>Fischer sent Epstein the Shema Israel prayer, asked for his Hebrew name + mother's Hebrew name (required for Kabbalistic practice)</li>
+                                        <li>Died of cancer December 2011</li>
+                                        <li><em>See expanded Epstein Connection section below for how this teaching was applied</em></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background: rgba(138, 43, 226, 0.05);">
+                            <h4>The Hermetic Order & Order of the Golden Dawn</h4>
+                            <p>The Hermetic tradition represents one of the most influential currents of Western occultism, deeply studied by practitioners of Kabbalah and ceremonial magic.</p>
+                            
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Origins & Influence</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>"Hermetic"</strong> derives from the same root as "hermit" — referring to those who stayed alone in caves and darkness to pursue esoteric knowledge</li>
+                                        <li><strong>The Rosetta Stone</strong> — the oldest known writing attributed to Hermes, described as "The Great and the Great, the Divine Intelligence of the Higher Mind"</li>
+                                        <li><strong>Historical continuity:</strong> Greek roadside shrines to Hermes were later replaced by Christian saint shrines — same locations, names changed, syncretism of pagan and Christian practices</li>
+                                        <li><strong>The Order of the Golden Dawn</strong> — emerged as a sub-order of the broader Hermetic tradition, becoming deeply influential on Western occultism in the late 19th/early 20th century</li>
+                                        <li>Combined Kabbalah, tarot, astrology, alchemy, and ceremonial magic into a comprehensive initiatory system</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Connection to Elite Networks</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li>The Hermetic Order and Golden Dawn attracted intellectuals, aristocrats, and power brokers</li>
+                                        <li>Members sought hidden knowledge as a path to power and influence</li>
+                                        <li>Influenced modern secret societies and elite occult networks</li>
+                                        <li><strong>Epstein connection:</strong> David Hanson (Sophia robot creator) listed "Kabbalah Labyrinth with Nodes of Sensual Delight" as 1995 art project on CV</li>
+                                        <li>Hanson also listed "OTO Active 2010 to present" on CV page 10 (Ordo Templi Orientis, a successor organization to Golden Dawn traditions)</li>
+                                        <li>Hanson pitched Epstein on $3M "Genie Lab" for mind uploading + "Robo Epstein"</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background: rgba(220, 20, 60, 0.08); border-left: 4px solid #dc143c;">
+                            <h4>⚠️ The Failure: Misappropriation of Power</h4>
+                            <p class="accountability-gap"><strong>CRITICAL CONCEPT:</strong> The core warning from Kabbalistic teaching — when esoteric knowledge is used for worldly, selfish purposes rather than spiritual development, it produces catastrophic harm.</p>
+                            
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>The Pattern of Misuse</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <blockquote class="victim-quote" style="background: rgba(220, 20, 60, 0.1); border-left: 3px solid #dc143c;">
+                                        <p><strong>The Critical Failure:</strong> Kabbalists tried to "bring down power for worldly reasons" — attempting to channel spiritual energy through "lower channels" without proper understanding or intention.</p>
+                                    </blockquote>
+                                    <ul>
+                                        <li><strong>When spiritual energy is channeled through lower channels without understanding → it produces harm</strong></li>
+                                        <li>Same pattern appears in charismatic religion: emotionalism mistaken for spirituality, adrenaline mistaken for the Holy Spirit</li>
+                                        <li>Matthew 11:12 — "The kingdom of heaven suffers violence and the violent take it by force"</li>
+                                        <li>Jesus rejected forced demonstrations: "Show us signs" → "The only sign you'll see is Jonah"</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Power Analogies: Same Energy, Different Applications</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <blockquote class="victim-quote" style="background: rgba(138, 43, 226, 0.1); border-left: 3px solid #8a2be2;">
+                                        <p><strong>Electricity:</strong> Professionally wired = light. Amateur wired = house burns down.</p>
+                                        <p><strong>Atomic energy:</strong> Properly controlled = powers cities. Misused = Hiroshima.</p>
+                                        <p><strong>God creates good AND evil</strong> (Isaiah 45) — same power, different application.</p>
+                                    </blockquote>
+                                    <p>The teaching: <strong>Spiritual power is neutral. Intent and understanding determine whether it heals or destroys.</strong></p>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Warning to Practitioners</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>Torah/Law as Foundation:</strong> Safe spiritual practice requires understanding the law (Torah) first</li>
+                                        <li>Without understanding basics, spiritual power becomes dangerous — like attempting brain surgery without medical school</li>
+                                        <li>Luke 11:52 — "Woe unto you, you have taken away the key of knowledge, you entered not in yourselves"</li>
+                                        <li>The "key of knowledge" = proper understanding and intention</li>
+                                        <li>Entering with selfish intent or seeking power for worldly gain = the path to destruction</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background: rgba(138, 43, 226, 0.05);">
+                            <h4>Church Architecture as Ancient Symbolism</h4>
+                            <p>Kabbalistic and esoteric traditions heavily influenced Christian church architecture, carrying forward symbolism from ancient mystery religions.</p>
+                            
+                            <ul>
+                                <li><strong>The Temple = The Human Body</strong> — fundamental teaching in both Kabbalah and esoteric Christianity</li>
+                                <li><strong>The Sanctuary = "Nave"</strong> — from the Latin root for "navel," representing the center of spiritual birth</li>
+                                <li><strong>Church Steeple = Phallic Symbol</strong> — continuation of ancient phallic worship as symbol of creation and life force</li>
+                                <li><strong>Ritual Elements:</strong> Vestments, incense, colored garments — all Kabbalistic ritual elements carried directly into Christian liturgy</li>
+                                <li><strong>Syncretism:</strong> Ancient pagan practices absorbed and rebranded under Christian names</li>
+                                <li>The physical church building serves as symbolic map of spiritual anatomy and cosmology</li>
+            </ul>
+                        </div>
+
+                        <div class="accordion-item" style="background: rgba(220, 20, 60, 0.12); border: 2px solid #dc143c;">
+                            <h4>🔥 EPSTEIN CONNECTION — Misappropriation in Practice</h4>
+                            <p class="accountability-gap" style="font-size: 1.1em;"><strong>The lecture on Kabbalah describes EXACTLY what happens when esoteric knowledge is "misappropriated for worldly/selfish purposes" — this IS Epstein's operation.</strong></p>
+                            
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Documented Kabbalah Study</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>EFTA 02428208:</strong> Mark Fischer teaching Epstein Kabbalistic doctrine during chemotherapy (March 2010)</li>
+                                        <li>Fischer taught standard Tanya doctrine (Chabad Lubavitch foundational text)</li>
+                                        <li>Sent Epstein the Shema Israel prayer, requested his Hebrew name + mother's Hebrew name (required for Kabbalistic ritual work)</li>
+                                        <li>Epstein studying with an Orthodox Jewish spiritual adviser versed in mystical practices</li>
+                                        <li><strong>Cross-reference:</strong> See "Key Figures → Mark Fischer" for additional context</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>The Island Temple — Kabbalistic/Masonic Architecture</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>Golden Ratio (1.618):</strong> EFTA 02707466 — Architect calculated sacred geometry proportions for Little St. James dome, rocks, doors</li>
+                                        <li><strong>Jachin & Boaz Pillars:</strong> Bookcase flanked by two pillars — exact replica of pillars of Solomon's Temple found in every Masonic lodge</li>
+                                        <li><strong>Blue and Gold Striped Dome:</strong> Proportioned using sacred geometric ratios, visually mimicking religious architecture</li>
+                                        <li><strong>"Music Pavilion":</strong> Soundproofed walls, door that locks from outside — ritual space designed for secrecy</li>
+                                        <li><strong>Sundials:</strong> Present on both properties — Masonic tradition linking time, astronomy, and spiritual cycles</li>
+                                        <li>The temple was NOT decorative — it was a functional ritual space incorporating esoteric architectural symbolism</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Consciousness Experiments — "Harnessing Forces"</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li>Consciousness experiments with <strong>Dr. Gino U</strong> (identity redacted in files)</li>
+                                        <li>Attempting to harness/channel forces through ritual and practice</li>
+                                        <li>Kundalini teacher to Epstein: "You want to live forever? I can show you how"</li>
+                                        <li>Numbered schedule of practices: "1. Kundalini, 2. Prostate massage, 3. Tantra"</li>
+                                        <li>Young women writing about "tantra sessions" with Epstein — sexualized application of spiritual practices</li>
+                                        <li><strong>The pattern:</strong> Taking spiritual/esoteric practices and perverting them for sexual gratification and power</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Elite Ritual Gatherings & Blackmail as Power Mechanism</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>The Temple as Ritual Space:</strong> Island gatherings with "academic and financial luminaries" at location with Kabbalistic/Masonic symbolism</li>
+                                        <li><strong>FBI FD-1023:</strong> "Epstein's operation lured some of the most powerful and influential people in the world to his home where they had the opportunity to have [sex] with [minors] in lavish situations. This would have been recorded in some way which could be used to control and extort non-cooperators."</li>
+                                        <li><strong>Blackmail = Control:</strong> Using compromising material as mechanism to enforce obedience — "bringing down power for worldly reasons"</li>
+                                        <li><strong>Secret Society Structure:</strong> EFTA 01613019 — "Both are welcome to our secret society" (members included MIT neuroscientists, former DARPA officials, Gates Foundation executives)</li>
+                                        <li><strong>Hermetic Order / Golden Dawn Connections:</strong> Elite occult networks that Epstein moved within (see David Hanson / OTO connection above)</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>The Textbook Case of Misappropriation</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <blockquote class="victim-quote" style="background: rgba(220, 20, 60, 0.15); border-left: 4px solid #dc143c;">
+                                        <p><strong>From the Kabbalah lecture:</strong> "Kabbalists tried to bring down power for worldly reasons — when spiritual energy is channeled through lower channels without understanding → produces harm."</p>
+                                        <p><strong>Epstein's pattern:</strong></p>
+                                        <ul style="margin-top: 8px;">
+                                            <li>✓ Studied Kabbalah with Mark Fischer (documented)</li>
+                                            <li>✓ Built temple with sacred geometry and Kabbalistic/Masonic symbolism</li>
+                                            <li>✓ Practiced tantra/kundalini in sexualized context</li>
+                                            <li>✓ Used esoteric knowledge to create aura of mystique and power</li>
+                                            <li>✓ Applied spiritual practices for WORLDLY GAIN: blackmail, control, sexual gratification</li>
+                                            <li>✓ Operated elite network with hierarchy and initiation (secret society model)</li>
+                                            <li>✓ Result: Catastrophic harm to victims, destruction of lives</li>
+                                        </ul>
+                                        <p style="margin-top: 12px; font-weight: bold; color: #dc143c;">This is the textbook example of what the Kabbalistic tradition warns against.</p>
+                                    </blockquote>
+                                </div>
+                            </div>
+
+                            <div class="sub-accordion">
+                                <div class="sub-accordion-header" onclick="toggleSubAccordion(this)">
+                                    <strong>Cross-References in Files</strong>
+                                    <span class="sub-accordion-icon">▼</span>
+                                </div>
+                                <div class="sub-accordion-body">
+                                    <ul>
+                                        <li><strong>Secret Societies:</strong> Bohemian Grove connection (EFTA 01877437) — Norwegian shipping magnate reporting to Epstein about "understanding the people at the Bohemian Grove"</li>
+                                        <li><strong>Zodiac Club:</strong> Invitation via Nobel physicist Murray Gell-Mann — elite mystical/scientific society with only 12 members</li>
+                                        <li><strong>Aleister Crowley / OTO:</strong> Epstein purchased "Modern Sex Magick: Secrets of Erotic Spirituality" (Crowley's sex magic instructions)</li>
+                                        <li><strong>The Zohar:</strong> EFTA 01820876 — David Gelernter quotes to Epstein: "Man, genuine man, exists only at the moment of sexual union"</li>
+                                        <li><strong>Committee of 300:</strong> See above section — Epstein's network intersected multiple levels of alleged global power hierarchy</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Tantra / Kundalini</h4>
+                            <ul>
+                                <li>Emails from young women: "I can't do tantra because I don't know you well" / "I want a lot of tantra sessions"</li>
+                                <li>Numbered schedule: 1. Kundalini, 2. Prostate massage, 3. Tantra</li>
+                                <li>Kundalini teacher to Epstein: "You want to live forever? I can show you how"</li>
+                                <li>$10,000 to "Sacred Space" for "50 digital detox massage ritual gift certificates, 20 for the various girls"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- THE ISLAND TEMPLE -->
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>🏛️ The Island Temple</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Sacred Geometry</h4>
+                            <p><strong>EFTA 02707466:</strong> Architect calculated golden ratio (1.618) for Little St. James dome, rocks, doors</p>
+                            <ul>
+                                <li>Blue and gold striped dome proportioned using sacred geometry</li>
+                                <li>Sundials on both properties (Masonic tradition)</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The "Music Pavilion"</h4>
+                            <ul>
+                                <li>Soundproofed walls</li>
+                                <li>Door that locks from outside</li>
+                                <li>Bookcase flanked by two pillars (Jachin and Boaz — pillars of Solomon's Temple / every Masonic lodge)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INTELLIGENCE CONNECTIONS -->
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>🕵️ Intelligence Connections</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>FBI FD-1023 (Confidential Human Source Report)</h4>
+                            <p>Filed December 2021, LA field office. Active Epstein child sex trafficking investigation.</p>
+                            <ul>
+                                <li>"Epstein was a construct who was playing a role"</li>
+                                <li>"Epstein was running an Israeli state-sponsored technology collection and extortion operation"</li>
+                                <li>"Epstein's operation lured some of the most powerful and influential people in the world to his home where they had the opportunity to have [sex] with [minors] in lavish situations"</li>
+                                <li>"This would have been recorded in some way which could be used to control and extort non-cooperators"</li>
+                                <li>"Due to the number of secrets Epstein must have been aware of, it's not surprising he did not last long after being put into custody"</li>
+                                <li>Robert Maxwell named as "a very wealthy Israeli intelligence (Mossad) agent"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Robert Maxwell / Mossad</h4>
+                            <p><strong>EFTA 02507843</strong> (March 2018): Epstein forwards article about Robert Maxwell to his circle</p>
+                            <ul>
+                                <li>"Maxwell threatened Mossad. He told them unless they gave him 400 million to save his crumbling empire, he would expose all he had done for them"</li>
+                                <li>"Maxwell passed on all the secrets he learned to Mossad in Tel Aviv"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Epstein as Intelligence Asset</h4>
+                            <ul>
+                                <li>Vicky Ward report: US attorney told "I was told to back off, that Epstein was above my pay grade. I was told Epstein belonged to intelligence."</li>
+                                <li>January 2018: Epstein to Steve Bannon: "I suggest my house, 9 East 71st Street. Similar to SCIF." (Sensitive Compartmented Information Facility)</li>
+                                <li>FBI files marked "SECRET/NO FOREIGN" found in sex trafficking case files</li>
+                                <li>"Did Boys ask you to help obtain former Mossad agents to do dirty investigations?"</li>
+                                <li>Michelle Riley email: "What are your thoughts on funding and constructing your own intelligence agency?"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BLACKMAIL OPERATION -->
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>📸 Blackmail Operation</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Self-Memos & Leverage</h4>
+                            <ul>
+                                <li>Epstein emailing himself subject "Wexner": "necklace, mother, suicide, Sharon, taxes, New Albany, bankrupt, never ever" — each email adds another piece of leverage</li>
+                                <li>Maxwell playbook: "If you call, I'd start by saying whatever you saw was fake and part of a blackmail scheme"</li>
+                                <li>Russian girl blackmail: "Give me a few days to get information about her" — Epstein as fixer</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Compromising Material</h4>
+                            <ul>
+                                <li><strong>EFTA 02463816</strong> (May 2016): Real-time blackmail memo — "$3 million" to stop witness from testifying</li>
+                                <li><strong>EFTA 02573903:</strong> "Jeffrey, how many compromising pics of me do you have?" Epstein: "All great."</li>
+                                <li><strong>EFTA 02371291:</strong> "Has all that vile publicity finally gone away for good, or do they keep stirring the pot for more blackmail money?"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Evidence Destruction</h4>
+                            <ul>
+                                <li><strong>EFTA 01748314:</strong> Document retention policy: "1999-2006: we shred. 2007-2014: we scan and shred"</li>
+                                <li>Companies: Little St. James FTC, JEVI, Zorro Ranch, JEG FT, Real Estate, Hyperion, NES — EVERY entity</li>
+                                <li><strong>EFTA 02729919</strong> (Oct 2021): MCC closing, Bureau of Prisons: "I was instructed to destroy all evidence not needed for investigations"</li>
+                                <li>FBI didn't even know what evidence existed</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Compartmentalization</h4>
+                            <ul>
+                                <li><strong>EFTA (Jan 2016):</strong> Epstein to Ariane de Rothschild: "I recognize that in the past only you had all the pieces, compartmentalized with good reason"</li>
+                                <li>"Copies of the girls' passports, yours, medical emergency numbers, current wills. No one in Europe should see all."</li>
+                                <li>"Oliver liked the idea of a special Kazakhstan program as the story to tell others" — cover stories</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KEY FIGURES -->
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>👥 Key Figures</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>David Hanson</h4>
+                            <p>Creator of Sophia robot</p>
+                            <ul>
+                                <li>CV page 10: "OTO Active 2010 to present"</li>
+                                <li>Pitched $3M "Genie Lab" for mind uploading + "Robo Epstein"</li>
+                                <li>1995 art project "Kabbalah Labyrinth with Nodes of Sensual Delight"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Al Seckel</h4>
+                            <p>Cognitive neuroscientist</p>
+                            <ul>
+                                <li>Organized island conferences</li>
+                                <li>Offered to hack Google results for $20K</li>
+                                <li>Fell off cliff in France</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Mark Fischer</h4>
+                            <p>Orthodox Jewish spiritual adviser</p>
+                            <ul>
+                                <li>Taught Epstein Kabbalah</li>
+                                <li>Died of cancer Dec 2011</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Brock Pierce</h4>
+                            <p>Crypto pioneer</p>
+                            <ul>
+                                <li>Lives in "first Masonic temple built in the new world" in Puerto Rico</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Michelle Riley</h4>
+                            <p>Quantum computing scientist</p>
+                            <ul>
+                                <li>Proposed "new Rosicrucianism"</li>
+                                <li>Proposed private intelligence agency</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Yosha Bach</h4>
+                            <p>AI researcher MIT/Harvard</p>
+                            <ul>
+                                <li>Proposed "shadow research planning academy"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CROSS-SCANDAL CONNECTIONS SECTION -->
+        <section id="cross-scandal" class="cross-scandal-section">
+            <div class="section-header">
+                <h2 class="section-title">Cross-Scandal Connections</h2>
+                <p class="section-subtitle">How Epstein's network intersected with other major scandals and leaks</p>
+            </div>
+
+            <div class="cross-scandal-grid">
+                <div class="scandal-card" data-theme="pink">
+                    <div class="scandal-icon">🏛️</div>
+                    <h3>Clinton Foundation / CGI</h3>
+                    <div class="scandal-details">
+                        <ul>
+                            <li>Maxwell wired $1M to Clinton Foundation</li>
+                            <li>Helped plan Clinton Global Initiative kickoff</li>
+                            <li>Extensive flight logs with Bill Clinton aboard</li>
+                            <li>Multiple documented meetings and communications</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="scandal-card" data-theme="amber">
+                    <div class="scandal-icon">🏝️</div>
+                    <h3>Paradise Papers</h3>
+                    <div class="scandal-details">
+                        <ul>
+                            <li>500+ pages in Paradise Papers leak</li>
+                            <li>Offshore vehicles through Bermuda's Appleby law firm</li>
+                            <li>Liquid Funding Ltd with Bear Stearns</li>
+                            <li>Complex offshore financial structures revealed</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="scandal-card" data-theme="red">
+                    <div class="scandal-icon">👗</div>
+                    <h3>Victoria's Secret / Wexner Pipeline</h3>
+                    <div class="scandal-details">
+                        <ul>
+                            <li>Epstein posed as VS recruiter to lure victims</li>
+                            <li>FBI labeled Wexner "co-conspirator" 4+ times</li>
+                            <li>Wexner gave Epstein power of attorney</li>
+                            <li>$77M NYC townhouse gifted to Epstein</li>
+                            <li>Feb 2026: Wexner deposed under congressional pressure</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+
+                <div class="scandal-card" data-theme="blue">
+                    <div class="scandal-icon">🕵️</div>
+                    <h3>Intelligence Agencies</h3>
+                    <div class="scandal-details">
+                        <ul>
+                            <li>FBI FD-1023: "Israeli state-sponsored technology collection and extortion operation"</li>
+                            <li>Robert Maxwell / Mossad connections documented</li>
+                            <li>CIA blackmail theories backed by FBI reports</li>
+                            <li>US attorney told "Epstein belonged to intelligence"</li>
+                            <li>FBI files marked "SECRET/NO FOREIGN"</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.justice.gov/epstein/doj-disclosures" target="_blank" class="efta-source" rel="noopener noreferrer">DOJ disclosure index</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE RECRUITMENT PIPELINE SECTION -->
+        <section id="recruitment-pipeline" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">The Recruitment Pipeline</h2>
+                <p class="section-subtitle">How victims were recruited, trafficked, and exploited</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>🎯 The Scouts & Recruiters</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Daniel Siad — Professional Scout</h4>
+                            <ul>
+                                <li><strong>Payment:</strong> €3,000/month for 6 months + 5% commission on earnings</li>
+                                <li><strong>Jean-Luc Brunel quote:</strong> "Dominique, we will pay him €3,000 each month for scouting for a six-month period. On all models we will get him, we will pay him 5% commission on their earnings."</li>
+                                <li>Flew around world sending photos to Epstein</li>
+                                <li><strong>Process:</strong> Full body shots → passport copies → fly them to Epstein</li>
+                                <li><strong>NO CHARGES filed against Daniel Siad</strong></li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Jean-Luc Brunel — Modeling Agency Cover</h4>
+                            <ul>
+                                <li>Trafficked Jane Doe to Brunel "many times" per lawsuit</li>
+                                <li>"Many of the girls came from poor countries or impoverished backgrounds"</li>
+                                <li>"Able to get US passports for young girls to work as models, eventually being sent to Jeffrey Epstein"</li>
+                                <li>Used modeling agencies as recruitment front</li>
+                                <li><strong>DIED IN PRISON</strong> by hanging while facing trafficking/minor charges</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Email Exchanges (Epstein ↔ Siad)</h4>
+                            <blockquote class="victim-quote">
+                                <p><strong>Siad sends girl, Epstein asks:</strong> "How many tickets do you want for Woody?" (Woody Allen). "Two."</p>
+                                <p><strong>Epstein:</strong> "Doesn't look too happy" → comments on body → "She is very sweet"</p>
+                                <p><strong>Pattern:</strong> "Very nice, easygoing. Dream to work in United States or visit the United States working as a model in Dubai"</p>
+                                <p><strong>Asked age:</strong> "22 or 23. I forgot to ask her. She looks younger."</p>
+                                <p><strong>Thai actress:</strong> Epstein can see her Wednesday, complains she wants to meet in restaurant: "I don't do that in New York"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Government Response</h4>
+                            <p class="accountability-gap">"No evidence to even predicate an investigation against uncharged third parties"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>🚨 The Massage Escalation System</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Lure</h4>
+                            <ul>
+                                <li>Maxwell or recruiters target young women from troubled/desperate backgrounds</li>
+                                <li>Offered hundreds of dollars for "a simple massage"</li>
+                                <li>False promises: careers, education, opportunities</li>
+                                <li>Similar to Ted Bundy's fake injury technique — appear harmless</li>
+                                <li>Epstein masqueraded as intellectual/philanthropist for legitimacy</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Escalation Pattern</h4>
+                            <ol>
+                                <li><strong>Step 1:</strong> Epstein appears "clad only in a towel"</li>
+                                <li><strong>Step 2:</strong> Requests massage of feet, calves, shoulders</li>
+                                <li><strong>Step 3:</strong> Victims instructed to strip to underwear ("forced vulnerability")</li>
+                                <li><strong>Step 4:</strong> Sessions "designed to escalate" — transition into sexual acts</li>
+                                <li><strong>Step 5:</strong> Epstein would pleasure himself or force victims to perform</li>
+                                <li><strong>Step 6:</strong> Called victims derogatory names, "sex slaves"</li>
+                                <li><strong>Step 7:</strong> Would enter their rooms while sleeping, demand they come to his room</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>📝 Victim Testimony</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>From the Files: Island Experience</h4>
+                            <blockquote class="victim-quote">
+                                <p>Traveled to island, thought she'd be "kidnapped and never seen again"</p>
+                                <p>Driver was nice but eerie, tinted windows</p>
+                                <p><strong>20-30 girls recruited, ages 15-20</strong></p>
+                                <p>Victims bonded with each other</p>
+                                <p>Worked as "unpaid assistant" for months</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Escalation</h4>
+                            <blockquote class="victim-quote">
+                                <p>Epstein escalated: directed her to "join him in the bath"</p>
+                                <p>Told her "she had the job and now needed to keep it"</p>
+                                <p>Tasks: packing, making bed, laundry, food prep, foot/shoulder massage, organizing events with "academic and financial luminaries"</p>
+                                <p>Some paid hundreds of thousands/year — "basically like slavery"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Maxwell's Role</h4>
+                            <ul>
+                                <li>Maxwell became less present after 2001-2002 (consistent across victim accounts)</li>
+                                <li>Victims "afraid of and intimidated by" Maxwell</li>
+                                <li>Many never met Maxwell directly, only interacted with [redacted assistant]</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE PR REHABILITATION MACHINE SECTION -->
+        <section id="pr-machine" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">The PR Rehabilitation Machine</h2>
+                <p class="section-subtitle">How powerful people protected Epstein AFTER his conviction</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>🎬 Steve Bannon — "Humanize the Monster"</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Documentary Strategy</h4>
+                            <ul>
+                                <li>Filmed multi-hour documentary to rehabilitate Epstein's image</li>
+                                <li><strong>Strategy:</strong> "We need to push back on the lies. Then crush the pedo/trafficking narrative. Then rebuild your image as a philanthropist."</li>
+                                <li>Epstein originally wanted YouTube apology: "Do you think I can do my own video interview and upload it to YouTube?"</li>
+                                <li>Bannon: "If you do an interview, it can't be like Johnny does a YouTube. It has to be amazingly professional and perfectly cut."</li>
+                                <li><strong>Epstein's stated goal:</strong> "Humanize the monster"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Woody Allen's Involvement</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Epstein:</strong> "Woody [Allen] said he would help edit. Not sure how to stage, what points to make. Goal is to humanize the monster."</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Bannon's Propaganda Technique</h4>
+                            <blockquote class="pr-quote">
+                                <p>"I'm watching our second hour now. Guys were blown away."</p>
+                                <p>"Yes, yes, yes, of course, but we must counter 'rapist who traffics in female children to be raped by world's most powerful, richest men' — that can't be redeemed. Can't redeem the unredeemable. You are a lot of things which we will show, but you are not that."</p>
+                                <p><strong>On camera:</strong> "You're the smartest guy in the room, right? You know that."</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Financial Crisis Interview — From Jail</h4>
+                            <ul>
+                                <li>Epstein was in solitary confinement at Palm Beach County Jail when Lehman collapsed (Sept 14, 2008)</li>
+                                <li>Wore brown jumpsuit with "TRUSTEE" misspelled as "TRUSTSY"</li>
+                                <li>A GUARD asked him for financial advice: "Wall Street's crashing. I'm worried about my pension fund."</li>
+                                <li><strong>Made 2 collect calls:</strong> ONE to Jimmy Cayne (Bear Stearns president), ONE to friend at JP Morgan</li>
+                                <li><strong>Was literally mediating between Bear Stearns and JP Morgan FROM JAIL on two phones simultaneously</strong></li>
+                                <li>Also called someone at US Treasury the next day to advise on the crisis</li>
+                                <li><strong>Epstein:</strong> "It makes no difference where I am. I'm still talking to the same person."</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Matt Hiltzik (Hiltzik Strategies)</h4>
+                            <p><strong>Looped in for PR strategy:</strong> "Yep, he would confidentially like to sit and help if you like"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>🎭 The Elite PR Network</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Noam Chomsky — Reputational Advice</h4>
+                            <blockquote class="pr-quote">
+                                <p>"I watch the horrible way you've been treated by the press in public. It's painful to say, but I think the best way to proceed is to ignore it."</p>
+                                <p>"What the vultures dearly want is a public response which then provides a public opening. In general I think it's best not to react unless directly questioned."</p>
+                                <p><strong>Sent to Matthew Hiltzik who responded:</strong> "I think that is wise"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Richard Branson — "Bring Your Harem"</h4>
+                            <blockquote class="pr-quote">
+                                <p>"Dear Jeffrey, it was really nice seeing you yesterday. The boys in water sports can't stop speaking about it anytime you are in the area. <strong>Would love to see you as long as you bring your harem.</strong>"</p>
+                            </blockquote>
+                            <p><strong>PR Advice from Branson:</strong></p>
+                            <blockquote class="pr-quote">
+                                <p>"If Bill Gates was willing to say that you've been a brilliant adviser to him, that you slipped up many years ago by sleeping with a 17-and-a-half-year-old and were punished for it, that you've more than learned your lesson and have done nothing against the law since. And yes, as a single man, you have a penchant for free women, but there's nothing wrong with that."</p>
+                            </blockquote>
+                            <p><strong>Epstein:</strong> "Nice seeing you. Thanks for your hospitality. I appreciate your public relations thoughts."</p>
+                            <p><small>Branson rep: business meeting, women were adults</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>💊 Peter Attia — "Jeffrey Epstein Withdrawal"</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Emails</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Subject:</strong> "Got a fresh shipment" → Epstein responds "me too" with redacted image</p>
+                                <p><strong>Attia:</strong> "Please tell me you found that picture online." <strong>Epstein:</strong> "Afraid not."</p>
+                                <p><strong>Attia:</strong> "You know the biggest problem with becoming friends with you. The life you lead is so outrageous yet I can't tell a soul."</p>
+                                <p><strong>Attia:</strong> "I go into Jeffrey Epstein withdrawal when I don't see him"</p>
+                                <p><strong>Attia:</strong> "I think you might have a more interesting life than the Dos Equis guy"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Book "Outlive" — July 11, 2017 Incident</h4>
+                            <ul>
+                                <li>Attia's infant son had medical emergency; wife called from ambulance</li>
+                                <li>Attia stayed in New York for "important work" instead of going home</li>
+                                <li>In his book: "Even today, just thinking about what happened, I feel nauseous about my behavior"</li>
+                                <li><strong>2 DAYS LATER (July 13, 2017):</strong> Attia coordinating with Epstein: "Sure. What time?" "9:30" "Sure, I can come earlier."</li>
+                                <li>Stayed in NY 10 days instead of going to family — some of that time with Epstein</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Attia's Response</h4>
+                            <ul>
+                                <li>"I was not involved in any criminal activity"</li>
+                                <li>Claims "fresh shipment" was about metformin bottles; Epstein responded with "a photograph of an adult woman"</li>
+                                <li>Says he read Miami Herald article Nov 2018, confronted Epstein</li>
+                                <li><strong>BUT:</strong> December 2018 emails show Attia asking "What's the fallout from the recent story?" Epstein: "Same as usual, just tougher." Attia: "Legally, any change?" Epstein: "Zero."</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>🎪 The Cast of Enablers</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Woody Allen</h4>
+                            <blockquote class="pr-quote">
+                                <p>"If you can make out the check to me, it looks very bad because then it looks like a gift to me"</p>
+                                <p>"I don't want to be one of your women or should I say girls"</p>
+                                <p>"I would be much more expensive than your girls. You wouldn't be able to afford me."</p>
+                                <p><strong>Epstein:</strong> "As long as I follow orders :)"</p>
+                                <p><strong>Allen:</strong> "Woody says the exact same thing, but in a dirtier way"</p>
+                                <p><strong>Epstein:</strong> "What did he say?" <strong>Allen:</strong> "Are you kidding? I can't put it in writing."</p>
+                            </blockquote>
+                            <p><strong>Offered to help edit Bannon's rehabilitation documentary</strong></p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Kimbal Musk (Elon's Brother)</h4>
+                            <ul>
+                                <li>Jeffrey copied on email about Kimbal's 40th birthday party, September 2012</li>
+                                <li>Password to party: "RIOT"</li>
+                                <li><strong>Boris Nikolic to Kimbal:</strong> "Kimbal, just FYI, you better be nice to [redacted]. <strong>Jeffrey goes crazy when someone mistreats his girls/friend</strong>, so better be very nice to her."</li>
+                                <li><strong>Kimbal:</strong> "Message received wide and clear"</li>
+                                <li>Epstein's assistant sends "Jyn's schedule" — coordinating where Jen and Kimbal travel together (NY, London, Morocco, St. Barts)</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Howard Lutnick — Caught Lying</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>On video:</strong> "I was never in the room with him socially, for business, or for even philanthropy"</p>
+                                <p>Called Epstein "the greatest blackmailer ever"</p>
+                                <p><strong>BUT emails show:</strong> Epstein saying "Nice seeing you" AFTER the conviction</p>
+                                <p><strong>NY Times:</strong> Lutnick said he "spent zero time with him"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Elon Musk's Playbook</h4>
+                            <blockquote class="pr-quote">
+                                <p>"No one fought harder for the full release of the Epstein files than I did"</p>
+                                <p>Claims never on island, never at parties</p>
+                                <p><strong>But files show:</strong> "What day/night would be the wildest party on your island?"</p>
+                                <p><strong>His stated playbook:</strong> "admit nothing, deny everything, and make counter accusations"</p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE CIPHER DIARY SECTION -->
+        <section id="cipher-diary" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">The Cipher Diary</h2>
+                <p class="section-subtitle">Decoded victim journal revealing abuse, occult connections, and an alleged Epstein child</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>🔐 The Cipher</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Description</h4>
+                            <ul>
+                                <li>Scanned pages of spiral-bound notebook with photo collages</li>
+                                <li>90s/2000s aesthetic, firsthand accounts of abuse</li>
+                                <li><strong>ALL ENTRIES ENCODED</strong> in geometric cipher</li>
+                                <li><strong>Pattern:</strong> read downward → diagonally → upward → right, repeating sequence</li>
+                                <li>Same cipher type as spy communications (Rail Fence variant)</li>
+                                <li>Deciphered by an attorney</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>💰 Connection to Leon Black</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The 2023 Lawsuit</h4>
+                            <ul>
+                                <li>Content aligns with 2023 lawsuit against billionaire Leon Black</li>
+                                <li>Describes abuse in 2002 at Epstein's Manhattan residence</li>
+                                <li>Victim: 16-year-old girl with developmental diabetes</li>
+                                <li>Black allegedly bit victim, caused bleeding — "bizarre ritualistic sadistic activities"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Sylvia Plath Poem</h4>
+                            <ul>
+                                <li>One page includes copy of Sylvia Plath's 1962 poem "Stopped Dead"</li>
+                                <li><strong>"Leon Black" handwritten next to title</strong></li>
+                                <li>Lines about <strong>"the fat millionaire"</strong> and <strong>"violent screaming"</strong> were underlined by author</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>📖 Decoded Diary Excerpts</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Victim's Words (Decoded)</h4>
+                            <blockquote class="victim-quote">
+                                <p>"I don't understand. Just say these things happened, but he doesn't believe that. They yelled and screamed and he said it will be the same in a couple of months."</p>
+                                <p>"She said she was fed up with it all. I don't understand what is going on. No one will tell me."</p>
+                                <p>"I can't go to school like this. I can't stop shaking. Why won't anyone make it stop?"</p>
+                                <p>"I know Ghislaine is trying, but nothing changes."</p>
+                                <p>"Why didn't I close my eyes in the hall?"</p>
+                                <p>"Ghislaine said she was beautiful. She was not — she was a beautiful girl. I heard her."</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Birth</h4>
+                            <blockquote class="victim-quote">
+                                <p><strong>"Where is she? Why did she stop whimpering? She was born. I heard the tiny cries."</strong></p>
+                                <p><strong>"I can't do this anymore."</strong></p>
+                            </blockquote>
+                            <p><strong>Implication:</strong> A baby was born with Ghislaine present — allegedly Epstein's child</p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Political Connections</h4>
+                            <ul>
+                                <li>Mentions of Ivana Trump and possibly President Trump</li>
+                                <li>Clinton also referenced</li>
+                                <li><strong>Upcoming:</strong> Both Clintons to testify in deposition Feb 26-27, 2026</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEATH & COVER-UP SECTION -->
+        <section id="death-coverup" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">Death & Cover-Up</h2>
+                <p class="section-subtitle">Epstein's death controversy, evidence destruction, and the accountability gap</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>⚰️ The Death — "Perfect Storm" of Failures</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Camera Failures</h4>
+                            <ul>
+                                <li><strong>TWO critical cameras</strong> facing his cell failed</li>
+                                <li>Official explanation: "outdated server"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Guard Negligence</h4>
+                            <ul>
+                                <li>Guards falsified records — claimed 30-minute checks</li>
+                                <li><strong>Security footage: guards avoided Epstein's cell for 8 HOURS</strong> (browsing internet/sleeping)</li>
+                                <li>Guards later charged with falsifying records</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Cellmate Removed</h4>
+                            <ul>
+                                <li>Mandatory cellmate removed just <strong>24 HOURS prior</strong> (unauthorized)</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Hyoid Bone Fracture</h4>
+                            <ul>
+                                <li>More common in homicides than suicides</li>
+                                <li>Counterargument: older men may fracture hyoid more commonly in hanging</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>FBI Assessment</h4>
+                            <p><strong>"Catastrophic failure of protocol fueled by gross incompetence"</strong></p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Theories</h4>
+                            <ul>
+                                <li><strong>Assisted suicide (most common belief)</strong> — killed to protect powerful people</li>
+                                <li><strong>Still alive theory (minority)</strong> — no independent verification of death, cameras conveniently failed</li>
+                                <li><strong>Blackmail leverage:</strong> even in cell, Epstein's knowledge could threaten powerful people</li>
+                                <li><strong>Motive:</strong> "the number of secrets Epstein must have been aware of, it's not surprising he did not last long"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>🗑️ Evidence Destruction</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>MCC Closing — Systematic Destruction</h4>
+                            <blockquote class="fbi-quote">
+                                <p><strong>EFTA 02729919</strong> (Oct 2021): MCC closing, Bureau of Prisons:</p>
+                                <p><strong>"I was instructed to destroy all evidence not needed for investigations"</strong></p>
+                                <p>FBI didn't even know what evidence existed</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Document Retention Policy</h4>
+                            <blockquote class="fbi-quote">
+                                <p><strong>EFTA 01748314:</strong> Document retention policy across ALL Epstein entities:</p>
+                                <p><strong>"1999-2006: we shred. 2007-2014: we scan and shred"</strong></p>
+                                <p>Companies: Little St. James FTC, JEVI, Zorro Ranch, JEG FT, Real Estate, Hyperion, NES — <strong>EVERY entity</strong></p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>FBI Agent Email — 2025</h4>
+                            <blockquote class="fbi-quote">
+                                <p><strong>"I was under the impression there was a homemade sex video... Maybe people were afraid to put anything into writing"</strong></p>
+                                <p><em>— FBI agent email, IN 2025</em></p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>🇬🇧 Prince Andrew — New Revelations</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>New Photos Released</h4>
+                            <ul>
+                                <li>Three undated photos: Andrew <strong>"on all fours kneeling over a fully clothed female lying on the floor"</strong></li>
+                                <li>In one image: touching individual's abdomen</li>
+                                <li>In another: stares directly into camera</li>
+                                <li>Described as "extremely disturbing and creepy"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>2006 Threesome Allegations</h4>
+                            <ul>
+                                <li>March 2011 legal letter claims: In 2006, Epstein and Andrew asked exotic dancer to perform at Epstein's Florida home</li>
+                                <li>Later requested threesome with her</li>
+                                <li>Woman's lawyer stated: she saw other girls at the party <strong>"that appeared young as 14"</strong></li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>"The Invisible Man" Alias</h4>
+                            <ul>
+                                <li>Andrew used alias <strong>"The Invisible Man"</strong> in digital communications with Epstein and Maxwell</li>
+                                <li>August 2010 emails (AFTER Epstein's first conviction): Epstein offering to set Andrew up with "a clever, beautiful 26-year-old Russian woman"</li>
+                                <li>Andrew replied "that was quick"</li>
+                                <li>Andrew offered to host Epstein's dinner <strong>"at Buckingham Palace for lots of privacy"</strong></li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Consequences</h4>
+                            <ul>
+                                <li>Evicted from 30-room Royal Lodge in Windsor</li>
+                                <li>Relocated to modest residence at private Sandringham estate</li>
+                                <li>PM Starmer and victim advocates urging Andrew to cooperate with US investigators</li>
+                                <li>Called to testify regarding knowledge of Epstein's activities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>💻 Bill Gates — New Details</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Draft Emails (Written by Epstein, 2013)</h4>
+                            <blockquote class="fbi-quote">
+                                <p><strong>STI claim:</strong> Epstein claimed Gates contracted STI "after encounters with Russian girls"</p>
+                                <p>Alleged Gates asked Epstein for antibiotics to <strong>"surreptitiously give to his then-wife Melinda without her knowledge"</strong></p>
+                                <p>Epstein facilitated "trysts for Gates with married women"</p>
+                                <p>Helped Gates "acquire drugs to deal with consequences of alleged sexual encounters"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Blackmail Leverage</h4>
+                            <ul>
+                                <li>One draft: resignation letter written BY Epstein ON BEHALF of Gates employee — containing personal allegations</li>
+                                <li>Epstein attempted to leverage knowledge of alleged affair between Gates and Russian bridge player Mila Antonova</li>
+                                <li>Used to pressure Gates after joint venture failed</li>
+                                <li>Photos of Gates posing with women (faces redacted)</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Gates Response</h4>
+                            <blockquote class="pr-quote">
+                                <p>Spokesperson: "absolutely absurd and completely false"</p>
+                                <p>Gates: regrets "every minute he spent with Epstein" — "serious error in judgment"</p>
+                                <p>Claims association was about finding donors for philanthropy</p>
+                                <p><strong>Notes many claims come from emails Epstein "wrote to himself that were never sent" — suggests fabricated to entrap</strong></p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>⚖️ The Accountability Gap</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>United States: ZERO Prosecutions</h4>
+                            <ul>
+                                <li>FBI had 10 co-conspirators under investigation</li>
+                                <li>Old draft indictment had several co-defendants</li>
+                                <li><strong>ZERO additional prosecutions in the US</strong></li>
+                                <li>Government: "no evidence to predicate an investigation against uncharged third parties"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>AG Quote</h4>
+                            <blockquote class="accountability-gap">
+                                <p><strong>"It is not a crime to party with Mr. Epstein. It isn't a crime to email with Mr. Epstein."</strong></p>
+                                <p><em>— Attorney General</em></p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Global Consequences (But Not US)</h4>
+                            <ul>
+                                <li>Prince Andrew lost title (UK)</li>
+                                <li>Slovakian national security adviser resigned</li>
+                                <li>Larry Summers stepped back</li>
+                                <li><strong>In America: effectively zero accountability</strong></li>
+                                <li>Maxwell arguably better off since files dropped</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Playbook</h4>
+                            <p><strong>Everyone follows same playbook: admit nothing, deny everything, counter-accuse</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE REDACTED SECTION -->
+        <section id="the-redacted" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">The Redacted</h2>
+                <p class="section-subtitle">The most disturbing emails and the government's refusal to investigate</p>
+            </div>
+
+            <div class="coded-language-disclaimer" style="border-left-color: #ef4444; background: rgba(239, 68, 68, 0.1);">
+                ⚠️ <strong>WARNING:</strong> This section contains evidence of explicit child sexual abuse. The individuals who sent these communications remain protected by government redactions, while nearly 100 survivors were exposed by flawed DOJ redaction practices.
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>📧 The Protected Perpetrators</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>"Your Littlest Girl Was a Little Naughty" — EFTA 02394816</h4>
+                            <blockquote class="victim-quote" style="border-left-color: #ef4444;">
+                                <p><strong>Email from REDACTED person to Epstein:</strong></p>
+                                <p>"Thank you for a fun night. <strong>Your littlest girl was a little naughty.</strong>"</p>
+                                <p><strong>Epstein responds:</strong> "Great."</p>
+                            </blockquote>
+                            <p class="accountability-gap">Sender's name completely redacted — WHY is this person being protected?</p>
+                            <a href="https://epstein-docs.github.io/document/efta02394816/" target="_blank" class="efta-source" rel="noopener noreferrer" data-efta-id="EFTA02394816">EFTA 02394816</a>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>"New Brazilian Just Arrived. Sexy and Cute. 9 yo." — EFTA 02706746</h4>
+                            <blockquote class="victim-quote" style="border-left-color: #ef4444;">
+                                <p><strong>Five redacted images sent to Epstein's email</strong></p>
+                                <p><strong>Text:</strong> "New Brazilian just arrived. Sexy and cute. <strong>9 yo.</strong>" (9 years old)</p>
+                                <p>"Best regards" — everything else redacted</p>
+                            </blockquote>
+                            <p class="accountability-gap">Sender completely protected by government redactions. Clear evidence of international child trafficking.</p>
+                            <a href="https://epstein-docs.github.io/document/efta02706746/" target="_blank" class="efta-source" rel="noopener noreferrer" data-efta-id="EFTA02706746">EFTA 02706746</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>🚨 The Redaction Scandal</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Government's Priorities</h4>
+                            <ul>
+                                <li><strong>DOJ removed thousands of documents AFTER release</strong> — victim identities were compromised</li>
+                                <li><strong>Flawed redactions exposed nearly 100 survivors</strong></li>
+                                <li><strong>IRONY:</strong> Government is excellent at redacting names of perpetrators but terrible at protecting victims</li>
+                                <li><strong>justice.gov/epstein requires age verification (18+)</strong> to access — "you have to be over 18 to see these files, but you have to be under 18 to be [victimized] by the people that are running the country"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Pattern</h4>
+                            <p><strong>Perpetrators:</strong> Names redacted, identities protected, zero prosecutions</p>
+                            <p><strong>Victims:</strong> Exposed, re-traumatized, no justice</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>🎙️ Government Statements</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>FBI Director Kash Patel</h4>
+                            <blockquote class="fbi-quote">
+                                <p><strong>Asked:</strong> "Who, if anyone, did Epstein traffic these young women to besides himself?"</p>
+                                <p><strong>Patel:</strong> "Himself. <strong>There is no credible information. None.</strong> If there were, I would bring the case yesterday."</p>
+                            </blockquote>
+                            <p><strong>This statement was made BEFORE the latest file disclosure.</strong></p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>DOJ Statement</h4>
+                            <blockquote class="fbi-quote">
+                                <p>"We reviewed the files... <strong>there's nothing in there that allows us to prosecute anybody</strong>"</p>
+                            </blockquote>
+                            <p><em>Said about files containing "9 yo. sexy and cute" emails and "your littlest girl was naughty" messages</em></p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Trump's Response</h4>
+                            <blockquote class="pr-quote">
+                                <p>When reporter asked about Epstein survivors: <strong>attacked the reporter personally</strong>, called CNN dishonest</p>
+                                <p>Said DOJ <strong>"should just say we have other things to do"</strong> — suggesting they should STOP investigating</p>
+                                <p>"That whole thing has turned out... other than Bill Clinton and Bill Gates and lots of people"</p>
+                            </blockquote>
+                            <p><em>Deflects to others while suggesting investigation should end</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>🌍 Global vs US Accountability</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>International Consequences</h4>
+                            <ul>
+                                <li><strong>Slovakia:</strong> National security adviser RESIGNED over Epstein links (exchanging messages about girls and diplomacy)</li>
+                                <li><strong>UK:</strong> Prince Andrew stripped of titles and evicted from royal residence</li>
+                                <li><strong>Norway:</strong> Crown Princess publicly apologized for "poor judgement"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>United States: ZERO Prosecutions</h4>
+                            <ul>
+                                <li>FBI had 10 co-conspirators, draft indictment with co-defendants</li>
+                                <li><strong>NEVER CHARGED</strong></li>
+                                <li>Trump suggesting DOJ "move on" to other things</li>
+                                <li>Government: "no evidence to predicate an investigation"</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Message</h4>
+                            <p class="accountability-gap"><strong>If you're powerful enough in America, you can traffic children with impunity.</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE NETWORK EXPANDS SECTION -->
+        <section id="network-expands" class="secret-societies-section">
+            <div class="section-header">
+                <h2 class="section-title">The Network Expands</h2>
+                <p class="section-subtitle">New connections discovered in the latest file review</p>
+            </div>
+
+            <div class="secret-societies-grid">
+                <div class="accordion-card" data-theme="cyan">
+                    <div class="accordion-header">
+                        <h3>🚀 Elon Musk — Island Planning Exposed</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Email Trail</h4>
+                            <ul>
+                                <li><strong>EFTA 01977056:</strong> "What day and night will be the <strong>wildest party on your island</strong>?"</li>
+                            </ul>
+                            <blockquote class="pr-quote">
+                                <p><strong>December 2013 email chain (AFTER 2008 conviction):</strong></p>
+                                <p><strong>Elon:</strong> "Will be in BVI St. Bart's area over the holidays? Is there a good time to visit?"</p>
+                                <p><strong>Epstein:</strong> "Any day first aid, play it by ear if you want. <strong>Always space for you.</strong>"</p>
+                                <p><strong>Elon:</strong> "Okay, probably the first then."</p>
+                                <p><strong>Epstein:</strong> "The second or third would be perfect. <strong>I will come and get you.</strong>"</p>
+                                <p><strong>Elon:</strong> "I need to fly back to LA on the night of the second... I could fly back early on the third. We'll be in Saints Bart. <strong>When should we head to your island on the second?</strong>"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Contradiction</h4>
+                            <p><strong>Musk's public statement:</strong> "Epstein tried to get me to go onto his island and I refused"</p>
+                            <p><strong>Emails show:</strong> Active planning to visit the island, asking when to "head to your island on the second"</p>
+                            <p><strong>Musk's response:</strong> Called the release "a distraction"</p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Archive</h4>
+                            <p><strong>jail.world</strong> archives all Epstein emails permanently — more reliable than DOJ which takes files up/down</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>🎮 Bobby Kotick (Activision CEO)</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Email Exchanges</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Epstein to Kotick:</strong> "<strong>I'm all for indoctrinating kids into an economy</strong>"</p>
+                                <p>Discussion about real-world rewards for children: "Learn to read, cell phone minutes, iPhone credits, virtual items in games"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>"The Girls"</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Epstein to Kotick:</strong> "<strong>The girls and I are going to see Elon Musk at SpaceX tomorrow. Are you around?</strong>"</p>
+                                <p><strong>Kotick:</strong> "Thanks, but rather see you. <strong>Taking girls after to Bair.</strong>"</p>
+                            </blockquote>
+                            <p class="accountability-gap">What "girls"? Why is this phrasing so casual in correspondence with a known child sex trafficker?</p>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Context</h4>
+                            <p>Multiple email exchanges with Epstein</p>
+                            <p>No public comment from Kotick on the disclosed emails</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="amber">
+                    <div class="accordion-header">
+                        <h3>🌐 Christopher Poole "Moot" (4chan Creator) — EFTA 01992938</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Meeting</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Epstein email:</strong> "Last night and this morning fun. Also met some cool people. There's a cool guy kid that you should meet, <strong>Christopher P. He is only 23.</strong>"</p>
+                                <p><strong>Date:</strong> October 20, 2011</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Timing</h4>
+                            <ul>
+                                <li><strong>October 20, 2011:</strong> Epstein meets Christopher Poole ("Moot")</li>
+                                <li><strong>October 23, 2011:</strong> /pol/ (Politically Incorrect board) created — <strong>3 DAYS LATER</strong></li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Follow-Up</h4>
+                            <blockquote class="pr-quote">
+                                <p><strong>Boris to Jeffrey:</strong> "Yes, he is great. I had no clue who he was when we met. He'll be a friend."</p>
+                                <p><strong>Jeffrey:</strong> "<strong>I like Moot a lot. I drove him home. He is very bright.</strong>"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Defcon Context</h4>
+                            <p>Defcon organizer (DarkTangent) clarified: Epstein approached for free badges, was warned away</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="blue">
+                    <div class="accordion-header">
+                        <h3>🎯 Epstein at DEFCON (2018)</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Hacking Convention</h4>
+                            <ul>
+                                <li>Epstein texting Steve Bannon about attending Defcon hacking convention in Vegas</li>
+                            </ul>
+                            <blockquote class="fbi-quote">
+                                <p>"<strong>My boys tell me the new trick is to get caught. The newer trick: false flags.</strong> Popular: Iran, China, Russian Balkans. Accomplishes the same goals."</p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="purple">
+                    <div class="accordion-header">
+                        <h3>🧠 Consciousness Experiments — Dr. Gino U</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>The Stages Model</h4>
+                            <blockquote class="pr-quote">
+                                <p>Email from "Gino U" to Epstein about "stages model" mentoring:</p>
+                                <p>"Caravan trip has been wonderful meeting people that are <strong>stage three — developing a different perspective of reality and discovering the gifts they have</strong>"</p>
+                                <p>"<strong>Science-based approach and eastern practices to help sort stage three people out</strong>"</p>
+                            </blockquote>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>The Cuba Conference</h4>
+                            <ul>
+                                <li>Epstein funded "Cuba conference" related to consciousness research</li>
+                                <li>Links to "Edge of Consciousness Tour" on Eventbrite</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-card" data-theme="red">
+                    <div class="accordion-header">
+                        <h3>💻 Digital Forensics</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-item">
+                            <h4>Epstein's Digital Footprint</h4>
+                            <ul>
+                                <li><strong>Outlook password allegedly:</strong> "number1island"</li>
+                                <li><strong>Account reportedly breached;</strong> appears mostly empty</li>
+                                <li><strong>Xbox Live:</strong> Banned on Xbox Live (gamertag unknown)</li>
+                            </ul>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Seized Server Evidence</h4>
+                            <ul>
+                                <li><strong>EFTA 0000282798:</strong> Contains entire man page for <strong>nvidia-smi</strong> (Linux GPU monitoring tool) — possibly from seized server</li>
+                                <li>Windows 7 CD key found on seized laptop</li>
+                            </ul>
+                            <a href="https://epstein-docs.github.io/document/efta0000282798/" target="_blank" class="efta-source" rel="noopener noreferrer" data-efta-id="EFTA0000282798">EFTA 0000282798</a>
+                        </div>
+                        <div class="accordion-item">
+                            <h4>Time Travel Discussion</h4>
+                            <blockquote class="pr-quote">
+                                <p>"Seth, we should explore the biological consequences of time travel. It would be amusing to calculate the rate of evolution of a population that can travel in time."</p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONSPIRACY NETWORK SECTION -->
+        <section id="network" class="network-section">
+            <div class="section-header">
+                <h2 class="section-title">Exploratory Network Graph</h2>
+                <p class="section-subtitle network-disclaimer">
+                    Edges are generated from role/category metadata unless a source explicitly documents the relationship.
+                    Treat this as a navigation map, not a legal finding.
+                </p>
+            </div>
+            <div class="network-container">
+                <svg id="networkGraph"></svg>
+                <div class="network-controls">
+                    <button class="network-btn" id="zoomIn">Zoom In</button>
+                    <button class="network-btn" id="zoomOut">Zoom Out</button>
+                    <button class="network-btn" id="resetZoom">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLIGHT MAP SECTION -->
+        <section id="map" class="map-section">
+            <div class="section-header">
+                <h2 class="section-title">Flight Map</h2>
+            </div>
+            <div class="map-container">
+                <div id="flightMap"></div>
+            </div>
+        </section>
+
+        <!-- EVIDENCE VAULT SECTION -->
+        <section id="evidence" class="vault-section">
+            <div class="section-header">
+                <h2 class="section-title">Evidence Vault</h2>
+            </div>
+
+            <div class="vault-tabs" id="vaultTabs">
+                <button class="vault-tab active" data-category="flight">Flight Records</button>
+                <button class="vault-tab" data-category="phone">Phone Records</button>
+                <button class="vault-tab" data-category="testimony">Testimony</button>
+                <button class="vault-tab" data-category="financial">Financial</button>
+                <button class="vault-tab" data-category="physical">Physical</button>
+            </div>
+
+            <div class="vault-grid" id="vaultGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- MEDIA BRIEFING SECTION -->
+        <section id="media-briefing" class="media-briefing-section">
+            <div class="section-header">
+                <div class="eyebrow">Recent Video Context</div>
+                <h2 class="section-title">Transcript-backed Video Review Board</h2>
+                <p class="section-subtitle">
+                    July 2026 update: YouTube metadata and available captions were reviewed, then converted into
+                    source-cautioned briefing notes. These clips explain timing, public criticism, creator-led leads,
+                    and release mechanics; they are not primary evidence, and this July batch does not republish full third-party captions.
+                </p>
+                <p class="section-subtitle media-board-link">
+                    <a href="research/2026-video-review-board.md" target="_blank" rel="noopener noreferrer">Open the expanded video review board &rarr;</a>
+                </p>
+            </div>
+            <div id="videoBriefingStats" class="video-briefing-stats" aria-live="polite">
+                <div class="loading-card">Loading video briefing metrics...</div>
+            </div>
+            <div id="videoFilterBar" class="video-filter-bar" aria-label="Filter video briefing entries"></div>
+            <div id="videoBriefingGrid" class="video-grid" aria-live="polite">
+                <div class="loading-card">Loading video briefing index...</div>
+            </div>
+        </section>
+
+        <!-- RELEASE TIMELINE SECTION -->
+        <section id="release-timeline" class="release-timeline-section">
+            <div class="section-header">
+                <div class="eyebrow">Public Record Timeline</div>
+                <h2 class="section-title">Release / Disclosure Timeline</h2>
+                <p class="section-subtitle">Key public-record events from House Oversight, DOJ, the courts, and credible reporting, newest first. Updated December 20, 2026.</p>
+            </div>
+            <div id="releaseTimelineGrid" class="release-timeline" aria-live="polite">
+                <div class="loading-card">Loading release timeline...</div>
+            </div>
+        </section>
+
+        <!-- TIMELINE SECTION -->
+        <section id="timeline" class="timeline-section">
+            <div class="section-header">
+                <h2 class="section-title">Timeline</h2>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline" id="timelineContent">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About</h3>
+                    <p class="footer-disclaimer">
+                        The OWL (Objective Witness & Legal) Analysis System provides comprehensive analysis of 
+                        Department of Justice documents released under the Epstein Files Transparency Act. 
+                        This analysis applies federal criminal law to the documented evidence.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal Framework</h3>
+                    <ul class="footer-links">
+                        <li><a href="VERDICT.md">Full Verdict Analysis</a></li>
+                        <li><a href="legal-framework/applicable-statutes.md">Applicable Federal Statutes</a></li>
+                        <li><a href="legal-framework/elements-analysis.md">Elements Analysis</a></li>
+                        <li><a href="legal-framework/case-law.md">Case Law</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub Repository</a></li>
+                        <li><a href="evidence/">Evidence Files</a></li>
+                        <li><a href="docs/">Documentation</a></li>
+                        <li><a href="appendices/">Appendices</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><span class="footer-version">OWL Analysis System v4.1</span> | Source-refreshed analysis of DOJ/FBI/Congress records</p>
+                <p>&copy; 2026 | Independent analysis; official records and allegations are labeled by source confidence</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- DOSSIER OVERLAY -->
+    <div id="dossierOverlay" class="dossier-overlay">
+        <div class="dossier-content">
+            <button class="dossier-close" id="dossierClose">&times;</button>
+            
+            <div class="dossier-header">
+                <img id="dossierPhoto" class="dossier-photo" src="" alt="">
+                <div class="dossier-info">
+                    <h2 id="dossierName" class="dossier-name"></h2>
+                    <div id="dossierRole" class="dossier-role"></div>
+                    <div id="dossierBadges" class="person-badges"></div>
+                </div>
+            </div>
+
+            <div class="dossier-tabs">
+                <button class="dossier-tab active" data-tab="overview">Overview</button>
+                <button class="dossier-tab" data-tab="documents">Documents</button>
+                <button class="dossier-tab" data-tab="connections">Connections</button>
+                <button class="dossier-tab" data-tab="timeline">Timeline</button>
+            </div>
+
+            <div class="dossier-body">
+                <div id="dossierOverviewPanel" class="dossier-panel active"></div>
+                <div id="dossierDocumentsPanel" class="dossier-panel"></div>
+                <div id="dossierConnectionsPanel" class="dossier-panel"></div>
+                <div id="dossierTimelinePanel" class="dossier-panel"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMMAND PALETTE -->
+    <div id="commandPalette" class="command-palette">
+        <div class="command-palette-content">
+            <input type="text" id="commandInput" class="command-palette-input" placeholder="Search persons, documents, evidence...">
+            <div id="commandResults" class="command-palette-results"></div>
+        </div>
+    </div>
+
+    <!-- GLOSSARY PANEL -->
+    <div id="glossaryPanel" class="glossary-panel">
+        <div class="glossary-header">
+            <h2 class="glossary-title">Legal Glossary</h2>
+            <button class="glossary-close" id="glossaryClose">&times;</button>
+        </div>
+        <div id="glossaryContent" class="glossary-content">
+            <!-- Will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+
+    <!-- Application Scripts -->
+    <script src="js/intro.js?v=20260525-video-layout-fix"></script>
+    <script src="js/hud.js?v=20260525-deep-audit"></script>
+    <script src="js/app.js?v=20260525-deep-audit"></script>
+    <script src="js/network.js?v=20260525-4352b81"></script>
+    <script src="js/dossier.js?v=20260525-4352b81"></script>
+    <script src="js/command-palette.js?v=20260525-deep-audit"></script>
+    <script src="js/glossary.js?v=20260525-4352b81"></script>
+    <script src="js/map.js?v=20260525-4352b81"></script>
+    <script src="js/vault.js?v=20260525-links"></script>
+    <script src="js/deep-dive.js?v=20260525-4352b81" defer></script>
+    <script src="js/pro-motion.js?v=20260525-pro-polish" defer></script>
+
+</body>
+</html>

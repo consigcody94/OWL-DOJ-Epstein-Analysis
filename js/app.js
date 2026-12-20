@@ -136,6 +136,12 @@ function formatNumber(num) {
     return num.toString();
 }
 
+function getInitials(name) {
+    const parts = String(name || '').replace(/,.*$/, '').replace(/\b(Prince|Crown|Princess|Sir|Lord|Dr\.?)\b/gi, '').trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return '?';
+    return (parts[0][0] + (parts.length > 1 ? parts[parts.length - 1][0] : '')).toUpperCase();
+}
+
 function escapeHtml(value) {
     return String(value ?? '')
         .replace(/&/g, '&amp;')
@@ -1074,6 +1080,11 @@ function createPersonCard(person) {
     const safeName = escapeHtml(person.name);
     const safeRole = escapeHtml(person.role);
     const safePhoto = escapeHtml(person.photo || '');
+    const safeInitials = escapeHtml(getInitials(person.name));
+    const noPhotoHtml = `<div class="person-photo no-photo" role="img" aria-label="No licensed photo available for ${safeName}">${safeInitials}</div>`;
+    const photoHtml = person.photo
+        ? `<img class="person-photo" src="${safePhoto}" alt="${safeName}" loading="lazy" decoding="async" data-initials="${safeInitials}" onerror="this.outerHTML='<div class=&quot;person-photo no-photo&quot;>'+this.dataset.initials+'</div>'">`
+        : noPhotoHtml;
     const firstEvidence = person.key_evidence?.[0]?.quote;
     const firstRevelation = person['2026_revelations']?.[0];
     const quoteHtml = firstEvidence
@@ -1104,8 +1115,7 @@ function createPersonCard(person) {
 
     if (isFeatured) {
         card.innerHTML = `
-            <img class="person-photo" src="${safePhoto}" alt="${safeName}"
-                 onerror="this.outerHTML='<div class=&quot;person-photo no-photo&quot;>👤</div>'">
+            ${photoHtml}
             <div class="person-info">
                 <h3 class="person-name">${safeName}</h3>
                 <div class="person-role">${safeRole}</div>
@@ -1132,8 +1142,7 @@ function createPersonCard(person) {
         card.innerHTML = `
             <div class="person-header">
                 <div class="person-photo-wrapper">
-                    <img class="person-photo" src="${safePhoto}" alt="${safeName}"
-                         onerror="this.outerHTML='<div class=&quot;person-photo no-photo&quot;>👤</div>'">
+                    ${photoHtml}
                 </div>
                 <div class="person-details">
                     <h3 class="person-name">${safeName}</h3>
@@ -1405,16 +1414,18 @@ function openDossier(personId) {
     const role = document.getElementById('dossierRole');
     const badges = document.getElementById('dossierBadges');
 
-    // Set photo
+    // Set photo (rebuild the element each time: a previous fallback may have replaced the <img>)
+    const dossierInitials = `<div id="dossierPhoto" class="dossier-photo no-photo">${escapeHtml(getInitials(person.name))}</div>`;
     if (person.photo) {
-        photo.src = person.photo;
-        photo.alt = person.name || 'Person dossier photo';
-        photo.classList.remove('no-photo');
-        photo.onerror = () => {
-            photo.outerHTML = '<div id="dossierPhoto" class="dossier-photo no-photo">👤</div>';
-        };
+        const img = document.createElement('img');
+        img.id = 'dossierPhoto';
+        img.className = 'dossier-photo';
+        img.alt = person.name || 'Person dossier photo';
+        img.onerror = () => { img.outerHTML = dossierInitials; };
+        img.src = person.photo;
+        photo.replaceWith(img);
     } else {
-        photo.outerHTML = '<div id="dossierPhoto" class="dossier-photo no-photo">👤</div>';
+        photo.outerHTML = dossierInitials;
     }
 
     // Set name and role

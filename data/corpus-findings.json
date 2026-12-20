@@ -1,0 +1,893 @@
+{
+  "generated": "2026-12-20",
+  "source": {
+    "name": "rhowardstone/Epstein-research-data, release v6 (full_text_corpus.db)",
+    "url": "https://github.com/rhowardstone/Epstein-research-data/releases/tag/v6",
+    "checksum_verified": true,
+    "documents": 1425991,
+    "pages": 2925604
+  },
+  "lede": "OWL searched a full-text copy of the published files: 1,425,991 documents and 2,925,604 pages. These are counts and patterns, not conclusions about anyone.",
+  "method": "Method: exact-phrase searches of machine-read text in a third-party index of the DOJ release (rhowardstone/Epstein-research-data v6, checksums verified, searched December 20, 2026). Counts miss first-name-only and misspelled mentions and misread scans, and include news clippings and court filings that merely name a person. Document types and email dates are the index's own automated labels. OWL did not open the individual documents listed as examples.",
+  "findings": [
+    {
+      "title": "Three in four documents are emails",
+      "text": "1,042,405 of the 1,425,991 documents are classified as emails. The rest includes about 48,000 bank statements, 18,700 travel itineraries, 15,900 court filings, 7,100 flight records and 3,700 deposition transcripts."
+    },
+    {
+      "title": "The email record starts after the conviction",
+      "text": "Emails dated 2009 to 2019 number about 1.04 million. Emails dated 2001 to 2008 number about 6,600. The published files mostly document Epstein's life after his 2008 guilty plea, peaking in 2012 with 139,133 emails.",
+      "caution": "This reflects which accounts and devices were collected. It does not show that contact before 2009 did not happen."
+    },
+    {
+      "title": "Correspondent or subject",
+      "text": "The kind of document matters. Of the documents naming Peter Mandelson, 95% are emails; Ariane de Rothschild, 88%; Bill Gates, 77%. For Donald Trump it is 34% and for Bill Clinton 24%, with news clippings and court filings making up much of the rest.",
+      "caution": "An email that names someone is not necessarily to or from them."
+    },
+    {
+      "title": "Staff dominate the files",
+      "text": "Lesley Groff's name appears in 163,307 documents, Karyna Shuliak's in 36,435, pilot Larry Visoski's in 26,674 and Ghislaine Maxwell's in 18,846. Among outside contacts the most frequent are Eva Dubin (6,634), Peter Mandelson (5,816), Jean-Luc Brunel (5,552), Ariane de Rothschild (4,630) and Ehud Barak (4,244)."
+    },
+    {
+      "title": "A page-count gap OWL cannot explain",
+      "text": "DOJ told a court it has published about 3.5 million pages. This index holds 2.93 million, including House Oversight and FBI Vault material. Its maintainers reported in February that every numbered page in the DOJ sequence is accounted for, so the difference of roughly 570,000 pages is not explained by missing page numbers.",
+      "caution": "The gap may come from how DOJ counts pages or files without page numbers. OWL has not verified either explanation."
+    },
+    {
+      "title": "This site's old counts were wrong",
+      "text": "Earlier versions of this site showed unsourced figures, such as 850,000 references for Maxwell and 29 for Howard Lutnick. They are replaced with the searched counts: 18,846 and 139. The previous numbers are kept in the data file for reference."
+    }
+  ],
+  "people": {
+    "epstein": {
+      "documents": 527575,
+      "pages": 700050,
+      "query": "jeffrey epstein",
+      "samples": [
+        "EFTA02850705",
+        "DOJ-OGR-00023495",
+        "EFTA00791185"
+      ],
+      "top_types": [
+        "email",
+        "plist",
+        "email.footer_only"
+      ],
+      "dated_emails": 476816,
+      "first_year": 1990,
+      "last_year": 2026,
+      "peak_year": 2011,
+      "share_2009_on": 100
+    },
+    "maxwell": {
+      "documents": 18846,
+      "pages": 48017,
+      "query": "ghislaine maxwell",
+      "samples": [
+        "EFTA01661868",
+        "DOJ-OGR-00020385",
+        "EFTA02844213"
+      ],
+      "top_types": [
+        "financial.bank_statement",
+        "court.filing",
+        "email"
+      ],
+      "dated_emails": 2716,
+      "first_year": 1990,
+      "last_year": 2025,
+      "peak_year": 2020,
+      "share_2009_on": 88
+    },
+    "musk": {
+      "documents": 1201,
+      "pages": 1282,
+      "query": "elon musk",
+      "samples": [
+        "EFTA00143287",
+        "EFTA01655686",
+        "EFTA01660679"
+      ],
+      "top_types": [
+        "email",
+        "news_clipping",
+        "email.footer_only"
+      ],
+      "dated_emails": 1034,
+      "first_year": 2009,
+      "last_year": 2025,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "gates": {
+      "documents": 2766,
+      "pages": 3069,
+      "query": "bill gates",
+      "samples": [
+        "EFTA00143287",
+        "EFTA01068342",
+        "EFTA01964373"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "misc"
+      ],
+      "dated_emails": 2315,
+      "first_year": 2003,
+      "last_year": 2026,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "barak": {
+      "documents": 4244,
+      "pages": 4630,
+      "query": "ehud barak",
+      "samples": [
+        "EFTA02612143",
+        "EFTA00599472",
+        "EFTA00712596"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "plist"
+      ],
+      "dated_emails": 3849,
+      "first_year": 1990,
+      "last_year": 2025,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "ambani": {
+      "documents": 115,
+      "pages": 294,
+      "query": "anil ambani",
+      "samples": [
+        "EFTA01212521",
+        "EFTA00784521",
+        "EFTA00784555"
+      ],
+      "top_types": [
+        "phone.extraction",
+        "email",
+        "email.chain"
+      ],
+      "dated_emails": 42,
+      "first_year": 2017,
+      "last_year": 2019,
+      "peak_year": 2017,
+      "share_2009_on": 100
+    },
+    "branson": {
+      "documents": 753,
+      "pages": 990,
+      "query": "richard branson",
+      "samples": [
+        "EFTA00511946",
+        "EFTA02120056",
+        "EFTA00378695"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "news_clipping"
+      ],
+      "dated_emails": 639,
+      "first_year": 2009,
+      "last_year": 2025,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "clinton": {
+      "documents": 2846,
+      "pages": 4492,
+      "query": "bill clinton OR president clinton",
+      "samples": [
+        "EFTA00188312",
+        "EFTA01090973",
+        "EFTA02734027"
+      ],
+      "top_types": [
+        "email",
+        "news_clipping",
+        "court.filing"
+      ],
+      "dated_emails": 886,
+      "first_year": 2002,
+      "last_year": 2025,
+      "peak_year": 2011,
+      "share_2009_on": 95
+    },
+    "trump": {
+      "documents": 3359,
+      "pages": 7499,
+      "query": "donald trump OR president trump",
+      "samples": [
+        "EFTA00045963",
+        "EFTA00046963",
+        "EFTA00263367"
+      ],
+      "top_types": [
+        "email",
+        "news_clipping",
+        "misc"
+      ],
+      "dated_emails": 1481,
+      "first_year": 2002,
+      "last_year": 2025,
+      "peak_year": 2016,
+      "share_2009_on": 99
+    },
+    "modi": {
+      "documents": 42,
+      "pages": 51,
+      "query": "narendra modi",
+      "samples": [
+        "EFTA00043963",
+        "EFTA00046963",
+        "EFTA00684003"
+      ],
+      "top_types": [
+        "news_clipping",
+        "email",
+        "misc"
+      ],
+      "dated_emails": 20,
+      "first_year": 2012,
+      "last_year": 2024,
+      "peak_year": 2014,
+      "share_2009_on": 100
+    },
+    "jagland": {
+      "documents": 262,
+      "pages": 275,
+      "query": "thorbjorn jagland OR thorbjørn jagland",
+      "samples": [
+        "EFTA00263179",
+        "EFTA00263223",
+        "EFTA00270362"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "misc"
+      ],
+      "dated_emails": 236,
+      "first_year": 2012,
+      "last_year": 2021,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "mette_marit": {
+      "documents": 14,
+      "pages": 14,
+      "query": "mette marit",
+      "samples": [
+        "EFTA00147946",
+        "EFTA00147955",
+        "EFTA00147994"
+      ],
+      "top_types": [
+        "email",
+        "travel.itinerary",
+        "calendar"
+      ]
+    },
+    "lajcak": {
+      "documents": 299,
+      "pages": 404,
+      "query": "miroslav lajcak OR miroslav lajčák",
+      "samples": [
+        "EFTA02249304",
+        "EFTA00474145",
+        "EFTA02231647"
+      ],
+      "top_types": [
+        "email",
+        "image.photo",
+        "calendar"
+      ],
+      "dated_emails": 272,
+      "first_year": 2014,
+      "last_year": 2019,
+      "peak_year": 2018,
+      "share_2009_on": 100
+    },
+    "lutnick": {
+      "documents": 139,
+      "pages": 146,
+      "query": "howard lutnick",
+      "samples": [
+        "EFTA01249210",
+        "EFTA01648946",
+        "EFTA01084694"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "image.scan"
+      ],
+      "dated_emails": 104,
+      "first_year": 2009,
+      "last_year": 2025,
+      "peak_year": 2011,
+      "share_2009_on": 100
+    },
+    "mandelson": {
+      "documents": 5816,
+      "pages": 6126,
+      "query": "peter mandelson OR lord mandelson",
+      "samples": [
+        "EFTA00143627",
+        "EFTA00143470",
+        "EFTA00143663"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "plist"
+      ],
+      "dated_emails": 5602,
+      "first_year": 1990,
+      "last_year": 2025,
+      "peak_year": 2010,
+      "share_2009_on": 99
+    },
+    "mitchell": {
+      "documents": 532,
+      "pages": 567,
+      "query": "george mitchell OR senator mitchell",
+      "samples": [
+        "EFTA00154037",
+        "EFTA01075520",
+        "EFTA01150049"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "news_clipping"
+      ],
+      "dated_emails": 385,
+      "first_year": 2002,
+      "last_year": 2020,
+      "peak_year": 2011,
+      "share_2009_on": 98
+    },
+    "wasserman": {
+      "documents": 109,
+      "pages": 117,
+      "query": "casey wasserman",
+      "samples": [
+        "EFTA00578629",
+        "DOJ-OGR-00013542",
+        "DOJ-OGR-00019125"
+      ],
+      "top_types": [
+        "email",
+        "news_clipping",
+        "financial.invoice"
+      ],
+      "dated_emails": 41,
+      "first_year": 2002,
+      "last_year": 2023,
+      "peak_year": 2003,
+      "share_2009_on": 7
+    },
+    "rothschild": {
+      "documents": 4630,
+      "pages": 4914,
+      "query": "ariane de rothschild",
+      "samples": [
+        "EFTA00310331",
+        "EFTA00584881",
+        "EFTA00584887"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "calendar"
+      ],
+      "dated_emails": 4456,
+      "first_year": 2011,
+      "last_year": 2019,
+      "peak_year": 2015,
+      "share_2009_on": 100
+    },
+    "kamen": {
+      "documents": 783,
+      "pages": 828,
+      "query": "dean kamen",
+      "samples": [
+        "EFTA00287420",
+        "EFTA00385388",
+        "EFTA00385745"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "image.scan"
+      ],
+      "dated_emails": 710,
+      "first_year": 2009,
+      "last_year": 2018,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "sinofsky": {
+      "documents": 1688,
+      "pages": 1879,
+      "query": "steven sinofsky OR steve sinofsky",
+      "samples": [
+        "EFTA02572388",
+        "EFTA01121301",
+        "EFTA00518681"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "plist"
+      ],
+      "dated_emails": 1635,
+      "first_year": 1990,
+      "last_year": 2018,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "tisch": {
+      "documents": 450,
+      "pages": 490,
+      "query": "steve tisch",
+      "samples": [
+        "EFTA01975712",
+        "EFTA00287420",
+        "EFTA00394771"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "calendar"
+      ],
+      "dated_emails": 432,
+      "first_year": 2013,
+      "last_year": 2017,
+      "peak_year": 2013,
+      "share_2009_on": 100
+    },
+    "ariely": {
+      "documents": 653,
+      "pages": 701,
+      "query": "dan ariely",
+      "samples": [
+        "EFTA01197251",
+        "EFTA01883823",
+        "EFTA00315128"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "email.footer_only"
+      ],
+      "dated_emails": 588,
+      "first_year": 2009,
+      "last_year": 2023,
+      "peak_year": 2011,
+      "share_2009_on": 100
+    },
+    "wexner": {
+      "documents": 1358,
+      "pages": 1908,
+      "query": "les wexner OR leslie wexner",
+      "samples": [
+        "EFTA00188312",
+        "EFTA01405372",
+        "DOJ-OGR-00032040"
+      ],
+      "top_types": [
+        "email",
+        "financial.kyc",
+        "court.filing"
+      ],
+      "dated_emails": 293,
+      "first_year": 2002,
+      "last_year": 2025,
+      "peak_year": 2011,
+      "share_2009_on": 95
+    },
+    "acosta": {
+      "documents": 1864,
+      "pages": 4997,
+      "query": "alexander acosta OR alex acosta",
+      "samples": [
+        "EFTA00235326",
+        "EFTA00210202",
+        "EFTA00183087"
+      ],
+      "top_types": [
+        "court.filing",
+        "letter",
+        "court.plea_agreement"
+      ],
+      "dated_emails": 257,
+      "first_year": 2005,
+      "last_year": 2025,
+      "peak_year": 2019,
+      "share_2009_on": 74
+    },
+    "dershowitz": {
+      "documents": 2537,
+      "pages": 4796,
+      "query": "alan dershowitz",
+      "samples": [
+        "EFTA00188608",
+        "EFTA01078617",
+        "EFTA01718506"
+      ],
+      "top_types": [
+        "court.filing",
+        "email",
+        "court.filing_state"
+      ],
+      "dated_emails": 548,
+      "first_year": 2003,
+      "last_year": 2025,
+      "peak_year": 2015,
+      "share_2009_on": 95
+    },
+    "andrew": {
+      "documents": 3508,
+      "pages": 6093,
+      "query": "prince andrew OR duke of york",
+      "samples": [
+        "EFTA01078617",
+        "EFTA01726367",
+        "EFTA01682184"
+      ],
+      "top_types": [
+        "email",
+        "court.filing",
+        "news_clipping"
+      ],
+      "dated_emails": 1546,
+      "first_year": 1990,
+      "last_year": 2025,
+      "peak_year": 2011,
+      "share_2009_on": 99
+    },
+    "richardson": {
+      "documents": 1179,
+      "pages": 1354,
+      "query": "bill richardson OR governor richardson",
+      "samples": [
+        "DOJ-OGR-00031174",
+        "EFTA01713378",
+        "EFTA00188312"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "news_clipping"
+      ],
+      "dated_emails": 833,
+      "first_year": 1990,
+      "last_year": 2021,
+      "peak_year": 2013,
+      "share_2009_on": 99
+    },
+    "kellen": {
+      "documents": 514,
+      "pages": 1312,
+      "query": "sarah kellen",
+      "samples": [
+        "EFTA00192670",
+        "EFTA00191587",
+        "DOJ-OGR-00030599"
+      ],
+      "top_types": [
+        "court.filing",
+        "court.filing_state",
+        "email"
+      ],
+      "dated_emails": 67,
+      "first_year": 2001,
+      "last_year": 2022,
+      "peak_year": 2008,
+      "share_2009_on": 54
+    },
+    "groff": {
+      "documents": 163307,
+      "pages": 178678,
+      "query": "lesley groff",
+      "samples": [
+        "EFTA02270394",
+        "EFTA00320272",
+        "EFTA02052736"
+      ],
+      "top_types": [
+        "email",
+        "plist",
+        "travel.itinerary"
+      ],
+      "dated_emails": 155021,
+      "first_year": 1990,
+      "last_year": 2026,
+      "peak_year": 2012,
+      "share_2009_on": 100
+    },
+    "marcinkova": {
+      "documents": 306,
+      "pages": 572,
+      "query": "nadia marcinkova OR nadia marcinko",
+      "samples": [
+        "EFTA00193068",
+        "EFTA00191587",
+        "EFTA00192670"
+      ],
+      "top_types": [
+        "court.filing",
+        "flight_record",
+        "court.filing_state"
+      ],
+      "dated_emails": 34,
+      "first_year": 2005,
+      "last_year": 2022,
+      "peak_year": 2008,
+      "share_2009_on": 62
+    },
+    "brunel": {
+      "documents": 5552,
+      "pages": 6401,
+      "query": "jean luc brunel",
+      "samples": [
+        "EFTA01122242",
+        "EFTA00599855",
+        "EFTA01728258"
+      ],
+      "top_types": [
+        "email",
+        "court.filing",
+        "transcript.deposition"
+      ],
+      "dated_emails": 4711,
+      "first_year": 1990,
+      "last_year": 2026,
+      "peak_year": 2012,
+      "share_2009_on": 100
+    },
+    "lefkowitz": {
+      "documents": 1443,
+      "pages": 3075,
+      "query": "jay lefkowitz",
+      "samples": [
+        "EFTA00235326",
+        "EFTA00193954",
+        "EFTA00225378"
+      ],
+      "top_types": [
+        "email",
+        "court.filing",
+        "court.plea_agreement"
+      ],
+      "dated_emails": 600,
+      "first_year": 2006,
+      "last_year": 2022,
+      "peak_year": 2011,
+      "share_2009_on": 52
+    },
+    "starr": {
+      "documents": 1422,
+      "pages": 1911,
+      "query": "ken starr OR kenneth starr",
+      "samples": [
+        "EFTA00206173",
+        "EFTA00225378",
+        "EFTA01682184"
+      ],
+      "top_types": [
+        "email",
+        "court.filing",
+        "email.footer_only"
+      ],
+      "dated_emails": 889,
+      "first_year": 1990,
+      "last_year": 2022,
+      "peak_year": 2018,
+      "share_2009_on": 94
+    },
+    "rodgers": {
+      "documents": 3644,
+      "pages": 5754,
+      "query": "david rodgers OR dave rodgers",
+      "samples": [
+        "EFTA01671962",
+        "EFTA00066572",
+        "EFTA00167289"
+      ],
+      "top_types": [
+        "flight_record",
+        "email",
+        "financial.invoice"
+      ],
+      "dated_emails": 1271,
+      "first_year": 2002,
+      "last_year": 2025,
+      "peak_year": 2016,
+      "share_2009_on": 99
+    },
+    "visoski": {
+      "documents": 26674,
+      "pages": 32170,
+      "query": "larry visoski OR lawrence visoski",
+      "samples": [
+        "EFTA00159483",
+        "EFTA01671962",
+        "EFTA00066572"
+      ],
+      "top_types": [
+        "email",
+        "flight_record",
+        "plist"
+      ],
+      "dated_emails": 22604,
+      "first_year": 1990,
+      "last_year": 2025,
+      "peak_year": 2016,
+      "share_2009_on": 100
+    },
+    "black": {
+      "documents": 1978,
+      "pages": 3752,
+      "query": "roy black",
+      "samples": [
+        "EFTA00193199",
+        "EFTA00190318",
+        "EFTA00225378"
+      ],
+      "top_types": [
+        "email",
+        "court.filing",
+        "court.plea_agreement"
+      ],
+      "dated_emails": 635,
+      "first_year": 1990,
+      "last_year": 2023,
+      "peak_year": 2008,
+      "share_2009_on": 67
+    },
+    "strauss": {
+      "documents": 887,
+      "pages": 1355,
+      "query": "audrey strauss",
+      "samples": [
+        "EFTA00045963",
+        "DOJ-OGR-00010754",
+        "EFTA02838592"
+      ],
+      "top_types": [
+        "court.filing",
+        "email",
+        "memo"
+      ],
+      "dated_emails": 87,
+      "first_year": 2016,
+      "last_year": 2022,
+      "peak_year": 2020,
+      "share_2009_on": 100
+    },
+    "shuliak": {
+      "documents": 36435,
+      "pages": 41017,
+      "query": "karyna shuliak",
+      "samples": [
+        "EFTA01671962",
+        "EFTA02326346",
+        "EFTA00513953"
+      ],
+      "top_types": [
+        "email",
+        "plist",
+        "travel.itinerary"
+      ],
+      "dated_emails": 34384,
+      "first_year": 1991,
+      "last_year": 2025,
+      "peak_year": 2018,
+      "share_2009_on": 100
+    },
+    "dubin_eva": {
+      "documents": 6634,
+      "pages": 6874,
+      "query": "eva dubin OR eva andersson dubin",
+      "samples": [
+        "EFTA02215706",
+        "DOJ-OGR-00011363",
+        "DOJ-OGR-00013279"
+      ],
+      "top_types": [
+        "email",
+        "plist",
+        "email.footer_only"
+      ],
+      "dated_emails": 6352,
+      "first_year": 2008,
+      "last_year": 2025,
+      "peak_year": 2012,
+      "share_2009_on": 100
+    },
+    "dubin_celina": {
+      "documents": 14,
+      "pages": 14,
+      "query": "celina dubin",
+      "samples": [
+        "DOJ-OGR-00032568",
+        "EFTA00137295",
+        "EFTA00149112"
+      ],
+      "top_types": [
+        "email",
+        "memo",
+        "news_clipping"
+      ]
+    },
+    "kotick": {
+      "documents": 119,
+      "pages": 122,
+      "query": "bobby kotick OR robert kotick",
+      "samples": [
+        "EFTA00308115",
+        "EFTA00315418",
+        "EFTA00401486"
+      ],
+      "top_types": [
+        "email",
+        "calendar",
+        "email.footer_only"
+      ],
+      "dated_emails": 110,
+      "first_year": 2009,
+      "last_year": 2014,
+      "peak_year": 2012,
+      "share_2009_on": 100
+    },
+    "attia": {
+      "documents": 1866,
+      "pages": 2350,
+      "query": "peter attia",
+      "samples": [
+        "EFTA01799484",
+        "EFTA01800416",
+        "EFTA02206276"
+      ],
+      "top_types": [
+        "email",
+        "email.footer_only",
+        "calendar"
+      ],
+      "dated_emails": 1726,
+      "first_year": 2010,
+      "last_year": 2023,
+      "peak_year": 2015,
+      "share_2009_on": 100
+    },
+    "poole": {
+      "documents": 376,
+      "pages": 401,
+      "query": "christopher poole OR chris poole",
+      "samples": [
+        "EFTA00421647",
+        "EFTA00423413",
+        "EFTA00423429"
+      ],
+      "top_types": [
+        "email",
+        "plist",
+        "calendar"
+      ],
+      "dated_emails": 340,
+      "first_year": 2011,
+      "last_year": 2012,
+      "peak_year": 2011,
+      "share_2009_on": 100
+    }
+  }
+}

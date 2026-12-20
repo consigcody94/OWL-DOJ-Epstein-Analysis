@@ -176,6 +176,15 @@
   ],
   "external_sources": [
     {
+      "id": "rhowardstone-research-data",
+      "title": "Epstein-research-data v6 full-text corpus",
+      "maintainer": "rhowardstone (GitHub)",
+      "source_type": "third-party full-text index",
+      "url": "https://github.com/rhowardstone/Epstein-research-data",
+      "last_checked": "2026-12-20",
+      "main_caution": "Third-party OCR and automated labels; used for counts and document discovery only"
+    },
+    {
       "id": "github-topic-epstein-files",
       "title": "GitHub topic: epstein-files",
       "maintainer": "GitHub topic index",

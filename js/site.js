@@ -1,0 +1,145 @@
+// OWL records index: renders people, timeline, sources and document findings from /data.
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else n.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null) n.append(k);
+  return n;
+};
+const getJSON = async (p) => { const r = await fetch(p); if (!r.ok) throw new Error(p); return r.json(); };
+const safeUrl = (u) => (/^https?:\/\//i.test(u || '') ? u : null);
+const DOC_BASE = 'https://www.justice.gov/epstein';
+
+const GROUPS = [
+  ['all', 'Everyone', () => true],
+  ['core', 'Principals', (p) => p.tags.some((t) => ['principal', 'convicted', 'co-conspirator'].includes(t))],
+  ['staff', 'Staff and household', (p) => p.tags.some((t) => ['staff', 'ex-girlfriend', 'beneficiary', 'witness'].includes(t))],
+  ['law', 'Lawyers and prosecutors', (p) => p.tags.some((t) => ['defense_team', 'prosecutor', 'npa_signatory', 'npa_negotiator'].includes(t))],
+  ['contacts', 'Contacts', (p) => p.tags.includes('associate') || p.tags.includes('mentioned')],
+  ['updated', 'Updated in 2026', (p) => (p['2026_revelations'] || []).length > 0],
+];
+
+const initials = (name) => {
+  const parts = String(name || '').replace(/,.*$/, '').replace(/\b(Prince|Crown|Princess|Sir|Lord)\b/gi, '').trim().split(/\s+/).filter(Boolean);
+  return parts.length ? (parts[0][0] + (parts.length > 1 ? parts.at(-1)[0] : '')).toUpperCase() : '?';
+};
+const portrait = (p, eager) => {
+  const fallback = () => el('div', { class: 'initials', role: 'img', 'aria-label': `No freely licensed photo of ${p.name}`, text: initials(p.name) });
+  if (!p.photo) return fallback();
+  const img = el('img', { src: p.photo, alt: p.name, loading: eager ? 'eager' : 'lazy', decoding: 'async' });
+  img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
+  return img;
+};
+const statusTag = (p) => {
+  if (p.tags.includes('convicted')) return el('span', { class: 'tag court', text: `Convicted, ${p.sentence || 'sentenced'}` });
+  if (/deceased/i.test(p.status)) return el('span', { class: 'tag died', text: 'Deceased' });
+  return null;
+};
+
+let PEOPLE = [], group = 'all', query = '', FIND = null;
+
+function renderPeople() {
+  const test = GROUPS.find((g) => g[0] === group)[2];
+  const q = query.trim().toLowerCase();
+  const list = PEOPLE.filter((p) => test(p) && (!q || `${p.name} ${p.role}`.toLowerCase().includes(q)));
+  const grid = $('#people-grid');
+  grid.replaceChildren(...list.map((p, i) => el('li', {},
+    el('button', { class: 'person', type: 'button', 'data-id': p.id, 'aria-haspopup': 'dialog' },
+      el('div', { class: 'frame' }, portrait(p, i < 6)),
+      el('b', { text: p.name }), el('small', { text: p.role }), statusTag(p)))));
+  if (!list.length) grid.append(el('li', { class: 'empty', text: 'No one matches. Clear the search or choose Everyone.' }));
+}
+
+function section(title, kids) { return kids && kids.length ? [el('h3', { text: title }), ...kids] : []; }
+function listOf(items) { return [el('ul', {}, items.map((t) => el('li', { text: typeof t === 'string' ? t : JSON.stringify(t) })))]; }
+
+function openDossier(id) {
+  const p = PEOPLE.find((x) => x.id === id); if (!p) return;
+  const d = $('#dossier');
+  const quotes = (p.key_evidence || []).map((q) => el('blockquote', {}, el('div', { text: `“${q.quote}”` }),
+    el('footer', {}, q.source || '', q.document_id ? el('span', { class: 'id', text: `  ${q.document_id}` }) : null)));
+  const docs = (p.key_documents || []).map((k) => el('li', {}, el('span', { class: 'id', text: k.id }), ` ${k.title || ''}`));
+  const c = FIND && FIND.people && FIND.people[p.id];
+  const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} documents in the published files contain this name in machine-read text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' A count of mentions says nothing about conduct.'),
+    c.share_2009_on != null ? el('p', { text: `Of ${c.dated_emails.toLocaleString('en-US')} dated emails that mention the name, ${c.share_2009_on}% are from 2009 or later, most of them in ${c.peak_year}. The published email record itself mostly begins in 2009.` }) : null,
+    c.samples && c.samples.length ? el('p', {}, 'Documents with the most mentions (not reviewed by OWL): ', ...c.samples.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'id', text: s })])) : null] : [];
+  const caution = p.tags.includes('convicted') ? null
+    : el('p', { class: 'caution', text: p.tags.includes('principal')
+        ? 'Epstein died before his 2019 federal charges were tried. The 2008 Florida plea is his only conviction.'
+        : 'Not charged with a crime in connection with Epstein unless stated here. Appearing in records, contact lists or reporting is not evidence of wrongdoing.' });
+  d.replaceChildren(
+    el('button', { class: 'close', type: 'button', text: 'Close' }),
+    el('div', { class: 'dos' },
+      el('div', {}, el('div', { class: 'frame' }, portrait(p, true)),
+        p.photo ? el('p', { class: 'credit' }, 'Photo: ', safeUrl(p.photo_source) ? el('a', { href: p.photo_source, rel: 'noopener', text: 'Wikimedia Commons' }) : 'Wikimedia Commons') : el('p', { class: 'credit', text: 'No freely licensed photo found.' })),
+      el('div', {},
+        el('h2', { id: 'dos-name', text: p.name }),
+        el('p', { class: 'role', text: [p.role, /deceased/i.test(p.status) ? 'Deceased' : p.status].filter(Boolean).join(', ') }),
+        statusTag(p), caution,
+        ...section('Convicted of', p.charges_convicted && listOf(p.charges_convicted)),
+        ...section('Role described in court records', p.role_in_enterprise && listOf(p.role_in_enterprise)),
+        ...section('What the records and reporting say', (p['2026_revelations'] || p.key_facts) && listOf(p['2026_revelations'] || p.key_facts)),
+        ...section('Context', [p.context, p.notes].filter(Boolean).map((t) => el('p', { text: t }))),
+        ...section('Quoted in the record', quotes),
+        ...section('Key documents', docs.length ? [el('ul', {}, docs)] : null),
+        ...section('In the published files', corpus.filter(Boolean)))));
+  $('.close', d).addEventListener('click', () => d.close());
+  d.showModal(); d.scrollTop = 0;
+}
+
+function renderLedger(s) {
+  const src = new Map([...s.official_sources, ...s.credible_reporting, ...(s.external_sources || [])].map((x) => [x.id, x]));
+  const rows = s.release_timeline.map((e, i) => {
+    const so = src.get(e.source_id), url = so && safeUrl(so.url);
+    return el('li', { class: i < 6 ? 'new' : null, hidden: i >= 12 },
+      el('time', { text: e.date }), el('div', {}, el('p', { text: e.event })),
+      el('div', { class: 'src' }, `${e.confidence || 'unlabelled'}. `, url ? el('a', { href: url, rel: 'noopener', text: so.outlet || so.agency || so.title || 'Source' }) : ''));
+  });
+  $('#ledger').replaceChildren(...rows);
+  const more = $('#ledger-more');
+  if (rows.length > 12) { more.hidden = false; more.addEventListener('click', () => { rows.forEach((r) => (r.hidden = false)); more.hidden = true; }); }
+  const item = (x, sub) => el('li', {}, safeUrl(x.url) ? el('a', { href: x.url, rel: 'noopener', text: x.title }) : x.title, el('small', { text: sub }));
+  $('#src-official').replaceChildren(...s.official_sources.map((x) => item(x, x.agency || x.source_type || '')));
+  $('#src-reporting').replaceChildren(...s.credible_reporting.map((x) => item(x, [x.outlet, x.published].filter(Boolean).join(', '))));
+  $('#src-external').replaceChildren(...(s.external_sources || []).map((x) => item(x, x.main_caution || x.source_type || '')));
+}
+
+function renderFindings(f) {
+  if (!f || !f.findings || !f.findings.length) return;
+  $('#documents').hidden = false;
+  $('#documents-lede').textContent = f.lede || '';
+  $('#documents-method').textContent = f.method || '';
+  $('#findings').replaceChildren(...f.findings.map((x) => el('article', { class: 'finding' },
+    el('h3', { text: x.title }), el('p', { text: x.text }),
+    x.documents && x.documents.length ? el('p', { class: 'docs' }, 'Documents: ', ...x.documents.flatMap((d, i) => [i ? ', ' : '', el('span', { class: 'id', text: d })])) : null,
+    x.caution ? el('p', { class: 'caution', text: x.caution }) : null)));
+  if (f.people) {
+    const rows = PEOPLE.filter((p) => f.people[p.id]).sort((a, b) => f.people[b.id].documents - f.people[a.id].documents);
+    const t = $('#counts'); t.hidden = false;
+    t.replaceChildren(el('caption', { class: 'asof', text: 'How often each tracked name appears in the machine-read text. Mentions measure paperwork, not conduct.' }),
+      el('thead', {}, el('tr', {}, el('th', { text: 'Name' }), el('th', { text: 'Documents' }), el('th', { text: 'Pages' }), el('th', { text: 'Search used' }))),
+      el('tbody', {}, rows.map((p) => { const c = f.people[p.id]; return el('tr', {}, el('td', { text: p.name }), el('td', { class: 'n', text: c.documents.toLocaleString('en-US') }), el('td', { class: 'n', text: (c.pages ?? '').toLocaleString('en-US') }), el('td', { class: 'id', text: c.query || '' })); })));
+  }
+}
+
+async function main() {
+  const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json')]);
+  FIND = await getJSON('data/corpus-findings.json').catch(() => null);
+  PEOPLE = pd.persons;
+  const filters = $('#filters');
+  filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),
+    el('input', { type: 'search', placeholder: 'Search by name or role', 'aria-label': 'Search people' }));
+  filters.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; group = b.dataset.g; filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderPeople(); });
+  $('input', filters).addEventListener('input', (e) => { query = e.target.value; renderPeople(); });
+  $('#people-grid').addEventListener('click', (e) => { const b = e.target.closest('.person'); if (b) openDossier(b.dataset.id); });
+  $('#dossier').addEventListener('click', (e) => { if (e.target.id === 'dossier') e.target.close(); });
+  renderPeople();
+  const missing = PEOPLE.filter((p) => !p.photo).length;
+  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because no freely licensed photo of them exists. Most are private individuals.`; }
+  renderLedger(si);
+  renderFindings(FIND);
+}
+main().catch((e) => { console.error(e); $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });

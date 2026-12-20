@@ -18,12 +18,12 @@
       "id": "epstein",
       "name": "Jeffrey Epstein",
       "role": "Principal Defendant",
-      "status": "Deceased?",
+      "status": "Deceased",
       "tags": [
         "principal",
         "deceased"
       ],
-      "document_count": 8175,
+      "document_count": 527575,
       "charges": [
         "18 U.S.C. § 1591 - Sex Trafficking of Children",
         "18 U.S.C. § 2423 - Transportation of Minors",
@@ -87,8 +87,11 @@
         "Invested $1.5M in Israeli company Carbyne",
         "Anonymous FBI source alleged Mossad connections"
       ],
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Jeffrey_Epstein_mug_shot.jpg/330px-Jeffrey_Epstein_mug_shot.jpg",
-      "document_count_note": "Mirror document-card floor; full page-surface remains 3.5M+ under source-ledger refresh."
+      "photo": "images/people/epstein.jpg",
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6).",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Jeffrey_Epstein_mug_shot.jpg/330px-Jeffrey_Epstein_mug_shot.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 8175
     },
     {
       "id": "maxwell",
@@ -99,7 +102,7 @@
         "convicted",
         "co-conspirator"
       ],
-      "document_count": 850000,
+      "document_count": 18846,
       "sentence": "20 years",
       "conviction_date": "2021-12-29",
       "charges_convicted": [
@@ -147,7 +150,11 @@
         "Feb 9, 2026: invoked the Fifth Amendment at a House Oversight deposition; her lawyer said she would speak if granted clemency",
         "Aug 25, 2026: Judge Engelmayer rejected her habeas petition as meritless; she remains incarcerated (reported)"
       ],
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Ghislaine_Maxwell_MDC_mug_shot_%28cropped%29.webp/330px-Ghislaine_Maxwell_MDC_mug_shot_%28cropped%29.webp.png"
+      "photo": "images/people/maxwell.png",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Ghislaine_Maxwell_MDC_mug_shot_%28cropped%29.webp/330px-Ghislaine_Maxwell_MDC_mug_shot_%28cropped%29.webp.png",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 850000,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "musk",
@@ -159,7 +166,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 45,
+      "document_count": 1201,
       "key_evidence": [
         {
           "quote": "when will the 'wildest party on your island' be?",
@@ -170,7 +177,11 @@
       ],
       "context": "Email correspondence between Musk and Epstein revealed in Jan 30, 2026 release",
       "notes": "Musk has not publicly commented on the email. Context and tone of relationship unclear from limited correspondence.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/330px-Elon_Musk_-_54820081119_%28cropped%29.jpg"
+      "photo": "images/people/musk.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/330px-Elon_Musk_-_54820081119_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 45,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "gates",
@@ -182,7 +193,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 187,
+      "document_count": 2766,
       "key_evidence": [
         {
           "quote": "sex with Russian girls that gave him a sexually transmitted infection which required antibiotics to treat",
@@ -199,7 +210,11 @@
       ],
       "context": "Gates previously acknowledged 'meetings' with Epstein for philanthropic discussions, expressed regret",
       "notes": "Allegations in emails are unverified self-correspondence from Epstein.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/330px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg"
+      "photo": "images/people/gates.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/330px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 187,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "barak",
@@ -211,7 +226,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 93,
+      "document_count": 4244,
       "spouse": "Nili Priel",
       "2026_revelations": [
         "He and wife Nili Priel stayed in Epstein-owned NYC apartment on multiple occasions",
@@ -219,7 +234,11 @@
       ],
       "context": "Barak has previously acknowledged knowing Epstein through business/political contexts",
       "notes": "No allegations of wrongdoing. Relationship appears political/business in nature.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ehud_Barak_1999.jpg/330px-Ehud_Barak_1999.jpg"
+      "photo": "images/people/barak.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ehud_Barak_1999.jpg/330px-Ehud_Barak_1999.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 93,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "ambani",
@@ -231,7 +250,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 68,
+      "document_count": 115,
       "2026_revelations": [
         "Regular contact with Epstein from 2017-2019",
         "Exchanged texts and emails seeking Epstein's help arranging meetings with Kushner, Bannon",
@@ -240,7 +259,11 @@
       ],
       "context": "Communications appear focused on political access and business connections",
       "notes": "No allegations of wrongdoing. Relationship appears transactional/networking in nature.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Anil_Ambani%2C_2012_%28cropped%29.jpg"
+      "photo": "images/people/ambani.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Anil_Ambani%2C_2012_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 68,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "branson",
@@ -252,7 +275,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 52,
+      "document_count": 753,
       "key_evidence": [
         {
           "quote": "It was really nice seeing you yesterday...Anytime you're in the area would love to see you. As long as you bring your harem!",
@@ -263,7 +286,11 @@
       ],
       "context": "Branson has not publicly commented on this email",
       "notes": "The phrase 'bring your harem' raises serious questions about Branson's awareness.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg/330px-Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg"
+      "photo": "images/people/branson.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg/330px-Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 52,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "clinton",
@@ -274,7 +301,7 @@
         "associate",
         "mentioned"
       ],
-      "document_count": 212,
+      "document_count": 2846,
       "2026_revelations": [
         "Photographs in private plane and hot-tub released Dec 19, 2025",
         "Oct 2009 email: visited Epstein's house with Jeff Bezos (per Peggy Siegal)",
@@ -284,7 +311,11 @@
       ],
       "context": "Named in flight logs and various documents. Flights primarily during humanitarian work period.",
       "notes": "Spokesperson stated Clinton knew nothing of crimes and has not spoken to Epstein in over a decade. Being in photos/documents does not imply wrongdoing.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/330px-Bill_Clinton.jpg"
+      "photo": "images/people/clinton.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/330px-Bill_Clinton.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 212,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "trump",
@@ -295,7 +326,7 @@
         "associate",
         "mentioned"
       ],
-      "document_count": 274,
+      "document_count": 3359,
       "2026_revelations": [
         "Photo with Epstein and Maxwell (EFTA00000468) briefly removed from DOJ website Dec 19-21, 2025",
         "Listed as passenger on at least 8 flights on Epstein's jet between 1993-1996",
@@ -1021,7 +1052,11 @@
       ],
       "context": "Signed Epstein Files Transparency Act Nov 19, 2025. Has stated he 'was not a fan' of Epstein and banned him from Mar-a-Lago.",
       "notes": "Trump-related allegations in 2026 releases appear in unverified FBI tips with major credibility issues. DOJ specifically flagged multiple items as false/fake.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"
+      "photo": "images/people/trump.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 274,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "modi",
@@ -1033,7 +1068,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 12,
+      "document_count": 42,
       "key_evidence": [
         {
           "quote": "The Indian Prime Minister Modi took advice. and danced and sang in Israel for the benefit of the US president. They had met a few weeks ago. IT WORKED",
@@ -1044,7 +1079,11 @@
       ],
       "context": "2017 email suggests Epstein advised Modi to visit Israel for political purposes",
       "notes": "Email is Epstein's claim; no evidence Modi solicited or acted on advice. May be Epstein self-aggrandizement.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg"
+      "photo": "images/people/modi.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 12,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "jagland",
@@ -1056,14 +1095,19 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 18,
+      "document_count": 262,
       "2026_revelations": [
         "Planned family vacation on Epstein's private island",
         "Later cancelled the vacation",
         "Feb 2026: charged in Norway with gross corruption over his ties to Epstein; the case has not been decided (reported)"
       ],
       "context": "Planning vacation suggests social connection; cancellation may indicate awareness",
-      "notes": "No allegations of wrongdoing. No evidence vacation occurred."
+      "notes": "No allegations of wrongdoing. No evidence vacation occurred.",
+      "photo": "images/people/jagland.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/S%C3%A1nchez_Estrasburgo_feb2019_01_%28cropped%29.jpg/330px-S%C3%A1nchez_Estrasburgo_feb2019_01_%28cropped%29.jpg",
+      "document_count_previous": 18,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "mette_marit",
@@ -1075,13 +1119,18 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 34,
+      "document_count": 14,
       "2026_revelations": [
         "Email exchanges with Epstein from 2011-2014",
         "Apologized for 'poor judgement' following Jan 30 release"
       ],
       "context": "Nature of email exchanges not fully disclosed",
-      "notes": "Public apology suggests inappropriate contact. No specific allegations of wrongdoing."
+      "notes": "Public apology suggests inappropriate contact. No specific allegations of wrongdoing.",
+      "photo": "images/people/mette_marit.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Mette-Marit_av_Norge.jpg/330px-Mette-Marit_av_Norge.jpg",
+      "document_count_previous": 34,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "lajcak",
@@ -1093,13 +1142,18 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 41,
+      "document_count": 299,
       "2026_revelations": [
         "Emails between Epstein and Lajčák discussing 'young women'",
         "Resigned following release of emails"
       ],
       "context": "Resignation suggests damaging content in emails",
-      "notes": "Specific nature of discussions unclear. Resignation indicates serious concerns."
+      "notes": "Specific nature of discussions unclear. Resignation indicates serious concerns.",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/AFET_Committee_-_Miroslav_Laj%C4%8D%C3%A1k_%28cropped%29.jpg/330px-AFET_Committee_-_Miroslav_Laj%C4%8D%C3%A1k_%28cropped%29.jpg",
+      "photo": "images/people/lajcak.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 41,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "lutnick",
@@ -1111,7 +1165,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 29,
+      "document_count": 139,
       "2026_revelations": [
         "Invited to lunch with Epstein in 2012",
         "Previously stated he severed ties with Epstein in 2005",
@@ -1119,7 +1173,11 @@
       ],
       "context": "2012 invitation contradicts claimed 2005 severance of ties",
       "notes": "Unclear if lunch occurred. Timeline discrepancy noted.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg"
+      "photo": "images/people/lutnick.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 29,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "mandelson",
@@ -1131,7 +1189,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 67,
+      "document_count": 5816,
       "2026_revelations": [
         "Documents show Epstein sent Mandelson money between 2003-2004",
         "Photographs with Epstein released",
@@ -1139,8 +1197,11 @@
         "Feb 23, 2026: arrested on suspicion of misconduct in public office; investigation ongoing, no conviction (reported)"
       ],
       "context": "Nature and purpose of payments unclear",
-      "notes": "Mandelson has not publicly commented on payments revealed in files.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg/330px-Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg"
+      "photo": "images/people/mandelson.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg/330px-Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 67,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "mitchell",
@@ -1152,14 +1213,18 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 38,
+      "document_count": 532,
       "2026_revelations": [
         "Email communication with Epstein in 2013",
         "Previously accused in 2019 of having sex with Epstein victim (denied)"
       ],
       "context": "Mitchell has strongly denied all allegations",
       "notes": "2013 emails suggest ongoing contact despite accusations.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/George_John_Mitchell.jpg/330px-George_John_Mitchell.jpg"
+      "photo": "images/people/mitchell.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/George_John_Mitchell.jpg/330px-George_John_Mitchell.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 38,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "wasserman",
@@ -1171,7 +1236,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 56,
+      "document_count": 109,
       "key_evidence": [
         {
           "quote": "missed her and wished to see her in a tight leather outfit, while Maxwell offered Wasserman a massage that can 'drive a man wild'",
@@ -1186,7 +1251,12 @@
         "Distanced himself from Epstein while acknowledging Maxwell association"
       ],
       "context": "Wasserman's public statement acknowledges 'poor judgment' and apologizes",
-      "notes": "No allegations of criminal activity. Emails show inappropriate relationship with Maxwell."
+      "notes": "No allegations of criminal activity. Emails show inappropriate relationship with Maxwell.",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Casey_Wasserman_2025_%2854702622778%29_%28cropped%29.jpg/330px-Casey_Wasserman_2025_%2854702622778%29_%28cropped%29.jpg",
+      "photo": "images/people/wasserman.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 56,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "rothschild",
@@ -1198,7 +1268,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 142,
+      "document_count": 4630,
       "2026_revelations": [
         "Extensive email contact with Epstein",
         "Epstein portrayed as informal adviser during internal Rothschild name dispute",
@@ -1207,7 +1277,11 @@
       ],
       "context": "Relationship appears business/advisory in nature focused on Swiss banking issues",
       "notes": "No allegations of wrongdoing. $25M consulting contract reported by WSJ and Le Monde.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Ariane_de_Rothschild.jpg/330px-Ariane_de_Rothschild.jpg"
+      "photo": "images/people/rothschild.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Ariane_de_Rothschild.jpg/330px-Ariane_de_Rothschild.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 142,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "kamen",
@@ -1219,13 +1293,17 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 22,
+      "document_count": 783,
       "2026_revelations": [
         "2013 email detailing plans to spend a night on Epstein's island"
       ],
       "context": "Unclear if visit occurred or was merely discussed",
       "notes": "No allegations of wrongdoing. Kamen has not publicly commented.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_%28cropped%29.jpg/330px-Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_%28cropped%29.jpg"
+      "photo": "images/people/kamen.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_%28cropped%29.jpg/330px-Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 22,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "sinofsky",
@@ -1237,13 +1315,18 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 31,
+      "document_count": 1688,
       "2026_revelations": [
         "Email communication with Epstein",
         "Sought business advice from Epstein"
       ],
       "context": "Relationship appears business/advisory in nature",
-      "notes": "No allegations of wrongdoing."
+      "notes": "No allegations of wrongdoing.",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/7_by_Steven_Sinofsky.jpg/330px-7_by_Steven_Sinofsky.jpg",
+      "photo": "images/people/sinofsky.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 31,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "tisch",
@@ -1255,12 +1338,17 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 47,
+      "document_count": 450,
       "2026_revelations": [
         "Email correspondence with Epstein discussing 'introducing women' to Tisch"
       ],
       "context": "Nature of 'women introductions' unclear; raises concerns given Epstein's activities",
-      "notes": "Tisch has not publicly commented on emails."
+      "notes": "Tisch has not publicly commented on emails.",
+      "photo": "images/people/tisch.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Steve_Tisch_2018_%28cropped2%29.jpg/330px-Steve_Tisch_2018_%28cropped2%29.jpg",
+      "document_count_previous": 47,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "ariely",
@@ -1272,13 +1360,18 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 38,
+      "document_count": 653,
       "2026_revelations": [
         "Email correspondence with Epstein",
         "Maintained six-year friendship from 2010-2016"
       ],
       "context": "Academic relationship; Epstein known to cultivate relationships with academics",
-      "notes": "No allegations of wrongdoing."
+      "notes": "No allegations of wrongdoing.",
+      "photo": "images/people/ariely.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dan_Ariely_January_2019_%28cropped%29.jpg",
+      "document_count_previous": 38,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "wexner",
@@ -1289,7 +1382,7 @@
         "financial",
         "mentioned"
       ],
-      "document_count": 89,
+      "document_count": 1358,
       "significance": "Primary documented source of Epstein's wealth",
       "key_facts": [
         "Granted power of attorney to Epstein",
@@ -1301,7 +1394,11 @@
         "FBI efforts to serve 2019 subpoena due to Epstein ties",
         "Feb 18, 2026: sat for a House Oversight deposition"
       ],
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Leslie_Wexner_receives_woodrow_wilson_award_%28cropped%29_%282%29.JPG/330px-Leslie_Wexner_receives_woodrow_wilson_award_%28cropped%29_%282%29.JPG"
+      "photo": "images/people/wexner.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Leslie_Wexner_receives_woodrow_wilson_award_%28cropped%29_%282%29.JPG/330px-Leslie_Wexner_receives_woodrow_wilson_award_%28cropped%29_%282%29.JPG",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 89,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "acosta",
@@ -1312,7 +1409,7 @@
         "prosecutor",
         "npa_signatory"
       ],
-      "document_count": 150,
+      "document_count": 1864,
       "key_actions": [
         "Approved Non-Prosecution Agreement (2007)",
         "Failed to notify victims (CVRA violation)",
@@ -1331,7 +1428,11 @@
           "type": "legal"
         }
       ],
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Alexander_Acosta_official_portrait.jpg/330px-Alexander_Acosta_official_portrait.jpg"
+      "photo": "images/people/acosta.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Alexander_Acosta_official_portrait.jpg/330px-Alexander_Acosta_official_portrait.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 150,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "dershowitz",
@@ -1342,7 +1443,7 @@
         "defense_team",
         "mentioned"
       ],
-      "document_count": 45,
+      "document_count": 2537,
       "role_in_case": "Legal advisor to Epstein defense team during NPA negotiations",
       "key_documents": [
         {
@@ -1357,7 +1458,11 @@
         }
       ],
       "notes": "Has denied any wrongdoing. Involved in related civil litigation.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Alan_dershowitz_2009_retouched_cropped.jpg/330px-Alan_dershowitz_2009_retouched_cropped.jpg"
+      "photo": "images/people/dershowitz.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Alan_dershowitz_2009_retouched_cropped.jpg/330px-Alan_dershowitz_2009_retouched_cropped.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 45,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "andrew",
@@ -1369,7 +1474,7 @@
         "associate",
         "mentioned"
       ],
-      "document_count": 127,
+      "document_count": 3508,
       "2026_revelations": [
         "Photograph appearing to show him kneeling over woman lying on ground",
         "Additional photographs with Epstein released",
@@ -1388,7 +1493,11 @@
         }
       ],
       "notes": "Settled civil lawsuit in 2022. Has denied all allegations.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg/330px-Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg"
+      "photo": "images/people/andrew.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg/330px-Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 127,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "richardson",
@@ -1399,14 +1508,19 @@
         "associate",
         "deceased"
       ],
-      "document_count": 89,
+      "document_count": 1179,
       "death_date": "2023-09",
       "2026_revelations": [
         "Met with Epstein at least nine times following Epstein's conviction",
         "One visit to Epstein's island documented"
       ],
       "context": "Continued contact after conviction raises serious questions",
-      "notes": "Denied all allegations before his death."
+      "notes": "Denied all allegations before his death.",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bill_Richardson_at_an_event_in_Kensington%2C_New_Hampshire%2C_March_18%2C_2006.jpg/330px-Bill_Richardson_at_an_event_in_Kensington%2C_New_Hampshire%2C_March_18%2C_2006.jpg",
+      "photo": "images/people/richardson.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 89,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "kellen",
@@ -1418,7 +1532,7 @@
         "staff",
         "npa_immunity"
       ],
-      "document_count": 50,
+      "document_count": 514,
       "role_in_enterprise": [
         "Scheduled victim appointments",
         "Coordinated transportation",
@@ -1429,7 +1543,9 @@
       "2026_revelations": [
         "2026: gave a transcribed interview to the House Oversight Committee, which describes her as both a longtime assistant and a survivor",
         "Nov 10, 2026: committee asked DOJ to investigate sexual-assault allegations she made against two named men; both deny wrongdoing and nothing has been adjudicated"
-      ]
+      ],
+      "document_count_previous": 50,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "groff",
@@ -1440,7 +1556,7 @@
         "staff",
         "npa_immunity"
       ],
-      "document_count": 30,
+      "document_count": 163307,
       "role_in_enterprise": [
         "Administrative support",
         "Travel arrangements",
@@ -1450,7 +1566,9 @@
       "2026_revelations": [
         "Nov 10, 2026: House Oversight majority report called her testimony that she knew nothing of Epstein's crimes 'not credible' and urged DOJ to question her further; she has not been charged",
         "Dec 2026: a 2007 FBI interview summary first reported as missing from the DOJ library was later located with her name redacted (per AP)"
-      ]
+      ],
+      "document_count_previous": 30,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "marcinkova",
@@ -1461,9 +1579,11 @@
         "staff",
         "npa_immunity"
       ],
-      "document_count": 25,
+      "document_count": 306,
       "allegations": "Alleged participation in abuse",
-      "notes": "Named in NPA immunity provisions. Not charged."
+      "notes": "Named in NPA immunity provisions. Not charged.",
+      "document_count_previous": 25,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "brunel",
@@ -1474,11 +1594,13 @@
         "associate",
         "deceased"
       ],
-      "document_count": 22,
+      "document_count": 5552,
       "death_date": "2022-02",
       "context": "French modeling agent charged in France with rape of minors",
       "notes": "Found dead in prison in February 2022 before trial.",
-      "photo": "https://upload.wikimedia.org/wikipedia/en/0/03/Jean-Luc_Brunel_2001.jpg"
+      "photo": "https://upload.wikimedia.org/wikipedia/en/0/03/Jean-Luc_Brunel_2001.jpg",
+      "document_count_previous": 22,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "lefkowitz",
@@ -1490,11 +1612,16 @@
         "defense_team",
         "npa_negotiator"
       ],
-      "document_count": 69,
+      "document_count": 1443,
       "key_actions": [
         "Lead negotiator for 2008 NPA",
         "Primary defense counsel during federal investigation"
-      ]
+      ],
+      "photo": "images/people/lefkowitz.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Jay_Lefkowitz.jpg",
+      "document_count_previous": 69,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "starr",
@@ -1505,14 +1632,18 @@
         "defense_team",
         "deceased"
       ],
-      "document_count": 49,
+      "document_count": 1422,
       "death_date": "2022-09",
       "key_actions": [
         "Appealed to DOJ on behalf of Epstein",
         "Former Solicitor General"
       ],
       "notes": "Known for Clinton-Lewinsky investigation.",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Kenneth_W._Starr.jpg/330px-Kenneth_W._Starr.jpg"
+      "photo": "images/people/starr.jpg",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Kenneth_W._Starr.jpg/330px-Kenneth_W._Starr.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 49,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "rodgers",
@@ -1523,12 +1654,14 @@
         "witness",
         "staff"
       ],
-      "document_count": 72,
+      "document_count": 3644,
       "testimony": [
         "Testified to grand jury",
         "Testified at Maxwell trial"
       ],
-      "significance": "Maintained flight logs. Key witness on flight operations."
+      "significance": "Maintained flight logs. Key witness on flight operations.",
+      "document_count_previous": 72,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "visoski",
@@ -1539,11 +1672,13 @@
         "witness",
         "staff"
       ],
-      "document_count": 64,
+      "document_count": 26674,
       "testimony": [
         "Testified at Maxwell trial"
       ],
-      "significance": "Long-time pilot. Witness on passengers and operations."
+      "significance": "Long-time pilot. Witness on passengers and operations.",
+      "document_count_previous": 64,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "black",
@@ -1553,8 +1688,10 @@
       "tags": [
         "defense_team"
       ],
-      "document_count": 404,
-      "significance": "High-profile criminal defense attorney on Epstein team"
+      "document_count": 1978,
+      "significance": "High-profile criminal defense attorney on Epstein team",
+      "document_count_previous": 404,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "strauss",
@@ -1565,7 +1702,12 @@
         "prosecutor"
       ],
       "significance": "Led 2019 SDNY prosecution and Maxwell prosecution",
-      "document_count": 0
+      "document_count": 887,
+      "photo": "images/people/strauss.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Audrey_Strauss.jpg",
+      "document_count_previous": 0,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "shuliak",
@@ -1576,7 +1718,7 @@
         "associate",
         "beneficiary"
       ],
-      "document_count": 15000,
+      "document_count": 36435,
       "origin": "Belarus",
       "profession": "Dentist",
       "relationship_period": "2010-2019",
@@ -1598,7 +1740,9 @@
           "type": "financial"
         }
       ],
-      "notes": "Relationship began circa 2010 when she was a dental student. Epstein funded her education. No allegations of wrongdoing."
+      "notes": "Relationship began circa 2010 when she was a dental student. Epstein funded her education. No allegations of wrongdoing.",
+      "document_count_previous": 15000,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "dubin_eva",
@@ -1609,7 +1753,7 @@
         "associate",
         "ex-girlfriend"
       ],
-      "document_count": 8500,
+      "document_count": 6634,
       "profession": "Physician, former Miss Sweden",
       "spouse": "Glenn Dubin (hedge fund billionaire)",
       "key_facts": [
@@ -1625,7 +1769,9 @@
           "type": "financial"
         }
       ],
-      "notes": "No allegations of wrongdoing. Family has publicly condemned Epstein's behavior."
+      "notes": "No allegations of wrongdoing. Family has publicly condemned Epstein's behavior.",
+      "document_count_previous": 8500,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "dubin_celina",
@@ -1636,7 +1782,7 @@
         "associate",
         "beneficiary"
       ],
-      "document_count": 4200,
+      "document_count": 14,
       "key_facts": [
         "Eldest daughter of Eva Andersson Dubin and Glenn Dubin",
         "Originally named as major beneficiary in January 2019 trust",
@@ -1650,7 +1796,9 @@
           "type": "financial"
         }
       ],
-      "notes": "No allegations of wrongdoing."
+      "notes": "No allegations of wrongdoing.",
+      "document_count_previous": 4200,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "kotick",
@@ -1662,7 +1810,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 56,
+      "document_count": 119,
       "key_evidence": [
         {
           "quote": "I'm all for indoctrinating kids into an economy",
@@ -1685,7 +1833,12 @@
         "Kotick response: 'Thanks, but rather see you. Taking girls after to Bair.'"
       ],
       "context": "Extensive email correspondence discussing children, gaming economics, and coordinating meetings with Epstein",
-      "notes": "No public comment from Kotick on disclosed emails. Nature of 'girls' references unclear but concerning given Epstein's activities."
+      "notes": "No public comment from Kotick on disclosed emails. Nature of 'girls' references unclear but concerning given Epstein's activities.",
+      "photo": "images/people/kotick.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bobby_Kotick_executive_photo.jpg/330px-Bobby_Kotick_executive_photo.jpg",
+      "document_count_previous": 56,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "attia",
@@ -1697,7 +1850,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 78,
+      "document_count": 1866,
       "profession": "Physician specializing in longevity medicine",
       "key_evidence": [
         {
@@ -1739,7 +1892,12 @@
       },
       "book_incident": "Author of 'Outlive' — July 2017 incident where he stayed in NY with Epstein rather than return to family during medical emergency documented in book",
       "context": "Longevity medicine doctor who maintained close relationship with Epstein despite 2008 conviction",
-      "notes": "Attia's explanations for email content disputed by context and timing of communications."
+      "notes": "Attia's explanations for email content disputed by context and timing of communications.",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Peter_Attia_4473.jpg/330px-Peter_Attia_4473.jpg",
+      "photo": "images/people/attia.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "document_count_previous": 78,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
     {
       "id": "poole",
@@ -1752,7 +1910,7 @@
         "mentioned",
         "2026_revelation"
       ],
-      "document_count": 23,
+      "document_count": 376,
       "key_evidence": [
         {
           "quote": "There's a cool guy kid that you should meet, Christopher P. He is only 23.",
@@ -1777,7 +1935,12 @@
       ],
       "timeline_significance": "Meeting with Epstein occurred 3 days before creation of /pol/, one of the internet's most influential political discussion boards",
       "context": "Creator of 4chan met with Epstein in October 2011. Epstein expressed admiration and drove him home.",
-      "notes": "No allegations of wrongdoing. Meeting context suggests networking/tech interest. Timing with /pol/ creation is coincidental but notable."
+      "notes": "No allegations of wrongdoing. Meeting context suggests networking/tech interest. Timing with /pol/ creation is coincidental but notable.",
+      "photo": "images/people/poole.jpg",
+      "photo_credit": "Wikimedia Commons (free licence; see source file page)",
+      "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Christopher_Poole_at_XOXO_Festival_September_2012_%28increased_brilliance%29.jpg/330px-Christopher_Poole_at_XOXO_Festival_September_2012_%28increased_brilliance%29.jpg",
+      "document_count_previous": 23,
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     }
   ],
   "document_types": {

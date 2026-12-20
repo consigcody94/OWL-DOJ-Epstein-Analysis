@@ -48,6 +48,8 @@
 
 ## 🎯 Executive Summary
 
+**December 20, 2026 redesign:** the homepage is rebuilt as a single lean page (`index.html`, `css/site.css`, `js/site.js`). Portraits are now stored in `images/people/` instead of hotlinked. Document counts for all 43 people come from a full-text search of the published files, recorded in `data/corpus-findings.json`. The previous site is kept at `legacy.html`; its long-form sections have not been source-checked.
+
 **December 20, 2026 refresh:** no new bulk DOJ release has been confirmed since March. DOJ says it has published about 3.5 million pages and is withholding about 2.5 million of roughly 6 million gathered. The **Epstein Files Transparency Act II** became law on December 17, 2026 over a presidential veto (House 415–5, Senate 98–1), giving survivors, states and members of Congress the right to sue for withheld records; the first suits were filed within two days. The House Oversight majority released its final report on November 10. The site adds a dated update section, 16 timeline events, 15 sources and notes on 11 dossiers. Details and open questions: [research/2026-12-source-refresh.md](./research/2026-12-source-refresh.md).
 
 **May 25, 2026 refresh:** the interactive site now adds a source dashboard for the DOJ Epstein Library, DOJ disclosure index, FBI FOIA records, FBI Vault linkout, House Oversight records, and the Epstein Archive all-documents index; a release/disclosure timeline; transcript-backed recent media context; a source-labelled evidence vault; safer confidence labels; and an exploratory-network disclaimer.
