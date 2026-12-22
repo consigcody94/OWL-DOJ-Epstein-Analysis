@@ -5,55 +5,111 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OWL | Epstein records index</title>
 <meta name="description" content="A source-labelled index of the Epstein records: what DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
-<meta name="theme-color" content="#eef0f2">
-<link rel="icon" type="image/svg+xml" href="assets/owl-metal-logo.svg">
+<meta name="theme-color" content="#070f1c">
+<link rel="icon" type="image/jpeg" href="assets/owl-civic-seal.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="OWL | Epstein records index">
 <meta property="og:description" content="What DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261222d">
+<link rel="preload" as="font" type="font/woff2" href="assets/type/geist.woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=20261222f">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="bar-name" href="#top">OWL <span>Epstein records index</span></a>
-  <nav aria-label="Sections">
-    <a href="#changes">What changed</a>
-    <a href="#people">People</a>
-    <a href="#archive">Archive</a>
-    <a href="#explore">Findings</a>
-    <a href="#connections">Connections</a>
-    <a href="#claims">Rumors</a>
-    <a href="#documents">Documents</a>
-    <a href="#timeline">Timeline</a>
-    <a href="#record">Court record</a>
-    <a href="#sources">Sources</a>
-  </nav>
-  <button type="button" id="palette-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden>Search <kbd>Ctrl K</kbd></button>
+  <div class="wrap bar-in">
+    <a class="bar-name" href="#top" aria-label="OWL home">
+      <img class="seal" src="assets/owl-civic-seal.jpg" alt="" width="52" height="52" decoding="async">OWL
+    </a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#top" aria-current="location">Overview</a>
+      <a href="#archive">Archive</a>
+      <a href="#people">People</a>
+      <a href="#connections">Connections</a>
+      <a href="#claims">Claims</a>
+      <a href="#timeline">Timeline</a>
+      <details id="more-nav">
+        <summary>More <svg viewBox="0 0 20 20" width="16" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg></summary>
+        <div>
+          <a href="#changes">Release updates</a><a href="#explore">Search findings</a>
+          <a href="#compare">Compare people</a><a href="#documents">Documents</a><a href="#topics">Topics</a>
+          <a href="#record">Court record</a><a href="#sources">Sources</a>
+        </div>
+      </details>
+    </nav>
+    <button type="button" id="palette-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg>Search <kbd>Ctrl K</kbd></button>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
+<section id="top" class="hero">
   <div class="wrap">
-    <h1>Six million pages gathered. Four in ten still withheld.</h1>
-    <div class="strip" role="img" aria-label="Of roughly 6 million pages gathered, about 3.5 million are published and about 2.5 million are withheld.">
-      <div class="strip-pub"></div>
-      <div class="strip-held"></div>
+    <div class="hero-grid">
+      <div class="hero-title">
+        <h1>Epstein records <span>index</span></h1>
+        <p>Search public records, trace shared mentions and check claims against their sources.</p>
+        <div class="hero-actions">
+          <button type="button" id="hero-search" aria-haspopup="dialog" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg>Search records</button>
+          <a href="#claims">Review claims <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="update-date">Updated <time datetime="2026-12-22">Dec 22, 2026</time> <span>·</span> <a href="#changes">Release updates</a></div>
+      </div>
+      <figure id="globe">
+        <div class="universe">
+          <canvas id="orbit" tabindex="0" role="group" aria-label="Shared email mentions. Drag to rotate. Use arrow keys to select a person and Enter to see their connections." aria-describedby="globe-legend"></canvas>
+          <div class="orbit-tag people-tag"><span id="globe-people"></span></div>
+          <div class="orbit-tag links-tag"><span id="globe-links"></span></div>
+          <div id="node-readout" hidden></div>
+          <div class="orbit-options">
+            <button type="button" id="orbit-motion" aria-label="Pause rotation" title="Pause rotation" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+            <select id="orbit-years" aria-label="Globe year"><option value="">All years</option></select>
+          </div>
+          <span class="globe-hint">Select a dot</span>
+          <a class="globe-map" href="#connections">Full map ↗</a>
+        </div>
+        <figcaption>
+          <span>Shared email mentions · No location data</span>
+          <details id="orbit-help">
+            <summary>Globe key</summary>
+            <div id="globe-legend">Each dot is a tracked person named in indexed emails. The network excludes Epstein. Larger dots mean more emails. Brighter lines mean more shared mentions, starting at three emails per pair. Both use log scaling. The dotted rings are guides. Positions help separate the names and have no geographic meaning. Rotation changes the viewing angle. Use the year filter to change the data. All years includes undated records. Copies and forwarded articles count. Drag to rotate. Select a dot for counts and a dossier. Shared mentions alone establish no relationship or wrongdoing. <a href="data/network.json">Network data</a></div>
+          </details>
+        </figcaption>
+      </figure>
     </div>
-    <div class="strip-key">
-      <div><strong>About 3.5 million published</strong><span>In the DOJ Epstein Library, released December 2025 to March 2026</span></div>
-      <div><strong>About 2.5 million withheld</strong><span>DOJ calls them duplicates, unrelated, privileged or victim-protected. That is contested in court.</span></div>
+    <div id="metrics" aria-label="Index totals">
+      <a href="#archive"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 2h13l7 7v21H6zM18 2v9h8M11 17h10M11 23h10"/></svg><div><b id="m-docs">—</b><span>Indexed documents</span></div></a>
+      <a href="#explore"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m2 10 14-7 14 7-14 7zM2 16l14 7 14-7M2 22l14 7 14-7"/></svg><div><b id="m-findings">—</b><span>Findings</span></div></a>
+      <a href="#people"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M2 29v-4c0-4 3-6 7-6h6c4 0 7 2 7 6v4M22 4a6 6 0 0 1 0 12M25 20q5 1 5 6v3"/></svg><div><b id="m-people">—</b><span>People</span></div></a>
+      <a href="#claims"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7zM10 16l4 4 8-9"/></svg><div><b id="m-claims">—</b><span>Claims checked</span></div></a>
     </div>
-    <p class="lede">The figures are the Justice Department's own, from a court filing on July 2, 2026. No new bulk release has been confirmed since. A law enacted over a veto on December 17 now lets survivors, states and members of Congress sue for the rest.</p>
-    <p class="asof">Last updated December 22, 2026. Being named in a record is not evidence of wrongdoing.</p>
+    <p id="load-error" role="alert" hidden></p>
+  </div>
+</section>
+<section id="highlights" hidden>
+  <div class="wrap">
+    <div class="assessment-head">
+      <h2>Claims and rumors</h2>
+      <div id="distribution" role="group" aria-label="All claims by rating"></div>
+    </div>
+    <div class="brief-row brief-header" aria-hidden="true"><span>Claim</span><span>Assessment</span><span>Evidence</span><span>Topic</span><span></span></div>
+    <div id="brief-items"></div>
+    <div class="overview-foot"><span>Ratings apply to each claim. Being named in a record is no evidence of wrongdoing.</span><a href="#claims">Browse all claims →</a></div>
   </div>
 </section>
 
 <section id="changes">
   <div class="wrap">
-    <h2>What changed since July</h2>
+    <h2>Six million pages gathered. About 3.5 million published.</h2>
+    <p class="lede">The Justice Department reported these approximate totals in a July 2, 2026 court filing. Page totals and indexed document counts measure different things.</p>
+    <div class="strip" role="img" aria-label="Of roughly 6 million pages gathered, about 3.5 million are published and the difference is about 2.5 million, including duplicates.">
+      <div class="strip-pub"></div>
+      <div class="strip-held"></div>
+    </div>
+    <div class="strip-key">
+      <div><strong>About 3.5 million published</strong><span>In the DOJ Epstein Library, released December 2025 to March 2026</span></div>
+      <div><strong>A gap of about 2.5 million</strong><span>DOJ includes duplicates and unrelated material alongside withheld records. <a href="#claim-page-gap">What the difference means</a></span></div>
+    </div>
+    <h3 class="changes-heading">What changed since July</h3>
     <div class="changes">
       <article><h3>A second transparency law</h3><p>Congress overrode a veto 415–5 and 98–1 on December 17. Survivors can demand their own unredacted records, and survivors, states and members of Congress can sue over withheld ones. DOJ says it will challenge parts of the law.</p></article>
       <article><h3>Three suits in two days</h3><p>One survivor suit in Washington, a survivor class action in New York, and the State of Oklahoma. Complaints state claims. None has been decided.</p></article>
@@ -111,11 +167,13 @@
 <section id="connections" hidden>
   <div class="wrap">
     <h2>Whose names appear together</h2>
-    <p class="lede">A line joins two people when the same email names them both. Choose a name to follow its links. Epstein is left out because he is in nearly all of them.</p>
-    <p class="caution">Sharing an email is not a friendship and not evidence of wrongdoing. Many are forwarded news stories. Lesley Groff and Larry Visoski worked for Epstein, so they link to almost everyone.</p>
+    <p class="lede">Choose a person to see which names appear together in the same emails. Thicker lines and brighter grid cells mean more shared emails. Larger dots mean more mentions. Epstein is left out because he is in nearly all of them.</p>
+    <p class="caution">Shared mentions alone establish neither a relationship nor wrongdoing. Many are forwarded news stories. Lesley Groff and Larry Visoski worked for Epstein, so they link to almost everyone.</p>
     <div class="tools tools-left" id="net-tools" role="group" aria-label="Map settings"></div>
     <div class="tools tools-left net-time" id="net-time" role="group" aria-label="Year"></div>
-    <div class="net"><div id="net-map"></div><div id="net-panel" aria-live="polite"></div></div>
+    <p class="chart-note">The index includes pairs named together in at least three emails overall. The slider sets the minimum for the selected period. Dim names have no mentions that year.</p>
+    <p class="map-scroll">Swipe across the map to see all names, or use the person menu above.</p>
+    <div class="net"><div id="net-map" tabindex="0" role="region" aria-label="Shared emails by person"></div><div id="net-panel" tabindex="-1" aria-live="polite"></div></div>
     <div id="compare">
       <h3>Compare two people</h3>
       <p>When each name appears, when they appear together, and what the checked findings say about both.</p>
@@ -128,12 +186,11 @@
 
 <section id="claims" hidden>
   <div class="wrap">
-    <h2>Claims and rumors</h2>
-    <p class="lede">The stories people repeat about Epstein, checked one by one. These are rumors until the record says otherwise, and most of them do not hold up.</p>
-    <div class="tools" id="claims-tools" role="group" aria-label="Filter claims"></div>
+    <h2>Explore all claims</h2>
+    <p class="lede">Trace a story from a YouTube discussion to the documents behind it. Each check separates what happened, what people inferred and what remains unknown.</p>
+    <div id="claims-tools"></div>
     <div id="claims-list"></div>
-    <p class="empty" id="claims-empty" hidden>No claims match. Try another word or choose All.</p>
-    <p class="asof" id="claims-method"></p>
+    <p class="empty" id="claims-empty" hidden>No claims match. Clear the filters or try another term.</p>
   </div>
 </section>
 
@@ -220,11 +277,17 @@
 </main>
 
 <footer class="site">
-  <p>OWL is an independent public-record project. It is not affiliated with any government body. Analysis is licensed CC BY-NC 4.0; portraits are from Wikimedia Commons under their own free licences. Corrections: open an issue on the <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub repository</a>.</p>
+  <div class="wrap identity">
+    <a href="assets/owl-civic-seal.jpg" aria-label="View the O.W.L. seal"><img class="seal" src="assets/owl-civic-seal.jpg" alt="O.W.L. Where law fails, evidence speaks" width="140" height="140" loading="lazy"></a>
+    <div>
+      <strong>Where law fails, evidence speaks.</strong>
+      <p>OWL is an independent public-record project. It is not affiliated with any government body. Analysis is licensed CC BY-NC 4.0. Portraits are from Wikimedia Commons under their own free licences. For corrections, open an issue on the <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub repository</a>.</p>
+    </div>
+  </div>
 </footer>
 
 <dialog id="palette" aria-label="Search everything"></dialog>
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261222d"></script>
+<script type="module" src="js/site.js?v=20261222f"></script>
 </body>
 </html>

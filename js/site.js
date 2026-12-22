@@ -1,6 +1,8 @@
 // OWL records index: renders people, timeline, sources and document findings from /data.
-import { initExplorer, initConnections, initClaims } from './explore.js?v=20261222d';
-import { initArchive, initPalette } from './archive.js?v=20261222d';
+import { initExplorer, initConnections } from './explore.js?v=20261222f';
+import { initArchive, initPalette } from './archive.js?v=20261222f';
+import { initClaims } from './claims.js?v=20261222f';
+import { initOverview } from './overview.js?v=20261222f';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -198,13 +200,23 @@ async function main() {
   renderLedger(si);
   renderFindings(FIND);
   renderTopics();
-  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222d`).map((u) => getJSON(u).catch(() => null)));
+  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222f`).map((u) => getJSON(u).catch(() => null)));
   const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, ARCHIVE, MILESTONES, readItem, docLink, safeUrl, openDossier, openTopic, openFinding };
   const explorer = initExplorer(ctx);
-  initArchive(ctx, explorer); initConnections(ctx, explorer); initClaims(ctx); initPalette(ctx, explorer);
+  initArchive(ctx, explorer);
+  const focusPair = initConnections(ctx, explorer);
+  const filterClaims = initClaims(ctx);
+  initOverview(ctx, explorer, filterClaims);
+  initPalette(ctx, explorer);
+  if (NET) {
+    import('./globe.js?v=20261222f').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
+      console.warn('Network preview unavailable', e);
+      $('#globe').hidden = true;
+    });
+  } else $('#globe').hidden = true;
   // Shared links: #person-gates opens that dossier.
   const openShared = () => { if (location.hash.startsWith('#person-')) openDossier(location.hash.slice(8)); };
   window.addEventListener('hashchange', openShared);
   openShared();
 }
-main().catch((e) => { console.error(e); $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });
+main().catch((e) => { console.error(e); $('#load-error').hidden = false; $('#load-error').textContent = 'The index failed to load. Try reloading the page.'; $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });

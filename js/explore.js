@@ -1,4 +1,4 @@
-// Interactive views: findings explorer, connections map, claims and rumors.
+// Interactive views: findings explorer and connections map.
 const SVG = 'http://www.w3.org/2000/svg';
 const svg = (tag, attrs = {}, ...kids) => {
   const n = document.createElementNS(SVG, tag);
@@ -17,7 +17,7 @@ export function yearColumns(el, counts, { label, range, onPick }) {
   const inside = (y, r) => !!r && y >= r[0] && y <= r[1];
   const cols = years.map((y) => {
     const n = counts.get(y);
-    const bar = el('span', { class: 'years-bar', style: `height:${n ? Math.max(3, (n / max) * 100) : 0}%` });
+    const bar = el('span', { class: 'years-bar', style: `height:${(n / max) * 100}%` });
     const kids = [el('span', { class: 'years-n', text: n >= 10000 ? `${Math.round(n / 1000)}k` : n ? fmt(n) : '' }), el('span', { class: 'years-plot' }, bar), el('span', { class: 'years-y', text: `’${String(y).slice(2)}` })];
     const title = `${y}: ${fmt(n)}`;
     const cls = `years-col${y % 5 ? '' : ' tick'}${n === max ? ' peak' : ''}`;
@@ -144,7 +144,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
   const shortName = new Map(people.map((p) => [p.id, p.id === 'andrew' ? 'Andrew' : p.id === 'mette_marit' ? 'Mette-Marit' : last(p.id)]));
   let picked = 'maxwell', year = null, view = 'circle', timer = null;
   // A single year has far fewer emails than the whole record, so each keeps its own threshold.
-  const least = { all: 10, year: 3 };
+  const least = { all: NET.min_shared, year: NET.min_shared };
   const min = () => (year ? least.year : least.all);
 
   const S = 760, C = S / 2, R = 245;
@@ -174,7 +174,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
   const circle = svg('svg', { viewBox: `0 0 ${S} ${S}`, role: 'group', 'aria-label': 'People arranged in a circle. Lines join two names that appear in the same emails.' },
     svg('g', {}, ...lineEls.map((l) => l.path)), svg('g', {}, ...nodeEls.map((n) => n.g)));
 
-  // Grid view: one row and one column per person, darker where they share more emails.
+  // Grid view: one row and one column per person, brighter where they share more emails.
   const order = [...people].sort((a, b) => NET.emails[b.id] - NET.emails[a.id]), CELL = 17, PAD = 112, G = PAD + CELL * order.length;
   const cells = [], heads = [];
   const grid = svg('svg', { viewBox: `0 0 ${G + 2} ${G + 2}`, class: 'grid', role: 'group', 'aria-label': 'Grid of shared emails. The list beside it gives the same numbers.' });
@@ -185,19 +185,19 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
     order.forEach((o, j) => {
       const l = pair.get(`${p.id}|${o.id}`);
       const c = svg('rect', { x: PAD + CELL * j + 1, y: PAD + CELL * i + 1, width: CELL - 2, height: CELL - 2, class: p === o ? 'cell self' : l ? 'cell' : 'cell none' });
-      if (l) { const title = svg('title'); c.append(title); c.addEventListener('click', () => { compare(p.id, o.id); $('#compare').scrollIntoView(); }); cells.push({ a: p.id, b: o.id, l, c, title }); }
+      if (l) { const title = svg('title'); c.append(title); c.addEventListener('click', () => { if (now(l) < min()) return; compare(p.id, o.id); $('#compare').scrollIntoView(); }); cells.push({ a: p.id, b: o.id, l, c, title }); }
       grid.append(c);
     });
   });
   $('#net-map').replaceChildren(circle, grid);
 
   const select = el('select', { id: 'net-person' }, [...people].sort((a, b) => a.name.localeCompare(b.name)).map((p) => el('option', { value: p.id, text: p.name })));
-  const STEPS = [1, 3, 5, 10, 25, 50, 100];
+  const STEPS = [1, NET.min_shared, 5, 10, 25, 50, 100];
   const range = el('input', { type: 'range', id: 'net-min', min: 0, max: STEPS.length - 1, step: 1 });
   const minText = el('output', { for: 'net-min' });
   const views = [['circle', 'Circle'], ['grid', 'Grid']].map(([v, t]) => { const b = el('button', { type: 'button', class: 'net-view', text: t }); b.addEventListener('click', () => { view = v; draw(); }); return { v, b }; });
   $('#net-tools').replaceChildren(el('label', {}, 'Person ', select), el('label', {}, 'Fewest shared emails ', range, ' ', minText), ...views.map((x) => x.b));
-  const busy = [...new Set(links.flatMap((l) => Object.keys(l[3] || {}).map(Number)))].sort((a, b) => a - b);
+  const busy = [...new Set(Object.values(NET.years).flatMap(totals => Object.keys(totals).map(Number)))].sort((a, b) => a - b);
   const allYears = el('button', { type: 'button', text: 'All years' }), play = el('button', { type: 'button' });
   const slide = el('input', { type: 'range', id: 'net-year', min: busy[0], max: busy.at(-1), step: 1, value: 2012 }), yearText = el('output', { for: 'net-year' });
   $('#net-time').replaceChildren(allYears, play, el('label', {}, 'Year ', slide, ' ', yearText));
@@ -216,7 +216,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
   function pick(id) { picked = id; select.value = id; draw(); }
 
   function draw() {
-    minText.textContent = min(); range.value = STEPS.indexOf(min()); range.setAttribute('aria-valuetext', String(min()));
+    minText.textContent = min(); range.min = year ? 0 : 1; range.value = STEPS.indexOf(min()); range.setAttribute('aria-valuetext', String(min()));
     yearText.textContent = year || 'All'; slide.setAttribute('aria-valuetext', year ? String(year) : 'All years'); allYears.setAttribute('aria-pressed', String(!year));
     play.textContent = timer ? 'Pause' : 'Play the years';
     views.forEach((x) => x.b.setAttribute('aria-pressed', String(x.v === view)));
@@ -225,6 +225,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
     const top = Math.max(1, ...lineEls.map(now));
     cells.forEach(({ a, b, l, c, title }) => {
       const n = now(l);
+      c.style.pointerEvents = n >= min() ? 'auto' : 'none';
       c.style.fillOpacity = n >= min() ? (0.12 + 0.88 * (Math.log(n + 1) / Math.log(top + 1))).toFixed(2) : 0;
       title.textContent = `${name.get(a)} and ${name.get(b)}: ${plural(n, 'shared email')}`;
       c.setAttribute('class', `cell${a === picked || b === picked ? ' mine' : ''}`);
@@ -239,7 +240,8 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
       l.path.setAttribute('class', `net-link${on ? '' : ' off'}${mine && on ? ' on' : ''}`);
       if (mine && on) l.path.parentNode.append(l.path);
     });
-    nodeEls.forEach((n) => { n.g.setAttribute('class', `net-node${n.id === picked ? ' picked' : near.has(n.id) ? ' near' : emailsOf(n.id) ? '' : ' none'}`); n.g.querySelector('.net-dot').setAttribute('r', (5 + 9 * (Math.log(emailsOf(n.id) + 1) / Math.log(maxE + 1))).toFixed(1)); n.g.setAttribute('aria-pressed', String(n.id === picked)); });
+    nodeEls.forEach((n) => { n.g.setAttribute('class', `net-node${n.id === picked ? ' picked' : near.has(n.id) ? ' near' : emailsOf(n.id) ? '' : ' none'}`); n.g.querySelector('.net-dot').setAttribute('r', (5 + 9 * (Math.log(emailsOf(n.id) + 1) / Math.log(maxE + 1))).toFixed(1)); n.g.setAttribute('aria-pressed', String(n.id === picked));
+      n.g.setAttribute('aria-label', name.get(n.id) + ', ' + plural(emailsOf(n.id), 'email')); });
     const rows = lineEls.filter((l) => (l.a === picked || l.b === picked) && now(l) >= min()).map((l) => ({ id: l.a === picked ? l.b : l.a, n: now(l) })).sort((a, b) => b.n - a.n);
     const max = rows.length ? rows[0].n : 1;
     const years = fillYears(new Map(Object.entries(NET.years[picked] || {}).map(([y, n]) => [+y, n])));
@@ -272,7 +274,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
     const out = $('#cmp-out');
     if (a === b) { out.replaceChildren(el('p', { text: 'Choose two different people.' })); return; }
     const l = pair.get(`${a}|${b}`), nums = (o) => new Map(Object.entries(o || {}).map(([y, n]) => [+y, n]));
-    const three = [[`Emails naming ${name.get(a)}`, nums(NET.years[a]), NET.emails[a]], [`Emails naming ${name.get(b)}`, nums(NET.years[b]), NET.emails[b]], ['Emails naming both', nums(l && l.byYear), l ? l.n : 0]];
+    const three = [[`Emails naming ${name.get(a)}`, nums(NET.years[a]), NET.emails[a]], [`Emails naming ${name.get(b)}`, nums(NET.years[b]), NET.emails[b]], ['Emails naming both', nums(l && l.byYear), l ? l.n : null]];
     const ys = three.flatMap((t) => [...t[1].keys()]);
     const lo = Math.min(...ys), hi = Math.max(...ys);
     const common = people.map((p) => { const x = pair.get(`${a}|${p.id}`), y = pair.get(`${b}|${p.id}`); return x && y ? { id: p.id, n: Math.min(x.n, y.n), x: x.n, y: y.n } : null; }).filter(Boolean).sort((p, q) => q.n - p.n).slice(0, 8);
@@ -288,7 +290,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
       el('p', { class: 'count', text: l ? `${plural(l.n, 'email')} ${l.n === 1 ? 'names' : 'name'} both` : 'Fewer than 3 emails name both' }),
       el('div', { class: 'cmp-charts' }, three.map(([t, m, n]) => {
         for (let y = lo; y <= hi; y++) if (!m.has(y)) m.set(y, 0);
-        return el('figure', {}, el('figcaption', {}, t, el('small', { text: fmt(n) + (n || l ? ' in all' : ' or too few to list') })), yearColumns(el, m, { label: `${t}, by year` }));
+        return el('figure', {}, el('figcaption', {}, t, el('small', { text: n == null ? 'Below reporting threshold' : fmt(n) + ' in all' })), n == null ? el('p', { class: 'chart-note', text: 'No annual breakdown for this pair.' }) : yearColumns(el, m, { label: `${t}, by year` }));
       })),
       el('p', { class: 'asof', text: 'Each chart has its own scale, so compare the timing, not the heights. Emails without a date are not in the charts.' }),
       el('div', { class: 'cols' },
@@ -308,48 +310,17 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
   compare(pairA, pairB);
   pick(picked);
   fromHash();
-}
-
-const STATUS = { false: 'False', unproven: 'Unproven', partly: 'Partly true', documented: 'Documented' };
-export function initClaims({ $, el, PEOPLE, CLAIMS, docLink, safeUrl, openDossier }) {
-  if (!CLAIMS) return;
-  const names = new Map(PEOPLE.map((p) => [p.id, p.name]));
-  let status = '', q = '';
-  const count = (s) => CLAIMS.claims.filter((c) => !s || c.status === s).length;
-  const buttons = [['', 'All'], ...Object.entries(STATUS)].map(([s, t]) => el('button', { type: 'button', 'data-s': s, 'aria-pressed': String(s === status), text: `${t} ${count(s)}` }));
-  const search = el('input', { type: 'search', placeholder: 'Search claims', 'aria-label': 'Search claims' });
-  $('#claims-tools').replaceChildren(...buttons, search);
-  const cards = CLAIMS.claims.map((c) => {
-    const node = el('details', { class: 'claim', id: `claim-${c.id}` },
-      el('summary', {}, el('span', { class: `verdict v-${c.status}`, text: STATUS[c.status] }), el('span', { class: 'claim-title', text: c.title }), el('span', { class: 'claim-topic', text: c.topic })),
-      el('div', { class: 'claim-body' },
-        el('h4', { text: 'What people say' }), el('p', { text: c.claim }),
-        el('h4', { text: 'What can be checked' }), el('ul', {}, c.shows.map((t) => el('li', { text: t }))),
-        c.gap ? [el('h4', { text: 'What is still open' }), el('p', { text: c.gap })] : null,
-        el('h4', { text: 'Sources' }), el('ul', { class: 'plain' }, c.sources.map((s) => el('li', {}, safeUrl(s.url) ? el('a', { href: s.url, rel: 'noopener', text: s.title }) : s.title, el('small', { text: s.outlet || (s.doc ? 'Document in the published files' : '') })))),
-        c.people.length ? el('p', { class: 'chips' }, c.people.filter((id) => names.has(id)).map((id) => {
-          const b = el('button', { type: 'button', class: 'chip', 'aria-haspopup': 'dialog', text: names.get(id) });
-          b.addEventListener('click', () => openDossier(id)); return b;
-        })) : null,
-        el('p', { class: 'asof' }, el('a', { href: `#claim-${c.id}`, text: 'Link to this claim' }))));
-    return { c, node, text: [c.title, c.claim, c.topic, c.gap, ...c.shows].join(' ').toLowerCase() };
-  });
-  $('#claims-list').replaceChildren(...cards.map((x) => x.node));
-  const empty = $('#claims-empty');
-  function draw() {
-    let n = 0;
-    cards.forEach((x) => { const on = (!status || x.c.status === status) && q.split(/\s+/).every((w) => x.text.includes(w)); x.node.hidden = !on; n += on; });
-    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === status)));
-    empty.hidden = n > 0;
-  }
-  buttons.forEach((b) => b.addEventListener('click', () => { status = b.dataset.s; draw(); }));
-  search.addEventListener('input', () => { q = search.value.trim().toLowerCase(); draw(); });
-  $('#claims-method').textContent = CLAIMS.method;
-  $('#claims').hidden = false;
-  const fromHash = () => {
-    const x = cards.find((y) => `#claim-${y.c.id}` === location.hash); if (!x) return;
-    status = ''; q = ''; search.value = ''; draw(); x.node.open = true; x.node.scrollIntoView();
+  // Carry the globe's selected year and minimum count into the detailed view.
+  return (id, y, threshold) => {
+    halt();
+    year = y;
+    if (y) slide.value = y;
+    least[y ? 'year' : 'all'] = threshold;
+    view = 'circle';
+    pick(id || picked);
+    if (location.hash !== '#connections') history.pushState(null, '', '#connections');
+    const target = !id ? $('#connections') : matchMedia('(max-width: 1040px)').matches ? $('#net-panel') : $('#net-tools');
+    target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    (target.id === 'net-panel' ? target : select).focus({ preventScroll: true });
   };
-  window.addEventListener('hashchange', fromHash);
-  fromHash();
 }

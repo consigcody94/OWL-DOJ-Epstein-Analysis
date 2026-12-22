@@ -1,5 +1,6 @@
 // Whole-archive charts and the search-everything box.
-import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222d';
+import { claimKeywords } from './claims.js?v=20261222f';
+import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222f';
 
 const SET_NAMES = { 98: 'FBI Vault', 99: 'House and other releases' };
 
@@ -87,7 +88,7 @@ export function initPalette({ $, el, PEOPLE, READS, CLAIMS, openDossier, openTop
   document.querySelectorAll('main section[id]:not([hidden])').forEach((s) => { const h = $('h2', s); if (h) add('Section', h.textContent, s.id, () => jump(s)); });
   PEOPLE.forEach((p) => add('Person', p.name, p.role, () => openDossier(p.id)));
   if (READS) READS.topics.forEach((t) => add('Topic', t.title, t.overview, () => openTopic(t.id)));
-  if (CLAIMS) CLAIMS.claims.forEach((c) => add('Rumor', c.title, `${c.claim} ${c.topic} ${c.shows.join(' ')}`, () => {
+  if (CLAIMS) CLAIMS.claims.forEach((c) => add('Rumor', c.title, claimKeywords(c, CLAIMS), () => {
     history.replaceState(null, '', location.pathname + location.search); location.hash = `#claim-${c.id}`;
   }));
   document.querySelectorAll('#ledger li').forEach((li) => add('Event', $('p', li).textContent, $('time', li).textContent, () => { document.querySelectorAll('#ledger li').forEach((x) => { x.hidden = false; }); $('#ledger-more').hidden = true; jump(li); }));
