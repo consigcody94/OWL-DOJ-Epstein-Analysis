@@ -1,5 +1,6 @@
 // OWL records index: renders people, timeline, sources and document findings from /data.
-import { initExplorer, initConnections, initClaims } from './explore.js?v=20261222c';
+import { initExplorer, initConnections, initClaims } from './explore.js?v=20261222d';
+import { initArchive, initPalette } from './archive.js?v=20261222d';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -87,6 +88,14 @@ function showDialog(...kids) {
 function openTopic(id) {
   const t = READS && READS.topics.find((x) => x.id === id); if (!t) return;
   showDialog(el('div', { class: 'dos dos-topic' }, el('div', {}, el('h2', { id: 'dos-name', text: t.title }), ...readsBody(t))));
+}
+function openFinding(i) {
+  showDialog(el('div', { class: 'dos dos-topic' }, el('div', {}, el('h2', { id: 'dos-name', text: 'Finding' }), readItem(i),
+    el('p', { class: 'chips' }, i.tags.map((t) => {
+      const b = el('button', { type: 'button', class: 'chip', text: t.label });
+      b.addEventListener('click', () => (t.type === 'person' ? openDossier(t.id) : openTopic(t.id)));
+      return b;
+    })))));
 }
 function renderTopics() {
   if (!READS || !READS.topics.length) return;
@@ -189,9 +198,10 @@ async function main() {
   renderLedger(si);
   renderFindings(FIND);
   renderTopics();
-  const [NET, CLAIMS] = await Promise.all(['data/network.json', 'data/claims.json'].map((u) => getJSON(u).catch(() => null)));
-  const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, readItem, docLink, safeUrl, openDossier, openTopic };
-  initExplorer(ctx); initConnections(ctx); initClaims(ctx);
+  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222d`).map((u) => getJSON(u).catch(() => null)));
+  const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, ARCHIVE, MILESTONES, readItem, docLink, safeUrl, openDossier, openTopic, openFinding };
+  const explorer = initExplorer(ctx);
+  initArchive(ctx, explorer); initConnections(ctx, explorer); initClaims(ctx); initPalette(ctx, explorer);
   // Shared links: #person-gates opens that dossier.
   const openShared = () => { if (location.hash.startsWith('#person-')) openDossier(location.hash.slice(8)); };
   window.addEventListener('hashchange', openShared);

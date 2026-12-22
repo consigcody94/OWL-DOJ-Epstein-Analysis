@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261222c">
+<link rel="stylesheet" href="css/site.css?v=20261222d">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +22,8 @@
   <nav aria-label="Sections">
     <a href="#changes">What changed</a>
     <a href="#people">People</a>
-    <a href="#explore">Search findings</a>
+    <a href="#archive">Archive</a>
+    <a href="#explore">Findings</a>
     <a href="#connections">Connections</a>
     <a href="#claims">Rumors</a>
     <a href="#documents">Documents</a>
@@ -30,6 +31,7 @@
     <a href="#record">Court record</a>
     <a href="#sources">Sources</a>
   </nav>
+  <button type="button" id="palette-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden>Search <kbd>Ctrl K</kbd></button>
 </header>
 
 <main id="main">
@@ -74,10 +76,30 @@
   </div>
 </section>
 
+<section id="archive" hidden>
+  <div class="wrap">
+    <h2>The whole archive</h2>
+    <p class="lede">Every published document in the index, by year and by kind. Choose a year or drag across several, or choose a kind, and the rest follows.</p>
+    <div id="archive-years"></div>
+    <p class="asof" id="archive-dated"></p>
+    <div class="archive-head"><p class="count" id="archive-count" aria-live="polite"></p><button type="button" id="archive-reset" hidden>Clear choices</button></div>
+    <div class="cols archive-cols">
+      <div><h3>Kinds of document</h3><ul class="net-rows" id="archive-kinds"></ul></div>
+      <div><h3>In the case</h3><ul class="plain" id="archive-events"></ul></div>
+      <div><h3>In the findings</h3><div id="archive-found"></div></div>
+    </div>
+    <h3 class="redact-title">How many documents are redacted</h3>
+    <p>The share of documents in each release with at least one blacked-out box, not the share of the text. <span id="redact-kind"></span></p>
+    <ul class="redact" id="redact-list"></ul>
+    <p class="caution">Read these as minimums. OWL compared eight sampled emails with the DOJ originals: all four that the index marked as redacted were, and so were two of the four it did not mark. Many boxes only cover an email address or phone number.</p>
+    <p class="asof" id="archive-method"></p>
+  </div>
+</section>
+
 <section id="explore" hidden>
   <div class="wrap">
     <h2>Search the findings</h2>
-    <p class="lede">Every checked finding in one place. Search the words, narrow by person, topic or kind of document, or choose a year.</p>
+    <p class="lede">Every checked finding in one place. Search the words, narrow by person, topic or kind of document, choose a year, or drag across several.</p>
     <div class="tools tools-left" id="explore-tools" role="group" aria-label="Filter findings"></div>
     <div id="explore-years"></div>
     <p class="count" id="explore-count" aria-live="polite"></p>
@@ -92,7 +114,14 @@
     <p class="lede">A line joins two people when the same email names them both. Choose a name to follow its links. Epstein is left out because he is in nearly all of them.</p>
     <p class="caution">Sharing an email is not a friendship and not evidence of wrongdoing. Many are forwarded news stories. Lesley Groff and Larry Visoski worked for Epstein, so they link to almost everyone.</p>
     <div class="tools tools-left" id="net-tools" role="group" aria-label="Map settings"></div>
+    <div class="tools tools-left net-time" id="net-time" role="group" aria-label="Year"></div>
     <div class="net"><div id="net-map"></div><div id="net-panel" aria-live="polite"></div></div>
+    <div id="compare">
+      <h3>Compare two people</h3>
+      <p>When each name appears, when they appear together, and what the checked findings say about both.</p>
+      <div class="tools tools-left" id="cmp-tools" role="group" aria-label="People to compare"></div>
+      <div id="cmp-out" aria-live="polite"></div>
+    </div>
     <p class="asof" id="net-method"></p>
   </div>
 </section>
@@ -194,7 +223,8 @@
   <p>OWL is an independent public-record project. It is not affiliated with any government body. Analysis is licensed CC BY-NC 4.0; portraits are from Wikimedia Commons under their own free licences. Corrections: open an issue on the <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub repository</a>.</p>
 </footer>
 
+<dialog id="palette" aria-label="Search everything"></dialog>
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261222c"></script>
+<script type="module" src="js/site.js?v=20261222d"></script>
 </body>
 </html>
