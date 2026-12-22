@@ -1,4 +1,5 @@
 // OWL records index: renders people, timeline, sources and document findings from /data.
+import { initExplorer, initConnections, initClaims } from './explore.js?v=20261222c';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -80,7 +81,8 @@ function showDialog(...kids) {
   const d = $('#dossier');
   d.replaceChildren(el('button', { class: 'close', type: 'button', text: 'Close' }), ...kids);
   $('.close', d).addEventListener('click', () => d.close());
-  d.showModal(); d.scrollTop = 0;
+  if (!d.open) d.showModal();
+  d.scrollTop = 0;
 }
 function openTopic(id) {
   const t = READS && READS.topics.find((x) => x.id === id); if (!t) return;
@@ -99,6 +101,7 @@ function renderTopics() {
 
 function openDossier(id) {
   const p = PEOPLE.find((x) => x.id === id); if (!p) return;
+  history.replaceState(null, '', `#person-${p.id}`);
   const quotes = (p.key_evidence || []).map((q) => el('blockquote', {}, el('div', { text: `“${q.quote}”` }),
     el('footer', {}, q.source || '', q.document_id ? ' ' : null, q.document_id ? docLink(q.document_id, q.url) : null),
     q.note ? el('footer', { text: q.note }) : null));
@@ -179,11 +182,19 @@ async function main() {
   $('input', filters).addEventListener('input', (e) => { query = e.target.value; renderPeople(); });
   $('#people-grid').addEventListener('click', (e) => { const b = e.target.closest('.person'); if (b) openDossier(b.dataset.id); });
   $('#dossier').addEventListener('click', (e) => { if (e.target.id === 'dossier') e.target.close(); });
+  $('#dossier').addEventListener('close', () => { if (location.hash.startsWith('#person-')) history.replaceState(null, '', location.pathname + location.search); });
   renderPeople();
   const missing = PEOPLE.filter((p) => !p.photo).length;
   if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because OWL found no freely licensed photo of them. Most are private individuals.`; }
   renderLedger(si);
   renderFindings(FIND);
   renderTopics();
+  const [NET, CLAIMS] = await Promise.all(['data/network.json', 'data/claims.json'].map((u) => getJSON(u).catch(() => null)));
+  const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, readItem, docLink, safeUrl, openDossier, openTopic };
+  initExplorer(ctx); initConnections(ctx); initClaims(ctx);
+  // Shared links: #person-gates opens that dossier.
+  const openShared = () => { if (location.hash.startsWith('#person-')) openDossier(location.hash.slice(8)); };
+  window.addEventListener('hashchange', openShared);
+  openShared();
 }
 main().catch((e) => { console.error(e); $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });

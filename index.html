@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261222">
+<link rel="stylesheet" href="css/site.css?v=20261222c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,8 +22,10 @@
   <nav aria-label="Sections">
     <a href="#changes">What changed</a>
     <a href="#people">People</a>
-    <a href="#documents">In the documents</a>
-    <a href="#topics">By topic</a>
+    <a href="#explore">Search findings</a>
+    <a href="#connections">Connections</a>
+    <a href="#claims">Rumors</a>
+    <a href="#documents">Documents</a>
     <a href="#timeline">Timeline</a>
     <a href="#record">Court record</a>
     <a href="#sources">Sources</a>
@@ -43,7 +45,7 @@
       <div><strong>About 2.5 million withheld</strong><span>DOJ calls them duplicates, unrelated, privileged or victim-protected. That is contested in court.</span></div>
     </div>
     <p class="lede">The figures are the Justice Department's own, from a court filing on July 2, 2026. No new bulk release has been confirmed since. A law enacted over a veto on December 17 now lets survivors, states and members of Congress sue for the rest.</p>
-    <p class="asof">Last updated December 20, 2026. Being named in a record is not evidence of wrongdoing.</p>
+    <p class="asof">Last updated December 22, 2026. Being named in a record is not evidence of wrongdoing.</p>
   </div>
 </section>
 
@@ -69,6 +71,40 @@
     <div class="tools" id="filters" role="group" aria-label="Filter people"></div>
     <ul class="people" id="people-grid" aria-live="polite"></ul>
     <p class="nophoto-note" id="nophoto-note" hidden></p>
+  </div>
+</section>
+
+<section id="explore" hidden>
+  <div class="wrap">
+    <h2>Search the findings</h2>
+    <p class="lede">Every checked finding in one place. Search the words, narrow by person, topic or kind of document, or choose a year.</p>
+    <div class="tools tools-left" id="explore-tools" role="group" aria-label="Filter findings"></div>
+    <div id="explore-years"></div>
+    <p class="count" id="explore-count" aria-live="polite"></p>
+    <div class="reads" id="explore-list"></div>
+    <p class="more"><button type="button" id="explore-more" hidden>Show more</button></p>
+  </div>
+</section>
+
+<section id="connections" hidden>
+  <div class="wrap">
+    <h2>Whose names appear together</h2>
+    <p class="lede">A line joins two people when the same email names them both. Choose a name to follow its links. Epstein is left out because he is in nearly all of them.</p>
+    <p class="caution">Sharing an email is not a friendship and not evidence of wrongdoing. Many are forwarded news stories. Lesley Groff and Larry Visoski worked for Epstein, so they link to almost everyone.</p>
+    <div class="tools tools-left" id="net-tools" role="group" aria-label="Map settings"></div>
+    <div class="net"><div id="net-map"></div><div id="net-panel" aria-live="polite"></div></div>
+    <p class="asof" id="net-method"></p>
+  </div>
+</section>
+
+<section id="claims" hidden>
+  <div class="wrap">
+    <h2>Claims and rumors</h2>
+    <p class="lede">The stories people repeat about Epstein, checked one by one. These are rumors until the record says otherwise, and most of them do not hold up.</p>
+    <div class="tools" id="claims-tools" role="group" aria-label="Filter claims"></div>
+    <div id="claims-list"></div>
+    <p class="empty" id="claims-empty" hidden>No claims match. Try another word or choose All.</p>
+    <p class="asof" id="claims-method"></p>
   </div>
 </section>
 
@@ -159,6 +195,6 @@
 </footer>
 
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261222"></script>
+<script type="module" src="js/site.js?v=20261222c"></script>
 </body>
 </html>

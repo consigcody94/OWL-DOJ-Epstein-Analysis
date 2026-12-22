@@ -1,0 +1,555 @@
+{
+ "updated": "2026-12-22",
+ "method": "Each claim is rated on what can be checked in public today. False: contradicted by evidence, or traced to a fabrication. Unproven: no good evidence either way, or accounts conflict. Partly true: a real fact sits under a bigger claim that is not shown. Documented: a record supports it. Ratings are OWL's own reading and can change.",
+ "claims": [
+  {
+   "id": "client-list",
+   "topic": "The files",
+   "status": "unproven",
+   "title": "There is a secret client list",
+   "claim": "Investigators hold a list of powerful clients and are hiding it.",
+   "shows": [
+    "A July 2025 Justice Department and FBI memo said its review \"revealed no incriminating 'client list.'\"",
+    "Epstein did keep contact books, and those are public. A name in a contact book shows that someone had a phone number, and nothing more."
+   ],
+   "gap": "The department has withheld about 2.5 million pages, and that is being fought in court. The memo describes the department's own review, which outsiders cannot check.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Epstein client list doesn't exist, DOJ says",
+     "outlet": "AP via PBS News",
+     "url": "https://www.pbs.org/newshour/politics/epstein-client-list-doesnt-exist-doj-says"
+    },
+    {
+     "title": "DOJ and FBI memo, copy in the court record (DOJ-OGR-00022166)",
+     "doc": "DOJ-OGR-00022166"
+    }
+   ]
+  },
+  {
+   "id": "blackmail-cameras",
+   "topic": "The files",
+   "status": "partly",
+   "title": "Epstein secretly filmed guests for blackmail",
+   "claim": "His homes were wired with hidden cameras, and he used the recordings to control powerful people.",
+   "shows": [
+    "Hidden cameras: documented. On February 5, 2014 Epstein wrote \"lets get three motion detected hidden cameras, that record.\" The reply, signed Larry, said they were being installed in Kleenex boxes.",
+    "Blackmail: not shown. The 2025 DOJ and FBI memo said there was \"no credible evidence found that Epstein blackmailed prominent individuals.\""
+   ],
+   "gap": "The email does not say where the cameras went or who they were meant to record.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Email about hidden cameras (EFTA01936095)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01936095.pdf",
+     "doc": "EFTA01936095"
+    },
+    {
+     "title": "DOJ and FBI memo, copy in the court record (DOJ-OGR-00022166)",
+     "doc": "DOJ-OGR-00022166"
+    }
+   ]
+  },
+  {
+   "id": "murdered",
+   "topic": "His death",
+   "status": "unproven",
+   "title": "Epstein was murdered in jail",
+   "claim": "He did not kill himself. Someone had him killed.",
+   "shows": [
+    "New York City's chief medical examiner ruled the death a suicide by hanging and stood by that ruling.",
+    "The Justice Department inspector general's 2023 report says the FBI found no criminality in how he died. It also found serious failures by jail staff."
+   ],
+   "gap": "Michael Baden, a pathologist hired by Epstein's family, said the neck fractures looked more like strangulation, and added that his observations were not conclusive. No evidence naming a killer has been made public.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Investigation of the custody of Jeffrey Epstein, report 23-085",
+     "outlet": "DOJ inspector general",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    },
+    {
+     "title": "Medical examiner dismisses doubts about Epstein autopsy",
+     "outlet": "AP via PBS News",
+     "url": "https://www.pbs.org/newshour/nation/medical-examiner-dismisses-doubts-about-epstein-autopsy"
+    }
+   ]
+  },
+  {
+   "id": "missing-minute",
+   "topic": "His death",
+   "status": "partly",
+   "title": "A minute was cut from the jail video",
+   "claim": "The government edited the footage to hide what happened.",
+   "shows": [
+    "The gap was real. The video released in July 2025 was not the original. It was a screen recording joined from two files, and 62 seconds before midnight were missing.",
+    "The FBI had already destroyed its master copy, after authorization given in 2024.",
+    "The explanation Attorney General Pam Bondi gave, a nightly system reset, was a theory the FBI specialist had not been able to test.",
+    "Footage later released by Congress includes the missing minute. News reports say it shows little beyond guards at work."
+   ],
+   "gap": "Nothing public shows that the gap hid a crime. CBS News also found that the footage does not clearly support official claims about who could have reached Epstein's tier.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Mystery of the missing minute from Epstein jail video solved",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/mystery-of-the-missing-minute-from-epstein-jail-solved/"
+    },
+    {
+     "title": "Investigation of Epstein jail video reveals new discrepancies",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-jail-video-investigation/"
+    },
+    {
+     "title": "Missing minute in jail video revealed in document dump",
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/missing-minute-jeffrey-epstein-jail-135445454.html"
+    }
+   ]
+  },
+  {
+   "id": "alive",
+   "topic": "His death",
+   "status": "false",
+   "title": "Epstein is alive",
+   "claim": "He was swapped out of the jail and has been photographed in Tel Aviv, or is playing Fortnite.",
+   "shows": [
+    "The Tel Aviv picture was made with Google's Gemini. The uncropped version carries its logo.",
+    "Fortnite said an existing player renamed their account after the files came out, and that it has no record of Epstein's email addresses."
+   ],
+   "gap": null,
+   "people": [],
+   "sources": [
+    {
+     "title": "No, this image is AI-generated",
+     "outlet": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2026/feb/06/social-media/jeffrey-epstein-tel-aviv-fake-image-ai/"
+    },
+    {
+     "title": "The most viral Epstein conspiracy theories, debunked",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-conspiracy-theories"
+    }
+   ]
+  },
+  {
+   "id": "4chan-death",
+   "topic": "His death",
+   "status": "partly",
+   "title": "4chan knew he was dead before the news did",
+   "claim": "An anonymous post proves someone had inside knowledge of a plot.",
+   "shows": [
+    "The post was real. It appeared at 8:16 a.m., about 38 minutes before ABC News broke the story.",
+    "New York's fire department looked into it and said the post did not come from an employee."
+   ],
+   "gap": "Who wrote it is not publicly known. Epstein had already been found by then, so an early post shows a leak and not a plot.",
+   "people": [],
+   "sources": [
+    {
+     "title": "News reports collected in the files, page 596 (EFTA00056410)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00056410.pdf",
+     "doc": "EFTA00056410"
+    },
+    {
+     "title": "News summary in the files, page 2 (EFTA00161051)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00161051.pdf",
+     "doc": "EFTA00161051"
+    }
+   ]
+  },
+  {
+   "id": "nassar-letter",
+   "topic": "The files",
+   "status": "false",
+   "title": "Epstein wrote to Larry Nassar about \"our president\"",
+   "claim": "A letter in the files shows Epstein confiding in another convicted abuser.",
+   "shows": [
+    "The letter is in the release, but the Justice Department said the FBI confirmed it is fake.",
+    "It was postmarked in northern Virginia three days after Epstein died in New York, and the return address did not correctly name his jail."
+   ],
+   "gap": "The department has not said who wrote it. It is a good example of why a document being in the files does not make it true.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Epstein letter to Larry Nassar is fake, Justice Department says",
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2025/12/23/larry-nassar-letter-jeffrey-epstein-trump-justice-department"
+    }
+   ]
+  },
+  {
+   "id": "intelligence",
+   "topic": "Power and money",
+   "status": "unproven",
+   "title": "Epstein worked for an intelligence agency",
+   "claim": "He was an asset of Mossad, the CIA or another service, which is why he was protected.",
+   "shows": [
+    "The best-known line, that he \"belonged to intelligence,\" comes from a 2019 column quoting an unnamed source about what Alexander Acosta said. Acosta later told Justice Department investigators under oath that he had no such knowledge.",
+    "An FBI informant report says its source was convinced that Epstein was a \"co-opted\" Mossad agent. It records a belief and gives no proof.",
+    "In 2018 Epstein told Ehud Barak \"You should make clear that I don't work for Mossad,\" with a smiley face."
+   ],
+   "gap": "He did have close ties to former officials, Barak among them. Agencies rarely confirm or deny such things, so this may never be settled.",
+   "people": [
+    "acosta",
+    "barak"
+   ],
+   "sources": [
+    {
+     "title": "Did Jeffrey Epstein belong to intelligence?",
+     "outlet": "Skeptic",
+     "url": "https://www.skeptic.com/article/did-jeffrey-epstein-belong-to-intelligence/"
+    },
+    {
+     "title": "No, the Epstein files don't show that he worked for Mossad",
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/no-the-epstein-files-dont-show-that-he-worked-for-mossad/amp/"
+    }
+   ]
+  },
+  {
+   "id": "trump-plane",
+   "topic": "Public figures",
+   "status": "documented",
+   "title": "Trump flew on Epstein's plane",
+   "claim": "Trump was a passenger, although he has said he never was.",
+   "shows": [
+    "A New York federal prosecutor wrote in January 2020 that flight records list Trump on \"at least eight flights between 1993 and 1996.\"",
+    "In January 2024 Trump wrote that he was \"never on Epstein's Plane.\""
+   ],
+   "gap": "The flights are a record of travel. The email does not accuse him of a crime, and he has not been charged with one.",
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Prosecutor email on flight records (EFTA00016732)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00016732.pdf",
+     "doc": "EFTA00016732"
+    },
+    {
+     "title": "Posts falsely claim new files show Trump visited Epstein's island 345 times",
+     "outlet": "Snopes via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/fact-check-posts-falsely-claim-181700995.html"
+    }
+   ]
+  },
+  {
+   "id": "trump-345",
+   "topic": "Public figures",
+   "status": "false",
+   "title": "Trump visited Epstein's island 345 times",
+   "claim": "New files released in June 2026 count 345 visits.",
+   "shows": [
+    "Snopes traced this to a post on X on June 6, 2026 and found no release of files at that time.",
+    "No official has presented credible evidence that Trump went to the island."
+   ],
+   "gap": null,
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Posts falsely claim new files show Trump visited Epstein's island 345 times",
+     "outlet": "Snopes via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/fact-check-posts-falsely-claim-181700995.html"
+    }
+   ]
+  },
+  {
+   "id": "birthday-letter",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Trump wrote a lewd letter for Epstein's 50th birthday",
+   "claim": "A 2003 birthday album includes a sexually suggestive letter over Trump's name.",
+   "shows": [
+    "The letter exists. Epstein's estate gave the album to the House Oversight Committee, which released it.",
+    "Trump says he did not write or sign it. A judge dismissed his defamation suit against The Wall Street Journal in October 2026, ruling that he had not shown actual malice. That is a ruling about the reporting, and not about who wrote the letter."
+   ],
+   "gap": "No public forensic finding settles who wrote it. An appeal was expected.",
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Trump lawsuit over Epstein birthday letter dismissed with prejudice",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-lawsuit-wall-street-journal-epstein-birthday-letter-dismissed/"
+    },
+    {
+     "title": "Letter and drawing from 'birthday book' released",
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/09/08/trump-epstein-birthday-book-oversight.html"
+    }
+   ]
+  },
+  {
+   "id": "clinton-island",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Bill Clinton went to Epstein's island",
+   "claim": "He was a regular visitor. Trump has said he went 28 times.",
+   "shows": [
+    "Clinton flew on Epstein's plane in 2002 and 2003. He denies ever going to the island.",
+    "Two people have said otherwise. Virginia Giuffre wrote in an unsealed memoir that she saw him there, and a former aide, Doug Band, told Vanity Fair that Clinton went once, in January 2003.",
+    "Epstein himself wrote in emails that Clinton was never on the island, while attacking an accuser's credibility. He had reasons of his own to say so.",
+    "FactCheck.org found no evidence for the figure of 28 visits."
+   ],
+   "gap": "No flight or travel record made public so far places him on the island.",
+   "people": [
+    "clinton"
+   ],
+   "sources": [
+    {
+     "title": "Trump offers no evidence for claim about Bill Clinton and Epstein island",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/08/trump-offers-no-evidence-for-claim-about-bill-clinton-and-epstein-island/"
+    },
+    {
+     "title": "Epstein email denying the visit (EFTA01747689)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01747689.pdf",
+     "doc": "EFTA01747689"
+    }
+   ]
+  },
+  {
+   "id": "gates-drafts",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Epstein had damaging secrets about Bill Gates",
+   "claim": "Emails describe affairs and a request for medication.",
+   "shows": [
+    "The text comes from notes Epstein emailed to himself in 2013. They are written as if by someone else, and nothing in them backs up the claims.",
+    "A spokesperson for Gates called the claims \"absolutely absurd and completely false.\" Gates has said he regrets the association."
+   ],
+   "gap": "The notes show what Epstein was prepared to allege. They do not show that it happened.",
+   "people": [
+    "gates"
+   ],
+   "sources": [
+    {
+     "title": "Draft note (EFTA00965766)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00965766.pdf",
+     "doc": "EFTA00965766"
+    },
+    {
+     "title": "Draft note (EFTA01965732)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01965732.pdf",
+     "doc": "EFTA01965732"
+    },
+    {
+     "title": "Bill Gates says claims in Epstein email are absurd and false",
+     "outlet": "Business Insider via AOL",
+     "url": "https://www.aol.com/articles/bill-gates-denies-allegations-epstein-230607593.html"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Epstein was behind 4chan's /pol/ board",
+   "claim": "He met the founder of 4chan, and the far-right board appeared right after.",
+   "shows": [
+    "The meeting happened. In October 2011 Epstein wrote of Christopher Poole: \"I liked him a lot. I drove him home, he is very bright.\"",
+    "Poole says he decided to add the board weeks before they met, and that it went live almost 24 hours before their first encounter."
+   ],
+   "gap": "The timing is close, and accounts differ by a day on which came first. No email found so far shows Epstein asking for the board.",
+   "people": [
+    "poole"
+   ],
+   "sources": [
+    {
+     "title": "Epstein met 4chan's founder the day before /pol/ launched",
+     "outlet": "Boing Boing",
+     "url": "https://boingboing.net/2026/02/05/epstein-met-4chans-founder-the-day-before-pol-launched.html"
+    },
+    {
+     "title": "4chan founder denies Epstein connection",
+     "outlet": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/science/was-epstein-behind-4chan-s-politically-incorrect-board/story"
+    }
+   ]
+  },
+  {
+   "id": "maxwellhill",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Ghislaine Maxwell ran a famous Reddit account",
+   "claim": "The power user u/MaxwellHill was really Maxwell.",
+   "shows": [
+    "The account, one of the most active on Reddit, went silent around her arrest in July 2020.",
+    "FBI case files list a screenshot of a post by the user, logged on July 14, 2020. That shows the theory reached the FBI. It does not show the FBI confirmed it."
+   ],
+   "gap": "The link rests on a name and on timing. OWL found no confirmation from Reddit, Maxwell or investigators.",
+   "people": [
+    "maxwell"
+   ],
+   "sources": [
+    {
+     "title": "Is Ghislaine Maxwell secretly one of the most powerful Redditors?",
+     "outlet": "Inverse",
+     "url": "https://www.inverse.com/input/culture/is-ghislaine-maxwell-secretly-one-of-the-most-powerful-redditors-of-all-time"
+    },
+    {
+     "title": "FBI evidence list, page 11 (EFTA01730634)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01730634.pdf",
+     "doc": "EFTA01730634"
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "topic": "Online",
+   "status": "false",
+   "title": "\"Pizza\" in the files is a code word, so Pizzagate was real",
+   "claim": "Hundreds of mentions of pizza are secret references to abuse.",
+   "shows": [
+    "A Mother Jones reporter went through about 1,500 mentions and told readers to \"forget the Pizzagate codes.\"",
+    "No court filing or official finding treats the word as code."
+   ],
+   "gap": null,
+   "people": [],
+   "sources": [
+    {
+     "title": "I analyzed 1,500 \"pizza\" mentions in the Epstein files",
+     "outlet": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/03/epstein-files-pizzagate-conspiracy-investigation-bannon-clinton/"
+    },
+    {
+     "title": "Is \"pizza\" an alleged code, or online delusion?",
+     "outlet": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/pizza-alleged-code-extreme-crimes-against-children-online-delusion-1777747"
+    }
+   ]
+  },
+  {
+   "id": "cannibalism",
+   "topic": "Online",
+   "status": "false",
+   "title": "The files prove ritual sacrifice and cannibalism",
+   "claim": "Documents describe ceremonies on the island.",
+   "shows": [
+    "The words do appear in the files, in unverified statements sent to investigators.",
+    "Fact-checkers found nothing in the documents that supports the claims."
+   ],
+   "gap": "The FBI records tips whether or not they are credible, so a tip in the files is not a finding.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Debunked theory: cannibalism and ritualistic sacrifice claims",
+     "outlet": "Epstein Wiki, citing Snopes",
+     "url": "https://epsteinwiki.com/knowledge-base/debunked-theory-epstein-cannibalism-and-ritualistic-sacrifice-claims/"
+    }
+   ]
+  },
+  {
+   "id": "fake-photos",
+   "topic": "Online",
+   "status": "false",
+   "title": "Viral photos show politicians with Epstein",
+   "claim": "Newly released pictures put various leaders at his parties.",
+   "shows": [
+    "Snopes reviewed eight widely shared images after the January 2026 release. All were fabricated, some of them with AI, and it found no evidence that any came from the release."
+   ],
+   "gap": "Real photos of Epstein with public figures do exist. Check where a picture came from before trusting it.",
+   "people": [],
+   "sources": [
+    {
+     "title": "8 fake images of Epstein with prominent figures we've debunked",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/collections/fake-epstein-images/"
+    }
+   ]
+  },
+  {
+   "id": "island-bones",
+   "topic": "The properties",
+   "status": "false",
+   "title": "Children's bones were found on the island",
+   "claim": "The FBI recovered remains on or near Little St. James, or under its \"temple.\"",
+   "shows": [
+    "PolitiFact traced the claim to a site known for invented stories. The FBI did search the island in August 2019, with no report of bones."
+   ],
+   "gap": null,
+   "people": [],
+   "sources": [
+    {
+     "title": "No, the 'bones of children' were not discovered",
+     "outlet": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2019/sep/04/facebook-posts/no-bones-children-were-not-discovered-jeffrey-epst/"
+    }
+   ]
+  },
+  {
+   "id": "zorro-graves",
+   "topic": "The properties",
+   "status": "unproven",
+   "title": "Two girls are buried near Zorro Ranch",
+   "claim": "A tip says two girls died and were buried near the New Mexico ranch.",
+   "shows": [
+    "The source is an anonymous 2019 email to a radio host, who passed it to the FBI.",
+    "New Mexico investigators searched the ranch on March 9, 2026, using dogs trained to find remains. As of March 24, none had been found."
+   ],
+   "gap": "The state investigation is still open. The sender has not been publicly identified.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Mystery persists at Epstein's New Mexico ranch",
+     "outlet": "ITV News",
+     "url": "https://www.itv.com/news/2026-03-24/mystery-persists-at-epsteins-new-mexico-ranch-after-search-for-human-remains"
+    }
+   ]
+  },
+  {
+   "id": "sulfuric-acid",
+   "topic": "The properties",
+   "status": "partly",
+   "title": "He bought barrels of acid to destroy evidence",
+   "claim": "Six drums of sulfuric acid went to the island in December 2018.",
+   "shows": [
+    "The order is real. A payment form dated December 6, 2018 lists six 55-gallon drums.",
+    "The same form says what it was for: \"RO Plant - LSJ.\" That is the reverse osmosis plant that makes drinking water on the island, and the payee is a seawater treatment company.",
+    "Staff emails discuss acid for the same plant in earlier years, including two drums requested in February 2017."
+   ],
+   "gap": "Nothing found so far points to any other use.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Payment form (EFTA01223565)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01223565.pdf",
+     "doc": "EFTA01223565"
+    },
+    {
+     "title": "2017 supply request (EFTA01052552)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01052552.pdf",
+     "doc": "EFTA01052552"
+    },
+    {
+     "title": "Did Epstein order sulfuric acid the day the FBI opened its probe?",
+     "outlet": "Media Bias/Fact Check",
+     "url": "https://mediabiasfactcheck.com/fact-check-did-epstein-order-sulfuric-acid-the-day-the-fbi-opened-its-probe/"
+    }
+   ]
+  },
+  {
+   "id": "dna-ranch",
+   "topic": "The properties",
+   "status": "partly",
+   "title": "He planned to seed the human race with his DNA",
+   "claim": "Zorro Ranch was going to be a baby farm.",
+   "shows": [
+    "He talked about it. In 2019 The New York Times reported, citing four people familiar with his thinking, that he told scientists and others of a plan to have women impregnated at the ranch.",
+    "The Times reported no evidence that it was ever carried out."
+   ],
+   "gap": null,
+   "people": [],
+   "sources": [
+    {
+     "title": "Epstein dreamed of a baby-making ranch",
+     "outlet": "Live Science",
+     "url": "https://www.livescience.com/66072-jeffrey-epstein-dna-eugenics.html"
+    }
+   ]
+  }
+ ]
+}

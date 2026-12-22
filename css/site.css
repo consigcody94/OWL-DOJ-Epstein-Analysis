@@ -174,6 +174,74 @@ dialog::backdrop { background: rgb(10 10 10 / 0.6); }
 .plain li { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
 .plain small { display: block; color: var(--ink-2); font-size: 0.86rem; }
 
+/* Explorer, connections, claims */
+.tools-left input[type="search"] { margin-left: 0; flex: 1 1 16rem; }
+.tools select { font: 400 1rem var(--text); padding: 0.55rem 0.6rem; border: 1.5px solid var(--ink); background: var(--sheet); color: var(--ink); border-radius: 0; max-width: 100%; }
+.tools label { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; margin-right: 1rem; }
+.tools input[type="range"] { min-width: 0; width: 9rem; padding: 0; border: 0; margin: 0; background: none; accent-color: var(--stamp); }
+.tools output { font-family: var(--mono); min-width: 3ch; }
+.years { display: flex; align-items: flex-end; gap: 2px; border-bottom: 1px solid var(--rule); }
+.years-col { flex: 1 1 0; min-width: 0; padding: 0; border: 0; background: none; color: var(--ink-2); display: flex; flex-direction: column; align-items: center; font: 400 0.75rem var(--mono); }
+.years-plot { height: 6rem; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.years-bar { display: block; width: min(100%, 24px); background: var(--stamp); border-radius: 4px 4px 0 0; }
+.years-y { padding: 0.3rem 0; }
+button.years-col:hover { background: color-mix(in srgb, var(--stamp) 12%, transparent); color: var(--ink); }
+button.years-col[aria-pressed="true"] { background: color-mix(in srgb, var(--mark) 45%, transparent); color: var(--ink); }
+button.years-col:disabled { cursor: default; background: none; }
+/* Tight charts label only every fifth year and the peak. */
+.compact .years-y, .compact .years-n { white-space: nowrap; }
+.compact .years-col:not(.tick) .years-y, .compact .years-col:not(.peak) .years-n { visibility: hidden; }
+.compact .years-y, .compact .years-n { width: 0; display: flex; justify-content: center; }
+.count { font: 600 1.3rem var(--display); margin: 1.5rem 0 1rem; }
+.reads { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0 2.5rem; }
+.reads .read { border-top: 2px solid var(--ink); min-width: 0; }
+.reads blockquote { margin: 0 0 0.5rem; padding-left: 1rem; border-left: 3px solid var(--stamp); overflow-wrap: anywhere; }
+.reads .read:focus { outline: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip { font-size: 0.85rem; padding: 0.2rem 0.55rem; border-width: 1px; text-align: left; }
+.net { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(17rem, 1fr); gap: 2rem 3rem; align-items: start; }
+#net-map svg { width: 100%; height: auto; display: block; }
+.net-link { fill: none; stroke: var(--ink-2); opacity: 0.16; }
+.net-link.off { display: none; }
+.net-link.on { stroke: var(--stamp); opacity: 0.85; }
+.net-hit { fill: transparent; }
+.net-dot { fill: var(--ink-2); stroke: var(--paper); stroke-width: 2; }
+.net-node { cursor: pointer; }
+.net-node text { font: 400 15px var(--text); fill: var(--ink-2); }
+.net-node.near text, .net-node:hover text { fill: var(--ink); font-weight: 600; }
+.net-node.near .net-dot, .net-node:hover .net-dot { fill: var(--stamp); }
+.net-node.picked .net-dot { fill: var(--stamp); stroke: var(--ink); stroke-width: 3; }
+.net-node.picked text { fill: var(--ink); font-weight: 600; text-decoration: underline; }
+.net-node:focus-visible { outline: none; }
+.net-node:focus-visible .net-hit { stroke: var(--stamp); stroke-width: 3; }
+#net-panel h3 { font-size: 1.7rem; }
+#net-panel .asof { margin: 0.4rem 0 1rem; }
+h4 { font: 600 1rem var(--display); margin: 1.5rem 0 0.5rem; }
+.net-rows { list-style: none; margin: 0; padding: 0 0.5rem 0 0; max-height: 22rem; overflow-y: auto; }
+.net-row { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1rem; padding: 0.4rem 0; border: 0; background: none; text-align: left; font-weight: 400; }
+.net-row:hover { background: none; color: var(--stamp); }
+.net-n { font-family: var(--mono); font-size: 0.88rem; }
+.net-bar { grid-column: 1 / -1; height: 6px; min-width: 3px; background: var(--stamp); border-radius: 0 4px 4px 0; }
+#claims-list { border-top: 2px solid var(--ink); }
+.claim { border-bottom: 1px solid var(--rule); }
+.claim summary { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 0.25rem 1.25rem; align-items: center; padding: 1rem 0; cursor: pointer; list-style: none; }
+.claim summary::-webkit-details-marker { display: none; }
+.claim-title { font: 600 1.3rem/1.2 var(--display); }
+.claim summary:hover .claim-title, .claim[open] .claim-title { color: var(--stamp); }
+.claim-topic { font-size: 0.88rem; color: var(--ink-2); }
+.claim-topic::after { content: "+"; display: inline-block; width: 1.2rem; text-align: right; font: 500 1.1rem var(--mono); color: var(--ink); }
+.claim[open] .claim-topic::after { content: "\2212"; }
+.verdict { font-size: 0.88rem; font-weight: 600; text-align: center; padding: 0.2rem 0.4rem; border: 1.5px solid var(--ink); }
+.v-false { border-color: var(--caution); color: var(--caution); }
+.v-unproven { border-style: dashed; border-color: var(--ink-2); color: var(--ink-2); }
+.v-partly { background: var(--mark); color: #14181f; border-color: var(--mark); }
+.v-documented { background: var(--ink); color: var(--paper); }
+.claim-body { padding: 0 0 1.5rem 8.75rem; max-width: 60rem; }
+.claim-body h4:first-child { margin-top: 0; }
+.claim-body p, .claim-body li { max-width: var(--measure); }
+.claim-body ul { margin: 0; padding-left: 1.1rem; }
+.claim-body ul.plain { padding: 0; }
+
 footer.site { padding: 2.5rem var(--gutter); color: var(--ink-2); font-size: 0.92rem; }
 footer.site p { max-width: 80ch; }
 
@@ -188,6 +256,16 @@ footer.site p { max-width: 80ch; }
   .dos .frame { max-width: 11rem; margin-bottom: 1rem; }
   .tools input { margin-left: 0; width: 100%; }
   .people { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
+  .tools select, .tools label { width: 100%; margin: 0; }
+  .tools label select { flex: 1; min-width: 0; }
+  .years-y, .years-n { width: 0; display: flex; justify-content: center; }
+  .years-col:not(.tick) .years-y, .years-col:not(.peak) .years-n { visibility: hidden; }
+  .net { grid-template-columns: minmax(0, 1fr); }
+  #net-map { display: none; }
+  .claim summary { grid-template-columns: auto 1fr; }
+  .claim-title { grid-column: 1 / -1; grid-row: 2; }
+  .claim-topic { text-align: right; }
+  .claim-body { padding-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
