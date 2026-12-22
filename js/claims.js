@@ -47,11 +47,11 @@ export function initClaims({ $, el, PEOPLE, CLAIMS, safeUrl, openDossier }) {
       safeUrl(s.url) ? link(s.url, s.title) : s.title, el('small', { text: s.outlet || 'DOJ library · released document' }))));
     const summary = el('summary', {},
       el('span', { class: 'verdict v-' + c.status, text: STATUS[c.status] }),
-      el('span', { class: 'claim-title', text: c.title }),
+      el('span', { class: 'claim-title', 'data-nosnippet': true, text: c.title }),
       el('span', { class: 'claim-topic', text: c.topic }));
     const body = el('div', { class: 'claim-body' },
       el('div', { class: 'claim-copy' },
-        el('h4', { class: 'claim-answer', text: c.answer }), el('h4', { text: 'The claim' }), el('p', { text: c.claim }),
+        el('h4', { class: 'claim-answer', text: c.answer }), el('h4', { text: 'The claim' }), el('p', { text: c.claim, 'data-nosnippet': true }),
         el('h4', { text: 'What the record shows' }), el('ul', {}, c.shows.map((text) => el('li', { text }))),
         el('h4', { text: 'Where the evidence stops' }), el('p', { text: c.gap }),
         el('h4', { text: 'Read the sources' }), sources),
@@ -61,7 +61,7 @@ export function initClaims({ $, el, PEOPLE, CLAIMS, safeUrl, openDossier }) {
         c.people.length ? el('p', { class: 'chips' }, c.people.filter((id) => name.has(id)).map((id) =>
           openDossier ? btn(name.get(id), () => openDossier(id), { class: 'chip', 'aria-haspopup': 'dialog' }) :
             link('https://owl.phosphor-os.org/#person-' + id, name.get(id)))) : null,
-        el('a', { class: 'permalink', href: '#claim-' + c.id, text: 'Link to this check' })));
+        el('a', { class: 'permalink', href: '/fact-checks/' + c.id + '/', text: 'Open the full review →' })));
     const node = el('details', { class: 'claim', id: 'claim-' + c.id }, summary, body);
     return { c, node, summary, haystack: normalize(c.title + ' ' + claimKeywords(c, CLAIMS)) };
   };

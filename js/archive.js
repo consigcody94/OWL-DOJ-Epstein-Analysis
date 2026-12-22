@@ -1,6 +1,6 @@
 // Whole-archive charts and the search-everything box.
-import { claimKeywords } from './claims.js?v=20261222f';
-import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222f';
+import { claimKeywords } from './claims.js?v=20261222g';
+import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222g';
 
 const SET_NAMES = { 98: 'FBI Vault', 99: 'House and other releases' };
 

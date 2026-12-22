@@ -616,3 +616,11 @@ button[aria-pressed=true]:not(.path-nav button, .years-col, .net-row) { backgrou
   .counts th, .counts td { padding-right: .45rem; }
   .tools input, .tools select, .tools button { max-width: 100%; }
 }
+
+.read-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .65rem 1.6rem; border-top: 1px solid var(--rule); padding-top: 1.3rem; margin-top: 1.6rem; font-size: .97rem; }
+.read-nav strong { font: .87rem var(--mono); color: var(--gold); text-transform: uppercase; letter-spacing: .04em; }
+.read-nav a { text-decoration-color: var(--line); }
+@media(max-width: 580px) {
+  .read-nav { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem .7rem; }
+  .read-nav strong, .read-nav a:first-of-type { grid-column: 1/-1; }
+}

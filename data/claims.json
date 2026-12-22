@@ -231,6 +231,7 @@
     "pizza",
     "cannibalism",
     "fake-photos",
+    "jonbenet-ramsey-photo",
     "nassar-letter",
     "page-gap",
     "4chan-death",
@@ -1872,10 +1873,53 @@
    ],
    "related": [
     "cannibalism",
-    "nassar-letter"
+    "nassar-letter",
+    "jonbenet-ramsey-photo"
    ],
    "answer": "Eight images attributed to the release were fabricated.",
    "clips": []
+  },
+  {
+   "id": "jonbenet-ramsey-photo",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Can the woman behind JonBenét Ramsey be identified as Ghislaine Maxwell?",
+   "claim": "Posts identify the woman in the background of a photo of JonBenét holding flowers as Ghislaine Maxwell.",
+   "shows": [
+    "The image with the bouquet circulated before the recent Epstein document releases. Rolling Stone traced its public appearance to an A&E documentary broadcast in April 2019. That dates the broadcast, not the occasion in the picture.",
+    "Marie Claire Australia described the partial side profile visible behind JonBenét. The identification circulating online depends on perceived resemblance. Neither report supplies a caption naming the woman or an eyewitness who identifies her.",
+    "A separate viral post in 2026 concerned a framed photograph of a child on Epstein’s shoulders. CBS News examined that claim. John Ramsey rejected the broader story when TMZ contacted him. His response does not identify the woman in the bouquet photograph."
+   ],
+   "gap": "An original caption, a photographer’s account or corroborated testimony from someone present could help establish who attended. These sources provide no verified link between Maxwell and the Ramsey family. Even a confirmed appearance in a photograph would not establish involvement in a crime.",
+   "people": [],
+   "sources": [
+    {
+     "title": "How the bouquet photograph circulated",
+     "outlet": "Rolling Stone Australia · July 2020",
+     "url": "https://au.rollingstone.com/culture/culture-news/ghislaine-maxwell-jonbenet-ramsey-murder-epstein-14132/"
+    },
+    {
+     "title": "Description of the background figure and the social media claim",
+     "outlet": "Marie Claire Australia · July 2020",
+     "url": "https://www.marieclaire.com.au/latest-news/ghislaine-maxwell-jonbenet-ramsey/"
+    },
+    {
+     "title": "A check of the separate framed photograph",
+     "outlet": "CBS News · 2026",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-conspiracy-theories/"
+    },
+    {
+     "title": "John Ramsey’s response to the viral video",
+     "outlet": "TMZ · January 2026",
+     "url": "https://www.tmz.com/2026/01/27/john-bennett-denies-jonbenet-ramsey-jeffrey-epstein-connection/"
+    }
+   ],
+   "clips": [],
+   "related": [
+    "fake-photos",
+    "maxwellhill"
+   ],
+   "answer": "The woman behind JonBenét Ramsey has not been verified as Ghislaine Maxwell."
   }
  ]
 }

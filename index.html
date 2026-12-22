@@ -3,15 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OWL | Epstein records index</title>
-<meta name="description" content="A source-labelled index of the Epstein records: what DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
+<title>Jeffrey Epstein Files Archive and Fact Checks | OWL</title>
+<meta name="description" content="Search 1,416,707 indexed Epstein records. Review flight logs, compare email mentions and check 43 claims against court filings and public sources.">
+<link rel="canonical" href="https://owl.phosphor-os.org/">
 <meta name="theme-color" content="#070f1c">
-<link rel="icon" type="image/jpeg" href="assets/owl-civic-seal.jpg">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/jpeg" href="/assets/owl-civic-seal.jpg">
+<meta property="og:site_name" content="OWL">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OWL | Epstein records index">
-<meta property="og:description" content="What DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
+<meta property="og:url" content="https://owl.phosphor-os.org/">
+<meta property="og:title" content="Jeffrey Epstein Files Archive and Fact Checks | OWL">
+<meta property="og:description" content="Search 1,416,707 indexed Epstein records. Review flight logs, compare email mentions and check 43 claims against court filings and public sources.">
+<meta property="og:image" content="https://owl.phosphor-os.org/assets/owl-civic-seal.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="OWL seal with an owl and the scales of justice">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jeffrey Epstein Files Archive and Fact Checks | OWL">
+<meta name="twitter:description" content="Search 1,416,707 indexed Epstein records. Review flight logs, compare email mentions and check 43 claims against court filings and public sources.">
+<meta name="twitter:image" content="https://owl.phosphor-os.org/assets/owl-civic-seal.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://owl.phosphor-os.org/#publisher","name":"OWL","url":"https://owl.phosphor-os.org/","logo":"https://owl.phosphor-os.org/assets/owl-civic-seal.jpg"},{"@type":"WebSite","@id":"https://owl.phosphor-os.org/#website","name":"OWL","alternateName":"OWL Epstein Records Index","url":"https://owl.phosphor-os.org/","publisher":{"@id":"https://owl.phosphor-os.org/#publisher"},"inLanguage":"en"},{"@type":"CollectionPage","name":"Jeffrey Epstein Files Archive and Fact Checks","@id":"https://owl.phosphor-os.org/#webpage","url":"https://owl.phosphor-os.org/","description":"Search 1,416,707 indexed Epstein records. Review flight logs, compare email mentions and check 43 claims against court filings and public sources.","inLanguage":"en","isPartOf":{"@id":"https://owl.phosphor-os.org/#website"}}]}</script>
 <link rel="preload" as="font" type="font/woff2" href="assets/type/geist.woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=20261222f">
+<link rel="stylesheet" href="css/site.css?v=20261222g">
+<noscript><style>
+#hero-search, #globe, #nav, #nav-toggle, #metrics, #timeline, #people, #sources .cols, .hero-actions, .overview-foot a { display:none; }
+.hero-grid { display:block; }
+</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,6 +69,7 @@
           <button type="button" id="hero-search" aria-haspopup="dialog" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg>Search records</button>
           <a href="#claims">Review claims <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg></a>
         </div>
+        <noscript><a href="/fact-checks/">Browse the fact checks</a> · <a href="/archive/">View archive totals</a> · <a href="/timeline/">Release timeline</a></noscript>
         <div class="update-date">Updated <time datetime="2026-12-22">Dec 22, 2026</time> <span>·</span> <a href="#changes">Release updates</a></div>
       </div>
       <figure id="globe">
@@ -77,23 +95,44 @@
       </figure>
     </div>
     <div id="metrics" aria-label="Index totals">
-      <a href="#archive"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 2h13l7 7v21H6zM18 2v9h8M11 17h10M11 23h10"/></svg><div><b id="m-docs">—</b><span>Indexed documents</span></div></a>
-      <a href="#explore"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m2 10 14-7 14 7-14 7zM2 16l14 7 14-7M2 22l14 7 14-7"/></svg><div><b id="m-findings">—</b><span>Findings</span></div></a>
-      <a href="#people"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M2 29v-4c0-4 3-6 7-6h6c4 0 7 2 7 6v4M22 4a6 6 0 0 1 0 12M25 20q5 1 5 6v3"/></svg><div><b id="m-people">—</b><span>People</span></div></a>
-      <a href="#claims"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7zM10 16l4 4 8-9"/></svg><div><b id="m-claims">—</b><span>Claims checked</span></div></a>
+      <a href="#archive"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 2h13l7 7v21H6zM18 2v9h8M11 17h10M11 23h10"/></svg><div><b id="m-docs">1,416,707</b><span>Indexed documents</span></div></a>
+      <a href="#explore"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m2 10 14-7 14 7-14 7zM2 16l14 7 14-7M2 22l14 7 14-7"/></svg><div><b id="m-findings">376</b><span>Findings</span></div></a>
+      <a href="#people"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M2 29v-4c0-4 3-6 7-6h6c4 0 7 2 7 6v4M22 4a6 6 0 0 1 0 12M25 20q5 1 5 6v3"/></svg><div><b id="m-people">43</b><span>People</span></div></a>
+      <a href="#claims"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7zM10 16l4 4 8-9"/></svg><div><b id="m-claims">43</b><span>Claims checked</span></div></a>
     </div>
     <p id="load-error" role="alert" hidden></p>
   </div>
 </section>
-<section id="highlights" hidden>
+<section id="highlights">
   <div class="wrap">
     <div class="assessment-head">
       <h2>Claims and rumors</h2>
       <div id="distribution" role="group" aria-label="All claims by rating"></div>
     </div>
     <div class="brief-row brief-header" aria-hidden="true"><span>Claim</span><span>Assessment</span><span>Evidence</span><span>Topic</span><span></span></div>
-    <div id="brief-items"></div>
+    <div id="brief-items">
+      <a class="brief-row" href="/fact-checks/jail-rounds/"><span class="headline" data-nosnippet>Staff falsified custody records and missed rounds</span>
+        <span class="rating tone-documented">Documented</span><span>1 source</span>
+        <span>His death</span><span aria-hidden="true">→</span></a>
+      <a class="brief-row" href="/fact-checks/immunity/"><span class="headline" data-nosnippet>The Florida deal shielded others from prosecution nationwide</span>
+        <span class="rating tone-partly">Mixed</span><span>2 sources</span>
+        <span>Power and money</span><span aria-hidden="true">→</span></a>
+      <a class="brief-row" href="/fact-checks/tunnels/"><span class="headline" data-nosnippet>Island videos establish a secret tunnel network</span>
+        <span class="rating tone-unproven">Unproven</span><span>2 sources</span>
+        <span>The properties</span><span aria-hidden="true">→</span></a>
+      <a class="brief-row" href="/fact-checks/harvard-gift/"><span class="headline" data-nosnippet>Harvard received $25 million from Epstein for one program</span>
+        <span class="rating tone-false">False</span><span>1 source</span>
+        <span>Power and money</span><span aria-hidden="true">→</span></a>
+    </div>
     <div class="overview-foot"><span>Ratings apply to each claim. Being named in a record is no evidence of wrongdoing.</span><a href="#claims">Browse all claims →</a></div>
+    <nav class="read-nav" aria-label="Research guides">
+      <strong>Reading guides</strong>
+      <a href="/fact-checks/">Epstein files fact checks</a>
+      <a href="/archive/">Archive by year</a>
+      <a href="/connections/">Email map guide</a>
+      <a href="/timeline/">Release timeline</a>
+      <a href="/sources/">Sources and methods</a>
+    </nav>
   </div>
 </section>
 
@@ -107,7 +146,7 @@
     </div>
     <div class="strip-key">
       <div><strong>About 3.5 million published</strong><span>In the DOJ Epstein Library, released December 2025 to March 2026</span></div>
-      <div><strong>A gap of about 2.5 million</strong><span>DOJ includes duplicates and unrelated material alongside withheld records. <a href="#claim-page-gap">What the difference means</a></span></div>
+      <div><strong>A gap of about 2.5 million</strong><span>DOJ includes duplicates and unrelated material alongside withheld records. <a href="/fact-checks/page-gap/">What the difference means</a></span></div>
     </div>
     <h3 class="changes-heading">What changed since July</h3>
     <div class="changes">
@@ -118,7 +157,7 @@
       <article><h3>Records that may be missing</h3><p>A newspaper analysis on December 9 listed dozens of records referenced in the files but not found in the library. DOJ disputes it; one item was later located.</p></article>
       <article><h3>Still open</h3><p>The DOJ inspector general's review, New Mexico's Zorro Ranch investigation, and cases in the United Kingdom and Norway.</p></article>
     </div>
-    <p class="more"><a href="#timeline">See each event with its source</a></p>
+    <p class="more"><a href="/timeline/">See each event with its source</a></p>
   </div>
 </section>
 
@@ -187,7 +226,7 @@
 <section id="claims" hidden>
   <div class="wrap">
     <h2>Explore all claims</h2>
-    <p class="lede">Trace a story from a YouTube discussion to the documents behind it. Each check separates what happened, what people inferred and what remains unknown.</p>
+    <p class="lede">Check a claim against the records, follow a video timestamp or <a href="/fact-checks/">browse the reading guides</a>. Each review separates evidence from inference.</p>
     <div id="claims-tools"></div>
     <div id="claims-list"></div>
     <p class="empty" id="claims-empty" hidden>No claims match. Clear the filters or try another term.</p>
@@ -288,6 +327,6 @@
 
 <dialog id="palette" aria-label="Search everything"></dialog>
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261222f"></script>
+<script type="module" src="js/site.js?v=20261222g"></script>
 </body>
 </html>

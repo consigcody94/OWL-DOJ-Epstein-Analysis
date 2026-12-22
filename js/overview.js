@@ -1,4 +1,4 @@
-import { STATUS } from './claims.js?v=20261222f';
+import { STATUS } from './claims.js?v=20261222g';
 
 export function initOverview({ $, el, PEOPLE, ARCHIVE, CLAIMS }, explorer, filterClaims) {
   const nav = $('#nav'), toggle = $('#nav-toggle'), more = $('#more-nav'), help = $('#orbit-help');
@@ -60,13 +60,14 @@ export function initOverview({ $, el, PEOPLE, ARCHIVE, CLAIMS }, explorer, filte
     legend.append(button);
   }
   $('#distribution').replaceChildren(rail, legend);
+  $('#brief-items').replaceChildren();
   const picks = ['jail-rounds', 'immunity', 'tunnels', 'harvard-gift'];
   for (const id of picks) {
     const c = claims.find(c => c.id === id);
     if (!c) continue;
     const total = c.sources.length;
     $('#brief-items').append(el('a', { class: 'brief-row', href: '#claim-' + c.id },
-      el('span', { class: 'headline', text: c.title }),
+      el('span', { class: 'headline', 'data-nosnippet': true, text: c.title }),
       el('span', { class: 'rating tone-' + c.status, text: STATUS[c.status] }),
       el('span', { text: total + (total === 1 ? ' source' : ' sources') }),
       el('span', { text: c.topic }), el('span', { 'aria-hidden': 'true', text: '→' })));

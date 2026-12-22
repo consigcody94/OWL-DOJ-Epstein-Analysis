@@ -1,8 +1,8 @@
 // OWL records index: renders people, timeline, sources and document findings from /data.
-import { initExplorer, initConnections } from './explore.js?v=20261222f';
-import { initArchive, initPalette } from './archive.js?v=20261222f';
-import { initClaims } from './claims.js?v=20261222f';
-import { initOverview } from './overview.js?v=20261222f';
+import { initExplorer, initConnections } from './explore.js?v=20261222g';
+import { initArchive, initPalette } from './archive.js?v=20261222g';
+import { initClaims } from './claims.js?v=20261222g';
+import { initOverview } from './overview.js?v=20261222g';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -159,9 +159,11 @@ function renderLedger(s) {
   const more = $('#ledger-more');
   if (rows.length > 12) { more.hidden = false; more.addEventListener('click', () => { rows.forEach((r) => (r.hidden = false)); more.hidden = true; }); }
   const item = (x, sub) => el('li', {}, safeUrl(x.url) ? el('a', { href: x.url, rel: 'noopener', text: x.title }) : x.title, el('small', { text: sub }));
-  $('#src-official').replaceChildren(...s.official_sources.map((x) => item(x, x.agency || x.source_type || '')));
+  const official = s.official_sources.filter(x => safeUrl(x.url) && new URL(x.url).hostname.endsWith('.gov'));
+  const thirdParty = [...s.official_sources.filter(x => !official.includes(x)), ...(s.external_sources || [])];
+  $('#src-official').replaceChildren(...official.map((x) => item(x, x.agency || x.source_type || '')));
   $('#src-reporting').replaceChildren(...s.credible_reporting.map((x) => item(x, [x.outlet, x.published].filter(Boolean).join(', '))));
-  $('#src-external').replaceChildren(...(s.external_sources || []).map((x) => item(x, x.main_caution || x.source_type || '')));
+  $('#src-external').replaceChildren(...thirdParty.map((x) => item(x, x.main_caution || x.source_type || '')));
 }
 
 function renderFindings(f) {
@@ -200,7 +202,7 @@ async function main() {
   renderLedger(si);
   renderFindings(FIND);
   renderTopics();
-  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222f`).map((u) => getJSON(u).catch(() => null)));
+  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222g`).map((u) => getJSON(u).catch(() => null)));
   const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, ARCHIVE, MILESTONES, readItem, docLink, safeUrl, openDossier, openTopic, openFinding };
   const explorer = initExplorer(ctx);
   initArchive(ctx, explorer);
@@ -209,7 +211,7 @@ async function main() {
   initOverview(ctx, explorer, filterClaims);
   initPalette(ctx, explorer);
   if (NET) {
-    import('./globe.js?v=20261222f').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
+    import('./globe.js?v=20261222g').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
       console.warn('Network preview unavailable', e);
       $('#globe').hidden = true;
     });
@@ -218,5 +220,10 @@ async function main() {
   const openShared = () => { if (location.hash.startsWith('#person-')) openDossier(location.hash.slice(8)); };
   window.addEventListener('hashchange', openShared);
   openShared();
+  // A section can be hidden while the initial data loads on a direct visit.
+  const entry = document.getElementById(location.hash.slice(1));
+  if (entry?.matches('main > section:not([hidden]), #compare') && !window.scrollY) {
+    entry.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }
 }
 main().catch((e) => { console.error(e); $('#load-error').hidden = false; $('#load-error').textContent = 'The index failed to load. Try reloading the page.'; $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });
