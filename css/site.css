@@ -138,10 +138,22 @@ dialog::backdrop { background: rgb(10 10 10 / 0.6); }
 .dos h3 { font-size: 1.05rem; margin: 1.6rem 0 0.5rem; padding-top: 0.6rem; border-top: 1px solid var(--rule); }
 .dos ul { margin: 0; padding-left: 1.1rem; }
 .dos li { margin-bottom: 0.4rem; }
-.dos blockquote { margin: 0 0 0.8rem; padding-left: 1rem; border-left: 3px solid var(--stamp); }
+.dos blockquote { margin: 0 0 0.8rem; overflow-wrap: anywhere; padding-left: 1rem; border-left: 3px solid var(--stamp); }
 .dos blockquote footer { font-size: 0.86rem; color: var(--ink-2); margin-top: 0.2rem; }
 .caution { border: 1.5px solid var(--caution); color: var(--caution); padding: 0.7rem 0.9rem; font-size: 0.93rem; margin: 1rem 0 0; }
 .close { position: sticky; top: 0; float: right; margin: 0.75rem; z-index: 2; }
+
+/* Document reads */
+.dos-topic { grid-template-columns: 1fr; }
+.dos-topic h2 { margin-bottom: 0.8rem; }
+.read { border-top: 1px solid var(--rule); padding: 0.9rem 0 0.4rem; }
+.read p { margin: 0 0 0.5rem; }
+.read-meta { font-size: 0.88rem; color: var(--ink-2); }
+.read-meta time { font-family: var(--mono); font-size: 0.86rem; }
+.dos .read blockquote { margin: 0 0 0.5rem; overflow-wrap: anywhere; }
+.read-note { font-size: 0.9rem; color: var(--ink-2); }
+.read-doc { font-size: 0.9rem; }
+.file-notes small { display: block; color: var(--ink-2); font-size: 0.86rem; }
 
 /* Findings */
 .findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 2rem 2.5rem; margin-top: 2.5rem; }
@@ -171,6 +183,8 @@ footer.site p { max-width: 80ch; }
   .ledger li { grid-template-columns: 1fr; }
   .ledger .src { grid-column: 1; }
   .dos { grid-template-columns: 1fr; padding: 1.25rem; }
+  .close { float: none; display: block; margin: 0.75rem 0.75rem -3.25rem auto; }
+  .dos-topic h2 { padding-right: 5.5rem; }
   .dos .frame { max-width: 11rem; margin-bottom: 1rem; }
   .tools input { margin-left: 0; width: 100%; }
   .people { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }

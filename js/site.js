@@ -39,7 +39,7 @@ const statusTag = (p) => {
   return null;
 };
 
-let PEOPLE = [], group = 'all', query = '', FIND = null;
+let PEOPLE = [], group = 'all', query = '', FIND = null, READS = null;
 
 function renderPeople() {
   const test = GROUPS.find((g) => g[0] === group)[2];
@@ -56,11 +56,56 @@ function renderPeople() {
 function section(title, kids) { return kids && kids.length ? [el('h3', { text: title }), ...kids] : []; }
 function listOf(items) { return [el('ul', {}, items.map((t) => el('li', { text: typeof t === 'string' ? t : JSON.stringify(t) })))]; }
 
+// One checked finding: what it is, what it says, the quote, and the DOJ original.
+const docLink = (id, url) => (safeUrl(url) ? el('a', { class: 'id', href: url, rel: 'noopener', text: id }) : el('span', { class: 'id', text: id }));
+function readItem(i) {
+  const who = [i.from && `From ${i.from}`, i.to && `to ${i.to}`].filter(Boolean).join(' ');
+  return el('article', { class: 'read' },
+    el('p', { class: 'read-meta' }, el('time', { text: i.date || 'No date shown' }), ` ${i.kind || 'document'}`, who ? `. ${who.charAt(0).toUpperCase()}${who.slice(1)}` : ''),
+    el('p', { text: i.summary }),
+    i.quote ? el('blockquote', { text: `“${i.quote}”` }) : null,
+    i.note ? el('p', { class: 'read-note', text: i.note }) : null,
+    el('p', { class: 'read-doc' }, docLink(i.doc, i.url)));
+}
+function readsBody(r) {
+  const n = r.items.length;
+  return [
+    r.overview ? el('p', { text: r.overview }) : null,
+    el('p', { class: 'asof', text: `${n} finding${n === 1 ? '' : 's'} from a sample of ${r.docs_read} documents, not the whole record. Summaries were written by AI and each quote was machine-checked against the scanned text.${r.held ? ` ${r.held} more ${r.held === 1 ? 'is' : 'are'} held for human review.` : ''}` }),
+    ...r.items.map(readItem),
+    r.caveats ? el('p', { class: 'read-note', text: `About this sample: ${r.caveats}` }) : null,
+  ].filter(Boolean);
+}
+function showDialog(...kids) {
+  const d = $('#dossier');
+  d.replaceChildren(el('button', { class: 'close', type: 'button', text: 'Close' }), ...kids);
+  $('.close', d).addEventListener('click', () => d.close());
+  d.showModal(); d.scrollTop = 0;
+}
+function openTopic(id) {
+  const t = READS && READS.topics.find((x) => x.id === id); if (!t) return;
+  showDialog(el('div', { class: 'dos dos-topic' }, el('div', {}, el('h2', { id: 'dos-name', text: t.title }), ...readsBody(t))));
+}
+function renderTopics() {
+  if (!READS || !READS.topics.length) return;
+  $('#topics').hidden = false;
+  $('#topics-method').textContent = READS.method;
+  $('#topic-grid').replaceChildren(...READS.topics.map((t) => el('article', { class: 'finding' },
+    el('h3', { text: t.title }), el('p', { class: 'docs', text: `${t.docs_read} documents read${t.held ? `, ${t.held} finding${t.held === 1 ? '' : 's'} held for human review` : ''}` }),
+    t.overview ? el('p', { text: t.overview }) : null,
+    el('button', { type: 'button', 'data-topic': t.id, 'aria-haspopup': 'dialog', 'aria-label': `Read ${t.items.length} findings: ${t.title}`, text: `Read ${t.items.length} findings` }))));
+  $('#topic-grid').addEventListener('click', (e) => { const b = e.target.closest('[data-topic]'); if (b) openTopic(b.dataset.topic); });
+}
+
 function openDossier(id) {
   const p = PEOPLE.find((x) => x.id === id); if (!p) return;
-  const d = $('#dossier');
   const quotes = (p.key_evidence || []).map((q) => el('blockquote', {}, el('div', { text: `“${q.quote}”` }),
-    el('footer', {}, q.source || '', q.document_id ? el('span', { class: 'id', text: `  ${q.document_id}` }) : null)));
+    el('footer', {}, q.source || '', q.document_id ? ' ' : null, q.document_id ? docLink(q.document_id, q.url) : null),
+    q.note ? el('footer', { text: q.note }) : null));
+  const fileNotes = (p.file_notes || []).map((f) => el('li', {}, f.text, ' ', docLink(f.document_id, f.backup_url),
+    el('small', { text: [f.source, f.significance].filter(Boolean).join('. ') })));
+  const reads = READS && READS.people[p.id];
+  const earlier = p['2026_revelations'] || p.key_facts;
   const docs = (p.key_documents || []).map((k) => el('li', {}, el('span', { class: 'id', text: k.id }), ` ${k.title || ''}`));
   const c = FIND && FIND.people && FIND.people[p.id];
   const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} documents in the published files contain this name in machine-read text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' A count of mentions says nothing about conduct.'),
@@ -70,9 +115,7 @@ function openDossier(id) {
     : el('p', { class: 'caution', text: p.tags.includes('principal')
         ? 'Epstein died before his 2019 federal charges were tried. The 2008 Florida plea is his only conviction.'
         : 'Not charged with a crime in connection with Epstein unless stated here. Appearing in records, contact lists or reporting is not evidence of wrongdoing.' });
-  d.replaceChildren(
-    el('button', { class: 'close', type: 'button', text: 'Close' }),
-    el('div', { class: 'dos' },
+  showDialog(el('div', { class: 'dos' },
       el('div', {}, el('div', { class: 'frame' }, portrait(p, true)),
         p.photo ? el('p', { class: 'credit' }, 'Photo: ', safeUrl(p.photo_source) ? el('a', { href: p.photo_source, rel: 'noopener', text: 'Wikimedia Commons' }) : 'Wikimedia Commons') : el('p', { class: 'credit', text: 'No freely licensed photo found.' })),
       el('div', {},
@@ -81,13 +124,13 @@ function openDossier(id) {
         statusTag(p), caution,
         ...section('Convicted of', p.charges_convicted && listOf(p.charges_convicted)),
         ...section('Role described in court records', p.role_in_enterprise && listOf(p.role_in_enterprise)),
-        ...section('What the records and reporting say', (p['2026_revelations'] || p.key_facts) && listOf(p['2026_revelations'] || p.key_facts)),
+        ...section('What the documents show', reads && readsBody(reads)),
+        ...section('Earlier summaries', earlier && [el('p', { class: 'asof', text: 'Written from reporting and earlier research. Not yet matched to a document unless an id is given.' }), ...listOf(earlier)]),
         ...section('Context', [p.context, p.notes].filter(Boolean).map((t) => el('p', { text: t }))),
         ...section('Quoted in the record', quotes),
+        ...section('OWL notes on specific files', fileNotes.length ? [el('p', { class: 'asof', text: "These are OWL's own descriptions, not quotations." }), el('ul', { class: 'file-notes' }, fileNotes)] : null),
         ...section('Key documents', docs.length ? [el('ul', {}, docs)] : null),
         ...section('In the published files', corpus.filter(Boolean)))));
-  $('.close', d).addEventListener('click', () => d.close());
-  d.showModal(); d.scrollTop = 0;
 }
 
 function renderLedger(s) {
@@ -127,7 +170,7 @@ function renderFindings(f) {
 
 async function main() {
   const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json')]);
-  FIND = await getJSON('data/corpus-findings.json').catch(() => null);
+  [FIND, READS] = await Promise.all(['data/corpus-findings.json', 'data/document-reads.json'].map((u) => getJSON(u).catch(() => null)));
   PEOPLE = pd.persons;
   const filters = $('#filters');
   filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),
@@ -138,8 +181,9 @@ async function main() {
   $('#dossier').addEventListener('click', (e) => { if (e.target.id === 'dossier') e.target.close(); });
   renderPeople();
   const missing = PEOPLE.filter((p) => !p.photo).length;
-  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because no freely licensed photo of them exists. Most are private individuals.`; }
+  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because OWL found no freely licensed photo of them. Most are private individuals.`; }
   renderLedger(si);
   renderFindings(FIND);
+  renderTopics();
 }
 main().catch((e) => { console.error(e); $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });

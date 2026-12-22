@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261220">
+<link rel="stylesheet" href="css/site.css?v=20261222">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,6 +23,7 @@
     <a href="#changes">What changed</a>
     <a href="#people">People</a>
     <a href="#documents">In the documents</a>
+    <a href="#topics">By topic</a>
     <a href="#timeline">Timeline</a>
     <a href="#record">Court record</a>
     <a href="#sources">Sources</a>
@@ -78,6 +79,15 @@
     <div class="findings" id="findings"></div>
     <div class="table-scroll"><table class="counts" id="counts" hidden></table></div>
     <p class="asof" id="documents-method"></p>
+  </div>
+</section>
+
+<section id="topics" hidden>
+  <div class="wrap">
+    <h2>What the documents say, by topic</h2>
+    <p class="lede">Findings from a sample of documents on each topic, with a checked quote and a link to the DOJ original where one is available.</p>
+    <div class="findings" id="topic-grid"></div>
+    <p class="asof" id="topics-method"></p>
   </div>
 </section>
 
@@ -149,6 +159,6 @@
 </footer>
 
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261220"></script>
+<script type="module" src="js/site.js?v=20261222"></script>
 </body>
 </html>

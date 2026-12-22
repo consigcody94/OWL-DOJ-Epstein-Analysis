@@ -12,8 +12,8 @@ This branch holds the document-reading work done in a cloud session, so it can b
 | Read every pack and write findings | Done. 627 findings, in `reads/findings.json` in the private bundle until a person has reviewed them. |
 | Machine-check every quote against its document | Done. All 627 quotes match the source text word for word (whitespace ignored). |
 | Second-pass audit for privacy and accuracy | Done. 111 flags, all applied: 102 text corrections (mostly missing dates), 7 findings removed, one whole pack among them. The flags are in the private bundle, because they describe what was removed. |
-| Show the findings on the site | **Not started.** |
-| Missing portraits | **Not started.** Needs Wikimedia Commons, which the cloud session's network did not allow. |
+| Show the findings on the site | Built locally on this branch, not deployed. 376 findings shown; 251 held for a person to review. |
+| Missing portraits | Searched Wikimedia Commons; no usable portrait found. Brunel's photo was removed because it was non-free (hotlinked from English Wikipedia). |
 | New Netlify deployment | **Not done this session.** The cloud session's network did not allow Netlify. Netlify lists the December 20 deploy on the new team (Rockille) as live with no password; the page itself could not be opened from the cloud to confirm. |
 
 ## Where the files are
@@ -130,6 +130,14 @@ Several entries cite placeholder ids such as `EFTA[Jan30-2026]`. Use the ids abo
 ## Decisions for you
 
 Which new people to add: the `x_` packs are read and ready. Decisions about private individuals are in `PRIVATE-NOTES.md` in the private bundle.
+
+## Update after the local session (December 22, 2026)
+
+Steps 0 to 3 below are done on this branch; step 4 (deploy) is not.
+
+- **Quotes:** corrected in `data/persons-database.json` and `legacy.html` against the DOJ originals or the corpus text. The Kotick and Poole quotes were credited to the wrong people. The unsupported 4chan "3 days later" claim is removed. The Trump entries are now labelled as OWL's own notes.
+- **Findings:** `tools/corpus/export_site.py` builds `data/document-reads.json` from the private `reads/findings.json`. It holds back FBI, police, grand jury, deposition and handwriting packs, four people whose presentation is undecided, and the `x_` packs, and writes them to the private `reads/review.html`. To release items after a person has read them, edit `HOLD_PACKS`, `HOLD_KIND` or `RELEASED` in that script and rerun it.
+- **Checks:** all 376 published quotes match the corpus text. Opening a small sample of DOJ originals found one wrong note (EFTA02393469), now fixed.
 
 ## Next steps
 
