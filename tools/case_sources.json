@@ -1608,6 +1608,46 @@
       ],
       "summary": "A correspondent using the name “balerina Simona” recalls a photograph of Jeffrey with a pope in his home and describes attending Mass in Geneva. The June 22 reply reads “great.”",
       "note": "The sender names no residence. The released email lists three JPEGs but shows none of them. The reply does not identify a picture."
+    },
+    "island-photos": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2018-07-31",
+      "kind": "Correspondence · Island maintenance photographs",
+      "doc": "EFTA01004333",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA02600027",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA02600177",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+          "page": 1,
+          "also": [
+            2
+          ]
+        },
+        {
+          "doc": "EFTA02600237",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+          "page": 1,
+          "also": [
+            2
+          ]
+        },
+        {
+          "doc": "EFTA02601546",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "Cashkim Bussue sent Epstein and other recipients photo lists concerning the main dock and work on a library and rusted strips. Three image numbers also appear in the June correspondence about Geneva.",
+      "note": "The July records list filenames. None identifies a photograph of a pope or establishes that the June and July images were the same."
     }
   },
   "pins": {
@@ -3564,7 +3604,8 @@
       "rome-aircraft",
       "pope-photo-offer",
       "levine-trade",
-      "geneva-photos"
+      "geneva-photos",
+      "island-photos"
     ],
     "answer": "The aircraft records support a Rome stop on May 18–20, 2003. The visible entries name neither George nor Heather Mitchell. A 2001 email mentions a photograph with the pope. The records reviewed do not show that Philip Levine received it or that it was the picture displayed in Epstein’s home.",
     "scope": "OWL checked indexed correspondence, manifests, schedules, photograph references, 1,034 records classified as flight logs and 3,438 classified as calendars. Catalogue counts include duplicates and misclassified pages. The email index returned no messages dated July 6–9, 2000 or June 25–26, 2001, and only two dated May 12–24, 2003. Neither of those two established the itinerary. The absence of an indexed message says little about travel. Redactions, handwritten entries, incomplete releases and travel by other means limit the comparison.",
@@ -4122,6 +4163,222 @@
           {
             "doc": "DOJ · Search limitations",
             "url": "https://www.justice.gov/epstein"
+          }
+        ]
+      },
+      {
+        "label": "July 31, 2018 · Sender",
+        "title": "Who sent the island photo lists?",
+        "finding": "The five records name Cashkim Bussue as sender and include Jeffrey Epstein among the recipients. Two carry the subject “LSJ Main Dock.” The other three concern reorganizing a library and replacing rusted strips. They do not name a photographer.",
+        "limit": "These are records of property correspondence. The headers establish neither who took the pictures nor where each was taken. No record cited here places George Mitchell in this correspondence.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "island-photos",
+          "Island photo lists"
+        ]
+      },
+      {
+        "label": "Main dock · Two records",
+        "title": "Which dock filenames recur?",
+        "finding": "The Data Set 9 record displays 19:39:02 UTC and lists 21 names from IMG_8452.JPG through IMG_8474.JPG, with gaps at 8454 and 8469. The Data Set 11 record displays 7:38 p.m. and has 19 readable numbers. Both include 8452 and 8474, the first two JPEG numbers in the June message.",
+        "limit": "The second text also lacks readable entries for 8453 and 8472. The time and text differences do not establish two independent sends or the deletion of any files.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Library · Three records",
+        "title": "Where does IMG_8508.JPG appear?",
+        "finding": "The 7:47 and 7:52 p.m. records each list 25 consecutive numbers, 8504 through 8528. In each, 8508 is fifth. The 8:43 p.m. text yields 23 readable numbers, including 8508. It lacks legible entries for 8505 and 8513. Times follow the printed headers.",
+        "limit": "The first two lists have the same order but different link text at every position. Some links are garbled in the release. Neither the links nor the two tasks named in the subject establish what 8508 depicts.",
+        "sources": [
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Comparison · Adjacent numbers",
+        "title": "What comes immediately before and after?",
+        "finding": "A plant bed wall update ends at 8503. The two complete library and rusted strip lists run from 8504 to 8528. The gym bathroom floor update begins at 8529. All carry Bussue’s name and the same date. The bathroom message displays 7:36 p.m. and the wall message 8:03 p.m.",
+        "limit": "Sorting by number places the library lists between two other maintenance jobs. Sorting by the displayed times reverses those outer entries. Neither order establishes when the pictures were taken, a route through the property or a common camera.",
+        "sources": [
+          {
+            "doc": "EFTA02600506",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600506.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02599993",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02599993.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "August 1, 2018 · Reply",
+        "title": "What does a reply tied to a filename look like?",
+        "finding": "Two July 31 flagpole and pool updates list IMG_8566.JPG. On August 1, Epstein’s message with the subject “???” names that file as an inline image. A reply quoting the filename describes a conduit pit by the flagpole cabana, open for checks on electrical and fiber lines. The parallel record names Brice Gordon as the respondent. Epstein answered “ok.”",
+        "limit": "The reply supplies a description for 8566 in the August exchange. It does not authenticate a July file as the same image. OWL found no comparable reply describing 8508 in the library correspondence.",
+        "sources": [
+          {
+            "doc": "EFTA02600400",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600400.pdf",
+            "page": 2
+          },
+          {
+            "doc": "EFTA02601199",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601199.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004392",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004392.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004444",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004444.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600722",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600722.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004450",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004450.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600975",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600975.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Examination of copies",
+        "title": "Is the framed photograph visible in the library?",
+        "finding": "OWL compared three public copies of each of the five records. For each record, all three copies reproduced the same scanned pages. None contained an embedded photograph or a working PDF attachment. Fifteen readable file references tested without signing in returned errors. None yielded an image for comparison.",
+        "limit": "The scans cannot establish whether the framed photograph was in the library. A failed link does not establish deletion. A dated room view or an original image reliably tied to one of these messages would permit a visual comparison.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
           }
         ]
       },

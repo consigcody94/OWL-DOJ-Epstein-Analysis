@@ -344,6 +344,8 @@ def build_cases(read, meta, titles):
             note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
             if key == 'geneva-photos':
                 note += f'<p class="cf-note"><a href="{route(report["owner"])}#geneva">Review the 2018 email and three filenames {icon("arrow")}</a></p>'
+            elif key == 'island-photos':
+                note += f'<p class="cf-note"><a href="{route(report["owner"])}#island-photos">Compare the island photo lists and the August reply {icon("arrow")}</a></p>'
             elif key in ('levine-trade', 'pope-photo-offer'):
                 note += f'<p class="cf-note"><a href="{route(report["owner"])}#levine">Review the Levine correspondence and attachment evidence {icon("arrow")}</a></p>'
             elif key in report['links']:
