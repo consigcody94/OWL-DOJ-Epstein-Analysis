@@ -73,6 +73,11 @@ a.person { text-decoration:none; }
 .cf-flight-guide summary { cursor:pointer; color:var(--stamp); font-weight:550; margin:.65rem 0 .35rem; }
 .cf-inquiry .cf-conclusion { margin:1rem 0 1.6rem; padding:.3rem 0 .3rem 1rem; border-left:3px solid var(--gold); max-width:76ch; font:500 1.32rem/1.4 var(--display); }
 .cf-question { border-block-start:1px solid var(--rule); display:grid; grid-template-columns:minmax(10rem,23%) minmax(0,1fr); gap:2rem; padding:1.6rem 0; }
+.cf-jumps { display:flex; flex-wrap:wrap; gap:0 1.3rem; margin:-.6rem 0 1.2rem; }
+.cf-jumps a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); font-weight:550; text-underline-offset:.28em; text-decoration-color:var(--gold); }
+.cf-jumps a:hover, .cf-jumps a:focus-visible { text-decoration-color:currentColor; }
+.cf-question [data-chapter] { scroll-margin-top:5rem; }
+.cf-question [data-chapter]:target span { text-decoration:underline var(--gold) 2px; text-underline-offset:.32em; }
 .cf-question h3 { font:600 1.55rem/1.13 var(--display); margin-top:.38rem; text-wrap:balance; }
 .cf-question span, .cf-route small { font:500 .78rem/1.45 var(--mono); display:block; color:var(--stamp); }
 .cf-question span { letter-spacing:.07em; text-transform:uppercase; }
@@ -201,6 +206,7 @@ a.person { text-decoration:none; }
   .cf-flight-guide { margin-bottom:.6rem; padding:.55rem .95rem; }
   .cf-flight-guide summary { list-style:none; }
   .cf-inquiry { break-before:page; }
+  .cf-jumps { display:none; }
   .cf-inquiry .cf-conclusion { font-size:12pt; margin-bottom:.75rem; }
   .cf-question { break-inside:avoid; padding:.78rem 0; gap:.4rem; grid-template-columns:1fr; }
   .cf-question h3 { margin:.1rem 0 0; font-size:14pt; }

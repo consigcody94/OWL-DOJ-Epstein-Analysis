@@ -28,7 +28,13 @@ export function prepareFile(file, modal = false) {
     });
     full.href = file.dataset.path + '#' + active.id;
   };
-  const sync = () => activate(location.hash.slice(1));
+  const chapters = [...file.querySelectorAll('[data-chapter]')];
+  const sync = () => {
+    const name = location.hash.slice(1);
+    const chapter = chapters.find(item => item.id === name);
+    activate(chapter ? chapter.closest('.cf-panel').id : name);
+    if (chapter) chapter.scrollIntoView({block: 'start', behavior: 'instant'});
+  };
   links.forEach(link => link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
     event.preventDefault();

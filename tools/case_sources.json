@@ -1556,6 +1556,35 @@
       ],
       "summary": "A message from “G. Max” to Philip Levine offers a photograph of the sender with the pope. An August 3 record shows Levine using both Ghislaine Maxwell’s full name and the shortened form. The attribution is an inference from the correspondence.",
       "note": "The September message predates the May 2003 Rome flights. It contains no photograph, date of exposure, location or reference to the Mitchells."
+    },
+    "levine-trade": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2001-09-18",
+      "kind": "Correspondence · Santa Monica photograph",
+      "doc": "EFTA00581833",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581833.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA00580430",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580430.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00581834",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581834.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA02335477",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02335477.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "A second message from “G. Max” to Philip Levine refers to a picture and a helicopter landing in Santa Monica. Levine asks who the pilot was. A later email quotes both messages together.",
+      "note": "The exchange concerns flying. No image appears in the released correspondence, and Levine does not acknowledge receiving the photograph with the pope."
     }
   },
   "pins": {
@@ -3510,10 +3539,11 @@
     "links": [
       "maxwell-travel",
       "rome-aircraft",
-      "pope-photo-offer"
+      "pope-photo-offer",
+      "levine-trade"
     ],
-    "answer": "The aircraft records point to May 18–20, 2003 for a Rome visit by Jeffrey Epstein and Ghislaine Maxwell. Neither George nor Heather Mitchell is named in the visible entries. The date and purpose of the four-person trip Maxwell described remain open.",
-    "scope": "OWL searched indexed text for names, alternate spellings, airport codes, aircraft registrations and dates. The search included 1,034 records classified as flight logs, 3,438 classified as calendars, and additional manifests, schedules, correspondence and photograph references. These are catalogue counts. They include duplicates and misclassified pages. Only two indexed emails bore dates from May 12 through May 24, 2003. Neither established the itinerary. Image review covered selected public scans and published photographs. Missing records, redactions and handwriting limit the search. A blank result cannot rule out travel on other aircraft or by other means.",
+    "answer": "The aircraft records support a Rome stop on May 18–20, 2003. The visible entries name neither George nor Heather Mitchell. A 2001 email mentions a photograph with the pope. The records reviewed do not show that Philip Levine received it or that it was the picture displayed in Epstein’s home.",
+    "scope": "OWL checked indexed correspondence, manifests, schedules, photograph references, 1,034 records classified as flight logs and 3,438 classified as calendars. Catalogue counts include duplicates and misclassified pages. The email index returned no messages dated July 6–9, 2000 or June 25–26, 2001, and only two dated May 12–24, 2003. Neither of those two established the itinerary. The absence of an indexed message says little about travel. Redactions, handwritten entries, incomplete releases and travel by other means limit the comparison.",
     "sections": [
       {
         "label": "July 24, 2025",
@@ -3522,6 +3552,10 @@
         "limit": "Asked why they went, Maxwell described a visit to the Vatican archives and a document about Henry VIII’s marriage. She did not specify the purpose of the journey, date it, identify a host or say that the four met the pope. See page 200, lines 3–20.",
         "sources": [
           "maxwell-travel"
+        ],
+        "chapter": [
+          "rome-dates",
+          "May 2003 evidence"
         ]
       },
       {
@@ -3634,11 +3668,78 @@
       },
       {
         "label": "September 17–18, 2001",
-        "title": "A photograph mentioned 20 months earlier",
-        "finding": "On September 17, Philip Levine wrote about getting close to the pope in a message quoting “G. Max.” At 11:28 UTC the next day, “G. Max” offered to trade a picture of the sender with the pope for a picture involving “Bill.” At 15:13 UTC Levine sent “Deal!” to the same display name.",
-        "limit": "An August email record contains both Ghislaine Maxwell’s full name and “G. Max.” The sequence supports attribution and a possible reply. It does not prove a photograph changed hands. The offer gives no place or date for the picture and names neither Epstein nor the Mitchells.",
+        "title": "Did Philip Levine receive the photograph?",
+        "finding": "Levine wrote about getting close to the pope. The next day, “G. Max” offered him a picture of the sender with the pope in exchange for one involving “Bill.” Levine wrote “Deal!” to the same display name.",
+        "limit": "The August 3 correspondence supports attributing “G. Max” to Ghislaine Maxwell. Levine’s reply does not identify an image or acknowledge delivery. The offer gives no date or place for the picture and mentions neither Epstein nor the Mitchells.",
         "sources": [
           "pope-photo-offer"
+        ],
+        "chapter": [
+          "levine",
+          "Levine correspondence"
+        ]
+      },
+      {
+        "label": "September 18 · 11:28:21",
+        "title": "The attachment field is blank",
+        "finding": "Two scans preserve a second email header below an unrelated message. Its date, time to the second, sender and recipient match the offer. In both copies, the line marked “X-Attachments” has no filename.",
+        "limit": "The matching details tie this header to the offer by inference. The two scans repeat the same evidence. A blank field cannot establish that no picture was ever sent, whether in that message or separately.",
+        "sources": [
+          {
+            "doc": "EFTA00581831",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581831.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580834",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580834.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334576",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334576.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "September 18 · 11:34:44",
+        "title": "The next picture concerns a helicopter",
+        "finding": "Six minutes and 23 seconds separate the two displayed “G. Max” times. The second message mentions a picture, then describes landing a helicopter in Santa Monica. Levine asks, “Where is the real pilot?” The reply quotes both the question and the landing account.",
+        "limit": "This is the clearest link between a picture and a response from Levine. It supports a conversation about flying. The released pages do not show what the picture depicted or whether a file arrived.",
+        "sources": [
+          "levine-trade"
+        ]
+      },
+      {
+        "label": "Reconstruction",
+        "title": "Why the quoted reply matters",
+        "finding": "The standalone pilot question displays 15:21:46 +0000. The quoted version shows 11:21 a.m. at −0400, consistent to the minute. Yet the response enclosing that question displays 12:00:23 +0000, earlier than the question on a common clock.",
+        "limit": "The quotation establishes which message Levine answered. The printed times alone cannot establish the order in which he received the two proposals. The later discussion of seats and luggage does not identify a papal portrait.",
+        "sources": [
+          {
+            "doc": "EFTA00580430",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580430.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581834",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581834.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581835",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581835.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581836",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581836.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          }
         ]
       },
       {
@@ -3685,10 +3786,89 @@
         ]
       },
       {
+        "label": "January 21–22, 2002",
+        "title": "Two filenames belong to a later exchange",
+        "finding": "Two copies of an email header list max.jpg and max2.jpg. The inner header reads January 21, 2002 at 22:49:59. EFTA00582003 matches that second, sender and recipient. Its text asks about a sleeping partner. Levine subsequently praises photos and mentions Duchess.",
+        "limit": "This comparison shows that the same kind of header can preserve filenames. The January text does not identify the pope. Neither file is embedded in those pages, and Levine does not name either file.",
+        "sources": [
+          {
+            "doc": "EFTA00579391",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579391.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333240",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333240.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00582003",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582003.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580440",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580440.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "February–March 2002",
+        "title": "Other photo references",
+        "finding": "Two February 5 messages run from Levine to a recipient listed as “Ghislaine Maxell.” Each labels its attachment “unnamed.” A March message suggests sending a picture with the pope, but the visible addressing fields do not identify the parties.",
+        "limit": "The February messages run in the opposite direction from the proposed trade. The March wording is a suggestion. It cannot establish who sent or received a photograph.",
+        "sources": [
+          {
+            "doc": "EFTA00582465",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582465.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00582466",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582466.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00579656",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579656.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333482",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333482.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Attachment review",
+        "title": "What survives in the releases",
+        "finding": "OWL examined 42 PDFs covering the offers, replies, matching headers and helicopter discussion, including duplicate copies. Their 44 pages contain no visible photograph or embedded file. The wider check covered 161 PDFs and 165 pages in all.",
+        "limit": "A filename on the same page can belong to another message. In EFTA00580837 a new header starts after the Levine exchange. Its time and subject match EFTA00581840. The review cannot account for missing mail or images stored separately without a link to their parent message.",
+        "sources": [
+          {
+            "doc": "EFTA00580837",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580837.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333943",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333943.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581840",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581840.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
         "label": "Photographic record",
-        "title": "Can the picture be identified?",
-        "finding": "In a May 2016 deposition, a witness recalled a photograph of Maxwell with the pope at the Palm Beach residence. TF1 later examined the framed image in DOJ file EFTA00000468 and reported that a 2003 date had circulated in the press.",
-        "limit": "Neither the recollection nor the displayed frame supplies an exposure date or a record of the Mitchells attending an audience. The 2001 offer may concern another photograph. Using the flight date to date the picture and then the picture to confirm the flight would count the same evidence twice.",
+        "title": "Can the house photograph be matched?",
+        "finding": "In a May 2016 deposition, a witness recalled a picture of Maxwell with the pope at the Palm Beach residence. TF1 identified an image of John Paul II, Epstein and Maxwell in DOJ file EFTA00000468 and traced the reported 2003 date to press coverage.",
+        "limit": "Maxwell’s 2001 offer does not say whether anyone else was in the picture. Without the offered image, a print number or a dated original, the records permit neither a visual match nor an exclusion. The offer predates the recorded May 2003 trip by about 20 months.",
         "sources": [
           {
             "doc": "Giuffre v. Maxwell · Doc. 1320-12",
@@ -3701,7 +3881,161 @@
           {
             "doc": "TF1 · File 468 review",
             "url": "https://www.tf1info.fr/international/verif-affaire-jeffrey-epstein-ces-photos-du-pape-jean-paul-ii-du-couple-donald-trump-melania-et-de-bill-clinton-sont-elles-reelles-2414243.html"
+          },
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
           }
+        ],
+        "chapter": [
+          "house-photo",
+          "House photograph"
+        ]
+      },
+      {
+        "label": "June 21–22, 2018",
+        "title": "A second account of a picture at home",
+        "finding": "A correspondent writing to “Jeffrey” recalls a picture of him with the pope in his home. The writer then describes seeing Francis in Geneva, where the Holy See records Mass that day. A reply under the same subject reads “great.”",
+        "limit": "The email lists three JPEGs and three text files. It gives no caption linking any file to the remembered picture, names no residence and does not mention Maxwell or Levine. The reply supplies no identification or date for the print.",
+        "sources": [
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02573820",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Holy See · Geneva Mass",
+            "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html"
+          }
+        ]
+      },
+      {
+        "label": "Through August 31, 2001",
+        "title": "Was there an earlier Rome flight?",
+        "finding": "OWL reviewed the departure and arrival columns on pages 1–86 of the pilot log through the August 2001 entries and compared the flight table filed in Giuffre v. Maxwell. No leg could be verified to or from Rome before September 2001.",
+        "limit": "The search included Rome, Roma, Fiumicino, Ciampino, LIRF, LIRA, FCO and CIA. Some handwriting is faint. A pilot log records aircraft movements and cannot establish every passenger’s whereabouts between flights.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 1,
+            "also": [
+              75,
+              84,
+              85,
+              86
+            ]
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 22,
+            "also": [
+              27
+            ]
+          },
+          {
+            "doc": "ENAV · Italian airports",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          }
+        ],
+        "chapter": [
+          "early-flights",
+          "Earlier flights"
+        ]
+      },
+      {
+        "label": "July 6–9, 2000",
+        "title": "Paris to Olbia, then Marrakech",
+        "finding": "Flights 1360 and 1361 place the aircraft at Olbia in Sardinia. The pilot entered JE and GM on both legs. Rows 195 and 196 of the civil exhibit identify Jeffrey Epstein and Ghislaine Maxwell. The inbound flight came from Paris on July 6. The outbound flight left for Marrakech on July 9.",
+        "limit": "The court table interprets the pilot’s log. It is not a second passenger manifest. The Holy See’s public notices for those days do not name the pair. No reviewed record connects the interval at Olbia to onward travel to Rome or a papal audience.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 75
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 22
+          },
+          {
+            "doc": "ENAV · Olbia",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          },
+          {
+            "doc": "Holy See · July calendar",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07.html"
+          },
+          {
+            "doc": "July 7 · Audiences",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/07/0432.pdf",
+            "page": 1
+          },
+          {
+            "doc": "July 8 · Audiences",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/08/0433.pdf",
+            "page": 1
+          },
+          {
+            "doc": "July 9 · Rome",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/09/0434/01566.html"
+          }
+        ]
+      },
+      {
+        "label": "June 25–26, 2001",
+        "title": "Milan or Marseille?",
+        "finding": "The handwritten destination for flight 1520 from Nice reads LIML, Milan Linate. The next line starts flight 1521 at LFML, Marseille. The court table gives Marseille as the destination on June 25 and the origin of the Paris flight on June 26.",
+        "limit": "The table lists Epstein, Maxwell and an unnamed passenger on flight 1520. It does not explain the change in airport code. Neither reading places the aircraft in Rome. The discrepancy alone cannot establish an additional flight.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 84
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 27
+          },
+          {
+            "doc": "ENAV · Milan Linate",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          },
+          {
+            "doc": "French aviation authority · Codes",
+            "url": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/FRANCE/AIRAC-2026-11-26/pdf/FR-GEN-2.4-fr-FR.pdf",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "label": "Independent date check",
+        "title": "John Paul II was in Ukraine",
+        "finding": "The Holy See’s itinerary covers June 23–27, 2001. The published homilies place John Paul II in Kyiv on June 25 and Lviv on June 26. Those are the two dates implicated by the Milan and Marseille entries.",
+        "limit": "The papal itinerary rules out a meeting with John Paul II in Rome on those two days. It leaves other dates open. Maxwell’s later account of visiting the Vatican with the Mitchells describes viewing a document and does not say they met the pope.",
+        "sources": [
+          {
+            "doc": "Holy See · Ukraine itinerary",
+            "url": "https://www.vatican.va/news_services/press/servizio/documents/viaggi/0094ucra/viaggi_santo_padre_0094ucra_itinerario_en.html"
+          },
+          {
+            "doc": "June 25 · Kyiv",
+            "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2001/documents/hf_jp-ii_hom_20010625_ucraina.html"
+          },
+          {
+            "doc": "June 26 · Lviv",
+            "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2001/documents/hf_jp-ii_hom_20010626_ucraina-beat.html"
+          },
+          "maxwell-travel"
         ]
       },
       {
@@ -3725,6 +4059,10 @@
             "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/20/0264.pdf",
             "page": 1
           }
+        ],
+        "chapter": [
+          "vatican",
+          "Vatican records"
         ]
       },
       {

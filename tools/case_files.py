@@ -43,7 +43,15 @@ def validate(url):
                           'ww3.ca2.uscourts.gov', 'media-cdn.rollcall.com',
                           'storage.courtlistener.com', 'www.dropbox.com',
                           'www.faa.gov', 'static.foxnews.com', 'assets.getkino.com',
-                          'press.vatican.va', 'www.archivioapostolicovaticano.va', 'www.tf1info.fr'}
+                          'press.vatican.va', 'www.archivioapostolicovaticano.va', 'www.tf1info.fr',
+                          'www.vatican.va', 'www.enav.it', 'www.sia.aviation-civile.gouv.fr'}
+    if p.hostname == 'www.vatican.va':
+        assert p.path.startswith(('/content/john-paul-ii/en/homilies/', '/content/francesco/en/homilies/',
+                                  '/news_services/press/servizio/documents/viaggi/'))
+    if p.hostname == 'www.enav.it':
+        assert p.path == '/en/people/looking-up/enav-sites'
+    if p.hostname == 'www.sia.aviation-civile.gouv.fr':
+        assert p.path.startswith('/media/dvd/eAIP_') and p.path.endswith('/pdf/FR-GEN-2.4-fr-FR.pdf')
     if p.hostname == 'assets.getkino.com':
         assert re.fullmatch(r'/documents/HOUSE_OVERSIGHT_\d{6}\.jpg', p.path)
     if p.hostname == 'press.vatican.va':
@@ -176,14 +184,21 @@ def load_sources(spec, reads):
 def inquiry_panel(review, records, register):
     """Render a comparison without counting possible matches as dated events."""
     items = []
+    chapters = {}
     for block in review['sections']:
+        anchor = ''
+        if 'chapter' in block:
+            slug, name = block['chapter']
+            assert re.fullmatch('[a-z-]+', slug) and slug not in chapters
+            chapters[slug] = name
+            anchor = f' id="{slug}" data-chapter tabindex="-1"'
         evidence = []
         for ref in block['sources']:
             item = records[ref] if isinstance(ref, str) else ref
             register(item)
             evidence.append(sources(item))
         assert evidence
-        route = ''
+        route_html = ''
         if 'route' in block:
             legs = []
             for leg in block['route']:
@@ -191,13 +206,16 @@ def inquiry_panel(review, records, register):
                 legs.append(f'''<li><div>{stamp(leg["date"])}<small>Trip {leg["number"]}</small></div>
 <div><b>{esc(leg["sector"])}</b><small>{esc(leg["codes"])}</small></div>
 <p>{esc(leg["record"])}</p></li>''')
-            route = f'<ol class="cf-route" aria-label="Aircraft movements">{"".join(legs)}</ol>'
+            route_html = f'<ol class="cf-route" aria-label="Aircraft movements">{"".join(legs)}</ol>'
         items.append(f'''<section class="cf-question">
-<div><span>{esc(block["label"])}</span><h3>{esc(block["title"])}</h3></div>
-<div><p>{esc(block["finding"])}</p>{route}<p class="cf-qualification">{esc(block["limit"])}</p>
+<div{anchor}><span>{esc(block["label"])}</span><h3>{esc(block["title"])}</h3></div>
+<div><p>{esc(block["finding"])}</p>{route_html}<p class="cf-qualification">{esc(block["limit"])}</p>
 <div class="cf-sources">{"".join(evidence)}</div></div></section>''')
+    jumps = ' '.join(f'<a href="{route(review["owner"])}#{key}">{esc(name)}</a>'
+                     for key, name in chapters.items())
     return f'''<div id="{review['id']}" class="cf-panel cf-inquiry" data-nosnippet>
 <h2>{esc(review["heading"])}</h2><p class="cf-conclusion">{esc(review["answer"])}</p>
+<nav class="cf-jumps" aria-label="Sections in the Rome review">{jumps}</nav>
 {"".join(items)}<p class="cf-method">{esc(review["scope"])}</p></div>'''
 
 
@@ -247,7 +265,7 @@ def build_cases(read, meta, titles):
 <link rel="preload" as="font" type="font/woff2" href="/assets/type/newsreader.woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v=20261222h">
 <link rel="stylesheet" href="/css/cases.css?v={style_version}">
-<script type="module" src="/js/cases.js?v={ASSET_VERSION}"></script>
+<script type="module" src="/js/cases.js?v={style_version}"></script>
 </head>
 <body class="case-edition">
 <a class="skip" href="#main">Skip to file</a>
@@ -302,7 +320,9 @@ def build_cases(read, meta, titles):
             if comparison:
                 assert m['compare'] in owner[person]
             note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
-            if key in report['links']:
+            if key in ('levine-trade', 'pope-photo-offer'):
+                note += f'<p class="cf-note"><a href="{route(report["owner"])}#levine">Review the Levine correspondence and attachment evidence {icon("arrow")}</a></p>'
+            elif key in report['links']:
                 note += f'<p class="cf-note"><a href="{report_url}">{esc(report["link_text"])} {icon("arrow")}</a></p>'
             timeline.append(f'''<li class="cf-entry" id="record-{key.lower()}">
 <div class="cf-date">{stamp(date)}<span>Ex. {no}</span></div>
@@ -337,6 +357,9 @@ def build_cases(read, meta, titles):
                         'static.foxnews.com':'House Oversight · Fox News mirror',
                         'assets.getkino.com':'House Oversight · Stamped scan via Kino',
                         'press.vatican.va':'Holy See Press Office · Daily bulletin',
+                        'www.vatican.va':'Holy See · Itinerary and homilies',
+                        'www.enav.it':'ENAV · Italian air navigation service',
+                        'www.sia.aviation-civile.gouv.fr':'SIA · French aeronautical information service',
                         'www.archivioapostolicovaticano.va':'Vatican Apostolic Archive · Catalogue',
                         'www.tf1info.fr':'TF1 Info · Published photograph review',
                         'ww3.ca2.uscourts.gov':'U.S. Court of Appeals · Second Circuit',
@@ -408,7 +431,7 @@ def build_cases(read, meta, titles):
 <p class="cf-method">Selected public records only. OWL used AI to summarize sampled documents and matched excerpts against machine-read text. Transcription errors are possible. Consult the linked original before relying on a passage. <a href="/sources/">Research methods</a></p>
 </article>'''
         save(path, f'{profile["name"]} — OWL research file {number}', f'{f["subject"]}. Review the chronology, cross-references and cited documents in OWL’s public records file for {profile["name"]}.',brief,True,
-             '20261223d' if inquiry else ASSET_VERSION)
+             '20261223e' if inquiry else ASSET_VERSION)
     listing = '<h1>Case file directory</h1><p>Independent research files for the 43 people in OWL’s index. Select a name to examine the record, its limits and the source documents.</p>'
     listing += '<ul class="cf-directory">' + ''.join(html for _,html in sorted(directory)) + '</ul>'
     save('/people/', 'Epstein records by person', 'A directory of OWL’s 43 public research files, with document timelines, cross-references and exhibit registers.',listing)
