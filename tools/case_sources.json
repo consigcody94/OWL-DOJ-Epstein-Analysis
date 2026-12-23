@@ -1585,6 +1585,29 @@
       ],
       "summary": "A second message from “G. Max” to Philip Levine refers to a picture and a helicopter landing in Santa Monica. Levine asks who the pilot was. A later email quotes both messages together.",
       "note": "The exchange concerns flying. No image appears in the released correspondence, and Levine does not acknowledge receiving the photograph with the pope."
+    },
+    "geneva-photos": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2018-06-21",
+      "kind": "Correspondence · Photograph at a residence",
+      "doc": "EFTA00966454",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA02573820",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+          "page": 1
+        },
+        {
+          "doc": "Holy See · Geneva Mass",
+          "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html"
+        }
+      ],
+      "summary": "A correspondent using the name “balerina Simona” recalls a photograph of Jeffrey with a pope in his home and describes attending Mass in Geneva. The June 22 reply reads “great.”",
+      "note": "The sender names no residence. The released email lists three JPEGs but shows none of them. The reply does not identify a picture."
     }
   },
   "pins": {
@@ -3540,7 +3563,8 @@
       "maxwell-travel",
       "rome-aircraft",
       "pope-photo-offer",
-      "levine-trade"
+      "levine-trade",
+      "geneva-photos"
     ],
     "answer": "The aircraft records support a Rome stop on May 18–20, 2003. The visible entries name neither George nor Heather Mitchell. A 2001 email mentions a photograph with the pope. The records reviewed do not show that Philip Levine received it or that it was the picture displayed in Epstein’s home.",
     "scope": "OWL checked indexed correspondence, manifests, schedules, photograph references, 1,034 records classified as flight logs and 3,438 classified as calendars. Catalogue counts include duplicates and misclassified pages. The email index returned no messages dated July 6–9, 2000 or June 25–26, 2001, and only two dated May 12–24, 2003. Neither of those two established the itinerary. The absence of an indexed message says little about travel. Redactions, handwritten entries, incomplete releases and travel by other means limit the comparison.",
@@ -3895,9 +3919,49 @@
       },
       {
         "label": "June 21–22, 2018",
-        "title": "A second account of a picture at home",
-        "finding": "A correspondent writing to “Jeffrey” recalls a picture of him with the pope in his home. The writer then describes seeing Francis in Geneva, where the Holy See records Mass that day. A reply under the same subject reads “great.”",
-        "limit": "The email lists three JPEGs and three text files. It gives no caption linking any file to the remembered picture, names no residence and does not mention Maxwell or Levine. The reply supplies no identification or date for the print.",
+        "title": "What did the sender actually describe?",
+        "finding": "The sender, “balerina Simona,” recalls a picture seen in Jeffrey’s home, referring to the pope by the transposed name “Paul John II.” She then describes Mass with Francis in Geneva. The email lists three JPEGs and three text files. Jeffrey’s reply says “great.”",
+        "limit": "The sender gives no caption for any attachment and names no residence. The reply does not say which part of the message it addresses. No recovered image ties this exchange to the framed photograph, the 2001 offer or the Mitchells.",
+        "sources": [
+          "geneva-photos",
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "geneva",
+          "2018 email and photos"
+        ]
+      },
+      {
+        "label": "Attribution",
+        "title": "Who used the display name?",
+        "finding": "Lithuanian public broadcaster LRT attributes two earlier exchanges to Simona Petreikė. The July 2009 discussion of a $1,031 airfare and an October 2009 offer to pay for French classes match the records below. Both use “balerina simona.”",
+        "limit": "That correspondence supports a possible identification. The June 2018 email and its reply give no surname. The records reviewed do not independently establish who operated the account in June 2018.",
+        "sources": [
+          {
+            "doc": "LRT · Earlier correspondence",
+            "url": "https://www.lrt.lt/naujienos/lietuvoje/2/2828449/surask-man-asistente-ka-atskleidzia-petreikes-ir-epsteino-susirasinejimai"
+          },
+          {
+            "doc": "EFTA01780535",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01780535.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00740670",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00740670.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Time comparison",
+        "title": "Why the date changes in the reply",
+        "finding": "The original header shows June 21 at 22:04:37 UTC. Swiss summer time adds two hours. That gives June 22 at 00:04:37 in Geneva, matching the reply’s quotation of the message at 12:04 a.m. to the minute.",
+        "limit": "The Holy See scheduled Mass at Palexpo for 17:30 on June 21 and published the homily. The timing fits the account. It does not establish the sender’s location or when any photograph was taken.",
         "sources": [
           {
             "doc": "EFTA00966454",
@@ -3910,8 +3974,154 @@
             "page": 1
           },
           {
+            "doc": "Swiss time · METAS",
+            "url": "https://www.metas.admin.ch/en/swiss-time"
+          },
+          {
+            "doc": "Holy See · Geneva programme",
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/05/15/180515b.html"
+          },
+          {
             "doc": "Holy See · Geneva Mass",
             "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html"
+          }
+        ]
+      },
+      {
+        "label": "Attachment inventory",
+        "title": "Three filenames, no recovered images",
+        "finding": "Across 24 records and 47 pages, only the June email lists all three JPEG names together. OWL counted a name once per document, including duplicate records, after allowing for capitalization, spaces and line breaks.",
+        "limit": "The counts overlap. They measure references to filenames, not distinct pictures. The email also lists ATT00001.txt, ATT00002.txt and ATT00003.txt. The scans contain no extractable copy of any of the six files.",
+        "sources": [
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1
+          }
+        ],
+        "attachments": [
+          {
+            "name": "IMG_8452.jpg",
+            "count": 11,
+            "context": "Main dock"
+          },
+          {
+            "name": "IMG_8474.jpg",
+            "count": 12,
+            "context": "Main dock"
+          },
+          {
+            "name": "IMG_8508.JPG",
+            "count": 5,
+            "context": "Library work"
+          }
+        ]
+      },
+      {
+        "label": "July 31, 2018",
+        "title": "The same names recur in property emails",
+        "finding": "A different sender lists IMG_8452.JPG and IMG_8474.JPG among photographs of the main dock. Three messages about reorganizing a library and replacing rusted strips list IMG_8508.JPG. The message headers place all of these lists on July 31.",
+        "limit": "The later records give the filenames a different context. No common file identifier or image data establishes that any July item was the corresponding June attachment. The filenames cannot tell us what Simona sent.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Duplicate records",
+        "title": "Why one search misses an underscore",
+        "finding": "OWL compared three public copies of each page. For each record, the PDFs differed in file size but produced identical page images at 120 dpi. One searchable text layer reads “IMG 8508.JPG” where the visible page shows “IMG_8508.JPG.”",
+        "limit": "Each PDF contains one image of the printed email and no embedded attachment. The matching scans represent one message and one reply. They supply no photograph for a visual comparison with the frame.",
+        "sources": [
+          {
+            "doc": "Epstein Data · EFTA00966454",
+            "url": "https://epstein-data.com/pdf/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Roll Call · EFTA00966454",
+            "url": "https://media-cdn.rollcall.com/epstein-files/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Kino · EFTA00966454",
+            "url": "https://assets.getkino.com/documents/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Epstein Data · EFTA02573820",
+            "url": "https://epstein-data.com/pdf/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Roll Call · EFTA02573820",
+            "url": "https://media-cdn.rollcall.com/epstein-files/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Kino · EFTA02573820",
+            "url": "https://assets.getkino.com/documents/EFTA02573820.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Scope of review",
+        "title": "Which messages belong together?",
+        "finding": "The reply repeats the subject and display name and quotes a matching time. Two other June 22 records under that name concern scheduling. One forwards a scheduling message to Epstein. Neither quotes the photograph account or lists these images.",
+        "limit": "OWL checked the indexed text, the released scans and available attachment and image indexes. No file could be linked to the June email for comparison. The original message with its attachments or a reliable file link would resolve what the scans omit.",
+        "sources": [
+          {
+            "doc": "EFTA02573820",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00922932",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00922932.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00477002",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00477002.pdf",
+            "page": 1
+          },
+          {
+            "doc": "DOJ · Search limitations",
+            "url": "https://www.justice.gov/epstein"
           }
         ]
       },

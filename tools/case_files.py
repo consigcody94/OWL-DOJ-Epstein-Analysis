@@ -44,7 +44,14 @@ def validate(url):
                           'storage.courtlistener.com', 'www.dropbox.com',
                           'www.faa.gov', 'static.foxnews.com', 'assets.getkino.com',
                           'press.vatican.va', 'www.archivioapostolicovaticano.va', 'www.tf1info.fr',
-                          'www.vatican.va', 'www.enav.it', 'www.sia.aviation-civile.gouv.fr'}
+                          'www.vatican.va', 'www.enav.it', 'www.sia.aviation-civile.gouv.fr',
+                          'www.lrt.lt', 'www.metas.admin.ch', 'epstein-data.com'}
+    if p.hostname == 'www.lrt.lt':
+        assert p.path.startswith('/naujienos/lietuvoje/2/2828449/')
+    if p.hostname == 'www.metas.admin.ch':
+        assert p.path == '/en/swiss-time'
+    if p.hostname == 'epstein-data.com':
+        assert re.fullmatch(r'/pdf/EFTA\d{8}\.pdf', p.path)
     if p.hostname == 'www.vatican.va':
         assert p.path.startswith(('/content/john-paul-ii/en/homilies/', '/content/francesco/en/homilies/',
                                   '/news_services/press/servizio/documents/viaggi/'))
@@ -53,9 +60,10 @@ def validate(url):
     if p.hostname == 'www.sia.aviation-civile.gouv.fr':
         assert p.path.startswith('/media/dvd/eAIP_') and p.path.endswith('/pdf/FR-GEN-2.4-fr-FR.pdf')
     if p.hostname == 'assets.getkino.com':
-        assert re.fullmatch(r'/documents/HOUSE_OVERSIGHT_\d{6}\.jpg', p.path)
+        assert re.fullmatch(r'/documents/(HOUSE_OVERSIGHT_\d{6}\.jpg|EFTA\d{8}\.pdf)', p.path)
     if p.hostname == 'press.vatican.va':
-        assert p.path.startswith('/content/salastampa/it/bollettino/pubblico/')
+        assert p.path.startswith(('/content/salastampa/it/bollettino/pubblico/',
+                                  '/content/salastampa/en/bollettino/pubblico/'))
     if p.hostname == 'www.archivioapostolicovaticano.va':
         assert p.path.startswith('/content/aav/en/')
     if p.hostname == 'www.tf1info.fr':
@@ -181,6 +189,19 @@ def load_sources(spec, reads):
     return records, owner
 
 
+def attachment_table(attachments):
+    rows = []
+    for entry in attachments:
+        assert re.fullmatch(r'IMG_\d{4}\.jpg', entry['name'], re.I)
+        assert type(entry['count']) is int and entry['count'] > 0
+        rows.append(f'''<tr><th scope="row">{esc(entry['name'])}</th>
+<td>{entry['count']}</td><td>{esc(entry['context'])}</td></tr>''')
+    return f'''<table class="cf-attachments">
+<caption>Filename references in the records reviewed</caption>
+<thead><tr><th scope="col">June filename</th><th scope="col">Records</th>
+<th scope="col">July 31 list</th></tr></thead><tbody>{''.join(rows)}</tbody></table>'''
+
+
 def inquiry_panel(review, records, register):
     """Render a comparison without counting possible matches as dated events."""
     items = []
@@ -207,9 +228,10 @@ def inquiry_panel(review, records, register):
 <div><b>{esc(leg["sector"])}</b><small>{esc(leg["codes"])}</small></div>
 <p>{esc(leg["record"])}</p></li>''')
             route_html = f'<ol class="cf-route" aria-label="Aircraft movements">{"".join(legs)}</ol>'
+        table = attachment_table(block['attachments']) if 'attachments' in block else ''
         items.append(f'''<section class="cf-question">
 <div{anchor}><span>{esc(block["label"])}</span><h3>{esc(block["title"])}</h3></div>
-<div><p>{esc(block["finding"])}</p>{route_html}<p class="cf-qualification">{esc(block["limit"])}</p>
+<div><p>{esc(block["finding"])}</p>{route_html}{table}<p class="cf-qualification">{esc(block["limit"])}</p>
 <div class="cf-sources">{"".join(evidence)}</div></div></section>''')
     jumps = ' '.join(f'<a href="{route(review["owner"])}#{key}">{esc(name)}</a>'
                      for key, name in chapters.items())
@@ -320,7 +342,9 @@ def build_cases(read, meta, titles):
             if comparison:
                 assert m['compare'] in owner[person]
             note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
-            if key in ('levine-trade', 'pope-photo-offer'):
+            if key == 'geneva-photos':
+                note += f'<p class="cf-note"><a href="{route(report["owner"])}#geneva">Review the 2018 email and three filenames {icon("arrow")}</a></p>'
+            elif key in ('levine-trade', 'pope-photo-offer'):
                 note += f'<p class="cf-note"><a href="{route(report["owner"])}#levine">Review the Levine correspondence and attachment evidence {icon("arrow")}</a></p>'
             elif key in report['links']:
                 note += f'<p class="cf-note"><a href="{report_url}">{esc(report["link_text"])} {icon("arrow")}</a></p>'
@@ -355,7 +379,10 @@ def build_cases(read, meta, titles):
                         'www.govinfo.gov':'Congressional Record · U.S. Senate' if '/GPO-CRECB-' in url else 'U.S. District Court · S.D. Florida',
                         'www.faa.gov':'Federal Aviation Administration',
                         'static.foxnews.com':'House Oversight · Fox News mirror',
-                        'assets.getkino.com':'House Oversight · Stamped scan via Kino',
+                        'assets.getkino.com':'DOJ · Copy via Kino' if url.endswith('.pdf') else 'House Oversight · Stamped scan via Kino',
+                        'www.lrt.lt':'LRT · Lithuanian public broadcaster',
+                        'www.metas.admin.ch':'METAS · Swiss Federal Institute of Metrology',
+                        'epstein-data.com':'DOJ · Copy via Epstein Data',
                         'press.vatican.va':'Holy See Press Office · Daily bulletin',
                         'www.vatican.va':'Holy See · Itinerary and homilies',
                         'www.enav.it':'ENAV · Italian air navigation service',
@@ -366,7 +393,7 @@ def build_cases(read, meta, titles):
                         'oig.justice.gov':'DOJ Office of the Inspector General',
                         'storage.courtlistener.com':'U.S. District Court · S.D.N.Y. · RECAP copy',
                         'www.dropbox.com':'House Oversight · Original page scan',
-                        'media-cdn.rollcall.com':'House Oversight · Roll Call mirror'}[urlsplit(url).hostname]
+                        'media-cdn.rollcall.com':'DOJ · Copy via Roll Call' if '/epstein-files/EFTA' in url else 'House Oversight · Roll Call mirror'}[urlsplit(url).hostname]
             if 'folio' in m:
                 provider += f' · Page {m["folio"]} of {m["length"]} · File begins at ' + esc(m['first'])
             page_links = ''.join(cite(m, p, f'p. {p}') for p in sorted(all_pages))
@@ -431,7 +458,7 @@ def build_cases(read, meta, titles):
 <p class="cf-method">Selected public records only. OWL used AI to summarize sampled documents and matched excerpts against machine-read text. Transcription errors are possible. Consult the linked original before relying on a passage. <a href="/sources/">Research methods</a></p>
 </article>'''
         save(path, f'{profile["name"]} — OWL research file {number}', f'{f["subject"]}. Review the chronology, cross-references and cited documents in OWL’s public records file for {profile["name"]}.',brief,True,
-             '20261223e' if inquiry else ASSET_VERSION)
+             '20261223f' if inquiry else ASSET_VERSION)
     listing = '<h1>Case file directory</h1><p>Independent research files for the 43 people in OWL’s index. Select a name to examine the record, its limits and the source documents.</p>'
     listing += '<ul class="cf-directory">' + ''.join(html for _,html in sorted(directory)) + '</ul>'
     save('/people/', 'Epstein records by person', 'A directory of OWL’s 43 public research files, with document timelines, cross-references and exhibit registers.',listing)
