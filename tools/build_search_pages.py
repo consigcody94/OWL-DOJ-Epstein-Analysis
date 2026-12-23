@@ -14,56 +14,56 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://owl.phosphor-os.org'
 SEAL = '/assets/owl-civic-seal.jpg'
-VERSION = '20261222g'
+VERSION = '20261222h'
 NAV = {'/fact-checks/': 'Fact checks', '/archive/': 'Archive', '/connections/': 'Connections',
        '/timeline/': 'Timeline', '/sources/': 'Sources'}
 LABELS = {'documented': 'Documented', 'partly': 'Mixed', 'unproven': 'Unproven', 'false': 'False'}
 # Neutral, hand-edited search titles. Names and allegations in the claim under
 # review are never automatically used for headlines or sharing previews.
 TITLES = {
-    'jonbenet-ramsey-photo': 'Who is behind JonBenét Ramsey in the bouquet photo?',
-    'immunity': 'Who did Epstein’s Florida plea deal protect?',
-    'victim-notice': 'Were victims consulted about Epstein’s Florida deal?',
-    'work-release': 'Who approved Epstein’s work release in Florida?',
-    'intelligence': 'The source of the Epstein intelligence claim',
-    'passport': 'What did prosecutors say about Epstein’s second passport?',
-    'blackmail-cameras': 'What the Epstein camera email establishes',
-    'harvard-gift': 'How much did Epstein give Harvard’s research program?',
-    'academic-access': 'Epstein’s visits to Harvard after his conviction',
-    'bank-risk': 'When did bank staff flag Epstein as high risk?',
-    'fees': 'Why do the totals for Leon Black’s payments differ?',
-    'client-list': 'Is there a verified Epstein client list?',
-    'page-gap': 'Why do the Epstein files page totals differ?',
-    'logs': 'How to read Epstein’s flight logs and count trips',
-    'musk-island': 'Elon Musk and Epstein’s island invitation records',
-    'trump-plane': 'What do Epstein’s flight records show about Trump?',
-    'trump-345': 'Checking the viral 345 figure against flight logs',
-    'birthday-letter': 'Why the Epstein birthday note’s authorship is disputed',
-    'clinton-island': 'Bill Clinton and Little St. James travel accounts',
-    'gates-drafts': 'What Epstein’s draft emails about Bill Gates show',
-    'nassar-letter': 'How DOJ assessed the letter addressed to Larry Nassar',
-    'temple': 'The striped building on Little St. James in planning records',
-    'tunnels': 'What do the Little St. James videos show about tunnels?',
-    'sulfuric-acid': 'Epstein’s island water plant and the sulfuric acid order',
-    'island-bones': 'How a false island discovery story spread',
-    'zorro-graves': 'What did New Mexico confirm about the Zorro Ranch search?',
-    'dna-ranch': 'What reporting established about Epstein’s ranch proposal',
-    'watch': 'When did Epstein’s suicide watch end?',
-    'jail-rounds': 'Missed checks at the jail on the night Epstein died',
-    'camera-failure': 'Which jail cameras recorded the night Epstein died?',
-    'orange': 'The orange shape in the Epstein jail footage',
-    'missing-minute': 'The missing minute in the Epstein jail video',
-    'will': 'When did Jeffrey Epstein sign his will?',
-    'fractures': 'What can the reported hyoid fracture establish?',
-    'murdered': 'What was the official finding on Epstein’s death?',
-    '4chan-death': 'When did the 4chan post about Epstein appear?',
-    'alive': 'Checking the viral Tel Aviv image and Fortnite account',
-    'pol': 'What the Epstein emails show about 4chan’s history',
-    'maxwellhill': 'What is known about the MaxwellHill account?',
-    'pizza': 'How to interpret the pizza references in Epstein’s emails',
-    'jerky': 'What the surrounding emails say about jerky',
-    'cannibalism': 'Unverified reports in the Epstein files',
-    'fake-photos': 'How eight viral Epstein images were checked',
+    'immunity': 'Scope of the 2007 Florida agreement',
+    'victim-notice': 'Notice to victims before execution of the agreement',
+    'work-release': 'Authority for Epstein’s work release',
+    'intelligence': 'Alleged direction by an intelligence service',
+    'passport': 'The Austrian passport and evidence of use',
+    'blackmail-cameras': 'Concealed cameras and alleged blackmail',
+    'harvard-gift': 'Amount of the founding gift to Harvard',
+    'academic-access': 'University access after the 2008 conviction',
+    'bank-risk': 'Notice of risk to bank compliance personnel',
+    'fees': 'Accounting for payments by Leon Black',
+    'client-list': 'Existence of an authenticated client list',
+    'page-gap': 'The difference between collected and released page totals',
+    'logs': 'Counting flight segments and island visits',
+    'musk-island': 'Elon Musk’s correspondence and proposed island travel',
+    'trump-plane': 'Donald Trump’s inclusion in aircraft passenger records',
+    'trump-345': 'The asserted count of 345 island visits by Donald Trump',
+    'birthday-letter': 'Authorship of the disputed birthday album page',
+    'clinton-island': 'Disputed accounts of Bill Clinton’s island travel',
+    'gates-drafts': 'Evidentiary value of Epstein’s drafts concerning Bill Gates',
+    'nassar-letter': 'Authentication of the letter addressed to Larry Nassar',
+    'temple': 'Intended and actual use of the striped island building',
+    'tunnels': 'Evidence of a continuous underground route',
+    'sulfuric-acid': 'The December 2018 sulfuric acid requisition',
+    'island-bones': 'The purported announcement of human remains on the island',
+    'zorro-graves': 'Status of the Zorro Ranch burial allegation',
+    'dna-ranch': 'Evidence concerning the proposal attributed to Epstein at Zorro Ranch',
+    'watch': 'Custodial supervision in effect on August 10, 2019',
+    'jail-rounds': 'Required rounds and the accuracy of custody records',
+    'camera-failure': 'Extent of the recording failure at MCC New York',
+    'orange': 'Identification of the orange figure in surveillance footage',
+    'missing-minute': 'The 62-second interval in the public jail recording',
+    'will': 'Execution of the will and disposition of the residuary estate',
+    'fractures': 'Significance of the reported hyoid fracture',
+    'murdered': 'Official determination and competing accounts of Epstein’s death',
+    '4chan-death': 'Chronology of the anonymous report of Epstein’s death',
+    'alive': 'Authentication of the Tel Aviv image and Fortnite account',
+    'pol': 'Chronology of Epstein’s contact with Christopher Poole',
+    'maxwellhill': 'Attribution of the MaxwellHill account',
+    'pizza': 'Interpretation of references to pizza in the correspondence',
+    'jerky': 'Context of references to jerky in the correspondence',
+    'cannibalism': 'Verification of allegations in publicly submitted material',
+    'fake-photos': 'Provenance of eight disputed photographs',
+    'jonbenet-ramsey-photo': 'Identification of the woman in the JonBenét Ramsey photograph',
 }
 
 
@@ -109,7 +109,7 @@ def tag(c):
 def item(key):
     c = claims[key]
     return (f'<li><a class="check-line" href="{path(key)}"><span><b>{escape(TITLES[key])}</b>'
-            f'<small>{escape(c["answer"])}</small></span><span aria-hidden="true">→</span></a></li>')
+            f'<small>{escape(c["answer"])}</small></span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a></li>')
 
 
 def meta(route, title, description, kind='CollectionPage', citations=None):
@@ -145,7 +145,7 @@ def meta(route, title, description, kind='CollectionPage', citations=None):
     return f'''<title>{escape(page_title)}</title>
 <meta name="description" content="{escape(description)}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#070f1c">
+<meta name="theme-color" content="#0b162b">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/jpeg" href="{SEAL}">
 <meta property="og:site_name" content="OWL">
@@ -179,6 +179,7 @@ def page(route, title, description, body, section, citations=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {meta(route, title, description, 'Article' if article else 'CollectionPage', citations)}
+<link rel="preload" as="font" type="font/woff2" href="/assets/type/newsreader.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/type/geist.woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v={VERSION}">
 <link rel="stylesheet" href="/css/reading.css?v={VERSION}">
@@ -195,7 +196,7 @@ def page(route, title, description, body, section, citations=None):
 {body}
 </main>
 <footer class="wrap"><a href="/">OWL Epstein records index</a><a href="/sources/">Method and corrections</a>
-<p>Independent public records research. A name in a record alone establishes no wrongdoing.</p></footer>
+<p>OWL conducts independent research on public records. Its assessments carry no judicial authority and do not constitute legal advice.</p></footer>
 </body>
 </html>
 '''
@@ -217,31 +218,33 @@ def review(key, c):
         clips.append(f'<li>{link(url, text)}<small>{escape(clip["note"])}</small></li>')
     video_box = ''
     if clips:
-        video_box = f'''<div data-nosnippet><h2>Watch in context</h2>
-<p class="muted">These clips show how the claim circulated. Timestamps are approximate.</p>
+        video_box = f'''<div data-nosnippet><h2>Video references</h2>
+<p class="muted">Citations identify where a proposition was discussed or disputed. Times are approximate.</p>
 <ul class="refs">{''.join(clips)}</ul></div>'''
     record = ''.join(f'<p>{escape(x)}</p>' for x in c['shows'])
     related = ''.join(item(i) for i in c['related'])
-    description = c['answer'] + ' Read the evidence and its limits in OWL’s review of the Epstein files.'
-    body = f'''<p class="answer">{escape(c['answer'])}</p>
-<div class="by">Reviewed by OWL <span>·</span> <time datetime="{published}">{published:%B %d, %Y}</time></div>
+    description = c['answer']
+    body = f'''<div class="by">Record analysis by OWL <span>·</span> <time datetime="{published}">{published:%B %d, %Y}</time></div>
 <div class="columns">
   <article>
     <div class="claim-box" data-nosnippet>
-      <div class="label">Claim under review {tag(c)}</div>
+      <div class="label">Question presented</div>
       <p>{escape(c['claim'])}</p>
     </div>
-    <h2>What the records show</h2>{record}
-    <h2>Where the evidence stops</h2><p>{escape(c['gap'])}</p>
+    <h2>Short answer</h2>
+    <p class="answer">{escape(c['answer'])}</p>
+    <div class="label">OWL assessment of the claim {tag(c)}</div>
+    <h2>Record and analysis</h2>{record}
+    <h2>Limits of the evidence</h2><p>{escape(c['gap'])}</p>
     <a class="go" href="/#claim-{key}">Open in the interactive index →</a>
   </article>
   <aside>
-    <h2>Check the sources</h2><ol class="refs">{''.join(refs)}</ol>
+    <h2>Authorities and sources</h2><ol class="refs">{''.join(refs)}</ol>
     {video_box}
-    <a href="/sources/#ratings">How OWL assigns ratings</a>
+    <a href="/sources/#ratings">Basis for OWL’s assessments</a>
   </aside>
 </div>
-<h2>Related questions</h2><ul class="checks">{related}</ul>'''
+<h2>Related issues</h2><ul class="checks">{related}</ul>'''
     page(path(key), TITLES[key], description, body, c['topic'], [s['url'] for s in c['sources']])
 
 
@@ -256,11 +259,11 @@ def directory():
         groups.append(f'''<div class="guide-group" id="group-{i}">
 <div><div class="label">{escape(t["label"])}</div><h2>{escape(t["title"])}</h2>
 <p>{escape(t["summary"])}</p></div><ul class="checks">{rows}</ul></div>''')
-    intro = f'Explore {len(claims)} checks against {len(refs)} sources, covering the Florida plea deal, flight logs, jail video, financial records and viral images.'
+    intro = f'OWL examines {len(claims)} propositions in light of {len(refs)} sources. The issues concern the Florida agreement, travel, custodial supervision, financial transactions and the authenticity of images.'
     body = f'''<p class="intro">{intro}</p>
 <div class="badges">{counts}</div>
-<p class="muted">A check may appear in more than one topic. Each counts once in the totals.
-<a href="/sources/#ratings">How ratings work</a></p>
+<p class="muted">Each assessment counts once, irrespective of the number of subjects under which it appears.
+<a href="/sources/#ratings">Assessment criteria</a></p>
 <nav class="jump" aria-label="Topics">{''.join(menu)}</nav>
 {''.join(groups)}
 <a class="go" href="/#claims">Filter by video or rating →</a>'''
@@ -289,14 +292,14 @@ def archive_page():
     assert sum(n for _, n in years) == dated and sum(n for _, n in groups) == total
     stats = pair('Documents', total) + pair('Dated', dated) + pair('Undated', total - dated)
     moments = ''.join(item(s) for s in ('page-gap','client-list','logs'))
-    body = f'''<p class="intro">How many documents are in the public Epstein files? OWL counts documents in a third-party index of Justice Department releases. A single document can contain many pages.</p>
+    body = f'''<p class="intro">This inventory covers documents listed in a third-party index of Justice Department disclosures. A document may comprise several pages. The figures therefore cannot be compared directly with the Department’s published page totals.</p>
 <div class="numbers">{stats}</div>
 <div class="columns"><article>
 {rows_table('Records by type',('Document type','Documents'), sorted(groups,key=lambda x: -x[1]))}
-<h2>How to read these counts</h2><p>{escape(archive["method"])}</p>
-<p>The year table omits undated documents. Its dates describe the records themselves. A release can contain documents spanning decades.</p>
+<h2>Scope and counting method</h2><p>{escape(archive["method"])}</p>
+<p>The annual table uses the date attributed to each record, irrespective of its release date. It excludes undated records.</p>
 <a class="go" href="/#archive">Explore by year and type →</a>
-<h2>Questions about the records</h2><ul class="checks">{moments}</ul>
+<h2>Related analyses</h2><ul class="checks">{moments}</ul>
 </article><aside>
 {rows_table('Dated records',('Year','Documents'),years)}
 <p><a href="/data/archive.json">Download archive totals (JSON)</a></p>
@@ -319,22 +322,22 @@ def network_page():
     assert all(a in ids and b in ids and n >= floor for a,b,n,_ in links)
     assert len({frozenset((a,b)) for a,b,_,_ in links}) == len(links)
     stats = pair('Tracked names', len(ids)) + pair('Name pairs',len(links)) + pair('Years',len(years))
-    body = f'''<p class="intro">The globe maps names that appear in the same email records. A link can come from a forwarded news story. It does not establish personal contact or wrongdoing.</p>
+    body = f'''<p class="intro">The map identifies references to two persons in the same email. A forwarded press account may supply both references. Their occurrence alone establishes neither personal contact nor misconduct.</p>
 <div class="numbers">{stats}</div>
 <div class="columns"><article>
-<h2>What does a line mean?</h2>
-<p>Each dot represents one tracked person. Larger dots mean more indexed emails mention that person. A line appears when at least {floor} emails mention both names in the selected period. Brighter lines indicate more shared mentions.</p>
-<p>Positions separate the dots on the sphere. They carry no geographic information. Dragging the globe changes the viewing angle. Choosing a year changes which records count.</p>
+<h2>Basis for inclusion</h2>
+<p>Each point represents one person. Its size reflects the number of indexed emails naming that person. A line joins two names when at least {floor} emails in the selected period refer to both. Line weight and darkness increase with the number of such records.</p>
+<p>Positions on the globe serve solely to separate names. They convey no information about residence, travel or location. Rotation changes the viewing angle only.</p>
 <a class="go" href="/#connections">Explore the connections map →</a>
-<h2>What changes when you choose a year?</h2>
-<p>A person with just one mention can appear without a line. A pair with two mentions in one year and one the following year appears in the combined view only. The combined view also includes undated records.</p>
-<p>The same pair can appear in several years. Adding yearly counts would count some pairs more than once.</p>
+<h2>Effect of the reporting period</h2>
+<p>A name may appear without a qualifying pair. Two shared references in one year and one in the next satisfy the three-record threshold only in the aggregate. The aggregate also includes undated records.</p>
+<p>A pair may qualify in multiple years. Summing the annual counts would count that pair more than once.</p>
 <h2>Scope of the index</h2>
 <p>Epstein is excluded from the comparison because his name appears throughout the material. Other people can appear repeatedly through work, correspondence or press coverage.</p>
 <p>{escape(network['method'])}</p>
 <p><a href="/data/network.json">Download the public network totals (JSON)</a></p></article>
 <aside>{rows_table('Globe totals by year',('Year','Names','Pairs'),yearly)}</aside></div>'''
-    page('/connections/', 'How to read the Epstein email connections map',
+    page('/connections/', 'Epstein email records and shared references',
          'Check the number of names and shared mentions by year. Learn what lines in OWL’s email network mean and why a shared mention cannot establish contact.',
          body, 'Connections')
 
@@ -351,7 +354,7 @@ def timeline_page():
 {link(s["url"],s["title"])}</div></li>''')
     page('/timeline/', 'Epstein files release and litigation timeline',
          'Follow the DOJ and congressional releases, legal challenges and court decisions in date order. Each event links to its official record or reporting.',
-         f'''<p class="intro">Follow the public releases and disputes over access, newest first. A complaint records what a party alleges. Only a ruling tells you what a court decided.</p>
+         f'''<p class="intro">This chronology presents the disclosures and related proceedings in reverse date order. A complaint sets out a party’s allegations. An order resolves only the issues the court addresses. A stay may suspend enforcement pending review.</p>
 <ol class="chronology">{''.join(entries)}</ol><a class="go" href="/archive/">See archive counts by year →</a>''',
          'Timeline')
 
@@ -365,18 +368,18 @@ def source_page():
             by = s.get('agency') or s.get('outlet') or s.get('source_type') or ''
             rows.append(f'<li>{link(s["url"],s["title"])}<small>{escape(by)}</small></li>')
         return '<ul class="refs">' + ''.join(rows) + '</ul>'
-    body = f'''<p class="intro">Start with the issuing agency or court. Use reporting to follow events, then check the underlying filing or document before drawing a conclusion.</p>
+    body = f'''<p class="intro">OWL gives priority to the underlying instrument, filing or judicial decision. Agency statements describe the agency’s position. Reporting supplies context and may identify material that warrants further examination.</p>
 <div class="columns"><article>
-<h2 id="ratings">How OWL checks claims</h2><p>{escape(data['method'])}</p>
-<p>A filing establishes what was filed. Allegations in a complaint and statements repeated in an email still require independent evidence. Every review links to its sources and explains what remains uncertain.</p>
+<h2 id="ratings">Criteria for assessing claims</h2><p>{escape(data['method'])}</p>
+<p>The filing of a complaint establishes that a party made an allegation. Its truth remains a separate question. Testimony records a witness’s account. A judicial finding reflects the court’s determination of a particular issue. OWL identifies the basis and limits of each assessment.</p>
 <a class="go" href="/fact-checks/">Browse the evidence reviews →</a>
-<h2>How videos were selected</h2><p>{escape(data['sample'])}</p>
-<p>A video is a starting point for a question. The assessments rely on the sources linked in each check. The following search terms defined the sample.</p>
+<h2>Selection and review of video commentary</h2><p>{escape(data['sample'])}</p>
+<p>Video references identify statements under review, including objections and rebuttals. Each assessment rests on the records cited in that review. The search terms below define the sample.</p>
 <ul data-nosnippet>{''.join('<li>'+escape(q)+'</li>' for q in data['queries'])}</ul>
-<h2>How the archive was counted</h2><p>{escape(archive['method'])}</p>
+<h2>Scope of the document index</h2><p>{escape(archive['method'])}</p>
 <p><a href="https://github.com/rhowardstone/Epstein-research-data">Third-party document index</a> · <a href="https://epstein-docs.github.io/all-documents/">Independent document mirror</a> · <a href="/archive/">Archive totals</a> · <a href="/connections/">Email map methodology</a></p>
 <h2>Corrections and privacy</h2>
-<p>OWL is an independent research project. To suggest a correction, include the public page URL, the passage in question and a public source or document identifier. Leave out private contact details, identifying information about survivors and unpublished records.</p>
+<p>A request for correction should identify the public page, the disputed passage and a public authority or document identifier. Exclude personal contact information, identifying details of survivors and unpublished material.</p>
 <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis/issues">Open the public corrections tracker ↗</a>
 </article><aside><h2>Official records</h2>{refs('official_sources')}<h2>Reporting</h2>{refs('credible_reporting')}</aside></div>'''
     page('/sources/', 'Epstein files sources and review methods',
@@ -388,7 +391,7 @@ def homepage():
     html = file.read_text(encoding='utf8')
     start, end = html.index('<title>'), html.index('<link rel="preload"')
     meta_block = meta('/', 'Jeffrey Epstein Files Archive and Fact Checks',
-                      f'Search {archive["documents"]:,} indexed Epstein records. Review flight logs, compare email mentions and check {len(claims)} claims against court filings and public sources.')
+                      f'Search {archive["documents"]:,} indexed Epstein records and examine {len(claims)} claims in light of court decisions, public filings, flight logs and correspondence.')
     html = html[:start] + meta_block + '\n' + html[end:]
     reads = read('document-reads')
     people = read('persons-database')['persons']
@@ -404,7 +407,7 @@ def homepage():
         total = len(c['sources'])
         cards.append(f'''      <a class="brief-row" href="{path(key)}"><span class="headline" data-nosnippet>{escape(c['title'])}</span>
         {tag(c)}<span>{total} source{'s' if total != 1 else ''}</span>
-        <span>{escape(c['topic'])}</span><span aria-hidden="true">→</span></a>''')
+        <span>{escape(c['topic'])}</span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a>''')
     start = html.index('<div id="brief-items">')
     end = html.index('    <div class="overview-foot">', start)
     html = html[:start] + '<div id="brief-items">\n' + '\n'.join(cards) + '\n    </div>\n' + html[end:]

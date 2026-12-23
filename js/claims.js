@@ -51,17 +51,18 @@ export function initClaims({ $, el, PEOPLE, CLAIMS, safeUrl, openDossier }) {
       el('span', { class: 'claim-topic', text: c.topic }));
     const body = el('div', { class: 'claim-body' },
       el('div', { class: 'claim-copy' },
-        el('h4', { class: 'claim-answer', text: c.answer }), el('h4', { text: 'The claim' }), el('p', { text: c.claim, 'data-nosnippet': true }),
-        el('h4', { text: 'What the record shows' }), el('ul', {}, c.shows.map((text) => el('li', { text }))),
-        el('h4', { text: 'Where the evidence stops' }), el('p', { text: c.gap }),
-        el('h4', { text: 'Read the sources' }), sources),
+        el('h4', { text: 'Question presented' }), el('p', { text: c.claim, 'data-nosnippet': true }),
+        el('h4', { text: 'Short answer' }), el('p', { class: 'claim-answer', text: c.answer }),
+        el('h4', { text: 'Record and analysis' }), el('ul', {}, c.shows.map((text) => el('li', { text }))),
+        el('h4', { text: 'Limits of the evidence' }), el('p', { text: c.gap }),
+        el('h4', { text: 'Authorities and sources' }), sources),
       el('aside', { class: 'claim-context', 'aria-label': 'Video context and related claims' },
-        clips.length ? [el('h4', { text: 'In the videos' }), el('ul', { class: 'plain clip-list' }, clips.map(showClip))] : null,
-        el('h4', { text: 'Related checks' }), el('ul', { class: 'plain related' }, c.related.map((id) => el('li', {}, claimLink(byId.get(id))))),
+        clips.length ? [el('h4', { text: 'Video references' }), el('ul', { class: 'plain clip-list' }, clips.map(showClip))] : null,
+        el('h4', { text: 'Related issues' }), el('ul', { class: 'plain related' }, c.related.map((id) => el('li', {}, claimLink(byId.get(id))))),
         c.people.length ? el('p', { class: 'chips' }, c.people.filter((id) => name.has(id)).map((id) =>
           openDossier ? btn(name.get(id), () => openDossier(id), { class: 'chip', 'aria-haspopup': 'dialog' }) :
             link('https://owl.phosphor-os.org/#person-' + id, name.get(id)))) : null,
-        el('a', { class: 'permalink', href: '/fact-checks/' + c.id + '/', text: 'Open the full review →' })));
+        el('a', { class: 'permalink', href: '/fact-checks/' + c.id + '/', text: 'Read the memorandum →' })));
     const node = el('details', { class: 'claim', id: 'claim-' + c.id }, summary, body);
     return { c, node, summary, haystack: normalize(c.title + ' ' + claimKeywords(c, CLAIMS)) };
   };
@@ -79,12 +80,12 @@ export function initClaims({ $, el, PEOPLE, CLAIMS, safeUrl, openDossier }) {
   const reset = btn('Clear filters', () => { clear(); draw(); search.focus({ preventScroll: true }); }, { class: 'text-button' });
   const order = el('div', { class: 'claim-count' }, count, reset);
   const details = el('details', { class: 'claims-method' },
-    el('summary', { text: 'How we checked the claims and selected videos' }),
+    el('summary', { text: 'Assessment criteria and selection of video references' }),
     el('p', { text: method }), el('p', { text: sample }), el('p', { text: 'Searches included “' + queries.join('”, “') + '”.' }),
-    el('p', { text: 'A video link marks a discussion, including questions and rebuttals. It does not imply the speaker endorses the claim. Records may contain transcription errors. Links open in a new tab and some DOJ files require an age check.' }));
+    el('p', { text: 'A citation to a video identifies a discussion or rebuttal. It implies no endorsement by the speaker. Transcriptions may contain errors. Links open in a new tab. Some Justice Department records require age verification.' }));
   const directory = el('details', { class: 'claims-method video-index' },
     el('summary', { text: 'Browse the ' + videos.length + ' videos by views' }),
-    el('p', { text: 'The view counts come from our search sample. Each title opens on YouTube. Choose a timestamp count to see the passages we checked, including questions and rebuttals.' }),
+    el('p', { text: 'View counts reflect the search sample. Titles link to YouTube. Select a timestamp count to examine the passages cited, including questions and rebuttals.' }),
     el('ol', { class: 'plain video-rows' }, videos.map((v) => {
       const n = clips.filter((m) => m.video === v.id).length;
       return el('li', {},
@@ -140,8 +141,8 @@ export function initClaims({ $, el, PEOPLE, CLAIMS, safeUrl, openDossier }) {
         el('ul', { class: 'plain path-links' }, passages.map((m) => el('li', {}, link(watch(v.id, m.at), stamp(m.at), 'play-clip'), ' ', claimLink(m.claim)))));
     } else {
       const t = path || {
-        title: 'What survives a second look?',
-        summary: 'A water plant service report predates the viral acid order by four years. A second copy of the jail video fills the missing minute. And a ruling in Maxwell’s appeal tests how far the Florida deal reached. Follow the evidence for each story.',
+        title: 'Scope of the review',
+        summary: 'A 2014 service report documents use of sulfuric acid before the 2018 requisition. A later copy of the jail video includes the disputed interval. The Second Circuit addressed the geographic scope of the Florida agreement. Each review identifies the question presented, the supporting record and the limits of the conclusion.',
         ids: ['sulfuric-acid', 'missing-minute', 'immunity']
       };
       intro.append(el('div', {}, el('h3', { text: t.title }), el('p', { text: t.summary })),

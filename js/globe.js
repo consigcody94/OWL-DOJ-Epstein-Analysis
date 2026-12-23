@@ -81,29 +81,31 @@ export function initGlobe({ $, NET, PEOPLE }, focusPair) {
       c.globalAlpha = opacity; c.strokeStyle = color;
       c.lineWidth = weight / radius; c.setLineDash(pattern.map(v => v / radius)); c.stroke();
     };
-    const ellipse = (x, y, rx, ry, angle, alpha, dash) => {
-      c.beginPath(); c.ellipse(x, y, rx, ry, angle, 0, tau); stroke('#54efd9', alpha, .8, dash);
+    // Fixed registration marks are guides. Only the email index supplies points and links.
+    const ink = '#0b1830', brass = '#895412';
+    const ellipse = (rx, ry, angle, color, alpha, dash = []) => {
+      c.beginPath(); c.ellipse(0, 0, rx, ry, angle, 0, tau);
+      stroke(color, alpha, .85, dash);
     };
-    const halo = c.createRadialGradient(0, 0, 0, 0, 0, 1.14);
-    [[0, .09], [.6, .045], [.82, .09], [.875, .18], [.89, .04], [1, 0]].forEach(([at, a]) => halo.addColorStop(at, 'rgba(21,191,174,' + a + ')'));
-    c.fillStyle = halo; c.fillRect(-1.5, -1.25, 3, 2.5);
-    c.save(); c.rotate(-.15);
-    for (let i = 1; i < 52; i++) {
-      const u = i * pi / 52, y = Math.cos(u), x = Math.sin(u);
-      ellipse(0, y * .984, x, x * .175, 0, .06 + .20 * y ** 4, [1, 3]);
-      ellipse(0, 0, Math.abs(y) || .001, 1, 0, .10, [1, 3]);
+    ellipse(1, 1, 0, ink, .82);
+    ellipse(.976, .976, 0, brass, .56);
+    ellipse(1.067, 1.067, 0, ink, .94, [1.5, 4.1]);
+    c.save();
+    for (let i = 0; i < 240; i++) {
+      c.beginPath(); c.moveTo(0, -.989);
+      c.lineTo(0, i % 10 === 0 ? -.927 : i % 5 === 0 ? -.945 : -.966);
+      stroke(brass, i % 5 === 0 ? .83 : .57, .75);
+      c.rotate(tau / 240);
     }
     c.restore();
-    ellipse(0, 0, 1, 1, 0, .64, [1, 2.6]);
-    ellipse(0, 0, 1.067, 1.067, 0, .46, [1, 5]);
-    ellipse(0, 0, 1.45, .165, 0, .55, [1.6, 2.5]);
-    for (const angle of [-.33, .33]) ellipse(0, 0, 1.32, .44, angle, .38, [1, 2.5]);
+    ellipse(1.45, .145, 0, brass, .9, [1.8, 3.5]);
+    for (const angle of [-.365, .365]) ellipse(1.325, .42, angle, brass, .82, [1.5, 3.2]);
     c.beginPath(); c.moveTo(-1.49, 0); c.lineTo(1.49, 0); c.moveTo(0, -1.075); c.lineTo(0, 1.075);
-    stroke('#7ee5dd', .35, .8, [1.8, 3]);
+    stroke(ink, .65, .8, [1.8, 3]);
     for (const [x, y] of [[0,0],[0,1.07],[0,-1.07],[1.49,0],[-1.49,0]]) {
       const s = (x || y ? 4.2 : 7) / radius;
       c.beginPath(); c.moveTo(x - s, y); c.lineTo(x + s, y); c.moveTo(x, y - s); c.lineTo(x, y + s);
-      stroke('#def8f6', .9, 1.2);
+      stroke(ink, .98, 1.65);
     }
     render();
   }
@@ -123,21 +125,19 @@ export function initGlobe({ $, NET, PEOPLE }, focusPair) {
       const active = selected && (e.from === selected || e.to === selected);
       const a = e.from.screen, b = e.to.screen, p = e.control;
       project(e.curve.v1, p);
-      g.lineWidth = scale * (.58 + 1.15 * e.weight + (active ? .85 : 0));
-      g.strokeStyle = active ? '#ffd283' : '#4af8dd';
-      g.globalAlpha = active ? .95 : (.075 + .72 * e.weight ** 1.45) * (selected ? .19 : 1);
+      g.lineWidth = scale * (.7 + .86 * e.weight + (active ? 1.1 : 0));
+      g.strokeStyle = active ? '#8e3521' : e.weight >= .46 ? '#0d1c36' : '#885316';
+      g.globalAlpha = active ? .95 : (.29 + .65 * e.weight) * (selected ? .17 : 1);
       g.beginPath(); g.moveTo(a.x, a.y); g.quadraticCurveTo(p.x, p.y, b.x, b.y); g.stroke();
     }
     for (const n of shown.slice().sort((a, b) => b.screen.z - a.screen.z)) {
       const {x, y} = n.screen, on = n === selected, r = n.size * scale;
       g.globalAlpha = selected && !on && !lines.some(e => (e.from === n && e.to === selected) || (e.to === n && e.from === selected)) ? .28 : 1;
-      const glow = g.createRadialGradient(x, y, 0, x, y, r * 4.8);
-      glow.addColorStop(0, on ? '#ffd480' : '#4ffffea1'); glow.addColorStop(.28, on ? '#ffb65465' : '#14ddbb47'); glow.addColorStop(1, '#0dbdac00');
-      g.fillStyle = glow; g.fillRect(x - r*5, y - r*5, r*10, r*10);
-      g.fillStyle = on ? '#ffcf72' : '#6affde';
+      g.fillStyle = on ? '#8e3521' : '#0e223e';
       g.beginPath(); g.arc(x, y, r, 0, tau); g.fill();
+      g.lineWidth = .65; g.strokeStyle = '#fbf5ea'; g.stroke();
       if (on) {
-        g.beginPath(); g.arc(x, y, r + 4, 0, tau); g.lineWidth = 1.6; g.strokeStyle = '#ffdc91'; g.stroke();
+        g.beginPath(); g.arc(x, y, r + 4, 0, tau); g.lineWidth = 1.6; g.strokeStyle = '#8e3521'; g.stroke();
       }
     }
     g.globalAlpha = 1;

@@ -1,6 +1,6 @@
 // Whole-archive charts and the search-everything box.
-import { claimKeywords } from './claims.js?v=20261222g';
-import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222g';
+import { claimKeywords } from './claims.js?v=20261222h';
+import { yearColumns, fillYears, fmt, plural, rangeText } from './explore.js?v=20261222h';
 
 const SET_NAMES = { 98: 'FBI Vault', 99: 'House and other releases' };
 
@@ -38,8 +38,8 @@ export function initArchive({ $, el, ARCHIVE, MILESTONES, READS, safeUrl, readIt
 
     const found = explorer ? explorer.items.filter((i) => i.year && inRange(i.year)) : [];
     const box = $('#archive-found');
-    if (!range) box.replaceChildren(el('p', { text: 'Choose a year in the chart to see the findings from it.' }));
-    else if (!found.length) box.replaceChildren(el('p', { text: 'OWL has no checked findings from these years yet.' }));
+    if (!range) box.replaceChildren(el('p', { text: 'Select a year to view the corresponding findings.' }));
+    else if (!found.length) box.replaceChildren(el('p', { text: 'No published findings fall within the selected period.' }));
     else {
       const go = el('button', { type: 'button', text: `See all ${plural(found.length, 'finding')} from ${rangeText(range)}` });
       go.addEventListener('click', () => explorer.show(range));
@@ -60,11 +60,11 @@ export function initArchive({ $, el, ARCHIVE, MILESTONES, READS, safeUrl, readIt
         el('span', { class: 'redact-strip', role: 'img', 'aria-label': `${name}: ${known ? `at least ${pctText} of documents redacted` : pctText}` }, el('span', { style: `width:${pct}%` })),
         el('span', { class: 'net-n', text: pctText }));
     }));
-    $('#redact-kind').textContent = kind ? `Showing ${groups.get(kind).toLowerCase()}, all years.` : 'Showing every kind of document, all years.';
+    $('#redact-kind').textContent = kind ? `Showing ${groups.get(kind).toLowerCase()}, all years.` : 'All document types and years included.';
   }
 
   $('#archive-reset').addEventListener('click', () => { kind = ''; range = null; draw(); });
-  $('#archive-dated').textContent = `The chart covers the ${fmt(ARCHIVE.dated)} documents with a date in the index, out of ${fmt(ARCHIVE.documents)}. Nearly all of those are emails.`;
+  $('#archive-dated').textContent = `Of ${fmt(ARCHIVE.documents)} indexed documents, ${fmt(ARCHIVE.dated)} carry a date and appear on the chart. Nearly all dated records are emails.`;
   $('#archive-method').textContent = ARCHIVE.method;
   $('#archive').hidden = false;
   draw();
@@ -88,13 +88,13 @@ export function initPalette({ $, el, PEOPLE, READS, CLAIMS, openDossier, openTop
   document.querySelectorAll('main section[id]:not([hidden])').forEach((s) => { const h = $('h2', s); if (h) add('Section', h.textContent, s.id, () => jump(s)); });
   PEOPLE.forEach((p) => add('Person', p.name, p.role, () => openDossier(p.id)));
   if (READS) READS.topics.forEach((t) => add('Topic', t.title, t.overview, () => openTopic(t.id)));
-  if (CLAIMS) CLAIMS.claims.forEach((c) => add('Rumor', c.title, claimKeywords(c, CLAIMS), () => {
+  if (CLAIMS) CLAIMS.claims.forEach((c) => add('Claim', c.title, claimKeywords(c, CLAIMS), () => {
     history.replaceState(null, '', location.pathname + location.search); location.hash = `#claim-${c.id}`;
   }));
   document.querySelectorAll('#ledger li').forEach((li) => add('Event', $('p', li).textContent, $('time', li).textContent, () => { document.querySelectorAll('#ledger li').forEach((x) => { x.hidden = false; }); $('#ledger-more').hidden = true; jump(li); }));
   if (explorer) explorer.items.forEach((i) => add('Finding', i.summary, `${i.date || ''} ${i.text}`, () => openFinding(i)));
 
-  const ORDER = ['Person', 'Section', 'Topic', 'Rumor', 'Event', 'Finding'];
+  const ORDER = ['Person', 'Section', 'Topic', 'Claim', 'Event', 'Finding'];
   function search(q) {
     const ws = plain(q).split(/\s+/).filter(Boolean);
     if (!ws.length) return items.filter((i) => i.type === 'Section');
@@ -114,7 +114,7 @@ export function initPalette({ $, el, PEOPLE, READS, CLAIMS, openDossier, openTop
     return exact.length ? exact : run(items.filter((i) => i.type !== 'Finding'), true);
   }
 
-  const input = el('input', { type: 'search', role: 'combobox', 'aria-expanded': 'true', 'aria-controls': 'palette-list', 'aria-autocomplete': 'list', 'aria-label': 'Search everything', placeholder: 'Search people, rumors, findings, events', autocomplete: 'off', spellcheck: 'false' });
+  const input = el('input', { type: 'search', role: 'combobox', 'aria-expanded': 'true', 'aria-controls': 'palette-list', 'aria-autocomplete': 'list', 'aria-label': 'Search everything', placeholder: 'Search people, claims, findings, events', autocomplete: 'off', spellcheck: 'false' });
   const list = el('ul', { id: 'palette-list', role: 'listbox', 'aria-label': 'Results' });
   const status = el('p', { class: 'palette-status', 'aria-live': 'polite' });
   const close = el('button', { type: 'button', text: 'Close' });

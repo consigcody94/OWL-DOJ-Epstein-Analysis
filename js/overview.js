@@ -1,4 +1,4 @@
-import { STATUS } from './claims.js?v=20261222g';
+import { STATUS } from './claims.js?v=20261222h';
 
 export function initOverview({ $, el, PEOPLE, ARCHIVE, CLAIMS }, explorer, filterClaims) {
   const nav = $('#nav'), toggle = $('#nav-toggle'), more = $('#more-nav'), help = $('#orbit-help');
@@ -70,7 +70,7 @@ export function initOverview({ $, el, PEOPLE, ARCHIVE, CLAIMS }, explorer, filte
       el('span', { class: 'headline', 'data-nosnippet': true, text: c.title }),
       el('span', { class: 'rating tone-' + c.status, text: STATUS[c.status] }),
       el('span', { text: total + (total === 1 ? ' source' : ' sources') }),
-      el('span', { text: c.topic }), el('span', { 'aria-hidden': 'true', text: '→' })));
+      el('span', { text: c.topic }), el('span', { 'aria-hidden': 'true', class: 'row-link' }, $('.hero-actions a svg').cloneNode(true))));
   }
   $('#highlights').hidden = false;
 }

@@ -556,145 +556,145 @@
   "release_timeline": [
     {
       "date": "2026-12-18",
-      "event": "Oklahoma becomes the first state to sue DOJ under the new law for withheld Epstein records",
+      "event": "Oklahoma filed suit against the Justice Department seeking disclosure of withheld records. It was the first state to bring an action under the new statute.",
       "source_id": "oklahoma-ag-lawsuit",
       "confidence": "official state press release / complaint, not a ruling"
     },
     {
       "date": "2026-12-17",
-      "event": "Congress overrides the veto (House 415-5, Senate 98-1); the Act becomes law and survivors file the first suits under it the same day",
+      "event": "Congress overrode the presidential veto by votes of 415–5 in the House and 98–1 in the Senate. The Act became law. Survivors commenced litigation that day.",
       "source_id": "nbc-veto-override",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-12-17",
-      "event": "White House publishes its counterproposal and calls the new law unconstitutional; the Attorney General says DOJ will challenge parts of it in court",
+      "event": "The White House published an alternative proposal and challenged the constitutionality of the Act. The Attorney General announced an intention to contest certain provisions in court.",
       "source_id": "white-house-victims-bill-of-rights",
       "confidence": "official executive-branch statement"
     },
     {
       "date": "2026-12-16",
-      "event": "President Trump vetoes the Epstein Files Transparency Act II minutes before it would have become law",
+      "event": "President Trump vetoed the Epstein Files Transparency Act II shortly before it would have taken effect without his signature.",
       "source_id": "nbc-veto-override",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-12-09",
-      "event": "New York Times analysis reports dozens of records referenced in the released files that do not appear in the DOJ library; DOJ disputes it, and one flagged record was later found under a redacted name",
+      "event": "The New York Times identified dozens of records referenced in the disclosures that it could not locate in the public library. The Department disputed the analysis. One record was subsequently located under a redacted name.",
       "source_id": "ap-missing-files",
       "confidence": "credible reporting; contested"
     },
     {
       "date": "2026-12-01",
-      "event": "House passes the Epstein Files Transparency Act II 419-4; Senate passes it by unanimous consent the next day",
+      "event": "The House passed the Epstein Files Transparency Act II by a vote of 419–4. The Senate approved the bill by unanimous consent the following day.",
       "source_id": "time-efta-ii",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-11-23",
-      "event": "Tracker reports DOJ did not post the handwritten FBI notes by the court deadline; publication remained frozen pending appeal as of mid-December",
+      "event": "An independent tracker reported that the Department had not published the handwritten FBI notes by the deadline. According to the tracker, publication remained suspended pending appeal as of mid-December.",
       "source_id": "epsteinwiki-release-tracker",
       "confidence": "independent tracker; verify against docket"
     },
     {
       "date": "2026-11-10",
-      "event": "House Oversight majority staff releases its final report: federal failures over decades, deficient DOJ redactions, and recommendations for further DOJ investigation",
+      "event": "House Oversight majority staff issued a final report identifying longstanding federal failures and deficiencies in the Department’s redactions. The report recommended further investigation.",
       "source_id": "house-oversight-final-report",
       "confidence": "official congressional majority report"
     },
     {
       "date": "2026-11-09",
-      "event": "Judge Sullivan orders handwritten FBI interview notes published in the DOJ Epstein Library within 14 days, stayed to allow an appeal; the underlying allegations are unadjudicated",
+      "event": "Judge Sullivan ordered publication of handwritten FBI interview notes within 14 days and stayed the order to permit an appeal. The order did not adjudicate the underlying allegations.",
       "source_id": "meidas-sullivan-november",
       "confidence": "party-affiliated reporting on a court order; verify against docket"
     },
     {
       "date": "2026-10",
-      "event": "New Mexico files a civil suit against Epstein estate executors Darren Indyke and Richard Kahn; both deny knowingly facilitating his crimes",
+      "event": "New Mexico brought a civil action against estate executors Darren Indyke and Richard Kahn. Both deny knowingly facilitating Epstein’s crimes.",
       "source_id": "newsnation-zorro",
       "confidence": "credible reporting / civil allegations, not findings"
     },
     {
       "date": "2026-09-16",
-      "event": "Judge Sullivan orders DOJ to support disputed victim redactions in three emails, hand over handwritten FBI interview notes for review, and begin reviewing foreign-language records; warns contempt is possible",
+      "event": "Judge Sullivan directed the Department to justify disputed redactions in three emails, submit handwritten FBI notes for judicial review and begin reviewing foreign-language records. The court warned of possible contempt proceedings.",
       "source_id": "hill-sullivan-september",
       "confidence": "credible reporting on a court order"
     },
     {
       "date": "2026-08-25",
-      "event": "Judge Engelmayer rejects Ghislaine Maxwell's habeas petition; she remains in prison on her 20-year sentence",
+      "event": "Judge Engelmayer denied Ghislaine Maxwell’s motion for relief under 28 U.S.C. § 2255. Her 20-year sentence remained in effect.",
       "source_id": "cnbc-maxwell-habeas",
       "confidence": "court outcome / credible reporting"
     },
     {
       "date": "2026-08",
-      "event": "New Mexico Attorney General sues DOJ for unredacted records needed for the reopened Zorro Ranch criminal investigation",
+      "event": "The New Mexico Attorney General sued the Justice Department for unredacted records sought in the reopened Zorro Ranch investigation.",
       "source_id": "newsnation-zorro",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-07-02",
-      "event": "DOJ court filing in Phang v. Blanche: about 3.5 million pages published, about 2.5 million withheld out of roughly 6 million gathered",
+      "event": "In Phang v. Blanche, the Department reported collecting approximately six million pages and publishing about 3.5 million. Its accounting placed roughly 2.5 million pages outside the publication total.",
       "source_id": "spokesman-doj-withheld",
       "confidence": "credible reporting on a DOJ court filing"
     },
     {
       "date": "2026-05-25",
-      "event": "Deep refresh parsed Epstein Archive all-documents index: 8,175 document cards, 29,439 pages, 12 folders, 1,464 emails, and redaction-sensitive categories surfaced on the homepage",
+      "event": "OWL examined the separate Epstein Archive index. Its 12 folders contained 8,175 document entries covering 29,439 pages, including 1,464 emails. The archive identified categories subject to redaction.",
       "source_id": "epstein-archive-all-documents",
       "confidence": "generated source audit / independent archive index"
     },
     {
       "date": "2026-05-25",
-      "event": "DOJ Epstein Library checked as current source hub",
+      "event": "OWL confirmed that the Justice Department maintained the Epstein Library as its public disclosure site.",
       "source_id": "doj-epstein-library",
       "confidence": "source verification"
     },
     {
       "date": "2026-04-03",
-      "event": "DOJ disclosure index showed April 2026 modification date during source refresh checks",
+      "event": "The Justice Department’s disclosure index displayed an April 2026 modification date when OWL examined it.",
       "source_id": "doj-disclosures",
       "confidence": "official DOJ page metadata"
     },
     {
       "date": "2026-04",
-      "event": "Pam Bondi is out as Attorney General; acting Attorney General Todd Blanche says DOJ has released all of the Epstein files",
+      "event": "Following Pam Bondi’s departure as Attorney General, Acting Attorney General Todd Blanche stated that the Department had released all Epstein files.",
       "source_id": "time-efta-ii",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-04",
-      "event": "DOJ Office of the Inspector General opens a review of the department's compliance with the Epstein Files Transparency Act; no report found published as of December 20, 2026",
+      "event": "The Department’s Inspector General opened a review of compliance with the Epstein Files Transparency Act. OWL located no published report as of December 20, 2026.",
       "source_id": "nbc-oig-review",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-03-05",
-      "event": "DOJ supplemental publication of files previously omitted by mistake, with allegations labelled uncorroborated in reporting",
+      "event": "The Department published additional records that it had inadvertently omitted. Contemporaneous reporting described allegations in the materials as uncorroborated.",
       "source_id": "ap-supplemental",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-02-06",
-      "event": "Members of Congress allowed controlled review of unredacted files",
+      "event": "Members of Congress received access to unredacted files under controlled conditions.",
       "source_id": "ap-unredacted-congress",
       "confidence": "credible reporting"
     },
     {
       "date": "2026-01-30",
-      "event": "Large DOJ batch reported; corpus described around 3 million pages",
+      "event": "Reporting described a further Justice Department release comprising approximately three million pages.",
       "source_id": "ap-large-batch",
       "confidence": "credible reporting / DOJ context"
     },
     {
       "date": "2025-11-28",
-      "event": "DOJ Epstein Library published",
+      "event": "The Justice Department made the Epstein Library available to the public.",
       "source_id": "doj-epstein-library",
       "confidence": "official DOJ portal"
     },
     {
       "date": "2025-09-02",
-      "event": "House Oversight released 33,295 pages of DOJ-provided records",
+      "event": "The House Committee on Oversight released 33,295 pages supplied by the Justice Department.",
       "source_id": "house-oversight-release",
       "confidence": "official congressional release"
     }

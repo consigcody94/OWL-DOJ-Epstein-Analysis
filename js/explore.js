@@ -257,7 +257,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
         const b = el('button', { type: 'button', class: 'net-row' }, el('span', { text: name.get(r.id) }), el('span', { class: 'net-n', text: fmt(r.n) }), el('span', { class: 'net-bar', style: `width:${(r.n / max) * 100}%` }));
         b.addEventListener('click', () => pick(r.id));
         return el('li', {}, b);
-      })) : el('p', { text: 'No one, at this setting. Lower the number to see weaker links.' }),
+      })) : el('p', { text: 'No pair meets the selected threshold. Reduce the minimum to include fewer shared references.' }),
       years.size ? el('h4', { text: 'Emails by year' }) : null,
       years.size ? yearColumns(el, years, { label: `Emails naming ${name.get(picked)}, by year` }) : null].filter(Boolean));
   }
@@ -292,11 +292,11 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
         for (let y = lo; y <= hi; y++) if (!m.has(y)) m.set(y, 0);
         return el('figure', {}, el('figcaption', {}, t, el('small', { text: n == null ? 'Below reporting threshold' : fmt(n) + ' in all' })), n == null ? el('p', { class: 'chart-note', text: 'No annual breakdown for this pair.' }) : yearColumns(el, m, { label: `${t}, by year` }));
       })),
-      el('p', { class: 'asof', text: 'Each chart has its own scale, so compare the timing, not the heights. Emails without a date are not in the charts.' }),
+      el('p', { class: 'asof', text: 'Each chart uses a separate scale. The dates permit direct comparison. The charts exclude undated correspondence.' }),
       el('div', { class: 'cols' },
-        el('div', {}, el('h4', { text: 'Named alongside both of them' }), common.length ? el('table', { class: 'counts' }, el('thead', {}, el('tr', {}, el('th', { text: 'Name' }), el('th', { text: `With ${shortName.get(a)}` }), el('th', { text: `With ${shortName.get(b)}` }))),
-          el('tbody', {}, common.map((c) => el('tr', {}, el('td', { text: name.get(c.id) }), el('td', { class: 'n', text: fmt(c.x) }), el('td', { class: 'n', text: fmt(c.y) }))))) : el('p', { text: 'No one else on the map.' })),
-        el('div', {}, el('h4', { text: 'Checked findings that mention both names' }), cards.length ? el('div', { class: 'reads one' }, cards) : el('p', { text: 'None among the published findings.' }), rest.length ? more : null)),
+        el('div', {}, el('h4', { text: 'Names appearing with each person' }), common.length ? el('table', { class: 'counts' }, el('thead', {}, el('tr', {}, el('th', { text: 'Name' }), el('th', { text: `With ${shortName.get(a)}` }), el('th', { text: `With ${shortName.get(b)}` }))),
+          el('tbody', {}, common.map((c) => el('tr', {}, el('td', { text: name.get(c.id) }), el('td', { class: 'n', text: fmt(c.x) }), el('td', { class: 'n', text: fmt(c.y) }))))) : el('p', { text: 'No other name meets both thresholds.' })),
+        el('div', {}, el('h4', { text: 'Published summaries referring to both persons' }), cards.length ? el('div', { class: 'reads one' }, cards) : el('p', { text: 'None among the published findings.' }), rest.length ? more : null)),
       el('p', { class: 'asof' }, el('a', { href: `#compare-${a}-${b}`, text: 'Link to this comparison' })));
   }
   const fromHash = () => {
@@ -305,7 +305,7 @@ export function initConnections({ $, el, PEOPLE, NET, openDossier, readItem }, e
   };
   window.addEventListener('hashchange', fromHash);
 
-  $('#net-method').textContent = `${NET.method} Pairs with fewer than ${NET.min_shared} shared emails in total are left out.`;
+  $('#net-method').textContent = `${NET.method} Pairs with fewer than ${NET.min_shared} shared emails in total are excluded.`;
   $('#connections').hidden = false;
   compare(pairA, pairB);
   pick(picked);

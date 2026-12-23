@@ -1,5 +1,5 @@
 {
- "method": "AI readers read a random sample of documents on each person or topic and wrote these summaries. Each quote was machine-checked against the text of its document, and a second AI pass checked dates and privacy. The text comes from a third-party index of the DOJ release and can contain scanning errors. Open the DOJ original before relying on a line.",
+ "method": "OWL used AI to summarize a random sample of documents for each person or subject. Software compared each excerpt with the corresponding third-party transcription. A second AI review addressed dates and privacy. Scanning and transcription errors remain possible. Consult the original Justice Department record before relying on an excerpt.",
  "people": {
   "acosta": {
    "docs_read": 23,

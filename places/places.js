@@ -1,9 +1,9 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 const pics=[
- ['hall-0.jpg','A','The third-floor hall','Walk the paneled hallway and inspect the wall displays. Sensitive works use abstract colors.','Reconstructed paneled hall with a framed waterfront, blue runner and light vestibule','https://epstein-data.com/pdf/EFTA01302380.pdf#page=3'],
- ['hall-1.jpg','B','Before the doorway','Compare the dark display with the framed waterfront opposite it. Exact positions are estimated.','Reconstruction facing the lighter doorway and the two displays','https://epstein-data.com/pdf/EFTA01302380.pdf#page=3'],
- ['hall-5.jpg','F','The white passage','Look along the blue runner toward the cupboards. The connection to the wood hall is approximate.','Reconstructed white passage with a narrow blue runner','https://epstein-data.com/pdf/EFTA01302380.pdf#page=7'],
- ['island.jpg','','Little Saint James','Explore the 2018 terrain and compare it with a reconstruction based on aerial views from several dates.','Model of Little Saint James, including interpreted rooflines and the coastline','https://media-cdn.rollcall.com/epstein-files/EFTA00019669.pdf#page=6']
+ ['hall-0.jpg','A','The third-floor hall','The model depicts the hall and the placement of framed works. Abstract panels replace sensitive images.','Reconstructed paneled hall with a framed waterfront, blue runner and light vestibule','https://epstein-data.com/pdf/EFTA01302380.pdf#page=3'],
+ ['hall-1.jpg','B','Before the doorway','The dark display faces the framed waterfront in this reconstruction. Their positions are approximate.','Reconstruction facing the lighter doorway and the two displays','https://epstein-data.com/pdf/EFTA01302380.pdf#page=3'],
+ ['hall-5.jpg','F','The white passage','The model places the blue runner along the passage. The connection to the paneled hall is an estimate.','Reconstructed white passage with a narrow blue runner','https://epstein-data.com/pdf/EFTA01302380.pdf#page=7'],
+ ['island.jpg','','Little Saint James','The model combines 2018 elevation data with aerial views from several dates. It depicts no single date with certainty.','Model of Little Saint James, including interpreted rooflines and the coastline','https://media-cdn.rollcall.com/epstein-files/EFTA00019669.pdf#page=6']
 ]
 const hash=['manhattan','doorway','passage','little-saint-james']
 let i=0,fr

@@ -7,35 +7,35 @@
     "documents": 1425991,
     "pages": 2925604
   },
-  "lede": "OWL searched a full-text copy of the published files: 1,425,991 documents and 2,925,604 pages. These are counts and patterns, not conclusions about anyone.",
-  "method": "Method: exact-phrase searches of machine-read text in a third-party index of the DOJ release (rhowardstone/Epstein-research-data v6, checksums verified, searched December 20, 2026). Counts miss first-name-only and misspelled mentions and misread scans, and include news clippings and court filings that merely name a person. Document types and email dates are the index's own automated labels. OWL did not open the individual documents listed as examples.",
+  "lede": "OWL searched a full-text index comprising 1,425,991 documents and 2,925,604 pages. That search and the archive chart, which covers 1,416,707 records, use different document totals. The figures in this section refer solely to the full-text search.",
+  "method": "On December 20, 2026, OWL verified the checksums of a third-party index (rhowardstone, Epstein-research-data, version 6) and searched its machine-readable text for exact phrases. Results may omit first names used alone, spelling variants and transcription errors. They include incidental references in press reports and pleadings. The index assigns document types and email dates automatically. OWL did not examine the individual examples listed in this section.",
   "findings": [
     {
-      "title": "Three in four documents are emails",
-      "text": "1,042,405 of the 1,425,991 documents are classified as emails. The rest includes about 48,000 bank statements, 18,700 travel itineraries, 15,900 court filings, 7,100 flight records and 3,700 deposition transcripts."
+      "title": "Composition of the full-text index",
+      "text": "The index classifies 1,042,405 of 1,425,991 documents as emails. Other classifications include approximately 48,000 bank statements, 18,700 travel itineraries, 15,900 court filings, 7,100 flight records and 3,700 deposition transcripts."
     },
     {
-      "title": "The email record starts after the conviction",
-      "text": "Emails dated 2009 to 2019 number about 1.04 million. Emails dated 2001 to 2008 number about 6,600. The published files mostly document Epstein's life after his 2008 guilty plea, peaking in 2012 with 139,133 emails.",
-      "caution": "This reflects which accounts and devices were collected. It does not show that contact before 2009 did not happen."
+      "title": "Distribution of dated email records",
+      "text": "The index assigns approximately 1.04 million emails to 2009–2019 and 6,600 to 2001–2008. The largest annual count, 139,133, falls in 2012. Most indexed emails therefore postdate Epstein’s 2008 guilty plea.",
+      "caution": "The distribution reflects the accounts and devices collected. It cannot establish the absence of earlier contact."
     },
     {
-      "title": "Correspondent or subject",
-      "text": "The kind of document matters. Of the documents naming Peter Mandelson, 95% are emails; Ariane de Rothschild, 88%; Bill Gates, 77%. For Donald Trump it is 34% and for Bill Clinton 24%, with news clippings and court filings making up much of the rest.",
-      "caution": "An email that names someone is not necessarily to or from them."
+      "title": "References in email and other records",
+      "text": "Emails account for 95% of documents naming Peter Mandelson, 88% of those naming Ariane de Rothschild and 77% of those naming Bill Gates. The corresponding shares for Donald Trump and Bill Clinton are 34% and 24%. Press accounts and court filings comprise much of the balance for both.",
+      "caution": "An email may refer to a person who neither sent nor received it."
     },
     {
-      "title": "Staff dominate the files",
-      "text": "Lesley Groff's name appears in 163,307 documents, Karyna Shuliak's in 36,435, pilot Larry Visoski's in 26,674 and Ghislaine Maxwell's in 18,846. Among outside contacts the most frequent are Eva Dubin (6,634), Peter Mandelson (5,816), Jean-Luc Brunel (5,552), Ariane de Rothschild (4,630) and Ehud Barak (4,244)."
+      "title": "Frequency of references by name",
+      "text": "The search returned 163,307 documents naming Lesley Groff, 36,435 naming Karyna Shuliak, 26,674 naming Larry Visoski and 18,846 naming Ghislaine Maxwell. Other results include Eva Dubin (6,634), Peter Mandelson (5,816), Jean-Luc Brunel (5,552), Ariane de Rothschild (4,630) and Ehud Barak (4,244)."
     },
     {
-      "title": "A page-count gap OWL cannot explain",
-      "text": "DOJ told a court it has published about 3.5 million pages. This index holds 2.93 million, including House Oversight and FBI Vault material. Its maintainers reported in February that every numbered page in the DOJ sequence is accounted for, so the difference of roughly 570,000 pages is not explained by missing page numbers.",
-      "caution": "The gap may come from how DOJ counts pages or files without page numbers. OWL has not verified either explanation."
+      "title": "Unreconciled page totals",
+      "text": "The Justice Department reported publication of approximately 3.5 million pages. This index contains 2.93 million pages, including House Oversight and FBI Vault material. In February the maintainers reported that the numbered Justice Department sequence was complete. The totals differ by approximately 570,000 pages.",
+      "caution": "Differences in counting conventions or the treatment of unnumbered files may account for the discrepancy. OWL has verified neither explanation."
     },
     {
-      "title": "This site's old counts were wrong",
-      "text": "Earlier versions of this site showed unsourced figures, such as 850,000 references for Maxwell and 29 for Howard Lutnick. They are replaced with the searched counts: 18,846 and 139. The previous numbers are kept in the data file for reference."
+      "title": "Correction of prior counts",
+      "text": "Earlier editions reported 850,000 references to Ghislaine Maxwell and 29 to Howard Lutnick without supporting citations. The present search returned 18,846 and 139 documents, respectively. OWL retains the superseded figures in the data file for reference."
     }
   ],
   "people": {

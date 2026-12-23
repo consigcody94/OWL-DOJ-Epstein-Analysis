@@ -1,8 +1,8 @@
 // OWL records index: renders people, timeline, sources and document findings from /data.
-import { initExplorer, initConnections } from './explore.js?v=20261222g';
-import { initArchive, initPalette } from './archive.js?v=20261222g';
-import { initClaims } from './claims.js?v=20261222g';
-import { initOverview } from './overview.js?v=20261222g';
+import { initExplorer, initConnections } from './explore.js?v=20261222h';
+import { initArchive, initPalette } from './archive.js?v=20261222h';
+import { initClaims } from './claims.js?v=20261222h';
+import { initOverview } from './overview.js?v=20261222h';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -75,9 +75,9 @@ function readsBody(r) {
   const n = r.items.length;
   return [
     r.overview ? el('p', { text: r.overview }) : null,
-    el('p', { class: 'asof', text: `${n} finding${n === 1 ? '' : 's'} from a sample of ${r.docs_read} documents, not the whole record. Summaries were written by AI and each quote was machine-checked against the scanned text.${r.held ? ` ${r.held} more ${r.held === 1 ? 'is' : 'are'} held for human review.` : ''}` }),
+    el('p', { class: 'asof', text: `${n} finding${n === 1 ? '' : 's'} from a sample of ${r.docs_read} documents. OWL used AI to prepare the summaries and software to compare each excerpt with the scanned text. The sample may omit relevant material.${r.held ? ` ${r.held} more ${r.held === 1 ? 'is' : 'are'} held for human review.` : ''}` }),
     ...r.items.map(readItem),
-    r.caveats ? el('p', { class: 'read-note', text: `About this sample: ${r.caveats}` }) : null,
+    r.caveats ? el('p', { class: 'read-note', text: `Scope of the sample. ${r.caveats}` }) : null,
   ].filter(Boolean);
 }
 function showDialog(...kids) {
@@ -122,13 +122,13 @@ function openDossier(id) {
   const earlier = p['2026_revelations'] || p.key_facts;
   const docs = (p.key_documents || []).map((k) => el('li', {}, el('span', { class: 'id', text: k.id }), ` ${k.title || ''}`));
   const c = FIND && FIND.people && FIND.people[p.id];
-  const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} documents in the published files contain this name in machine-read text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' A count of mentions says nothing about conduct.'),
-    c.share_2009_on != null ? el('p', { text: `Of ${c.dated_emails.toLocaleString('en-US')} dated emails that mention the name, ${c.share_2009_on}% are from 2009 or later, most of them in ${c.peak_year}. The published email record itself mostly begins in 2009.` }) : null,
-    c.samples && c.samples.length ? el('p', {}, 'Documents with the most mentions (not reviewed by OWL): ', ...c.samples.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'id', text: s })])) : null] : [];
+  const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} indexed documents contain this name in machine-readable text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' The frequency of references alone supports no inference of misconduct.'),
+    c.share_2009_on != null ? el('p', { text: `Of ${c.dated_emails.toLocaleString('en-US')} dated emails that mention the name, ${c.share_2009_on}% date from 2009 or later. The largest annual count occurs in ${c.peak_year}. The index contains relatively few emails dated before 2009.` }) : null,
+    c.samples && c.samples.length ? el('p', {}, 'OWL has not individually reviewed the following records with the highest reference counts. ', ...c.samples.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'id', text: s })])) : null] : [];
   const caution = p.tags.includes('convicted') ? null
-    : el('p', { class: 'caution', text: p.tags.includes('principal')
-        ? 'Epstein died before his 2019 federal charges were tried. The 2008 Florida plea is his only conviction.'
-        : 'Not charged with a crime in connection with Epstein unless stated here. Appearing in records, contact lists or reporting is not evidence of wrongdoing.' });
+    : el('p', { class: 'caution', text: p.id === 'epstein'
+        ? 'Epstein pleaded guilty to two Florida state offenses in 2008. His death in 2019 preceded trial on the separate federal indictment.'
+        : 'This profile is limited to the materials identified below. A reference in a contact list, filing or news report alone does not establish participation in an offense.' });
   showDialog(el('div', { class: 'dos' },
       el('div', {}, el('div', { class: 'frame' }, portrait(p, true)),
         p.photo ? el('p', { class: 'credit' }, 'Photo: ', safeUrl(p.photo_source) ? el('a', { href: p.photo_source, rel: 'noopener', text: 'Wikimedia Commons' }) : 'Wikimedia Commons') : el('p', { class: 'credit', text: 'No freely licensed photo found.' })),
@@ -136,15 +136,15 @@ function openDossier(id) {
         el('h2', { id: 'dos-name', text: p.name }),
         el('p', { class: 'role', text: [p.role, /deceased/i.test(p.status) ? 'Deceased' : p.status].filter(Boolean).join(', ') }),
         statusTag(p), caution,
-        ...section('Convicted of', p.charges_convicted && listOf(p.charges_convicted)),
+        ...section('Counts on which the jury returned guilty verdicts', p.charges_convicted && listOf(p.charges_convicted)),
         ...section('Role described in court records', p.role_in_enterprise && listOf(p.role_in_enterprise)),
-        ...section('What the documents show', reads && readsBody(reads)),
-        ...section('Earlier summaries', earlier && [el('p', { class: 'asof', text: 'Written from reporting and earlier research. Not yet matched to a document unless an id is given.' }), ...listOf(earlier)]),
+        ...section('Selected documentary evidence', reads && readsBody(reads)),
+        ...section('Prior research summaries', earlier && [el('p', { class: 'asof', text: 'These summaries draw on prior research and press accounts. Where no document identifier appears, OWL has not matched the entry to a specific record.' }), ...listOf(earlier)]),
         ...section('Context', [p.context, p.notes].filter(Boolean).map((t) => el('p', { text: t }))),
-        ...section('Quoted in the record', quotes),
-        ...section('OWL notes on specific files', fileNotes.length ? [el('p', { class: 'asof', text: "These are OWL's own descriptions, not quotations." }), el('ul', { class: 'file-notes' }, fileNotes)] : null),
+        ...section('Excerpts from the record', quotes),
+        ...section('Analysis of individual records', fileNotes.length ? [el('p', { class: 'asof', text: "The following entries paraphrase the cited records and state OWL’s assessment of their significance." }), el('ul', { class: 'file-notes' }, fileNotes)] : null),
         ...section('Key documents', docs.length ? [el('ul', {}, docs)] : null),
-        ...section('In the published files', corpus.filter(Boolean)))));
+        ...section('References in the full-text index', corpus.filter(Boolean)))));
 }
 
 function renderLedger(s) {
@@ -178,15 +178,15 @@ function renderFindings(f) {
   if (f.people) {
     const rows = PEOPLE.filter((p) => f.people[p.id]).sort((a, b) => f.people[b.id].documents - f.people[a.id].documents);
     const t = $('#counts'); t.hidden = false;
-    t.replaceChildren(el('caption', { class: 'asof', text: 'How often each tracked name appears in the machine-read text. Mentions measure paperwork, not conduct.' }),
+    t.replaceChildren(el('caption', { class: 'asof', text: 'The table reports indexed documents and pages containing each search term. A match alone supports no inference about conduct.' }),
       el('thead', {}, el('tr', {}, el('th', { text: 'Name' }), el('th', { text: 'Documents' }), el('th', { text: 'Pages' }), el('th', { text: 'Search used' }))),
       el('tbody', {}, rows.map((p) => { const c = f.people[p.id]; return el('tr', {}, el('td', { text: p.name }), el('td', { class: 'n', text: c.documents.toLocaleString('en-US') }), el('td', { class: 'n', text: (c.pages ?? '').toLocaleString('en-US') }), el('td', { class: 'id', text: c.query || '' })); })));
   }
 }
 
 async function main() {
-  const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json')]);
-  [FIND, READS] = await Promise.all(['data/corpus-findings.json', 'data/document-reads.json'].map((u) => getJSON(u).catch(() => null)));
+  const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json?v=20261222h')]);
+  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261222h'].map((u) => getJSON(u).catch(() => null)));
   PEOPLE = pd.persons;
   const filters = $('#filters');
   filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),
@@ -198,11 +198,11 @@ async function main() {
   $('#dossier').addEventListener('close', () => { if (location.hash.startsWith('#person-')) history.replaceState(null, '', location.pathname + location.search); });
   renderPeople();
   const missing = PEOPLE.filter((p) => !p.photo).length;
-  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because OWL found no freely licensed photo of them. Most are private individuals.`; }
+  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} profiles omit portraits because OWL could not locate a freely licensed photograph.`; }
   renderLedger(si);
   renderFindings(FIND);
   renderTopics();
-  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222g`).map((u) => getJSON(u).catch(() => null)));
+  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222h`).map((u) => getJSON(u).catch(() => null)));
   const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, ARCHIVE, MILESTONES, readItem, docLink, safeUrl, openDossier, openTopic, openFinding };
   const explorer = initExplorer(ctx);
   initArchive(ctx, explorer);
@@ -211,7 +211,7 @@ async function main() {
   initOverview(ctx, explorer, filterClaims);
   initPalette(ctx, explorer);
   if (NET) {
-    import('./globe.js?v=20261222g').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
+    import('./globe.js?v=20261222h').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
       console.warn('Network preview unavailable', e);
       $('#globe').hidden = true;
     });
