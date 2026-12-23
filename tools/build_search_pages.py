@@ -5,6 +5,7 @@ No network, crawler detection, credentials or access to underlying documents.
 """
 import json
 import re
+import runpy
 from collections import Counter
 from datetime import date
 from html import escape
@@ -127,6 +128,8 @@ def meta(route, title, description, kind='CollectionPage', citations=None):
     graph = [org, site, node]
     if not home:
         crumbs = [('OWL', '/')]
+        if route.startswith('/people/') and route != '/people/':
+            crumbs.append(('Case files', '/people/'))
         if article:
             crumbs.append(('Fact checks', '/fact-checks/'))
         crumbs.append((title, route))
@@ -421,6 +424,9 @@ if __name__ == '__main__':
     timeline_page()
     source_page()
     network_page()
+    # Loading by path also supports the isolated build (python -I).
+    build_cases = runpy.run_path(str(ROOT / "tools/case_files.py"))["build_cases"]
+    build_cases(read, meta, TITLES)
     # The places library has a standalone, server-readable page. Its embedded viewers stay out of the sitemap.
     places = (ROOT / "places/index.html").read_text(encoding="utf8")
     assert f'rel="canonical" href="{BASE}/places/"' in places

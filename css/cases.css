@@ -1,0 +1,152 @@
+/* Individual research files, directory and dialog. */
+.cf-icon { display:inline-block; width:1.12em; height:1.12em; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linejoin:round; stroke-linecap:round; vertical-align:-.18em; }
+.cf-mast, .cf-mast nav, .cf-toolbar, .cf-tabs, .cf-tabs a, .cf-section-head, .cf-filter, .cf-sources { display:flex; align-items:center; }
+.cf-mast { min-height:5.1rem; gap:2rem; color:var(--ink); font:500 .96rem var(--text); }
+.cf-mast nav { gap:1.7rem; }
+.cf-mast a:last-child:not(nav a) { margin-left:auto; }
+.cf-mast nav a[aria-current], .cf-mast a:hover { color:var(--gold); }
+.cf-mast nav a[aria-current] { text-decoration:underline; text-underline-offset:.55rem; }
+.cf-page { width:min(65rem, 100% - 2 * var(--gutter)); margin:2.4rem auto; overflow-wrap:anywhere; }
+.cf-foot { font-size:.88rem; border-top:1px solid var(--rule); padding:1rem 0; color:var(--ink-2); }
+.cf-page > h1 { font-size:clamp(2.6rem,6vw,4.5rem); margin:1em 0 0; }
+.cf-page > p { max-width:62ch; margin:.7rem 0 2rem; font-size:1.11rem; }
+.cf-directory, .cf-timeline, .cf-references, .cf-register { list-style:none; margin:0; padding:0; }
+.cf-directory { border-top:3px double var(--ink); }
+.cf-directory a { color:var(--ink); display:grid; grid-template-columns:6rem 1fr 1fr auto; gap:1rem; padding:1.25rem 0; align-items:center; border-bottom:1px solid var(--rule); text-decoration:none; }
+.cf-directory b { font:600 1.45rem/1.1 var(--display); }
+.cf-directory small { color:var(--ink-2); font-size:.92rem; }
+.cf-directory a:hover, .cf-directory a:focus-visible { background:var(--sheet); }
+.cf-directory a:hover b { color:var(--stamp); text-decoration:underline; text-underline-offset:.2em; }
+a.person { text-decoration:none; }
+.cf-loading { margin:2rem; }
+#dossier.case-view { width:min(67rem, 100vw - 1.5rem); max-height:92svh; background:var(--paper); overscroll-behavior:contain; scrollbar-gutter:stable; }
+#dossier.case-view .close { float:right; margin:.56rem .65rem -4rem 0; top:.56rem; font-size:.85rem; padding:.55rem .8rem; background:var(--ink); color:var(--paper); }
+#dossier.case-view .case-file { padding:0 clamp(1rem,3.6vw,2.65rem) 1.8rem; }
+.case-file { overflow-wrap:anywhere; font:400 1rem/1.6 var(--text); }
+.case-file p { margin:0; }
+.case-file h2 { font-size:clamp(1.75rem,3.4vw,2.35rem); }
+.cf-toolbar { justify-content:space-between; gap:1rem; min-height:3.65rem; border-bottom:3px double var(--ink); font-size:.91rem; color:var(--stamp); }
+.cf-toolbar button { font:500 .92rem var(--text); padding:.38rem .85rem; }
+.cf-toolbar span, .cf-directory span, .cf-subject, .cf-reference span, .cf-register li > span, .cf-date span, .cf-tabs span, .cf-passage h3 {
+  font:400 .8rem/1.45 var(--mono); letter-spacing:.055em; text-transform:uppercase; color:var(--gold);
+}
+.cf-toolbar .cf-full { display:none; }
+.case-view .cf-full { display:inline; }
+.case-view .cf-toolbar { padding-right:4rem; }
+.cf-header { display:grid; grid-template-columns:8.2rem minmax(0,1fr); gap:clamp(1.3rem,3vw,2.4rem); margin:2.2rem 0 1.35rem; align-items:start; }
+.cf-photo, .cf-monogram { text-align:center; text-decoration:none; }
+.cf-photo img, .cf-monogram { width:100%; aspect-ratio:4/5; height:auto; object-fit:cover; object-position:50% 20%; border:1px solid var(--line); padding:3px; display:block; background:var(--sheet); filter:grayscale(1); }
+.cf-photo:hover img { filter:none; }
+.cf-photo span { font-size:.77rem; color:var(--ink-2); }
+.cf-monogram { display:grid; place-items:center; font:italic 500 3rem var(--display); color:var(--ink-2); }
+.cf-subject { letter-spacing:.09em; }
+.cf-header h1 { font:575 clamp(2.6rem,5.3vw,4.55rem)/1 var(--display); letter-spacing:-.045em; margin:.17em 0 .2em; }
+.cf-lead { font:500 clamp(1.26rem,2vw,1.47rem)/1.36 var(--display); max-width:68ch; }
+.cf-header .cf-limit { margin-top:.55rem; font-size:.98rem; color:var(--ink-2); max-width:80ch; }
+.cf-scope { padding:.85rem 0; border-top:1px solid var(--rule); font-size:.88rem; color:var(--ink-2); max-width:none; }
+.cf-lead .cf-cite, .cf-limit .cf-cite { display:inline-block; max-width:100%; }
+.cf-lead .cf-cite + .cf-cite { margin-left:.5em; }
+.cf-tabs { border-block:1px solid var(--ink); }
+.cf-tabs a { font-size:1.02rem; font-weight:550; gap:.6rem; padding:.88rem .4rem; justify-content:center; flex:1; text-decoration:none; color:var(--ink); }
+.cf-tabs a:hover { background:var(--sheet); }
+.cf-tabs a[aria-current] { color:var(--paper); background:var(--ink); }
+.cf-tabs a[aria-current] span { color:#edcc8d; }
+.cf-panel { margin-top:2rem; scroll-margin-top:10rem; }
+.cf-section-head { flex-wrap:wrap; gap:.75rem; justify-content:space-between; }
+.cf-filter { border:1px solid var(--line); padding-left:.7rem; max-width:100%; color:var(--ink-2); }
+.cf-filter input { padding:.55rem; width:13rem; font:400 1rem var(--text); background:none; color:inherit; border:0; min-width:0; }
+.cf-filter:focus-within { outline:2px solid var(--stamp); }
+.cf-filter input:focus { outline:none; }
+.cf-panel .cf-explain, .case-file .cf-method { font-size:.94rem; color:var(--ink-2); margin:.6rem 0 1.25rem; max-width:85ch; }
+.cf-results:not(:empty) { margin:1rem 0; color:var(--gold); }
+.cf-entry, .cf-register li, .cf-reference { display:grid; border-top:1px solid var(--rule); gap:1.6rem; grid-template-columns:9.6rem minmax(0,1fr); }
+.cf-date { position:relative; padding:1.45rem 1rem 1.45rem 0; border-right:1px solid var(--rule); }
+.cf-date::after { position:absolute; content:''; width:.59rem; height:.59rem; background:var(--gold); right:-.33rem; top:1.78rem; border-radius:50%; box-shadow:0 0 0 4px var(--paper); }
+.cf-date span, .cf-date time { display:block; }
+.cf-date time, .cf-date .cf-undated { font:600 1.24rem/1.3 var(--display); color:var(--ink); letter-spacing:0; text-transform:none; margin-bottom:.26rem; }
+.cf-passage { padding:1.45rem 0; max-width:75ch; }
+.cf-passage h3 { color:var(--stamp); margin-bottom:.45rem; }
+.cf-passage .cf-note { margin-top:.6rem; color:var(--ink-2); font-size:.93rem; }
+.cf-passage details { margin:.66rem 0; }
+.cf-passage summary { cursor:pointer; color:var(--stamp); font-size:.93rem; font-weight:550; }
+.cf-passage blockquote { margin:.5rem 0; padding:1rem 1.1rem; border-left:2px solid var(--mark); background:var(--sheet); font:italic 1.23rem/1.45 var(--display); }
+.cf-sources { gap:.35rem .95rem; flex-wrap:wrap; margin-top:.65rem; }
+.cf-cite, .cf-register h3 { font:400 .84rem/1.58 var(--mono); letter-spacing:0; color:var(--stamp); text-decoration-color:var(--line); text-underline-offset:.18em; }
+.cf-cite:hover { color:var(--gold); }
+.cf-cite .cf-icon { margin-left:.18em; width:1em; }
+.cf-reference, .cf-register li { padding:1.35rem 0; }
+.cf-reference { grid-template-columns:28% minmax(0,1fr); }
+.cf-reference h3 { font-size:1.55rem; line-height:1.15; margin-top:.32rem; }
+.cf-compare { display:inline-block; font-size:.9rem; margin-top:.85rem; }
+.cf-register li { grid-template-columns:4rem minmax(0,1fr) minmax(6rem,25%); }
+.cf-register .cf-sources { margin:0; align-self:start; justify-content:flex-end; }
+.cf-register p { color:var(--ink-2); font-size:.85rem; margin-top:.2rem; }
+.cf-register h3 a { font-size:.96rem; }
+.cf-related, .case-file .cf-method { margin:1.25rem 0 0; padding-top:1.4rem; border-top:1px solid var(--rule); max-width:none; }
+.cf-related h2 { font-size:1.65rem; }
+.cf-related ul { margin:.75rem 0; padding-left:1.2rem; }
+.cf-related li { margin-bottom:.44rem; }
+
+@media (max-width:50rem) {
+  .cf-mast { min-height:4.2rem; gap:1rem; }
+  .cf-mast nav { display:none; }
+  .cf-page { margin:1.2rem auto; }
+  .cf-directory a { grid-template-columns:4.8rem 1fr auto; gap:.35rem .7rem; }
+  .cf-directory small { grid-area:2/2; }
+  .cf-directory span { font-size:.74rem; }
+  .cf-header { grid-template-columns:5rem minmax(0,1fr); grid-template-rows:auto auto; gap:.5rem 1rem; margin:1.55rem 0 1rem; }
+  .cf-header > div:not(.cf-monogram) { display:contents; }
+  .cf-photo, .cf-monogram { grid-row:1/3; }
+  .cf-monogram { font-size:1.85rem; }
+  .cf-photo span { font-size:.7rem; }
+  .cf-subject { align-self:end; font-size:.74rem; }
+  .cf-header h1 { margin:0; font-size:clamp(2rem,7vw,3rem); }
+  .cf-lead, .cf-limit { grid-column:1/-1; }
+  .cf-lead { margin-top:.45rem !important; }
+  .cf-header .cf-limit { margin-top:.25rem; }
+  .cf-entry { grid-template-columns:8rem minmax(0,1fr); gap:1.1rem; }
+  .cf-date time { font-size:1.08rem; }
+  .cf-panel { margin-top:1.4rem; }
+  .cf-tabs a { font-size:.91rem; gap:.33rem; }
+  .cf-register li { gap:.8rem; }
+}
+@media (max-width:38rem) {
+  .cf-toolbar { font-size:.85rem; gap:.3rem; }
+  .cf-toolbar span { font-size:.71rem; letter-spacing:0; }
+  .case-view .cf-toolbar span { display:none; }
+  .case-view .cf-toolbar { padding-right:4.5rem; }
+  #dossier.case-view { width:calc(100vw - .75rem); max-width:none; max-height:96svh; }
+  .cf-tabs a { flex-direction:column; position:relative; padding:.72rem .16rem .5rem; font-size:clamp(.74rem,3.28vw,.9rem); gap:.28rem; }
+  .cf-tabs span { font-size:.74rem; position:absolute; top:.37rem; right:.5rem; }
+  .cf-tabs .cf-icon { width:1.4rem; height:1.4rem; }
+  .cf-filter, .cf-filter input { width:100%; }
+  .cf-reference, .cf-entry { grid-template-columns:1fr; gap:.6rem; }
+  .cf-entry { padding:1.25rem 0; }
+  .cf-date { display:flex; justify-content:space-between; align-items:center; border:none; padding:0 0 0 1.15rem; }
+  .cf-date::after { left:0; top:.35rem; }
+  .cf-date time, .cf-date .cf-undated { font-size:1.2rem; margin:0; }
+  .cf-passage { padding:0; }
+  .cf-register li { grid-template-columns:3.4rem minmax(0,1fr); gap:.5rem; }
+  .cf-register .cf-sources { grid-column:2; justify-content:flex-start; }
+  .cf-directory a { grid-template-columns:1fr auto; }
+  .cf-directory small { grid-area:3/1; }
+  .cf-directory b { grid-area:2/1; }
+  .cf-directory svg { grid-area:2/2; }
+}
+@media print {
+  @page { margin:16mm; }
+  body.case-edition { background:white; color:black; font-size:11pt; }
+  .case-edition .bar, .cf-tabs, .cf-filter, .cf-results, .cf-toolbar a, .cf-toolbar button, .cf-icon, .cf-photo span { display:none !important; }
+  .cf-page { margin:0; width:100%; }
+  body .case-file .cf-panel[hidden] { display:block !important; }
+  body .case-file .cf-entry[hidden] { display:grid !important; }
+  .cf-header h1 { font-size:30pt; }
+  .case-file, .cf-passage .cf-note { font-size:10.5pt; }
+  .cf-entry, .cf-reference, .cf-register li, .cf-header, .cf-related { break-inside:avoid; }
+  .cf-section-head, .case-file h2, .cf-explain { break-after:avoid; }
+  .case-file .cf-cite { color:black; }
+  .cf-register h3 a::after { content:attr(href); display:block; font-size:8pt; font-family:var(--text); }
+  .cf-passage { padding:.8rem 0; }
+  .cf-passage summary { display:none; }
+  .cf-panel { margin:1.25rem 0; }
+}

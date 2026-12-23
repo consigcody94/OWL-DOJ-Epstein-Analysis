@@ -1,3 +1,4 @@
+import { prepareFile } from './cases.js?v=20261223a';
 // OWL records index: renders people, timeline, sources and document findings from /data.
 import { initExplorer, initConnections } from './explore.js?v=20261222h';
 import { initArchive, initPalette } from './archive.js?v=20261222h';
@@ -37,12 +38,6 @@ const portrait = (p, eager) => {
   img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
   return img;
 };
-const statusTag = (p) => {
-  if (p.tags.includes('convicted')) return el('span', { class: 'tag court', text: `Convicted, ${p.sentence || 'sentenced'}` });
-  if (/deceased/i.test(p.status)) return el('span', { class: 'tag died', text: 'Deceased' });
-  return null;
-};
-
 let PEOPLE = [], group = 'all', query = '', FIND = null, READS = null;
 
 function renderPeople() {
@@ -51,14 +46,11 @@ function renderPeople() {
   const list = PEOPLE.filter((p) => test(p) && (!q || `${p.name} ${p.role}`.toLowerCase().includes(q)));
   const grid = $('#people-grid');
   grid.replaceChildren(...list.map((p, i) => el('li', {},
-    el('button', { class: 'person', type: 'button', 'data-id': p.id, 'aria-haspopup': 'dialog' },
+    el('a', { class: 'person', href: filePath(p.id), 'data-id': p.id, 'aria-haspopup': 'dialog' },
       el('div', { class: 'frame' }, portrait(p, i < 6)),
-      el('b', { text: p.name }), el('small', { text: p.role }), statusTag(p)))));
+      el('b', { text: p.name }), el('small', { text: 'Open file ' + String(PEOPLE.indexOf(p) + 1).padStart(2, '0') + ' ↗' })))));
   if (!list.length) grid.append(el('li', { class: 'empty', text: 'No one matches. Clear the search or choose Everyone.' }));
 }
-
-function section(title, kids) { return kids && kids.length ? [el('h3', { text: title }), ...kids] : []; }
-function listOf(items) { return [el('ul', {}, items.map((t) => el('li', { text: typeof t === 'string' ? t : JSON.stringify(t) })))]; }
 
 // One checked finding: what it is, what it says, the quote, and the DOJ original.
 const docLink = (id, url) => (safeUrl(url) ? el('a', { class: 'id', href: url, rel: 'noopener', text: id }) : el('span', { class: 'id', text: id }));
@@ -82,6 +74,7 @@ function readsBody(r) {
 }
 function showDialog(...kids) {
   const d = $('#dossier');
+  d.classList.toggle('case-view', kids[0]?.classList.contains('case-file') || false);
   d.replaceChildren(el('button', { class: 'close', type: 'button', text: 'Close' }), ...kids);
   $('.close', d).addEventListener('click', () => d.close());
   if (!d.open) d.showModal();
@@ -110,41 +103,30 @@ function renderTopics() {
   $('#topic-grid').addEventListener('click', (e) => { const b = e.target.closest('[data-topic]'); if (b) openTopic(b.dataset.topic); });
 }
 
-function openDossier(id) {
-  const p = PEOPLE.find((x) => x.id === id); if (!p) return;
-  history.replaceState(null, '', `#person-${p.id}`);
-  const quotes = (p.key_evidence || []).map((q) => el('blockquote', {}, el('div', { text: `“${q.quote}”` }),
-    el('footer', {}, q.source || '', q.document_id ? ' ' : null, q.document_id ? docLink(q.document_id, q.url) : null),
-    q.note ? el('footer', { text: q.note }) : null));
-  const fileNotes = (p.file_notes || []).map((f) => el('li', {}, f.text, ' ', docLink(f.document_id, f.backup_url),
-    el('small', { text: [f.source, f.significance].filter(Boolean).join('. ') })));
-  const reads = READS && READS.people[p.id];
-  const earlier = p['2026_revelations'] || p.key_facts;
-  const docs = (p.key_documents || []).map((k) => el('li', {}, el('span', { class: 'id', text: k.id }), ` ${k.title || ''}`));
-  const c = FIND && FIND.people && FIND.people[p.id];
-  const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} indexed documents contain this name in machine-readable text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' The frequency of references alone supports no inference of misconduct.'),
-    c.share_2009_on != null ? el('p', { text: `Of ${c.dated_emails.toLocaleString('en-US')} dated emails that mention the name, ${c.share_2009_on}% date from 2009 or later. The largest annual count occurs in ${c.peak_year}. The index contains relatively few emails dated before 2009.` }) : null,
-    c.samples && c.samples.length ? el('p', {}, 'OWL has not individually reviewed the following records with the highest reference counts. ', ...c.samples.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'id', text: s })])) : null] : [];
-  const caution = p.tags.includes('convicted') ? null
-    : el('p', { class: 'caution', text: p.id === 'epstein'
-        ? 'Epstein pleaded guilty to two Florida state offenses in 2008. His death in 2019 preceded trial on the separate federal indictment.'
-        : 'This profile is limited to the materials identified below. A reference in a contact list, filing or news report alone does not establish participation in an offense.' });
-  showDialog(el('div', { class: 'dos' },
-      el('div', {}, el('div', { class: 'frame' }, portrait(p, true)),
-        p.photo ? el('p', { class: 'credit' }, 'Photo: ', safeUrl(p.photo_source) ? el('a', { href: p.photo_source, rel: 'noopener', text: 'Wikimedia Commons' }) : 'Wikimedia Commons') : el('p', { class: 'credit', text: 'No freely licensed photo found.' })),
-      el('div', {},
-        el('h2', { id: 'dos-name', text: p.name }),
-        el('p', { class: 'role', text: [p.role, /deceased/i.test(p.status) ? 'Deceased' : p.status].filter(Boolean).join(', ') }),
-        statusTag(p), caution,
-        ...section('Counts on which the jury returned guilty verdicts', p.charges_convicted && listOf(p.charges_convicted)),
-        ...section('Role described in court records', p.role_in_enterprise && listOf(p.role_in_enterprise)),
-        ...section('Selected documentary evidence', reads && readsBody(reads)),
-        ...section('Prior research summaries', earlier && [el('p', { class: 'asof', text: 'These summaries draw on prior research and press accounts. Where no document identifier appears, OWL has not matched the entry to a specific record.' }), ...listOf(earlier)]),
-        ...section('Context', [p.context, p.notes].filter(Boolean).map((t) => el('p', { text: t }))),
-        ...section('Excerpts from the record', quotes),
-        ...section('Analysis of individual records', fileNotes.length ? [el('p', { class: 'asof', text: "The following entries paraphrase the cited records and state OWL’s assessment of their significance." }), el('ul', { class: 'file-notes' }, fileNotes)] : null),
-        ...section('Key documents', docs.length ? [el('ul', {}, docs)] : null),
-        ...section('References in the full-text index', corpus.filter(Boolean)))));
+const filePath = id => '/people/' + id.replaceAll('_', '-') + '/';
+async function openDossier(id) {
+  const p = PEOPLE.find(x => x.id === id);
+  if (!p) return;
+  history.replaceState(null, '', '#person-' + id);
+  const d = $('#dossier');
+  const pending = el('p', { class: 'cf-loading', id: 'dos-name', role: 'status', text: 'Opening file for ' + p.name + '…' });
+  showDialog(pending);
+  const current = () => d.open && pending.isConnected;
+  try {
+    const response = await fetch(filePath(id));
+    if (!response.ok || response.redirected) throw new Error('File unavailable');
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const file = page.querySelector('main > .case-file');
+    if (!file || file.dataset.person !== id) throw new Error('File mismatch');
+    if (!current()) return;
+    const copy = document.importNode(file, true);
+    prepareFile(copy, true);
+    d.classList.add('case-view');
+    pending.replaceWith(copy);
+    d.scrollTop = 0;
+  } catch {
+    if (current()) pending.replaceChildren('Quick view unavailable. ', el('a', { href: filePath(id), text: 'Open the full case file' }));
+  }
 }
 
 function renderLedger(s) {
@@ -193,7 +175,12 @@ async function main() {
     el('input', { type: 'search', placeholder: 'Search by name or role', 'aria-label': 'Search people' }));
   filters.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; group = b.dataset.g; filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderPeople(); });
   $('input', filters).addEventListener('input', (e) => { query = e.target.value; renderPeople(); });
-  $('#people-grid').addEventListener('click', (e) => { const b = e.target.closest('.person'); if (b) openDossier(b.dataset.id); });
+  $('#people-grid').addEventListener('click', e => {
+    const b = e.target.closest('.person');
+    if (!b || e.ctrlKey || e.shiftKey || e.metaKey || e.altKey) return;
+    e.preventDefault();
+    openDossier(b.dataset.id);
+  });
   $('#dossier').addEventListener('click', (e) => { if (e.target.id === 'dossier') e.target.close(); });
   $('#dossier').addEventListener('close', () => { if (location.hash.startsWith('#person-')) history.replaceState(null, '', location.pathname + location.search); });
   renderPeople();
