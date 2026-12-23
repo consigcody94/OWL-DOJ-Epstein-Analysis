@@ -39,7 +39,12 @@ def validate(url):
     p = urlsplit(url)
     assert p.scheme == 'https' and not (p.username or p.password or p.fragment)
     assert p.hostname in {'www.justice.gov', 'oig.justice.gov', 'www.govinfo.gov',
-                          'ww3.ca2.uscourts.gov', 'media-cdn.rollcall.com'}
+                          'ww3.ca2.uscourts.gov', 'media-cdn.rollcall.com',
+                          'storage.courtlistener.com', 'www.dropbox.com'}
+    if p.hostname == 'www.dropbox.com':
+        assert p.path.startswith('/scl/fo/') and p.path.endswith('.jpg')
+    if p.hostname == 'storage.courtlistener.com':
+        assert p.path.startswith('/recap/gov.uscourts.nysd.539612/')
     return esc(url)
 
 
@@ -59,18 +64,39 @@ def cite(m, page=None, label=None):
         assert type(page) is int and page > 0 and url.endswith(('.pdf', '/dl'))
         url += f'#page={page}'
     title = esc(m['doc']) + (f' · p. {page}' if page else '')
+    if 'folio' in m:
+        title += f' · p. {m["folio"]} of {m["length"]}'
     return (f'<a class="cf-cite" {EXT} href="{url}" aria-label="Open {title} in a new tab">'
             f'{label or title}{icon("arrow")}</a>')
 
 
 def sources(m):
-    return cite(m) + ''.join(cite(m, p, f'p. {p}') for p in m.get('also', []))
+    return (cite(m) + ''.join(cite(m, p, f'p. {p}') for p in m.get('also', []))
+            + ''.join(cite(scan) for scan in m.get('context', [])))
 
 
-def clean(text, extra):
+def release_page(stamp, spec):
+    # The committee publishes individual images. Its OPT index defines each
+    # document's first stamp and page count, even for multi-exhibit filings.
+    scan = spec['scans'][stamp]
+    validate(scan['url'])
+    assert urlsplit(scan['url']).path.endswith('/' + stamp + '.jpg')
+    prefix = re.fullmatch(r'(HOUSE_OVERSIGHT_|DOJ-OGR-)(\d+)', stamp)[1]
+    assert scan['first'].startswith(prefix)
+    page = int(stamp[len(prefix):]) - int(scan['first'][len(prefix):]) + 1
+    assert 1 <= page <= scan['length']
+    return dict(scan, doc=stamp, folio=page)
+
+
+def clean(text, extra, comparison=None):
     # Only the published summaries may contain these related document identifiers.
     text = esc(text)
-    return re.sub(r'\bEFTA\d{8}\b', lambda q: cite({'doc': q[0], 'url': extra[q[0]]}), text)
+    def replace(match):
+        ref = match[0]
+        if comparison and ref == comparison['doc']:
+            return cite(comparison)
+        return cite({'doc': ref, 'url': extra[ref]})
+    return re.sub(r'\bEFTA\d{8}\b', replace, text)
 
 
 def load_sources(spec, reads):
@@ -89,12 +115,25 @@ def load_sources(spec, reads):
             item = {**m, **pin}
             if item.get('omit_excerpt'):
                 item.pop('quote', None)
-            assert item['url'].endswith('/' + ref.replace('HOUSE_OVERSIGHT', 'House_Oversight') + '.pdf')
+            if 'scans' in pin:
+                primary, *context = [release_page(s, spec) for s in pin['scans']]
+                assert m['url'] == primary['url']
+                assert ref in (primary['first'], primary['doc'])
+                item.update(primary, context=context)
+            elif 'edition' in pin:
+                url, fragment = m['url'].rsplit('#', 1)
+                assert fragment == f"page={pin['page']}"
+                item.update(url=url, doc=pin['edition'])
+            else:
+                assert item['url'].endswith('/' + ref.replace('HOUSE_OVERSIGHT', 'House_Oversight') + '.pdf')
             records[ref] = item
             owner[key].append(ref)
     assert records.keys() == spec['pins'].keys()
     for key, item in spec['supplement'].items():
         assert key not in records
+        if 'scans' in item:
+            primary, *context = [release_page(s, spec) for s in item['scans']]
+            item = dict(item, **primary, context=context)
         validate(item['url'])
         records[key] = item
         for person in item['persons']:
@@ -178,22 +217,28 @@ def build_cases(read, meta, titles):
         exhibits = {}
         def refnum(m):
             return f'{exhibits.setdefault(m["url"], len(exhibits)+1):02}'
-        for key in ordered:
-            refnum(records[key])
-        timeline, connections, register = [], [], []
+        def register_sources(m):
+            nums = []
+            for item in [m, *m.get('context', [])]:
+                nums.append(refnum(item))
+                citations[item['url']][item.get('page')] = item
+            return ', '.join(nums)
         citations = defaultdict(dict)
+        timeline, connections, register = [], [], []
         for key in ordered:
             m = records[key]
             kind = esc(m['kind'])
             date = m.get('date', '')
-            no = refnum(m)
-            citations[m['url']][m.get('page')] = m
+            no = register_sources(m)
             content = clean(m['summary'], spec['related'])
             excerpt = ''
             if m.get('quote'):
                 excerpt = (f'<details><summary>View transcribed excerpt</summary>'
                            f'<blockquote>“{esc(m["quote"])}”</blockquote></details>')
-            note = f'<p class="cf-note">{clean(m["note"], spec["related"])}</p>' if m.get('note') else ''
+            comparison = records.get(m.get('compare'))
+            if comparison:
+                assert m['compare'] in owner[person]
+            note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
             timeline.append(f'''<li class="cf-entry" id="record-{key.lower()}">
 <div class="cf-date">{stamp(date)}<span>Ex. {no}</span></div>
 <div class="cf-passage"><h3>{kind}</h3><p>{content}</p>{note}{excerpt}
@@ -204,8 +249,7 @@ def build_cases(read, meta, titles):
                 if field not in row:
                     continue
                 source = records[row[field]]
-                no = refnum(source)
-                citations[source['url']][source.get('page')] = source
+                no = register_sources(source)
                 backing.append(f'<div class="cf-sources"><span>Ex. {no}</span>{sources(source)}</div>')
             jump = ''
             if person in net and peer in net:
@@ -221,7 +265,11 @@ def build_cases(read, meta, titles):
             provider = {'www.justice.gov': 'U.S. Department of Justice', 'www.govinfo.gov':'U.S. District Court · S.D. Florida',
                         'ww3.ca2.uscourts.gov':'U.S. Court of Appeals · Second Circuit',
                         'oig.justice.gov':'DOJ Office of the Inspector General',
+                        'storage.courtlistener.com':'U.S. District Court · S.D.N.Y. · RECAP copy',
+                        'www.dropbox.com':'House Oversight · Original page scan',
                         'media-cdn.rollcall.com':'House Oversight · Roll Call mirror'}[urlsplit(url).hostname]
+            if 'folio' in m:
+                provider += f' · Page {m["folio"]} of {m["length"]} · File begins at ' + esc(m['first'])
             page_links = ''.join(cite(m, p, f'p. {p}') for p in sorted(all_pages))
             register.append(f'''<li><span>Ex. {no:02}</span><div><h3>{cite(m,label=esc(m['doc']))}</h3>
 <p>{provider}</p></div><div class="cf-sources">{page_links}</div></li>''')
@@ -259,7 +307,7 @@ def build_cases(read, meta, titles):
 <h2>Documented references</h2><p class="cf-explain">Each entry states how the two names appear in the record. Select a name to open the corresponding file. The same source may support several entries.</p>
 <ul class="cf-references">{''.join(connections)}</ul></div>
 <div class="cf-panel" id="exhibits"><h2>Exhibit register</h2>
-<p class="cf-explain">Numbers identify distinct source files in this dossier. Page links use the PDF viewer’s numbering. Some Justice Department documents require age verification. If the viewer opens at the beginning, go to the page indicated.</p>
+<p class="cf-explain">Exhibit numbers identify individual files. A House scan opens the stamped page in the committee’s Dropbox. Its page number counts from the start of the released document. PDF links use the viewer’s numbering. Some Justice Department files require age verification. If a viewer resets, go to the indicated page.</p>
 <ol class="cf-register">{''.join(register)}</ol></div>
 {reviews}
 <p class="cf-method">Selected public records only. OWL used AI to summarize sampled documents and matched excerpts against machine-read text. Transcription errors are possible. Consult the linked original before relying on a passage. <a href="/sources/">Research methods</a></p>

@@ -1,6 +1,6 @@
 import { prepareFile } from './cases.js?v=20261223a';
 // OWL records index: renders people, timeline, sources and document findings from /data.
-import { initExplorer, initConnections } from './explore.js?v=20261222h';
+import { initExplorer, initConnections } from './explore.js?v=20261223b';
 import { initArchive, initPalette } from './archive.js?v=20261222h';
 import { initClaims } from './claims.js?v=20261222h';
 import { initOverview } from './overview.js?v=20261222h';
@@ -61,7 +61,8 @@ function readItem(i) {
     el('p', { text: i.summary }),
     i.quote ? el('blockquote', { text: `“${i.quote}”` }) : null,
     i.note ? el('p', { class: 'read-note', text: i.note }) : null,
-    el('p', { class: 'read-doc' }, docLink(i.doc, i.url)));
+    el('p', { class: 'read-doc' }, docLink(i.citation || i.doc, i.url),
+      ...(i.pointers || []).map(ref => [' · ', docLink(ref.label, ref.url)])));
 }
 function readsBody(r) {
   const n = r.items.length;
@@ -168,7 +169,7 @@ function renderFindings(f) {
 
 async function main() {
   const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json?v=20261222h')]);
-  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261222h'].map((u) => getJSON(u).catch(() => null)));
+  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261223b'].map((u) => getJSON(u).catch(() => null)));
   PEOPLE = pd.persons;
   const filters = $('#filters');
   filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),

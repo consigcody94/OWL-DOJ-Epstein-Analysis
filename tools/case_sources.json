@@ -323,9 +323,10 @@
     {
       "a": "andrew",
       "b": "epstein",
-      "source": "EFTA00905376",
-      "category": "Correspondence",
-      "text": "The Duke’s message to Epstein discusses responses to press coverage."
+      "source": "HOUSE_OVERSIGHT_030603",
+      "category": "Correspondence and third-party report",
+      "text": "Nikolic discussed his own proposed meeting with Andrew in an exchange with Epstein, then reported that they had met. In separate correspondence, a message signed by the Duke addressed press coverage with Epstein.",
+      "additional": "EFTA00905376"
     },
     {
       "a": "ariely",
@@ -372,9 +373,10 @@
     {
       "a": "clinton",
       "b": "maxwell",
-      "source": "EFTA02795902",
-      "category": "Testimony",
-      "text": "Maxwell denied having flown Clinton. The deposition records her account."
+      "source": "HOUSE_OVERSIGHT_030590",
+      "category": "Press inquiry and testimony",
+      "text": "The Mail on Sunday asked Maxwell to address a claim that she had flown Clinton by helicopter. Maxwell denied flying him in civil testimony. The inquiry records an allegation. The deposition records her denial.",
+      "additional": "EFTA02795902"
     },
     {
       "a": "dershowitz",
@@ -443,9 +445,10 @@
     {
       "a": "lefkowitz",
       "b": "epstein",
-      "source": "EFTA02756517",
-      "category": "Negotiations",
-      "text": "Defense correspondence discusses terms proposed for Epstein’s disposition."
+      "source": "HOUSE_OVERSIGHT_020822",
+      "category": "Legal representation",
+      "text": "Lefkowitz forwarded questions from a journalist to Epstein in March 2011. Separate legal correspondence addresses proposed terms for resolution of Epstein’s case.",
+      "additional": "EFTA02756517"
     },
     {
       "a": "lutnick",
@@ -618,9 +621,10 @@
     {
       "a": "wasserman",
       "b": "maxwell",
-      "source": "EFTA02333856",
-      "category": "Correspondence",
-      "text": "Maxwell asked Wasserman for advice about a house rental."
+      "source": "DOJ-OGR-00013542",
+      "category": "Shipping record and correspondence",
+      "text": "A witness identified Maxwell and Casey Wasserman in the sender and recipient fields of an October 2002 transaction. The testimony does not identify the contents. A separate 2003 email concerned a rental inquiry.",
+      "additional": "EFTA02333856"
     },
     {
       "a": "wexner",
@@ -737,9 +741,10 @@
     {
       "a": "clinton",
       "b": "andrew",
-      "source": "EFTA00744802",
-      "category": "Third-party account",
-      "text": "Nikolic described a past encounter with Clinton and a separate, prospective meeting with Andrew. The message places neither man in the other’s company."
+      "source": "HOUSE_OVERSIGHT_030603",
+      "category": "Separate meetings reported",
+      "text": "Nikolic told Epstein he had met Clinton and planned to meet Andrew. A later message in the same thread reports a meeting with Andrew. He describes separate occasions. The DOJ copy repeats the account of the proposed meeting.",
+      "additional": "EFTA00744802"
     },
     {
       "a": "groff",
@@ -867,6 +872,27 @@
       "source": "EFTA02333856",
       "category": "Relayed request",
       "text": "Maxwell attributed the rental inquiry to “JE.” The initials are consistent with Epstein’s name. The message does not spell out the name or establish a lease."
+    },
+    {
+      "a": "clinton",
+      "b": "dershowitz",
+      "source": "HOUSE_OVERSIGHT_017935",
+      "category": "Statement in litigation",
+      "text": "In two letters filed with a civil complaint, Dershowitz invoked Clinton’s travel history to challenge an allegation. The references do not document contact between the two men."
+    },
+    {
+      "a": "mitchell",
+      "b": "rodgers",
+      "source": "DOJ-OGR-00015916",
+      "category": "Signed pilot log",
+      "text": "A log page bearing David Rodgers’s signature lists George Mitchell in the remarks for flight 763. The notation does not describe any conversation between them."
+    },
+    {
+      "a": "maxwell",
+      "b": "wexner",
+      "source": "DOJ-OGR-00014748",
+      "category": "Sentencing statement",
+      "text": "A speaker recalled Maxwell describing her employer’s friendship with Wexner. The account concerns a statement attributed to Maxwell and makes no allegation against Wexner."
     }
   ],
   "supplement": {
@@ -1183,6 +1209,32 @@
       "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01852812.pdf",
       "page": 1,
       "summary": "Epstein replied to Nikolic’s inquiry about “moot” and described giving him a ride. This is Epstein’s account."
+    },
+    "DOJ-OGR-00015947": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1995-01-08",
+      "kind": "Pilot log · Government Exhibit 662-RR",
+      "summary": "The remarks beside flight 637, from Palm Beach (PBI) to Dulles (IAD), appear to list Senator George Mitchell.",
+      "note": "The year changes to 1995 partway down the sheet. Flight 638 is a separate leg with its own passenger notation. The log does not explain the purpose of the trip.",
+      "scans": [
+        "DOJ-OGR-00015947",
+        "DOJ-OGR-00015916"
+      ]
+    },
+    "DOJ-OGR-00015950": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1995-05-29",
+      "kind": "Pilot log · Government Exhibit 662-RR",
+      "summary": "Flight 705 from Miami (MIA) to Kissimmee (ISM) lists Senator George Mitchell in the remarks. Flight 706 in the reverse direction refers to “Senator + Mrs Mitchell.”",
+      "note": "The month is inferred from the sequence. Page 34 begins the May entries. Page 35 marks both legs as the 29th, before the June heading. The second entry uses a title and surname.",
+      "scans": [
+        "DOJ-OGR-00015950",
+        "DOJ-OGR-00015949"
+      ]
     }
   },
   "pins": {
@@ -2782,6 +2834,144 @@
       "person": "wexner",
       "page": 5,
       "digest": "aacd7493dcaa8dd0"
+    },
+    "HOUSE_OVERSIGHT_030603": {
+      "person": "andrew",
+      "scans": [
+        "HOUSE_OVERSIGHT_030603",
+        "HOUSE_OVERSIGHT_030602"
+      ],
+      "digest": "06eb022639884ab1"
+    },
+    "HOUSE_OVERSIGHT_012035": {
+      "person": "brunel",
+      "scans": [
+        "HOUSE_OVERSIGHT_012035"
+      ],
+      "digest": "c6955cafedd3a023"
+    },
+    "HOUSE_OVERSIGHT_030590": {
+      "person": "clinton",
+      "scans": [
+        "HOUSE_OVERSIGHT_030590",
+        "HOUSE_OVERSIGHT_030589"
+      ],
+      "digest": "3507e5495b27e5a6",
+      "compare": "EFTA02795902"
+    },
+    "HOUSE_OVERSIGHT_018038": {
+      "person": "dershowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_018038",
+        "HOUSE_OVERSIGHT_017935"
+      ],
+      "digest": "adc5cf0dd11f7a58"
+    },
+    "HOUSE_OVERSIGHT_029501": {
+      "person": "dershowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_029501"
+      ],
+      "digest": "f2d3b75c72a0a186"
+    },
+    "HOUSE_OVERSIGHT_020822": {
+      "person": "lefkowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_020822"
+      ],
+      "digest": "05db6928fe8f2f2d"
+    },
+    "HOUSE_OVERSIGHT_033184": {
+      "person": "mandelson",
+      "scans": [
+        "HOUSE_OVERSIGHT_033184"
+      ],
+      "digest": "537ff0c726c98476"
+    },
+    "DOJ-OGR-00015916": {
+      "person": "mitchell",
+      "scans": [
+        "DOJ-OGR-00015953",
+        "DOJ-OGR-00015916"
+      ],
+      "digest": "2302c7a3f5dec659"
+    },
+    "HOUSE_OVERSIGHT_031578": {
+      "person": "modi",
+      "scans": [
+        "HOUSE_OVERSIGHT_031578",
+        "HOUSE_OVERSIGHT_031569"
+      ],
+      "digest": "5e45062d8152081a"
+    },
+    "HOUSE_OVERSIGHT_031579": {
+      "person": "modi",
+      "scans": [
+        "HOUSE_OVERSIGHT_031579",
+        "HOUSE_OVERSIGHT_031578",
+        "HOUSE_OVERSIGHT_031569"
+      ],
+      "digest": "51ff22e5d97fb58e"
+    },
+    "HOUSE_OVERSIGHT_022275": {
+      "person": "trump",
+      "scans": [
+        "HOUSE_OVERSIGHT_022275"
+      ],
+      "digest": "a7773bf64bf1b11b"
+    },
+    "HOUSE_OVERSIGHT_030519": {
+      "person": "trump",
+      "scans": [
+        "HOUSE_OVERSIGHT_030519"
+      ],
+      "digest": "667671019cea6b24"
+    },
+    "DOJ-OGR-00013542": {
+      "person": "wasserman",
+      "edition": "SDNY · 20 Cr. 330 · Doc. 757",
+      "page": 33,
+      "also": [
+        32,
+        39,
+        40
+      ],
+      "digest": "832f82b13c8a6b5c"
+    },
+    "DOJ-OGR-00014748": {
+      "person": "wexner",
+      "edition": "SDNY · 20 Cr. 330 · Doc. 779",
+      "page": 74,
+      "also": [
+        1
+      ],
+      "digest": "6eaa61b7463dfdf3"
+    },
+    "DOJ-OGR-00022656": {
+      "person": "wexner",
+      "edition": "DOJ · Maxwell interview · July 24",
+      "page": 63,
+      "also": [
+        64
+      ],
+      "digest": "a2c38b3d86db8f14"
+    },
+    "HOUSE_OVERSIGHT_022217": {
+      "person": "wexner",
+      "scans": [
+        "HOUSE_OVERSIGHT_022217",
+        "HOUSE_OVERSIGHT_022216"
+      ],
+      "digest": "cfd6ba486a6bd646"
+    },
+    "HOUSE_OVERSIGHT_017935": {
+      "person": "clinton",
+      "scans": [
+        "HOUSE_OVERSIGHT_017986",
+        "HOUSE_OVERSIGHT_017983",
+        "HOUSE_OVERSIGHT_017935"
+      ],
+      "digest": "2181c34e461ea407"
     }
   },
   "related": {
@@ -2835,5 +3025,127 @@
     "EFTA01037911": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01037911.pdf",
     "EFTA01837768": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01837768.pdf",
     "EFTA01129575": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01129575.pdf"
+  },
+  "scans": {
+    "HOUSE_OVERSIGHT_030603": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADKmmnKdtXluFm36V6F77hU/IMAGES/011/HOUSE_OVERSIGHT_030603.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030602",
+      "length": 4
+    },
+    "HOUSE_OVERSIGHT_030602": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AIrevDenMai7Q0CMCxwi3KM/IMAGES/011/HOUSE_OVERSIGHT_030602.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030602",
+      "length": 4
+    },
+    "HOUSE_OVERSIGHT_012035": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/APPqoWn_ixe8SaiYds3xelg/IMAGES/001/HOUSE_OVERSIGHT_012035.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_011908",
+      "length": 129
+    },
+    "HOUSE_OVERSIGHT_030590": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABJyj6T4xsQr-b0fP14LaJY/IMAGES/011/HOUSE_OVERSIGHT_030590.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030589",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_030589": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADe2JyeFjTkcKOcGWlruefo/IMAGES/011/HOUSE_OVERSIGHT_030589.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030589",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_018038": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AFcUq0wuhdxAi5XNjn4kVPE/IMAGES/004/HOUSE_OVERSIGHT_018038.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_017935": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAnJStQi0Cxa_M5OjTqst78/IMAGES/004/HOUSE_OVERSIGHT_017935.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_029501": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOfDcxcTRymB4_mA3SOwKhk/IMAGES/010/HOUSE_OVERSIGHT_029501.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_029501",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_020822": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHxQDGfRrlw5D-eYlYFCjEU/IMAGES/006/HOUSE_OVERSIGHT_020822.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_020822",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_033184": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABxv3EglTDAgNfmuWX41idA/IMAGES/012/HOUSE_OVERSIGHT_033184.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_033184",
+      "length": 3
+    },
+    "DOJ-OGR-00015953": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ALr2-6V3wsjXrugkgH7bX7k/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015953.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015916": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ACfuNOoGnqbJyPB00I6R7TI/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015916.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "HOUSE_OVERSIGHT_031578": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOzJBzNRF4N0M3sam3Vie9Y/IMAGES/011/HOUSE_OVERSIGHT_031578.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_031569": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAd_F4A3HB-BgQBxq6zT5iI/IMAGES/011/HOUSE_OVERSIGHT_031569.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_031579": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJDMfQi20wv6TdwdNreMnnI/IMAGES/011/HOUSE_OVERSIGHT_031579.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_022275": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AArwvXew5JcFwexxne8oJps/IMAGES/006/HOUSE_OVERSIGHT_022275.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022275",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_030519": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHru87FTkoanTTjSkU3BoyM/IMAGES/011/HOUSE_OVERSIGHT_030519.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030519",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_022217": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJ97s74JahzAYknwc_uG7Zc/IMAGES/006/HOUSE_OVERSIGHT_022217.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022216",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_022216": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJHmlexJGb5qNwUV9-6buzU/IMAGES/006/HOUSE_OVERSIGHT_022216.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022216",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_017986": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAB21oeb0pE8pYpPHzMQgnI/IMAGES/004/HOUSE_OVERSIGHT_017986.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_017983": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAs_LobU6nk1a8NIMQmAa0I/IMAGES/004/HOUSE_OVERSIGHT_017983.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "DOJ-OGR-00015947": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/AKoO1QoL7RPLuxPcSRQO554/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015947.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015950": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ABhD66FDaxwzPjBfiG2TAls/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015950.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015949": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/AIeD9-LWLkH95ZEWUWobC_U/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015949.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    }
   }
 }

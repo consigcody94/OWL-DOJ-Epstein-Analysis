@@ -79,7 +79,11 @@ export function initExplorer({ $, el, PEOPLE, READS, readItem, openDossier, open
   for (const [id, r] of Object.entries(READS.people)) if (names.has(id)) r.items.forEach((i) => add(i, { type: 'person', id, label: names.get(id) }));
   READS.topics.forEach((t) => t.items.forEach((i) => add(i, { type: 'topic', id: t.id, label: t.title })));
   const all = [...seen.values()];
-  all.forEach((i) => { i.text = [i.summary, i.quote, i.note, i.from, i.to, i.doc, i.kind, ...i.tags.map((t) => t.label)].join(' ').toLowerCase(); });
+  all.forEach((i) => {
+    const refs = (i.pointers || []).map(ref => ref.label);
+    i.text = [i.summary, i.quote, i.note, i.from, i.to, i.doc, i.citation, ...refs,
+      i.kind, ...i.tags.map((t) => t.label)].join(' ').toLowerCase();
+  });
 
   const PAGE = 12;
   const f = { q: '', about: '', kind: '', range: null, sort: 'old', shown: PAGE };

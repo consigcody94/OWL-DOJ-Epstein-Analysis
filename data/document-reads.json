@@ -237,12 +237,19 @@
     {
      "doc": "HOUSE_OVERSIGHT_030603",
      "date": "2010-01-28",
-     "kind": "email",
-     "from": "Boris Nikolic",
-     "to": "Jeffrey Epstein",
-     "summary": "Boris Nikolic tells Epstein he is about to meet Prince Andrew, who has questions about Microsoft. Epstein replies that Nikolic can tell Andrew they are friends.",
-     "quote": "Met your friend bill clinton yesterday followed up with sarkozy. Later in day meeting your other friend prince andrew as he has",
-     "note": "Nikolic's description of others as Epstein's friends."
+     "kind": "Email thread · meeting reported",
+     "summary": "Boris Nikolic told Epstein he planned to meet Prince Andrew about questions concerning Microsoft. Epstein said Nikolic could tell Andrew they were friends. In a later message on the preceding page, Nikolic reported that he had just met Andrew.",
+     "note": "The thread runs in reverse order. Page 2 records the plan. Page 1 records Nikolic’s account afterward. The exchange does not place Epstein at that meeting or establish what was discussed.",
+     "from": "Boris Nikolic and Jeffrey Epstein",
+     "quote": "Just had mtg with Andrew. He is great.",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADKmmnKdtXluFm36V6F77hU/IMAGES/011/HOUSE_OVERSIGHT_030603.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_030603 · p. 2 of 4",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AIrevDenMai7Q0CMCxwi3KM/IMAGES/011/HOUSE_OVERSIGHT_030602.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_030602 · p. 1 of 4"
+      }
+     ]
     },
     {
      "doc": "EFTA01791919",
@@ -826,12 +833,13 @@
     {
      "doc": "HOUSE_OVERSIGHT_012035",
      "date": "2015-01-15",
-     "kind": "email",
-     "from": "a director at another model agency",
-     "to": "an MC2 employee, who forwarded it to Brunel and others",
-     "summary": "The agency director writes that one of his models does not want to stay with MC2 because of press coverage at the time.",
-     "quote": "remaining with MC2 with all the drama going on right now in the press. She's asked me to",
-     "note": "Marked as an exhibit. Forwarded on 16 January 2015."
+     "kind": "Agency correspondence · Exhibit S",
+     "summary": "An agency director reported that a model was uncomfortable remaining with MC2 in light of the press coverage. The forwarding header dated 16 January lists Jean Luc Brunel among the recipients.",
+     "note": "The director relayed the model’s concern. The exhibit does not contain a reply from Brunel or establish that the model left MC2.",
+     "from": "an agency director",
+     "quote": "she isn’t comfortable remaining with MC2",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/APPqoWn_ixe8SaiYds3xelg/IMAGES/001/HOUSE_OVERSIGHT_012035.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_012035 · p. 128 of 129"
     },
     {
      "doc": "EFTA02505619",
@@ -910,10 +918,20 @@
     },
     {
      "doc": "HOUSE_OVERSIGHT_030590",
-     "kind": "forwarded email listing claims",
-     "summary": "A numbered list of one woman's claims, forwarded from Epstein's email account, includes a claim that Ghislaine Maxwell flew Clinton by helicopter to a dinner on Epstein's island.",
-     "quote": "13. Ms Maxwell piloted President Bill Clinton in a helicopter to a dinner on Little St James where two brunettes",
-     "note": "These are an accuser's claims as summarised by someone else. Sender and date are not shown."
+     "date": "2011-03-04",
+     "kind": "Press inquiry · item 13",
+     "summary": "In a request for comment to Maxwell, the Mail on Sunday included an allegation that Maxwell flew Bill Clinton by helicopter to a dinner on Little St. James. The first page identifies the newspaper, the date and the forwarding chain. Item 13 appears on the second page.",
+     "note": "The reporter sought a response before publication. This is an allegation in a press inquiry. It supplies no flight manifest or firsthand account. Maxwell denied flying Clinton in her civil deposition. See EFTA02795902.",
+     "from": "the Mail on Sunday, forwarded by Epstein",
+     "to": "Martin Weinberg and Jay Lefkowitz",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABJyj6T4xsQr-b0fP14LaJY/IMAGES/011/HOUSE_OVERSIGHT_030590.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_030590 · p. 2 of 3",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADe2JyeFjTkcKOcGWlruefo/IMAGES/011/HOUSE_OVERSIGHT_030589.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_030589 · p. 1 of 3"
+      }
+     ]
     },
     {
      "doc": "EFTA02795902",
@@ -926,12 +944,23 @@
     },
     {
      "doc": "HOUSE_OVERSIGHT_017935",
-     "kind": "letter to a newspaper (court exhibit)",
+     "date": "2019-04-16",
+     "kind": "Court filing · letters attached to complaint",
+     "summary": "In a Miami Herald letter filed as an exhibit in Giuffre v. Dershowitz, Alan Dershowitz disputed an account of a dinner with Clinton on Little St. James. He asserted that Secret Service records ruled out Clinton’s presence. A second letter attached to the complaint repeats that assertion.",
+     "note": "The date is the filing date. The relevant pages are docket 1-3, page 2, and docket 1-2, page 3. The two letters are statements by the same author. Neither cited page reproduces the Secret Service records or a judicial ruling on the assertion.",
      "from": "Alan Dershowitz",
-     "to": "Miami Herald",
-     "summary": "Dershowitz writes that Secret Service records show Clinton was not on Epstein's island, and uses this to dispute an accuser's account.",
-     "quote": "she had dinner with Bill Clinton on the island. But Secret Service records prove that none",
-     "note": "This is Dershowitz's claim in his own defense. The records are not in the pack. Attached to a 2019 filing."
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAB21oeb0pE8pYpPHzMQgnI/IMAGES/004/HOUSE_OVERSIGHT_017986.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_017986 · p. 52 of 110",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAs_LobU6nk1a8NIMQmAa0I/IMAGES/004/HOUSE_OVERSIGHT_017983.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_017983 · p. 49 of 110"
+      },
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAnJStQi0Cxa_M5OjTqst78/IMAGES/004/HOUSE_OVERSIGHT_017935.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_017935 · p. 1 of 110"
+      }
+     ]
     },
     {
      "doc": "EFTA01104320",
@@ -1037,12 +1066,20 @@
     {
      "doc": "HOUSE_OVERSIGHT_018038",
      "date": "2015-12-09",
-     "kind": "email (court exhibit)",
+     "kind": "Proposed statement · court exhibit",
+     "summary": "In an email to David Boies, Alan Dershowitz proposed alternative language raising the possibility of mistaken identification. He said a statement by Boies would be acceptable.",
+     "note": "Giuffre v. Dershowitz, No. 19-cv-3377, exhibit 1-15, page 2, filed 16 April 2019. This page records counsel’s proposal. It provides no evidence that Boies or his client adopted the wording.",
      "from": "Alan Dershowitz",
      "to": "David Boies",
-     "summary": "Dershowitz proposes wording for a short statement from the other side saying it may be a case of mistaken identification, and says a statement from Boies would also be acceptable.",
-     "quote": "We should be able to come up with a mutually acceptable statement. It would be acceptable if the statement came from",
-     "note": "This is Dershowitz's proposal. The pack does not show a reply."
+     "quote": "We should be able to come up with a mutually acceptable statement.",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AFcUq0wuhdxAi5XNjn4kVPE/IMAGES/004/HOUSE_OVERSIGHT_018038.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_018038 · p. 104 of 110",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAnJStQi0Cxa_M5OjTqst78/IMAGES/004/HOUSE_OVERSIGHT_017935.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_017935 · p. 1 of 110"
+      }
+     ]
     },
     {
      "doc": "EFTA01191873",
@@ -1058,12 +1095,13 @@
     {
      "doc": "HOUSE_OVERSIGHT_029501",
      "date": "2016-06-30",
-     "kind": "email",
-     "from": "a FoxNews.com reporter, forwarded by Alan Dershowitz",
-     "to": "Martin Weinberg, Gerald Lefcourt, Jeffrey Epstein",
-     "summary": "A reporter asks Dershowitz about a 2007 letter he co-wrote for Epstein that said Epstein helped conceive the Clinton Global Initiative. Dershowitz forwards it to Epstein and other lawyers.",
-     "quote": "The letter said \"Mr. Epstein was part of the original group that conceived the Clinton Global Initiative, which is",
-     "note": "The quote is the reporter describing the 2007 letter. Dershowitz's own comment is redacted as privileged."
+     "kind": "Forwarded press inquiry",
+     "summary": "Dershowitz forwarded a FoxNews.com reporter’s inquiry to Martin Weinberg, Gerald Lefcourt and Epstein. The reporter quoted a letter dated 6 July 2007 and asked what role Epstein had in the formation of the Clinton Global Initiative.",
+     "note": "The quotation appears in the reporter’s question. The forwarding text is marked privileged and redacted. This page establishes neither a founding role nor a board appointment.",
+     "from": "Alan Dershowitz",
+     "to": "Martin Weinberg, Gerald Lefcourt and Jeffrey Epstein",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOfDcxcTRymB4_mA3SOwKhk/IMAGES/010/HOUSE_OVERSIGHT_029501.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_029501 · p. 1 of 2"
     }
    ],
    "overview": "These documents run from 2005 to 2019. They include emails from Alan Dershowitz to a federal prosecutor in 2009 and 2010 about Epstein's sentence, invitations from Epstein's assistant, and many messages from January 2015 onward after a court filing accused Dershowitz. In those he denies the accusation and plans legal responses. Court filings, a deposition and a flight log make up the rest.",
@@ -1774,12 +1812,13 @@
     {
      "doc": "HOUSE_OVERSIGHT_020822",
      "date": "2011-03-07",
-     "kind": "email",
+     "kind": "Press correspondence",
+     "summary": "Jay Lefkowitz disputed the accuracy of coverage of his client and invited Alexandra Wolfe to send questions. Wolfe sent a list, which Lefkowitz forwarded to Epstein and others.",
+     "note": "Lefkowitz stated counsel’s position. The questions alone establish none of their factual premises.",
      "from": "Jay Lefkowitz",
-     "to": "journalist Alexandra Wolfe; then forwarded to Jeffrey Epstein and others",
-     "summary": "Lefkowitz tells a journalist that press coverage of Epstein has been inaccurate and asks her to send questions. She sends a list, and he forwards it to Epstein and other lawyers.",
-     "quote": "surrounding Mr. Epstein has been inaccurate and in some",
-     "note": "The quote is Lefkowitz's claim about the press. Part of the same exchange is in HOUSE_OVERSIGHT_031981."
+     "to": "Alexandra Wolfe, then forwarded to Epstein and others",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHxQDGfRrlw5D-eYlYFCjEU/IMAGES/006/HOUSE_OVERSIGHT_020822.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_020822 · p. 1 of 2"
     }
    ],
    "overview": "These are mainly emails from September to December 2007 between Jay Lefkowitz of Kirkland & Ellis, who was Jeffrey Epstein's defense lawyer, and federal prosecutors in the Southern District of Florida. They show the two sides trading drafts of a plea and non-prosecution agreement and then arguing over how it would be carried out. Later documents show Lefkowitz still acting for Epstein in 2008 to 2011 on civil suits, an investment dispute and press questions.",
@@ -1971,12 +2010,12 @@
     {
      "doc": "HOUSE_OVERSIGHT_033184",
      "date": "2016-11-06",
-     "kind": "email",
-     "from": "Peter Mandelson",
-     "to": "jeffrey E.",
-     "summary": "Epstein notes Mandelson's birthday and jokes about the 'donald white house'. Epstein says Mandelson was right to stay away from Andrew, and Mandelson answers.",
-     "quote": "Yes, without Andrew it would not have gone nuclear. Did you advise me to stay with R ? Such a handful but loyal and never",
-     "note": "The text does not say what 'it' refers to."
+     "kind": "Email thread",
+     "summary": "Epstein and Peter Mandelson exchanged messages about Mandelson turning 63 and the prospect of a Trump White House. Epstein referred to staying away from someone named Andrew. Mandelson replied on the same subject.",
+     "note": "Neither writer gives Andrew’s surname in this exchange. The subject of Mandelson’s reference to something going “nuclear” is unclear.",
+     "from": "Peter Mandelson and Jeffrey Epstein",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABxv3EglTDAgNfmuWX41idA/IMAGES/012/HOUSE_OVERSIGHT_033184.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_033184 · p. 1 of 3"
     }
    ],
    "overview": "These are emails from 2002 to 2016 between Peter Mandelson and Ghislaine Maxwell or Jeffrey Epstein, plus later court papers and other items that mention him. The early ones are short notes with Maxwell about travel and meeting up. The later ones with Epstein are brief and personal, with some talk of finance and politics. A 2023 court filing in a case against JPMorgan describes 2010 emails in which Epstein passed Mandelson's messages to a bank executive.",
@@ -2113,12 +2152,19 @@
    "items": [
     {
      "doc": "DOJ-OGR-00015916",
-     "date": "1995",
-     "kind": "pilot flight log",
-     "from": "pilot (signed David Rodgers)",
-     "summary": "A pilot logbook page for autumn 1995 lists passengers by initials and names. One Teterboro to Palm Beach flight lists JE, GM and George Mitchell among the passengers.",
-     "quote": "I certify that the statements made by me on this form are true.",
-     "note": "Handwritten log with heavy OCR errors; the month of the flight is not clear. The name sits on a short line, so the quote is the pilot's certification on the same page."
+     "date": "1995-09-28",
+     "kind": "Pilot log · flight 763",
+     "summary": "The remarks for flight 763 from Teterboro (TEB) to Palm Beach (PBI) list George Mitchell alongside the initials JE and GM. The September heading applies to the row marked 28. October begins on the next line.",
+     "note": "United States v. Maxwell, Government Exhibit 662-RR, page 38. This is a handwritten passenger entry. It supplies no evidence of an island destination or the purpose of the trip.",
+     "from": "the pilot’s log",
+     "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ALr2-6V3wsjXrugkgH7bX7k/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015953.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+     "citation": "DOJ-OGR-00015953 · p. 38 of 118",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ACfuNOoGnqbJyPB00I6R7TI/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015916.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+       "label": "DOJ-OGR-00015916 · p. 1 of 118"
+      }
+     ]
     },
     {
      "doc": "EFTA00880738",
@@ -2231,21 +2277,41 @@
     },
     {
      "doc": "HOUSE_OVERSIGHT_031578",
-     "date": "2014-05",
-     "kind": "news article (in a compilation)",
-     "from": "a journalist (publication not shown in excerpt)",
-     "summary": "An article written after Modi's election win on 16 May says he has taken calls from Barack Obama, David Cameron and others, and discusses what he must do on the economy.",
-     "quote": "Since his victory on May 16th he has fielded calls from Barack Obama,",
-     "note": "Forwarded press article."
+     "date": "2014-05-19",
+     "kind": "Press digest · article 3",
+     "summary": "An email from Epstein to Peter Thiel carried a foreign policy briefing dated 19 May 2014. The contents list identifies an Economist article on Narendra Modi. Page 10 discusses economic policy and calls from Barack Obama and David Cameron after the election.",
+     "note": "The date is the email date. Modi is the subject of the article. The email identifies neither Modi as a correspondent nor Epstein as a participant in the calls.",
+     "from": "Jeffrey Epstein",
+     "to": "Peter Thiel",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOzJBzNRF4N0M3sam3Vie9Y/IMAGES/011/HOUSE_OVERSIGHT_031578.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_031578 · p. 10 of 22",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAd_F4A3HB-BgQBxq6zT5iI/IMAGES/011/HOUSE_OVERSIGHT_031569.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_031569 · p. 1 of 22"
+      }
+     ]
     },
     {
      "doc": "HOUSE_OVERSIGHT_031579",
-     "date": "2014-05-18",
-     "kind": "newspaper editorial (in a compilation)",
-     "from": "The Christian Science Monitor",
-     "summary": "An editorial on the election result describes the BJP's majority and says what Modi must keep in mind as prime minister.",
-     "quote": "As prime minister, Modi must not forget he is riding an awakening of",
-     "note": "Forwarded press editorial; continuation of the previous document."
+     "date": "2014-05-19",
+     "kind": "Press digest · article 4",
+     "summary": "The same briefing includes a Christian Science Monitor editorial dated 18 May 2014. It examines the BJP’s parliamentary majority and the responsibilities Modi would assume as prime minister.",
+     "note": "The editorial begins at the foot of page 10 and continues on page 11. Both articles traveled in the same 19 May email. They provide no independent evidence of personal contact with Modi.",
+     "from": "Jeffrey Epstein",
+     "to": "Peter Thiel",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJDMfQi20wv6TdwdNreMnnI/IMAGES/011/HOUSE_OVERSIGHT_031579.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_031579 · p. 11 of 22",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOzJBzNRF4N0M3sam3Vie9Y/IMAGES/011/HOUSE_OVERSIGHT_031578.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_031578 · p. 10 of 22"
+      },
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAd_F4A3HB-BgQBxq6zT5iI/IMAGES/011/HOUSE_OVERSIGHT_031569.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_031569 · p. 1 of 22"
+      }
+     ]
     },
     {
      "doc": "EFTA02105379",
@@ -3292,22 +3358,23 @@
     {
      "doc": "HOUSE_OVERSIGHT_022275",
      "date": "2018-08-23",
-     "kind": "email",
-     "from": "Jeffrey Epstein",
-     "to": "Kathy Ruemmler",
-     "summary": "Ruemmler sends Epstein a New York Times opinion piece on Trump. They trade views on the legal issue; Epstein also says he spoke 'in detail to starr' the day before about indictments.",
-     "quote": "I think he makes the argument that it was his, trumps money, making it not illegal. though he also said he",
-     "note": "Commentary on news. 'He' in the quote is not named in the excerpt."
+     "kind": "Correspondence about news coverage",
+     "summary": "Kathy Ruemmler sent Epstein a New York Times link concerning Donald Trump. They exchanged views on the payments discussed in the article and the issue of disclosure. Epstein also claimed he had spoken to “starr” the previous day about indictments.",
+     "note": "Trump was the subject of the commentary. The page does not show him participating in the exchange. Epstein’s reference gives no first name and is not a record of the alleged call.",
+     "from": "Kathy Ruemmler and Jeffrey Epstein",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AArwvXew5JcFwexxne8oJps/IMAGES/006/HOUSE_OVERSIGHT_022275.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_022275 · p. 1 of 2"
     },
     {
      "doc": "HOUSE_OVERSIGHT_030519",
      "date": "2011-03-08",
-     "kind": "email",
+     "kind": "Forwarded newspaper text",
+     "summary": "Epstein sent Darren Indyke a report describing telephone message logs from his Florida residence. The article named Trump among several people it said were mentioned.",
+     "note": "The text attributes the reporting to the Daily Mail. The cited page does not reproduce a message from Trump or establish that a call took place.",
      "from": "Jeffrey Epstein",
      "to": "Darren Indyke",
-     "summary": "Epstein sends his lawyer the text of a Daily Mail story about phone message logs from his Florida house. The article says the logs include references to well-known friends, naming Trump among them.",
-     "quote": "including the business magnate Donald Trump, film producer Harvey Weinstein and",
-     "note": "Forwarded newspaper text; the words are the newspaper's."
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHru87FTkoanTTjSkU3BoyM/IMAGES/011/HOUSE_OVERSIGHT_030519.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_030519 · p. 1 of 3"
     }
    ],
    "overview": "The pack has no emails to or from Donald Trump. It holds 23 documents that mention his name: court filings and depositions from Florida civil cases around 2009 to 2013, a 2004 phone message slip, press clippings and Wikipedia printouts, and emails from 2009 to 2018 in which Epstein and others talk about Trump as a public figure. In the court papers his name comes up as a person lawyers wanted to question or as one of the well-known people press reports linked to Epstein.",
@@ -3495,11 +3562,25 @@
     {
      "doc": "DOJ-OGR-00013542",
      "date": "2021-12-09",
-     "kind": "trial transcript",
-     "from": "defense lawyer questioning a witness",
-     "summary": "In the Maxwell criminal trial, a defense lawyer asks a witness about a FedEx invoice on which Ghislaine Maxwell is listed as sender and Casey Wasserman as a recipient.",
-     "quote": "recipient there is one named Casey Wasserman, right?",
-     "note": "Testimony from the December 9, 2021 trial day (transcript filed 08/10/22). The transcript does not say what was shipped."
+     "kind": "Trial testimony · FedEx records",
+     "summary": "On cross-examination, a witness confirmed that a transaction dated 7 October 2002 listed Casey Wasserman as recipient and Ghislaine Maxwell as sender. The questioning spans transcript pages 2005–2006.",
+     "note": "A separate transaction dated 9 December 2002 names “Laura Casey Wasserman” on transcript pages 2012–2013. The two entries should not be combined. The testimony identifies neither the contents of the October package nor who received it in person. House copy DOJ-OGR-00013542.",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.757.0.pdf#page=33",
+     "citation": "SDNY · 20 Cr. 330 · Doc. 757 · p. 33",
+     "pointers": [
+      {
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.757.0.pdf#page=32",
+       "label": "SDNY · 20 Cr. 330 · Doc. 757 · p. 32"
+      },
+      {
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.757.0.pdf#page=39",
+       "label": "SDNY · 20 Cr. 330 · Doc. 757 · p. 39"
+      },
+      {
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.757.0.pdf#page=40",
+       "label": "SDNY · 20 Cr. 330 · Doc. 757 · p. 40"
+      }
+     ]
     }
    ],
    "overview": "Nearly all of these documents are a personal email exchange between Casey Wasserman and Ghislaine Maxwell from March and April 2003. The tone is flirtatious, and the practical content is about meeting in New York and Los Angeles, a shared flight, and Maxwell's search for a Malibu rental that she says Epstein asked her to find. The other documents are flight logs and a flight list that place Wasserman on Epstein's plane during a September 2002 Africa trip, and a trial transcript page about a FedEx invoice.",
@@ -3542,13 +3623,18 @@
     },
     {
      "doc": "DOJ-OGR-00014748",
-     "date": "2022",
-     "kind": "court transcript (sentencing statement)",
-     "from": "a woman giving a victim statement",
-     "to": "the court",
-     "summary": "At Maxwell's sentencing, a woman giving a victim statement recalls that Maxwell told her that her boss, whom she later understood to be Epstein, was close friends with Wexner. She says Epstein and Maxwell later sexually assaulted her.",
-     "quote": "Epstein, was close friends with Lex Wexner, the CEO and founder",
-     "note": "This is the speaker's account. The transcript spells the name 'Lex'. The statement makes no allegation against Wexner."
+     "date": "2022-06-28",
+     "kind": "Sentencing statement",
+     "summary": "At Maxwell’s sentencing, a speaker recalled Maxwell describing her employer, later understood by the speaker to be Epstein, as a close friend of Wexner.",
+     "note": "The transcript renders the name as “Lex Wexner.” This is the speaker’s recollection of Maxwell’s words. The passage makes no allegation of misconduct by Wexner. House copy DOJ-OGR-00014748, page 74.",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.779.0.pdf#page=74",
+     "citation": "SDNY · 20 Cr. 330 · Doc. 779 · p. 74",
+     "pointers": [
+      {
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.779.0.pdf#page=1",
+       "label": "SDNY · 20 Cr. 330 · Doc. 779 · p. 1"
+      }
+     ]
     },
     {
      "doc": "EFTA02777546",
@@ -3563,11 +3649,20 @@
     {
      "doc": "DOJ-OGR-00022656",
      "date": "2025-07-24",
-     "kind": "interview transcript",
-     "from": "Ghislaine Maxwell, questioned by Todd Blanche",
-     "summary": "Maxwell says the work Epstein did for Leon Black was the same as what he did for Wexner. Asked about a falling out between Wexner and Epstein, she says she was not there and only knows what Wexner said in the press.",
-     "quote": "there and I don't know how it happened. I only know",
-     "note": "DOJ interview dated July 24, 2025. Maxwell's own statements."
+     "kind": "Justice Department interview",
+     "summary": "Maxwell told Todd Blanche she had no firsthand account of how Epstein and Wexner fell out. She attributed her understanding to press statements. She then compared Epstein’s work for Leon Black with his work for Wexner.",
+     "note": "The Justice Department’s full-size transcript separates the two answers on pages 63 and 64. The House copy beginning at DOJ-OGR-00022656 places both on sheet 17. The comparison reflects Maxwell’s account of the work.",
+     "from": "Ghislaine Maxwell",
+     "to": "Todd Blanche",
+     "quote": "I only know what Les has said in the press.",
+     "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf#page=63",
+     "citation": "DOJ · Maxwell interview · July 24 · p. 63",
+     "pointers": [
+      {
+       "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf#page=64",
+       "label": "DOJ · Maxwell interview · July 24 · p. 64"
+      }
+     ]
     },
     {
      "doc": "EFTA00181380",
@@ -3591,12 +3686,20 @@
     },
     {
      "doc": "HOUSE_OVERSIGHT_022217",
-     "kind": "email or memo",
-     "from": "a person working on Epstein's online search results (name not shown)",
-     "to": "Jeffrey Epstein (apparently)",
-     "summary": "The writer reports on work to change the search results for Epstein's name and asks about payment. A pasted list of search results includes a New York magazine profile that calls Wexner a friend.",
-     "quote": "He's pals with a passel of Nobel Prize-winning scientists, CEOs like Leslie Wexner of the Limited,",
-     "note": "The quoted line is a search-result snippet from a magazine, not the writer's words. No date or names on the page."
+     "date": "2010-12-15",
+     "kind": "Email · search result reproduced",
+     "summary": "Al Seckel reported to Epstein on efforts to change search results for Epstein’s name. The fourth result reproduced on page 2 is a New York magazine snippet that describes Wexner as a friend of Epstein.",
+     "note": "Page 1 identifies Seckel as sender and dates the email. The description of Wexner comes from the pasted search result. The correspondence gives no indication that Wexner participated in the work.",
+     "from": "Al Seckel",
+     "to": "Jeffrey Epstein",
+     "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJ97s74JahzAYknwc_uG7Zc/IMAGES/006/HOUSE_OVERSIGHT_022217.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+     "citation": "HOUSE_OVERSIGHT_022217 · p. 2 of 3",
+     "pointers": [
+      {
+       "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJHmlexJGb5qNwUV9-6buzU/IMAGES/006/HOUSE_OVERSIGHT_022216.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+       "label": "HOUSE_OVERSIGHT_022216 · p. 1 of 3"
+      }
+     ]
     }
    ],
    "overview": "The pack has no emails to or from Les Wexner. It holds documents that mention him: magazine and blog articles, a sentencing statement, a civil complaint, a deposition page, privilege logs, FedEx invoices, a phone message slip, and a Maxwell interview transcript. It also holds about ten saved versions of fragmentary notes headed 'Wexner' from Epstein's own email account, dated June 14, 2014.",

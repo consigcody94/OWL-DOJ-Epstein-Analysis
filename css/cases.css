@@ -32,7 +32,8 @@ a.person { text-decoration:none; }
 }
 .cf-toolbar .cf-full { display:none; }
 .case-view .cf-full { display:inline; }
-.case-view .cf-toolbar { padding-right:4rem; }
+.case-view .cf-toolbar { position:sticky; top:0; z-index:1; background:var(--paper); padding-right:4rem; }
+.case-view .case-file :is(a, input, summary) { scroll-margin-top:4.25rem; }
 .cf-header { display:grid; grid-template-columns:8.2rem minmax(0,1fr); gap:clamp(1.3rem,3vw,2.4rem); margin:2.2rem 0 1.35rem; align-items:start; }
 .cf-photo, .cf-monogram { text-align:center; text-decoration:none; }
 .cf-photo img, .cf-monogram { width:100%; aspect-ratio:4/5; height:auto; object-fit:cover; object-position:50% 20%; border:1px solid var(--line); padding:3px; display:block; background:var(--sheet); filter:grayscale(1); }
