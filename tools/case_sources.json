@@ -108,10 +108,55 @@
     },
     "mitchell": {
       "number": 16,
-      "subject": "Office records and proposed testimony",
-      "source": "EFTA01182998",
-      "lead": "A party’s witness disclosure in Giuffre v. Maxwell listed Mitchell as a potential witness.",
-      "limit": "The listing reflects counsel’s representation. It does not establish what Mitchell knew or whether he testified."
+      "subject": "Flight records, schedules and civil proceedings",
+      "source": "log-529",
+      "lead": "Four entries in pilot David Rodgers’s log name George Mitchell. A fifth lists the senator and his wife by title on the return from Kissimmee. The five legs span four dates in 1994–95.",
+      "limit": "Two of these flights landed in the Washington area. On both dates the aircraft continued to Teterboro without a Mitchell entry. The log does not establish who disembarked, the purpose of travel or a complete itinerary.",
+      "flight_review": {
+        "log": "log-529",
+        "log_pages": [
+          28,
+          32,
+          35,
+          38
+        ],
+        "testimony": "rodgers-logbook",
+        "key": "Rodgers identified JE as Jeffrey Epstein and GM as Ghislaine Maxwell. He used PAX for unnamed passengers. “Adjacent” marks a comparison flight with no Mitchell listed.",
+        "scope": "OWL checked the handwritten pages against other releases of the same log, including EFTA01251826 and EFTA02846460. Copies count once. Searches covered names, aircraft, airports and date variants within three days either side of each flight date. No contemporaneous email, calendar entry or independently kept manifest confirming these legs was located. Only three records in the search index carry email dates in 1994–95. Handwriting and gaps in coverage limit any negative inference. The FAA index identifies the airports. The 2013 correspondence below was checked against the released page text and concerns a separate period.",
+        "comparisons": [
+          {
+            "doc": "FAA · Location identifiers",
+            "url": "https://www.faa.gov/documentLibrary/media/Order/7350.9Z_LID_dtd_12-2-21_FINAL.pdf",
+            "page": 222,
+            "also": [
+              267,
+              396,
+              423,
+              429
+            ]
+          },
+          {
+            "doc": "EFTA01251826",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01251826.pdf",
+            "page": 28,
+            "also": [
+              32,
+              35,
+              38
+            ]
+          },
+          {
+            "doc": "EFTA02846460",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02846460.pdf",
+            "page": 28,
+            "also": [
+              32,
+              35,
+              38
+            ]
+          }
+        ]
+      }
     },
     "wasserman": {
       "number": 17,
@@ -489,8 +534,9 @@
       "a": "mitchell",
       "b": "groff",
       "source": "EFTA02368830",
-      "category": "Office reference",
-      "text": "Groff discussed a directory entry for Mitchell in a message to Epstein."
+      "category": "Office correspondence",
+      "text": "Groff discussed a directory entry for Mitchell in 2011. In November 2013, she separately asked for confirmation of his email address after the scheduled appointment time.",
+      "additional": "EFTA02122726"
     },
     {
       "a": "modi",
@@ -806,16 +852,18 @@
     {
       "a": "mitchell",
       "b": "epstein",
-      "source": "EFTA00880738",
-      "category": "Proposed conference",
-      "text": "Epstein identified Mitchell as a prospective conference participant. The document contains no acceptance by Mitchell."
+      "source": "log-529",
+      "category": "Travel and proposed conference",
+      "text": "Rodgers recorded JE and Senator George Mitchell on flight 529 to Washington National. Years later Epstein listed Mitchell as a prospective conference participant. No acceptance appears in the proposal.",
+      "additional": "EFTA00880738"
     },
     {
       "a": "mitchell",
       "b": "maxwell",
-      "source": "EFTA01182998",
-      "category": "Civil disclosure",
-      "text": "A party listed Mitchell as a potential witness in Giuffre v. Maxwell. The disclosure establishes no contact between the two."
+      "source": "DOJ-OGR-00015950",
+      "category": "Shared flight entries and later account",
+      "text": "The two Kissimmee legs list GM and the Mitchells. Maxwell later recalled traveling with George and a separate friendship with Heather. Her recollection of Rome supplies no date for a comparison.",
+      "additional": "maxwell-travel"
     },
     {
       "a": "mitchell",
@@ -884,8 +932,9 @@
       "a": "mitchell",
       "b": "rodgers",
       "source": "DOJ-OGR-00015916",
-      "category": "Signed pilot log",
-      "text": "A log page bearing David Rodgers’s signature lists George Mitchell in the remarks for flight 763. The notation does not describe any conversation between them."
+      "category": "Signed log and sworn testimony",
+      "text": "Rodgers signed the page listing George and Heather Mitchell on flight 763. He testified that his log covered only flights on which he served as crew.",
+      "additional": "rodgers-logbook"
     },
     {
       "a": "maxwell",
@@ -893,6 +942,13 @@
       "source": "DOJ-OGR-00014748",
       "category": "Sentencing statement",
       "text": "A speaker recalled Maxwell describing her employer’s friendship with Wexner. The account concerns a statement attributed to Maxwell and makes no allegation against Wexner."
+    },
+    {
+      "a": "mitchell",
+      "b": "visoski",
+      "source": "visoski-recollection",
+      "category": "Pilot’s recollection",
+      "text": "Visoski recalled Mitchell flying on Epstein’s aircraft. His answer identifies no specific flight and does not establish that he piloted any particular leg."
     }
   ],
   "supplement": {
@@ -1215,12 +1271,33 @@
         "mitchell"
       ],
       "date": "1995-01-08",
-      "kind": "Pilot log · Government Exhibit 662-RR",
-      "summary": "The remarks beside flight 637, from Palm Beach (PBI) to Dulles (IAD), appear to list Senator George Mitchell.",
-      "note": "The year changes to 1995 partway down the sheet. Flight 638 is a separate leg with its own passenger notation. The log does not explain the purpose of the trip.",
+      "kind": "Palm Beach to Washington Dulles · N908JE",
+      "summary": "On flight 637, Rodgers again listed Mitchell on the Washington-bound leg. This time the airport was Dulles (IAD). On the onward leg to Teterboro the list changes.",
+      "note": "The handwritten spellings of Biddle and Pashcow are tentative. On this same sheet, flight 628 on December 10 and flight 633 on December 21, 1994, appear to repeat the Biddle and Pashcow entries respectively. Both December flights went from Teterboro to Palm Beach. The recurring labels do not identify the two unnamed passengers or establish that they continued to New Jersey.",
       "scans": [
         "DOJ-OGR-00015947",
         "DOJ-OGR-00015916"
+      ],
+      "legs": [
+        {
+          "number": 637,
+          "route": "PBI → IAD",
+          "status": "Named",
+          "remarks": "JE, Senator George Mitchell, apparently Sophie Biddle, “Joel Pashcow & father” and “2 PAX.” The father is unnamed."
+        },
+        {
+          "number": 638,
+          "route": "IAD → TEB",
+          "status": "Adjacent",
+          "remarks": "JE, Sophie, what appears to be Joel Pashcow and father, and “2 PAX.” Sophie appears by first name only."
+        }
+      ],
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 32
+        }
       ]
     },
     "DOJ-OGR-00015950": {
@@ -1228,13 +1305,200 @@
         "mitchell"
       ],
       "date": "1995-05-29",
-      "kind": "Pilot log · Government Exhibit 662-RR",
-      "summary": "Flight 705 from Miami (MIA) to Kissimmee (ISM) lists Senator George Mitchell in the remarks. Flight 706 in the reverse direction refers to “Senator + Mrs Mitchell.”",
-      "note": "The month is inferred from the sequence. Page 34 begins the May entries. Page 35 marks both legs as the 29th, before the June heading. The second entry uses a title and surname.",
+      "kind": "Miami to Kissimmee and back · N908JE",
+      "summary": "Of four flights on the 29th, only the middle two list the Mitchells. The aircraft came from Palm Beach and later continued from Miami to Teterboro.",
+      "note": "Page 34 supplies the May heading. Page 35 places all four rows before June 1. ISM identifies Kissimmee Gateway Airport. Neither travel beyond the airport nor the identities of the two unnamed passengers on either leg can be established from these rows.",
       "scans": [
         "DOJ-OGR-00015950",
         "DOJ-OGR-00015949"
+      ],
+      "legs": [
+        {
+          "number": 704,
+          "route": "PBI → MIA",
+          "status": "Adjacent",
+          "remarks": "JE and GM."
+        },
+        {
+          "number": 705,
+          "route": "MIA → ISM",
+          "status": "Named",
+          "remarks": "JE, GM, Senator George Mitchell, what appears to read Heather Mitchell across the ruled line, and “2 PAX.”"
+        },
+        {
+          "number": 706,
+          "route": "ISM → MIA",
+          "status": "By title",
+          "remarks": "JE, GM, “Senator + Mrs Mitchell” and “2 PAX.” The paired outbound entry supports the identification."
+        },
+        {
+          "number": 707,
+          "route": "MIA → TEB",
+          "status": "Adjacent",
+          "remarks": "JE, GM and a name that appears to read Andy Stewart."
+        }
+      ],
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 35,
+          "also": [
+            34
+          ]
+        }
       ]
+    },
+    "log-529": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1994-06-07",
+      "kind": "Teterboro to Washington National · N988JE",
+      "doc": "DOJ · 662-RR",
+      "url": "https://www.justice.gov/ag/media/1391276/dl",
+      "page": 28,
+      "summary": "The earlier Washington flight went to National (DCA). Rodgers recorded a return to New Jersey the same day. Only the first entry names Mitchell.",
+      "note": "The June heading starts at flight 526. Ditto marks carry the aircraft identification down the page. The log records flight time without a clock time for arrival.",
+      "legs": [
+        {
+          "number": 529,
+          "route": "TEB → DCA",
+          "status": "Named",
+          "remarks": "JE and Senator George Mitchell."
+        },
+        {
+          "number": 530,
+          "route": "DCA → TEB",
+          "status": "Adjacent",
+          "remarks": "JE alone in the remarks column."
+        }
+      ]
+    },
+    "senate-june-7": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1994-06-07",
+      "kind": "Independent date check · Senate proceedings",
+      "doc": "140 Cong. Rec. 12108",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1994-pt9/pdf/GPO-CRECB-1994-pt9-2-1.pdf",
+      "page": 1,
+      "summary": "The Senate convened at 1:30 p.m. After the prayer, the presiding officer recognized the majority leader. Under “Schedule,” Mitchell announced the order of business and said there would be no roll call votes that day.",
+      "note": "The floor proceedings place Mitchell in Washington on the date of flight 529. They supply no arrival time, mode of transport or reason for the flight."
+    },
+    "manifest-1902": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2006-09-01",
+      "kind": "Pilot identification · comparison only",
+      "doc": "HOUSE_OVERSIGHT_007146",
+      "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/house-oversight-epstein-documents-combined.pdf",
+      "page": 5,
+      "summary": "On Hyperion Air’s manifest for trip 1902, the name Jim Worden is handwritten in the pilots field beside the printed crew names. Dave Rodgers is underlined. The passenger list occupies a separate part of the form.",
+      "note": "This was a different aircraft (N909JE), eleven years later. The form supports a possible crew reading of the 1995 margin entry. OWL does not count Worden as a confirmed passenger or pilot on flight 763."
+    },
+    "EFTA00974829": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-05",
+      "kind": "Office itinerary · two separate Mitchell entries",
+      "doc": "EFTA00974829",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00974829.pdf",
+      "page": 1,
+      "summary": "A November 5 email includes the next day’s New York schedule. It lists David Mitchell at 9 a.m. and Senator George Mitchell at 10:30 a.m. The morning schedule circulated on November 6 repeats both entries.",
+      "note": "The two appointments involve different names. A surname search alone would conflate them.",
+      "support": [
+        {
+          "doc": "EFTA02122888",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122888.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "EFTA02122640": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-06",
+      "kind": "Google Calendar · appointment reminder",
+      "doc": "EFTA02122640",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122640.pdf",
+      "page": 1,
+      "summary": "The calendar reminder specifies Senator George Mitchell and reserves 10:30 to 11:30 a.m. Eastern on November 6. The start time matches the October 30 exchange and the November 5 itinerary.",
+      "note": "This was a scheduled hour. The reminder gives no attendance record and has no bearing on the 1990s routes."
+    },
+    "EFTA02122726": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-06",
+      "kind": "Correspondence after the scheduled hour",
+      "doc": "EFTA02122726",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122726.pdf",
+      "page": 1,
+      "summary": "In the quoted 11:51 a.m. message, Lesley Groff requested Senator Mitchell’s email address, saying she had heard him give it to the recipient. A reply confirmed her reading. A separate message that day addressed Senator Mitchell in its salutation and referred to a conversation.",
+      "note": "The second message appears in two releases. One copy shows “Jeffrey” in the recipient field despite the salutation. The correspondence supports contact with the office, but does not establish delivery to Mitchell, who attended the scheduled meeting or what was discussed.",
+      "support": [
+        {
+          "doc": "EFTA01948639",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01948639.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00975873",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00975873.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "visoski-recollection": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2021-11-30",
+      "kind": "Trial testimony · Larry Visoski",
+      "doc": "S.D.N.Y. · 20 Cr. 330 · Doc. 743",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.743.0.pdf",
+      "page": 106,
+      "summary": "On cross-examination in United States v. Maxwell, pilot Larry Visoski recalled former Senator George Mitchell flying on Epstein’s plane.",
+      "note": "Transcript page 234. Visoski did not specify a date, route or fellow passenger in this answer. His recollection corroborates travel in general only."
+    },
+    "rodgers-logbook": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2021-12-08",
+      "kind": "Trial testimony · reading David Rodgers’s log",
+      "doc": "S.D.N.Y. · 20 Cr. 330 · Doc. 755",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+      "page": 115,
+      "also": [
+        116,
+        119,
+        122,
+        124,
+        125
+      ],
+      "summary": "Rodgers identified his logbook and explained that he recorded flights on which he served as crew. He sometimes lacked passengers’ names. In discussing sample entries, he explained “PAX” and identified the initials JE and GM.",
+      "note": "Transcript pages 1820–21, 1824, 1827 and 1829–30. His examples explain the shorthand. They do not independently identify everyone on the Mitchell legs. A passenger could have traveled before first appearing by name."
+    },
+    "maxwell-travel": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2025-07-24",
+      "kind": "DOJ interview · Maxwell’s account",
+      "doc": "DOJ · Maxwell interview · July 24",
+      "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf",
+      "page": 199,
+      "also": [
+        200
+      ],
+      "summary": "Maxwell recalled traveling with George Mitchell and developing a separate friendship with Heather. Asked about other travel, she recalled going to Rome with Epstein and the Mitchells.",
+      "note": "The interview supplies no date for Rome. None of the five domestic legs above describes that trip. This is a later recollection, distinct from the pilot’s contemporary entries."
     }
   },
   "pins": {
@@ -2213,7 +2477,7 @@
       "person": "mitchell",
       "page": 1,
       "digest": "4974a8605dc6dabd",
-      "note": "A reference to an appointment does not establish that the participants attended."
+      "note": "The reply concerns the proposed examination. The office continued to list the Mitchell appointment in the November 5 and 6 schedules."
     },
     "EFTA00601154": {
       "person": "mitchell",
@@ -2894,7 +3158,39 @@
         "DOJ-OGR-00015953",
         "DOJ-OGR-00015916"
       ],
-      "digest": "2302c7a3f5dec659"
+      "digest": "ebd6e0621098ea2c",
+      "kind": "Teterboro to Palm Beach · N908JE",
+      "legs": [
+        {
+          "number": 762,
+          "route": "PBI → TEB",
+          "status": "Adjacent",
+          "remarks": "September 25. JE and GM, with the separate notation at right."
+        },
+        {
+          "number": 763,
+          "route": "TEB → PBI",
+          "status": "Named",
+          "remarks": "September 28. JE, GM, George Mitchell and Heather Mitchell. The separate notation recurs."
+        },
+        {
+          "number": 764,
+          "route": "PBI → TEB",
+          "status": "Adjacent",
+          "remarks": "October 4. JE and Gene. The log supplies only a first name."
+        }
+      ],
+      "note": "The September heading applies to the 28th. October starts on the next line. The margin entry also appears on earlier flights 699–703 on page 35. The 2006 manifest below bears on the spelling and possible role, but cannot settle who crewed flight 763.",
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 38,
+          "also": [
+            35
+          ]
+        }
+      ]
     },
     "HOUSE_OVERSIGHT_031578": {
       "person": "modi",

@@ -169,7 +169,7 @@ function renderFindings(f) {
 
 async function main() {
   const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json?v=20261222h')]);
-  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261223b'].map((u) => getJSON(u).catch(() => null)));
+  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261223c'].map((u) => getJSON(u).catch(() => null)));
   PEOPLE = pd.persons;
   const filters = $('#filters');
   filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),

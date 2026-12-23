@@ -40,7 +40,12 @@ def validate(url):
     assert p.scheme == 'https' and not (p.username or p.password or p.fragment)
     assert p.hostname in {'www.justice.gov', 'oig.justice.gov', 'www.govinfo.gov',
                           'ww3.ca2.uscourts.gov', 'media-cdn.rollcall.com',
-                          'storage.courtlistener.com', 'www.dropbox.com'}
+                          'storage.courtlistener.com', 'www.dropbox.com',
+                          'www.faa.gov', 'static.foxnews.com'}
+    if p.hostname == 'static.foxnews.com':
+        assert p.path == '/foxnews.com/content/uploads/2025/10/house-oversight-epstein-documents-combined.pdf'
+    if p.hostname == 'www.faa.gov':
+        assert p.path.startswith('/documentLibrary/media/Order/')
     if p.hostname == 'www.dropbox.com':
         assert p.path.startswith('/scl/fo/') and p.path.endswith('.jpg')
     if p.hostname == 'storage.courtlistener.com':
@@ -70,9 +75,26 @@ def cite(m, page=None, label=None):
             f'{label or title}{icon("arrow")}</a>')
 
 
+def source_set(m):
+    return [m, *m.get('context', []), *m.get('support', [])]
+
+
 def sources(m):
-    return (cite(m) + ''.join(cite(m, p, f'p. {p}') for p in m.get('also', []))
-            + ''.join(cite(scan) for scan in m.get('context', [])))
+    return ''.join(cite(item) + ''.join(cite(item, p, f'p. {p}') for p in item.get('also', []))
+                   for item in source_set(m))
+
+
+def flight_rows(m):
+    if 'legs' not in m:
+        return ''
+    lines = []
+    for leg in m['legs']:
+        number, route = leg['number'], leg['route']
+        assert type(number) is int and re.fullmatch(r'[A-Z]{3} → [A-Z]{3}', route)
+        assert leg['status'] in ('Named', 'By title', 'Adjacent')
+        lines.append(f'''<div class="cf-leg"><dt><b>{number} · {route}</b>
+<small>{leg["status"]}</small></dt><dd>{esc(leg["remarks"])}</dd></div>''')
+    return f'<dl class="cf-legs" aria-label="Log entries and adjacent legs">{"".join(lines)}</dl>'
 
 
 def release_page(stamp, spec):
@@ -171,7 +193,7 @@ def build_cases(read, meta, titles):
         links[b].append((a, row))
     assert links.keys() == people.keys()
 
-    def save(path, title, description, content, file_page=False):
+    def save(path, title, description, content, file_page=False, style_version=ASSET_VERSION):
         out = ROOT / path.strip('/') / 'index.html'
         out.parent.mkdir(exist_ok=True, parents=True)
         head = meta(path, title, description, 'WebPage' if file_page else 'CollectionPage')
@@ -183,7 +205,7 @@ def build_cases(read, meta, titles):
 {head}
 <link rel="preload" as="font" type="font/woff2" href="/assets/type/newsreader.woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v=20261222h">
-<link rel="stylesheet" href="/css/cases.css?v={ASSET_VERSION}">
+<link rel="stylesheet" href="/css/cases.css?v={style_version}">
 <script type="module" src="/js/cases.js?v={ASSET_VERSION}"></script>
 </head>
 <body class="case-edition">
@@ -219,7 +241,7 @@ def build_cases(read, meta, titles):
             return f'{exhibits.setdefault(m["url"], len(exhibits)+1):02}'
         def register_sources(m):
             nums = []
-            for item in [m, *m.get('context', [])]:
+            for item in source_set(m):
                 nums.append(refnum(item))
                 citations[item['url']][item.get('page')] = item
             return ', '.join(nums)
@@ -241,7 +263,7 @@ def build_cases(read, meta, titles):
             note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
             timeline.append(f'''<li class="cf-entry" id="record-{key.lower()}">
 <div class="cf-date">{stamp(date)}<span>Ex. {no}</span></div>
-<div class="cf-passage"><h3>{kind}</h3><p>{content}</p>{note}{excerpt}
+<div class="cf-passage"><h3>{kind}</h3><p>{content}</p>{flight_rows(m)}{note}{excerpt}
 <div class="cf-sources">{sources(m)}</div></div></li>''')
         for peer, row in peers:
             backing = []
@@ -258,11 +280,17 @@ def build_cases(read, meta, titles):
 <div><span>{esc(row["category"])}</span>
 <h3><a href="{route(peer)}">{esc(people[peer]["name"])}</a></h3></div>
 <div><p>{esc(row["text"])}</p>{''.join(backing)}{jump}</div></li>''')
+        if 'flight_review' in f:
+            for item in f['flight_review']['comparisons']:
+                register_sources(item)
         for url, no in exhibits.items():
             pages = citations[url]
             m = next(iter(pages.values()))
             all_pages = {p for item in pages.values() for p in ([item.get('page')] + item.get('also', [])) if p}
-            provider = {'www.justice.gov': 'U.S. Department of Justice', 'www.govinfo.gov':'U.S. District Court · S.D. Florida',
+            provider = {'www.justice.gov': 'U.S. Department of Justice',
+                        'www.govinfo.gov':'Congressional Record · U.S. Senate' if '/GPO-CRECB-' in url else 'U.S. District Court · S.D. Florida',
+                        'www.faa.gov':'Federal Aviation Administration',
+                        'static.foxnews.com':'House Oversight · Fox News mirror',
                         'ww3.ca2.uscourts.gov':'U.S. Court of Appeals · Second Circuit',
                         'oig.justice.gov':'DOJ Office of the Inspector General',
                         'storage.courtlistener.com':'U.S. District Court · S.D.N.Y. · RECAP copy',
@@ -288,6 +316,20 @@ def build_cases(read, meta, titles):
         if related[person]:
             items = ''.join(f'<li><a href="/fact-checks/{i}/">{esc(titles[i])}</a></li>' for i in related[person])
             reviews = f'<aside class="cf-related"><h2>Related analysis</h2><ul>{items}</ul></aside>'
+        guide = ''
+        if 'flight_review' in f:
+            review = f['flight_review']
+            log = records[review['log']]
+            assert set(review['log_pages']) <= citations[log['url']].keys()
+            pages = ''.join(cite(log, p, f'Log p. {p}') for p in review['log_pages'])
+            checks = ''.join(f'<div class="cf-sources">{sources(r)}</div>' for r in review['comparisons'])
+            testimony = records[review['testimony']]
+            assert 122 in testimony['also'] and 125 in testimony['also']
+            guide = (f'<aside class="cf-flight-guide"><h3>Reading the flight log</h3>'
+                     f'<p>{esc(review["key"])} {cite(testimony, 122)} {cite(testimony, 125, "p. 125")}</p>'
+                     f'<div class="cf-sources">{pages}</div>'
+                     f'<details><summary>Search scope and limits</summary><p>{esc(review["scope"])}</p>'
+                     f'{checks}</details></aside>')
         directory.append((name, f'<li><a href="{path}"><span>OWL / {number}</span><b>{name}</b><small>{subject}</small>{icon("arrow")}</a></li>'))
         brief = f'''<article class="case-file" data-person="{person}" data-path="{path}">
 <div class="cf-toolbar"><a href="/people/">All case files</a><span>OWL &nbsp; / &nbsp; File {number} of {len(files)}</span>
@@ -301,7 +343,7 @@ def build_cases(read, meta, titles):
 <div class="cf-panel" id="chronology" data-nosnippet>
 <div class="cf-section-head"><h2>Record chronology</h2><label class="cf-filter" hidden>{icon("search")}<input type="search" placeholder="Filter entries" aria-label="Filter timeline by date, text or document"></label></div>
 <p class="cf-explain">Dates refer to the record or event described. A proposed date does not establish attendance. Undated records appear last.</p>
-<p class="cf-results" role="status"></p>
+{guide}<p class="cf-results" role="status"></p>
 <ol class="cf-timeline">{''.join(timeline)}</ol></div>
 <div class="cf-panel" id="references" data-nosnippet>
 <h2>Documented references</h2><p class="cf-explain">Each entry states how the two names appear in the record. Select a name to open the corresponding file. The same source may support several entries.</p>
@@ -312,7 +354,8 @@ def build_cases(read, meta, titles):
 {reviews}
 <p class="cf-method">Selected public records only. OWL used AI to summarize sampled documents and matched excerpts against machine-read text. Transcription errors are possible. Consult the linked original before relying on a passage. <a href="/sources/">Research methods</a></p>
 </article>'''
-        save(path, f'{profile["name"]} — OWL research file {number}', f'{f["subject"]}. Review the chronology, cross-references and cited documents in OWL’s public records file for {profile["name"]}.',brief,True)
+        save(path, f'{profile["name"]} — OWL research file {number}', f'{f["subject"]}. Review the chronology, cross-references and cited documents in OWL’s public records file for {profile["name"]}.',brief,True,
+             '20261223c' if guide else ASSET_VERSION)
     listing = '<h1>Case file directory</h1><p>Independent research files for the 43 people in OWL’s index. Select a name to examine the record, its limits and the source documents.</p>'
     listing += '<ul class="cf-directory">' + ''.join(html for _,html in sorted(directory)) + '</ul>'
     save('/people/', 'Epstein records by person', 'A directory of OWL’s 43 public research files, with document timelines, cross-references and exhibit registers.',listing)
