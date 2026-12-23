@@ -418,6 +418,10 @@ if __name__ == '__main__':
     timeline_page()
     source_page()
     network_page()
+    # The places library has a standalone, server-readable page. Its embedded viewers stay out of the sitemap.
+    places = (ROOT / "places/index.html").read_text(encoding="utf8")
+    assert f'rel="canonical" href="{BASE}/places/"' in places
+    pages["/places/"] = "Historical 3D reconstructions"
     for key, claim in claims.items():
         review(key, claim)
     # No made-up lastmod values. Only the canonical reading pages go in the sitemap.

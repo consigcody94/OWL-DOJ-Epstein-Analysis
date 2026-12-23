@@ -6,6 +6,7 @@
 
 - [Interactive index](https://owl.phosphor-os.org/): Search published findings and compare email mentions.
 - [Fact checks](https://owl.phosphor-os.org/fact-checks/): Read the assessment, evidence, limits and sources together.
+- [Places](https://owl.phosphor-os.org/places/) offers historical 3D reconstructions of the Manhattan hallway and Little Saint James. The viewer explains which placements are estimates.
 - [Archive](https://owl.phosphor-os.org/archive/): Document totals by year and type. Multiple copies count separately.
 - [Email connections](https://owl.phosphor-os.org/connections/): A shared mention does not establish a relationship or wrongdoing.
 - [Timeline](https://owl.phosphor-os.org/timeline/): Follow releases, lawsuits and court decisions to their sources.
