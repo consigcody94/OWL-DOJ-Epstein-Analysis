@@ -1,0 +1,1920 @@
+{
+ "updated": "2026-12-22",
+ "method": "OWL assesses each proposition against the authorities and records cited in the review. “Documented” indicates affirmative support in the record. “Mixed” identifies a supported fact coupled with an inference the evidence does not sustain. “Unproven” indicates insufficient or conflicting evidence. “False” denotes a proposition contradicted by the record or attributable to a fabrication. These editorial assessments carry no judicial authority. A person’s name in a record, standing alone, establishes no wrongdoing.",
+ "sample": "On December 22, 2026, OWL collected 30 results for each of eight YouTube searches. The 240 results comprised 199 distinct videos. OWL selected 25 by relevance and observed view count, including commentary contesting the claims. English captions were available for 17 videos. Request limits prevented retrieval for eight. OWL located recurring assertions by automated search and reviewed the relevant passages in context. The review was confined to captions, which may contain transcription or translation errors. Timestamps are approximate. Each view count reflects the highest figure observed in the sample. The sample does not establish a platform-wide ranking.",
+ "queries": [
+  "Jeffrey Epstein conspiracy",
+  "Epstein files explained",
+  "Epstein files conspiracy theories",
+  "Jeffrey Epstein documentary",
+  "Epstein blackmail intelligence",
+  "Epstein didn't kill himself",
+  "Epstein island secrets",
+  "Epstein cover up podcast"
+ ],
+ "videos": [
+  {
+   "id": "O1z_-O6IXIc",
+   "channel": "Dhruv Rathee",
+   "title": "The DARK Secrets of Epstein Files | America's Biggest Scandal | Dhruv Rathee",
+   "views": 34812553,
+   "seconds": 1192
+  },
+  {
+   "id": "PkU8FTafNQU",
+   "channel": "SideQuest Drew",
+   "title": "Sneaking into Epstein's Temple",
+   "views": 29408316,
+   "seconds": 1994
+  },
+  {
+   "id": "-IFtTSyeFcE",
+   "channel": "SideQuest Drew",
+   "title": "I Investigated Epstein’s Underground Tunnels",
+   "views": 8247426,
+   "seconds": 2059
+  },
+  {
+   "id": "vtc9WTRT-hg",
+   "channel": "Joe Bartolozzi",
+   "title": "The Jeffery Epstein Rabbit Hole",
+   "views": 6194897,
+   "seconds": 2232
+  },
+  {
+   "id": "vLVSB5fqgdE",
+   "channel": "60 Minutes Australia",
+   "title": "The world's rich and famous caught up in the Epstein Files | The Reckoning FULL DOCUMENTARY",
+   "views": 4717057,
+   "seconds": 3017
+  },
+  {
+   "id": "IFAZC8qlq8c",
+   "channel": "JRE Clips",
+   "title": "Ian Carroll Explains How Jeffrey Epstein Structured HIs Operation",
+   "views": 4184157,
+   "seconds": 910
+  },
+  {
+   "id": "3TCHMAHMhZs",
+   "channel": "JRE Clips",
+   "title": "Joe Rogan on the \"Jeffrey Epstein Didn't Kill Himself\" Meme",
+   "views": 3504179,
+   "seconds": 680
+  },
+  {
+   "id": "CKjEIL7kh3s",
+   "channel": "Tommy G",
+   "title": "Investigating the Epstein File Cover-Up",
+   "views": 3247373,
+   "seconds": 2670
+  },
+  {
+   "id": "lg45tSpmP9E",
+   "channel": "j aubrey",
+   "title": "The Jeffrey Epstein Saga | A Network of Depravity (Part 1)",
+   "views": 3173156,
+   "seconds": 4771
+  },
+  {
+   "id": "0BGfo4yiCc8",
+   "channel": "Tucker Carlson",
+   "title": "Tucker Carlson and Darryl Cooper on the True History of Jeffrey Epstein and Ongoing Cover-Up",
+   "views": 3148480,
+   "seconds": 9843
+  },
+  {
+   "id": "NNkSNt7qIOw",
+   "channel": "More Perfect Union",
+   "title": "We Uncovered The Secret Schemes Hidden In The Epstein Emails",
+   "views": 2181992,
+   "seconds": 841
+  },
+  {
+   "id": "n4EERIf2Y2s",
+   "channel": "Something Sinister",
+   "title": "Horrors in the Epstein Files",
+   "views": 2004879,
+   "seconds": 2289
+  },
+  {
+   "id": "Y4HCaRkGzEE",
+   "channel": "Manuel Boza",
+   "title": "Is Jeffrey Epstein Still Alive?",
+   "views": 1925383,
+   "seconds": 1222
+  },
+  {
+   "id": "0PXDxk4DNw0",
+   "channel": "Tommy G",
+   "title": "Investigating the Unredacted Epstein Files (It's Worse than You Thought)",
+   "views": 1830340,
+   "seconds": 1922
+  },
+  {
+   "id": "LJ3rZvtXYgI",
+   "channel": "True Geordie",
+   "title": "The Jeffrey Epstein Conspiracy | True Geordie Podcast #119",
+   "views": 1535441,
+   "seconds": 7081
+  },
+  {
+   "id": "Q-pVBw7zo20",
+   "channel": "Stephanie Harlowe",
+   "title": "The Epstein Files: The Network Behind Jeffrey Epstein",
+   "views": 1354854,
+   "seconds": 9332
+  },
+  {
+   "id": "lNgOSCAGMRg",
+   "channel": "Law&Crime Network",
+   "title": "6 Epstein Conspiracy Theories Exposed in Files Release",
+   "views": 954958,
+   "seconds": 1472
+  }
+ ],
+ "threads": [
+  {
+   "label": "Florida agreement",
+   "title": "Scope and performance of the agreement",
+   "summary": "The Florida agreement extended protection to potential co-conspirators. In United States v. Maxwell, the Second Circuit addressed whether that protection bound federal prosecutors in New York. The Justice Department separately examined the treatment of victims during negotiations.",
+   "ids": [
+    "immunity",
+    "victim-notice",
+    "work-release",
+    "intelligence",
+    "passport",
+    "blackmail-cameras"
+   ]
+  },
+  {
+   "label": "Property records",
+   "title": "Proposed use and proof of actual use",
+   "summary": "Plans identify an intended use for the pavilion. Service reports and recurring orders provide further evidence of how the water treatment facility operated. The allegations concerning Zorro Ranch arise from a separate property in New Mexico.",
+   "ids": [
+    "sulfuric-acid",
+    "temple",
+    "tunnels",
+    "island-bones",
+    "zorro-graves",
+    "dna-ranch"
+   ]
+  },
+  {
+   "label": "Custody",
+   "title": "Sequence of events at MCC New York",
+   "summary": "The surveillance recording shows an orange figure at approximately 10:39 p.m. The gap in one public copy occurred near midnight. The anonymous post followed the discovery of Epstein the next morning. Each event warrants separate consideration from the officers’ failures to conduct required rounds.",
+   "ids": [
+    "watch",
+    "will",
+    "camera-failure",
+    "orange",
+    "jail-rounds",
+    "missing-minute",
+    "4chan-death",
+    "fractures",
+    "murdered",
+    "alive"
+   ],
+   "featured": [
+    "orange",
+    "missing-minute",
+    "4chan-death"
+   ]
+  },
+  {
+   "label": "Travel records",
+   "title": "Proof of travel and presence",
+   "summary": "A contact entry identifies a name. An invitation records a proposal. A passenger manifest may establish travel on a particular flight segment. Proof of arrival on Little St. James requires further evidence. Two videos cite the same Musk email. A later calendar entry questions whether a trip on a different date would proceed.",
+   "ids": [
+    "client-list",
+    "logs",
+    "musk-island",
+    "trump-plane",
+    "trump-345",
+    "clinton-island",
+    "birthday-letter",
+    "gates-drafts"
+   ],
+   "featured": [
+    "logs",
+    "musk-island",
+    "trump-plane"
+   ]
+  },
+  {
+   "label": "Financial records",
+   "title": "Payments, institutional access and notice",
+   "summary": "Harvard ceased accepting Epstein’s gifts while his visits continued. MIT documented both visits and gifts. Bank records reflect internal warnings. The extent of any individual’s knowledge and the consideration for any particular payment require separate proof.",
+   "ids": [
+    "harvard-gift",
+    "academic-access",
+    "bank-risk",
+    "fees",
+    "blackmail-cameras",
+    "intelligence"
+   ],
+   "featured": [
+    "harvard-gift",
+    "academic-access",
+    "fees"
+   ]
+  },
+  {
+   "label": "Authentication",
+   "title": "Provenance and independent corroboration",
+   "summary": "Replies reproduce portions of the Poole and jerky correspondence. Multiple copies of a message, like multiple reports derived from one account, can overstate the number of independent sources. The analysis distinguishes drafts, transmitted messages and facts independently verified by investigators.",
+   "ids": [
+    "pol",
+    "maxwellhill",
+    "jerky",
+    "pizza",
+    "cannibalism",
+    "fake-photos",
+    "jonbenet-ramsey-photo",
+    "nassar-letter",
+    "page-gap",
+    "4chan-death",
+    "gates-drafts"
+   ],
+   "featured": [
+    "pol",
+    "jerky",
+    "gates-drafts"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "immunity",
+   "topic": "Power and money",
+   "status": "partly",
+   "title": "Did the Florida agreement bar prosecution in every federal district?",
+   "claim": "Whether the 2007 non-prosecution agreement barred federal prosecution of Epstein and potential co-conspirators in every judicial district.",
+   "shows": [
+    "The United States Attorney’s Office for the Southern District of Florida agreed to forgo prosecution on specified conditions. The agreement extended protection to potential co-conspirators and expressly identified four individuals.",
+    "In United States v. Maxwell, No. 22-1426 (2d Cir. Sept. 17, 2024), the court rejected Maxwell’s contention that the agreement bound the United States Attorney’s Office for the Southern District of New York. The court affirmed the judgment."
+   ],
+   "gap": "The holding concerns the agreement’s application to Maxwell’s prosecution in New York. It does not resolve the merits of any unfiled charge or establish why prosecutors declined to pursue any other person.",
+   "people": [
+    "acosta",
+    "maxwell"
+   ],
+   "sources": [
+    {
+     "title": "United States v. Maxwell, pp. 9–12",
+     "outlet": "US Court of Appeals for the Second Circuit · 2024",
+     "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/22-1426_opn.pdf#page=9"
+    },
+    {
+     "title": "Review of the Florida agreement, executive summary, pp. ii–iv and xi–xii",
+     "outlet": "DOJ Office of Professional Responsibility · 2020",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "O1z_-O6IXIc",
+     "at": 388,
+     "note": "Rathee describes protection for Epstein and associates in broad terms. Compare the later ruling on which prosecutors were bound."
+    },
+    {
+     "video": "0BGfo4yiCc8",
+     "at": 6237,
+     "note": "The discussion focuses on the agreement’s unusually broad wording about unnamed people."
+    }
+   ],
+   "related": [
+    "victim-notice"
+   ],
+   "answer": "The Second Circuit held that the agreement did not bar Maxwell’s prosecution in the Southern District of New York."
+  },
+  {
+   "id": "victim-notice",
+   "topic": "Power and money",
+   "status": "documented",
+   "title": "Did prosecutors sign the agreement without consulting the victims?",
+   "claim": "Whether federal prosecutors executed the September 2007 agreement without first notifying or consulting the victims.",
+   "shows": [
+    "The Office of Professional Responsibility examined the negotiations and concluded that the victims had no opportunity to express their views before execution of the agreement.",
+    "The Office also faulted Alexander Acosta for failing to ensure notice of the June 2008 state plea hearing. It found poor judgment and declined to make a finding of professional misconduct under its applicable standard."
+   ],
+   "gap": "The review identified specific deficiencies in the treatment of victims. It found no improper influence over the resolution of the case. The notice deficiencies alone do not establish such influence.",
+   "people": [
+    "acosta"
+   ],
+   "sources": [
+    {
+     "title": "Review of the Florida agreement, executive summary, pp. ii–iv and xi–xii",
+     "outlet": "DOJ Office of Professional Responsibility · 2020",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    },
+    {
+     "title": "Statement on the professional responsibility review",
+     "outlet": "Department of Justice · November 2020",
+     "url": "https://www.justice.gov/archives/opa/pr/statement-doj-office-professional-responsibility-report-jeffrey-epstein-2006-2008"
+    }
+   ],
+   "related": [
+    "immunity",
+    "work-release"
+   ],
+   "answer": "The Justice Department’s Office of Professional Responsibility found that victims received no advance notice or opportunity to comment.",
+   "clips": []
+  },
+  {
+   "id": "work-release",
+   "topic": "Power and money",
+   "status": "partly",
+   "title": "Did the agreement confer a right to work release?",
+   "claim": "Whether the written federal agreement conferred a right to leave the county jail for work.",
+   "shows": [
+    "A December 2008 notice attributes the approval to the Sheriff’s Office and specifies GPS monitoring. Federal prosecutors stated that they learned of the arrangement more than six weeks after it commenced.",
+    "A prosecutor’s 2011 account distinguishes the written terms from a defense attorney’s assertion of separate approval following objections by prosecutors."
+   ],
+   "gap": "The records identify the approving office and the terms of the written agreement. They do not resolve the substance of every oral communication concerning permission.",
+   "people": [
+    "acosta"
+   ],
+   "sources": [
+    {
+     "title": "Work-release notice, December 9, 2008 · EFTA00223247",
+     "doc": "EFTA00223247",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00223247.pdf"
+    },
+    {
+     "title": "Prosecutor’s account, March 18, 2011, p. 2 · EFTA00208416",
+     "doc": "EFTA00208416",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00208416.pdf"
+    },
+    {
+     "title": "Review of the Florida agreement, executive summary, pp. ii–iv and xi–xii",
+     "outlet": "DOJ Office of Professional Responsibility · 2020",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "0BGfo4yiCc8",
+     "at": 6698,
+     "note": "Cooper describes the county jail arrangement and daytime work schedule."
+    },
+    {
+     "video": "Q-pVBw7zo20",
+     "at": 3797,
+     "note": "Harlowe questions how much of the sentence was actually spent inside the jail."
+    }
+   ],
+   "related": [
+    "victim-notice",
+    "intelligence"
+   ],
+   "answer": "The Palm Beach County Sheriff’s Office approved work release. The written agreement contained no such provision."
+  },
+  {
+   "id": "intelligence",
+   "topic": "Power and money",
+   "status": "unproven",
+   "title": "Did an intelligence service direct Epstein’s activities?",
+   "claim": "Whether the Florida disposition and Epstein’s official contacts establish that an intelligence service directed his activities.",
+   "shows": [
+    "An unnamed source attributed a statement about intelligence involvement to Acosta. According to the House majority report, Acosta denied making that statement in his committee interview.",
+    "A December 2018 exchange with former Israeli prime minister Ehud Barak includes a joking request to deny a connection to Mossad. The correspondence establishes contact. The Justice Department’s review identified no intelligence-service pressure that determined the Florida disposition."
+   ],
+   "gap": "Repeated accounts traceable to the same source provide no independent corroboration. An authenticated directive, a verified payment for intelligence services or comparable operational records would bear directly on the allegation.",
+   "people": [
+    "acosta",
+    "barak"
+   ],
+   "sources": [
+    {
+     "title": "Committee account of Acosta’s denial, p. 105",
+     "outlet": "House Oversight majority staff · November 2026",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf#page=105"
+    },
+    {
+     "title": "Barak correspondence, December 17, 2018, p. 1 · EFTA02612116",
+     "doc": "EFTA02612116",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02612116.pdf"
+    },
+    {
+     "title": "Review of the Florida agreement, executive summary, pp. ii–iv and xi–xii",
+     "outlet": "DOJ Office of Professional Responsibility · 2020",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    },
+    {
+     "title": "Did Jeffrey Epstein belong to intelligence?",
+     "outlet": "Skeptic",
+     "url": "https://www.skeptic.com/article/did-jeffrey-epstein-belong-to-intelligence/"
+    }
+   ],
+   "clips": [
+    {
+     "video": "vtc9WTRT-hg",
+     "at": 608,
+     "note": "The video repeats the statement attributed to Acosta. A later passage examines its source."
+    },
+    {
+     "video": "vtc9WTRT-hg",
+     "at": 1180,
+     "note": "The segment cautions that the Acosta quotation came from one anonymous source."
+    },
+    {
+     "video": "vtc9WTRT-hg",
+     "at": 1488,
+     "note": "Bartolozzi questions how to read the Barak exchange and its reference to Mossad."
+    },
+    {
+     "video": "0BGfo4yiCc8",
+     "at": 1250,
+     "note": "The speakers distinguish a formal employee from someone an agency might use informally."
+    },
+    {
+     "video": "CKjEIL7kh3s",
+     "at": 31,
+     "note": "The opening montage presents competing claims about who might have directed Epstein."
+    }
+   ],
+   "related": [
+    "work-release",
+    "passport",
+    "blackmail-cameras"
+   ],
+   "answer": "The sources reviewed do not establish an intelligence relationship or an agency directive."
+  },
+  {
+   "id": "passport",
+   "topic": "Power and money",
+   "status": "documented",
+   "title": "Did prosecutors report a second passport bearing travel stamps?",
+   "claim": "Whether prosecutors reported recovering an expired Austrian passport bearing an assumed name and entry or exit stamps.",
+   "shows": [
+    "Defense counsel characterized the passport recovered at the Manhattan residence as a security precaution for foreign travel and questioned whether the government could establish its use.",
+    "In a July 17, 2019 filing, prosecutors identified stamps from France, Spain, the United Kingdom and Saudi Arabia dating to the 1980s."
+   ],
+   "gap": "Evidence that the document was used does not, standing alone, establish who obtained it, who presented it on any particular occasion or whether an intelligence service was involved.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Government reply on passport stamps, July 17, 2019",
+     "outlet": "SDNY · United States v. Epstein, docket 30",
+     "url": "https://media-cdn.rollcall.com/epstein-files/DOJ-OGR-00000470-00000470.pdf"
+    },
+    {
+     "title": "The defense explanation and the government’s response",
+     "outlet": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/epstein-memos-shine-light-on-decoy-passport-murky-assets/"
+    }
+   ],
+   "related": [
+    "intelligence",
+    "blackmail-cameras"
+   ],
+   "answer": "Prosecutors identified travel stamps in the passport. The cited filing does not identify the traveler at each crossing.",
+   "clips": []
+  },
+  {
+   "id": "blackmail-cameras",
+   "topic": "The files",
+   "status": "partly",
+   "title": "Did Epstein use concealed cameras for blackmail?",
+   "claim": "Whether Epstein obtained concealed cameras and used the resulting recordings to blackmail guests.",
+   "shows": [
+    "On February 5, 2014, Epstein requested three motion-activated cameras. The response describes the purchase of two cameras and preparations to conceal them in tissue boxes.",
+    "In July 2025, the Justice Department and FBI reported finding no credible evidence that Epstein blackmailed prominent individuals."
+   ],
+   "gap": "The cited exchange identifies no recording, intended subject or demand. Evidence of acquisition and concealment cannot establish the alleged use of any recording.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Request and reply about cameras, February 5, 2014 · EFTA01936095",
+     "doc": "EFTA01936095",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01936095.pdf"
+    },
+    {
+     "title": "Joint memorandum on the records review, p. 1",
+     "outlet": "DOJ and FBI · July 2025",
+     "url": "https://www.justice.gov/opa/media/1407001/dl"
+    }
+   ],
+   "clips": [
+    {
+     "video": "CKjEIL7kh3s",
+     "at": 330,
+     "note": "The narration frames the operation as organized blackmail. The evidence for cameras and for threats needs separate tests."
+    },
+    {
+     "video": "3TCHMAHMhZs",
+     "at": 300,
+     "note": "The speakers pose blackmail as a question and acknowledge uncertainty."
+    },
+    {
+     "video": "Y4HCaRkGzEE",
+     "at": 681,
+     "note": "A discussion of hidden cameras raises the question of where equipment was actually placed."
+    }
+   ],
+   "related": [
+    "passport",
+    "fees",
+    "intelligence"
+   ],
+   "answer": "The correspondence documents preparations to conceal cameras. It identifies no resulting threat or demand."
+  },
+  {
+   "id": "harvard-gift",
+   "topic": "Power and money",
+   "status": "false",
+   "title": "Did Harvard receive $25 million for a single program?",
+   "claim": "Whether Epstein paid Harvard $25 million to establish the Program for Evolutionary Dynamics.",
+   "shows": [
+    "Harvard’s review attributed $9.1 million in gifts to Epstein across the university from 1998 through 2008. That aggregate includes the $6.5 million founding gift.",
+    "The amount attributed to a single program in the claim exceeds the total Harvard reported receiving during the period under review."
+   ],
+   "gap": "A proposed donation or a figure reported in a profile does not establish receipt. The university’s accounting addresses completed gifts.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Review of donations, visits and access to Harvard",
+     "outlet": "Harvard University · 2020",
+     "url": "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
+    }
+   ],
+   "clips": [
+    {
+     "video": "lg45tSpmP9E",
+     "at": 2075,
+     "note": "The narration describes a $25 million donation. Harvard’s own accounting records a smaller transfer."
+    }
+   ],
+   "related": [
+    "academic-access"
+   ],
+   "answer": "Harvard reported a founding gift of $6.5 million in 2003."
+  },
+  {
+   "id": "academic-access",
+   "topic": "Power and money",
+   "status": "documented",
+   "title": "Did Epstein retain access to universities after his conviction?",
+   "claim": "Whether Epstein continued to visit university researchers after his conviction, including at an institution that ceased accepting his gifts.",
+   "shows": [
+    "Harvard reported no gifts from Epstein after his 2008 conviction. Its review documented more than 40 visits to the evolutionary dynamics program’s offices between 2010 and 2018.",
+    "MIT separately documented nine campus visits between 2013 and 2017 and ten gifts totaling $850,000 from 2002 through 2017."
+   ],
+   "gap": "These institutional reviews establish access and financial contributions. They do not establish coercion of researchers or control over a particular research decision.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Review of donations, visits and access to Harvard",
+     "outlet": "Harvard University · 2020",
+     "url": "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
+    },
+    {
+     "title": "Findings from the Goodwin Procter review",
+     "outlet": "MIT · 2020",
+     "url": "https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110"
+    }
+   ],
+   "clips": [
+    {
+     "video": "IFAZC8qlq8c",
+     "at": 710,
+     "note": "Carroll suggests scientific gatherings and funding could generate favors even without threats."
+    },
+    {
+     "video": "Q-pVBw7zo20",
+     "at": 5164,
+     "note": "Harlowe discusses prominent university contacts in Epstein’s circle."
+    }
+   ],
+   "related": [
+    "harvard-gift",
+    "bank-risk"
+   ],
+   "answer": "Harvard reported more than 40 visits to program offices after it stopped accepting Epstein’s gifts."
+  },
+  {
+   "id": "bank-risk",
+   "topic": "Power and money",
+   "status": "documented",
+   "title": "Did bank personnel identify Epstein as a high-risk client?",
+   "claim": "Whether bank compliance personnel received warnings concerning Epstein’s convictions while the bank maintained his accounts.",
+   "shows": [
+    "The internal review records a warning to compliance staff. In 2020, New York’s financial regulator separately identified deficiencies in Deutsche Bank’s monitoring of Epstein’s accounts.",
+    "A 2015 alert concerned a person with a different middle initial and location. Compliance personnel cleared that alert. It cannot properly be attributed to Epstein on the basis of the name alone."
+   ],
+   "gap": "The risk classification warranted further scrutiny. The regulator’s findings concerning oversight do not establish the purpose of each underlying transaction.",
+   "people": [],
+   "sources": [
+    {
+     "title": "High-risk review message, September 2013 · EFTA01360746",
+     "doc": "EFTA01360746",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01360746.pdf"
+    },
+    {
+     "title": "Different-person screening decision, October 2015 · EFTA01359747",
+     "doc": "EFTA01359747",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01359747.pdf"
+    },
+    {
+     "title": "Deutsche Bank consent order, especially pp. 16–19",
+     "outlet": "New York Department of Financial Services · 2020",
+     "url": "https://www.dfs.ny.gov/system/files/documents/2020/07/ea20200706_deutsche_bank_consent_order.pdf"
+    }
+   ],
+   "related": [
+    "academic-access",
+    "fees"
+   ],
+   "answer": "A September 2013 internal communication expressly associated the high-risk classification with adverse publicity and convictions.",
+   "clips": []
+  },
+  {
+   "id": "fees",
+   "topic": "Power and money",
+   "status": "documented",
+   "title": "Did two inquiries report different totals for payments by Leon Black?",
+   "claim": "Whether the two inquiries considered the same transfers in reporting payments of $158 million and more than $170 million, respectively.",
+   "shows": [
+    "Dechert, retained by an Apollo board committee, reported payments of $158 million for services between 2012 and 2017. It described tax, estate and financial advice.",
+    "Senator Ron Wyden subsequently reported that his staff had identified $12 million in additional wire transfers and placed aggregate payments above $170 million. His letter questioned the basis for the fees."
+   ],
+   "gap": "Combining the two aggregate figures would count the same payments twice. Neither the commissioned review nor the congressional inquiry establishes that a payment resulted from blackmail.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Review for Apollo’s conflicts committee",
+     "outlet": "Dechert · SEC exhibit, January 2021",
+     "url": "https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm"
+    },
+    {
+     "title": "Wyden’s letter on additional transfers, p. 3",
+     "outlet": "Senate Finance Committee · ranking member",
+     "url": "https://www.finance.senate.gov/wp-content/uploads/media/doc/wyden_letter_to_doj-treasury-fbi_on_epsteinpdf.pdf#page=3"
+    }
+   ],
+   "clips": [
+    {
+     "video": "NNkSNt7qIOw",
+     "at": 94,
+     "note": "The segment asks why a prominent investment manager paid Epstein for financial advice."
+    }
+   ],
+   "related": [
+    "bank-risk",
+    "blackmail-cameras"
+   ],
+   "answer": "The inquiries identified overlapping payments. The later inquiry included additional transfers."
+  },
+  {
+   "id": "client-list",
+   "topic": "The files",
+   "status": "unproven",
+   "title": "Does the record establish concealment of a criminal client list?",
+   "claim": "Whether investigators possess and have concealed an authenticated list identifying participants in criminal conduct.",
+   "shows": [
+    "The February 2025 production separately identifies an address book and flight logs. One records contact information. The other lists individual flight segments.",
+    "In July 2025, the Justice Department and FBI reported that their review had identified no incriminating client list."
+   ],
+   "gap": "The agencies’ statement describes the result of their review. Proving the further allegation would require a record of verifiable origin and independent evidence of the significance of inclusion. A name in a contact book or flight log is insufficient.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Joint memorandum on the records review, p. 1",
+     "outlet": "DOJ and FBI · July 2025",
+     "url": "https://www.justice.gov/opa/media/1407001/dl"
+    },
+    {
+     "title": "Flight logs and redacted contact book, listed separately",
+     "outlet": "Department of Justice · February 2025",
+     "url": "https://www.justice.gov/opa/pr/attorney-general-pamela-bondi-releases-first-phase-declassified-epstein-files"
+    },
+    {
+     "title": "Publication totals, exclusions and public submissions",
+     "outlet": "Department of Justice · January 30, 2026",
+     "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    }
+   ],
+   "clips": [
+    {
+     "video": "O1z_-O6IXIc",
+     "at": 1008,
+     "note": "Rathee talks about the absence of a public list of clients who visited the island."
+    }
+   ],
+   "related": [
+    "logs"
+   ],
+   "answer": "The cited records do not establish the existence or concealment of such a list."
+  },
+  {
+   "id": "page-gap",
+   "topic": "The files",
+   "status": "false",
+   "title": "Do the page totals establish suppression of 2.5 million unique pages?",
+   "claim": "Whether the reported difference of approximately 2.5 million pages proves that the government suppressed that many unique pages.",
+   "shows": [
+    "In January 2026, the Justice Department reported more than six million potentially responsive pages and a production totaling nearly 3.5 million pages. Both figures are approximate.",
+    "The Department identified overlapping investigative files, unrelated material, privilege and statutory exclusions among the reasons for the difference."
+   ],
+   "gap": "An itemized accounting would be necessary to determine the volume of unique material withheld and to assess the basis for each exclusion. The totals alone do not resolve whether each withholding was proper.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Letter to Congress on collection and review, p. 1",
+     "outlet": "Department of Justice · January 30, 2026",
+     "url": "https://www.justice.gov/opa/media/1426091/dl"
+    },
+    {
+     "title": "Publication totals, exclusions and public submissions",
+     "outlet": "Department of Justice · January 30, 2026",
+     "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    }
+   ],
+   "related": [
+    "nassar-letter",
+    "4chan-death"
+   ],
+   "answer": "The calculation includes duplicate and unrelated material and cannot establish a count of unique pages withheld.",
+   "clips": []
+  },
+  {
+   "id": "logs",
+   "topic": "The files",
+   "status": "false",
+   "title": "Does each flight entry establish a visit to Little St. James?",
+   "claim": "Whether each entry in a flight log establishes a separate visit to Little Saint James.",
+   "shows": [
+    "FactCheck.org identified 26 flights across six trips involving Bill Clinton in 2002 and 2003. One itinerary accounted for 11 of those flights.",
+    "The records identify routes between airports. Arrival at a nearby airport does not establish subsequent travel to the island."
+   ],
+   "gap": "A claim concerning an island visit requires separate evidence of onward travel, considered with the passenger, route and date of each recorded flight.",
+   "people": [
+    "clinton",
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Flight logs and redacted contact book, listed separately",
+     "outlet": "Department of Justice · February 2025",
+     "url": "https://www.justice.gov/opa/pr/attorney-general-pamela-bondi-releases-first-phase-declassified-epstein-files"
+    },
+    {
+     "title": "Trump offers no evidence for claim about Bill Clinton and Epstein island",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/08/trump-offers-no-evidence-for-claim-about-bill-clinton-and-epstein-island/"
+    }
+   ],
+   "clips": [
+    {
+     "video": "IFAZC8qlq8c",
+     "at": 308,
+     "note": "The conversation moves from flight-log destinations to who went to the island. That last step requires evidence of onward travel."
+    }
+   ],
+   "related": [
+    "client-list",
+    "musk-island"
+   ],
+   "answer": "A flight log records individual segments of travel. A single itinerary may produce multiple entries."
+  },
+  {
+   "id": "musk-island",
+   "topic": "Public figures",
+   "status": "partly",
+   "title": "Do the cited emails and calendar establish that Musk visited the island?",
+   "claim": "Whether the correspondence and calendar entry establish that Elon Musk visited Little Saint James.",
+   "shows": [
+    "In November 2012, Musk responded to a question about helicopter arrangements by asking when a party would be busiest. A December 2014 calendar entry separately questioned whether a proposed visit would proceed.",
+    "Musk has stated that he declined invitations to the island. The dated materials document an exchange about possible attendance and a later tentative plan."
+   ],
+   "gap": "The two records cannot be combined into a single completed itinerary without independent evidence linking the events and establishing travel.",
+   "people": [
+    "musk"
+   ],
+   "sources": [
+    {
+     "title": "Email about the party, November 2012 · EFTA01977056",
+     "doc": "EFTA01977056",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01977056.pdf"
+    },
+    {
+     "title": "Calendar reminder, December 6, 2014 · EFTA00634392",
+     "doc": "EFTA00634392",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00634392.pdf"
+    },
+    {
+     "title": "The invitation, replies and Musk’s statement",
+     "outlet": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/02/fact-check-elon-emails-with-epstein-do-not-only-show-he-rejected-epsteins-invitation-to-island.html"
+    }
+   ],
+   "clips": [
+    {
+     "video": "vLVSB5fqgdE",
+     "at": 2193,
+     "note": "The documentary highlights Musk’s question about an island party."
+    },
+    {
+     "video": "lNgOSCAGMRg",
+     "at": 598,
+     "note": "The host reads travel correspondence, then distinguishes it from evidence that a visit happened."
+    }
+   ],
+   "related": [
+    "logs",
+    "trump-plane"
+   ],
+   "answer": "The two records concern proposed travel in different years. Neither establishes an arrival on Little Saint James."
+  },
+  {
+   "id": "trump-plane",
+   "topic": "Public figures",
+   "status": "documented",
+   "title": "Do aircraft records identify Donald Trump as a passenger?",
+   "claim": "Whether the records identify Donald Trump as a passenger on Epstein’s aircraft despite Trump’s subsequent denial.",
+   "shows": [
+    "In a January 2020 email, a prosecutor described passenger records covering the period from 1993 to 1996. The prosecutor identified at least eight flights on which Trump appeared as a passenger.",
+    "In 2024, Trump stated that he had never been aboard the aircraft. That statement conflicts with the prosecutor’s account."
+   ],
+   "gap": "The email summarizes passenger records. It neither places Trump on Little Saint James nor alleges misconduct aboard those flights.",
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Prosecutor email on flight records (EFTA00016732)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00016732.pdf",
+     "doc": "EFTA00016732"
+    },
+    {
+     "title": "The prosecutor’s count and Trump’s 2024 statement",
+     "outlet": "Fortune · December 2025",
+     "url": "https://fortune.com/2025/12/23/trump-epstein-files-distraction-flight-logs-unfounded-and-false-claims/"
+    },
+    {
+     "title": "Flight logs and redacted contact book, listed separately",
+     "outlet": "Department of Justice · February 2025",
+     "url": "https://www.justice.gov/opa/pr/attorney-general-pamela-bondi-releases-first-phase-declassified-epstein-files"
+    }
+   ],
+   "related": [
+    "musk-island",
+    "trump-345"
+   ],
+   "answer": "A federal prosecutor reported that the flight records listed Trump on at least eight flights.",
+   "clips": []
+  },
+  {
+   "id": "trump-345",
+   "topic": "Public figures",
+   "status": "false",
+   "title": "Do the records establish 345 island visits by Donald Trump?",
+   "claim": "Whether a public release documents exactly 345 visits by Trump to Little Saint James.",
+   "shows": [
+    "Lead Stories examined the assertion and found no corresponding count in the records. The circulating post supplied no passenger manifest substantiating the figure.",
+    "The prosecutor’s email cited in connection with Trump’s travel concerns aircraft passengers in the 1990s. It contains no count of island visits."
+   ],
+   "gap": "The conclusion is confined to the asserted figure and its attribution to the release. It does not purport to reconstruct all of Trump’s travel.",
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Checking the claim of 345 visits",
+     "outlet": "Lead Stories · September 2026",
+     "url": "https://leadstories.com/hoax-alert/2026/09/fact-check-fake-post-falsely-claims-new-epstein-files-release-shows-trump-visited-epstein-island-345-times.html"
+    },
+    {
+     "title": "Prosecutor email on flight records (EFTA00016732)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00016732.pdf",
+     "doc": "EFTA00016732"
+    }
+   ],
+   "related": [
+    "trump-plane",
+    "clinton-island"
+   ],
+   "answer": "The cited release supplies no basis for the figure of 345 visits.",
+   "clips": []
+  },
+  {
+   "id": "birthday-letter",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Did Donald Trump author the disputed birthday message?",
+   "claim": "Whether Donald Trump wrote or signed the page attributed to him in Epstein’s 2003 birthday album.",
+   "shows": [
+    "Epstein’s estate supplied the album to the House Oversight Committee. The released material includes a page attributed to Trump, who denies writing or signing it.",
+    "In October 2026, a court dismissed Trump’s defamation action against The Wall Street Journal. The decision addressed the legal sufficiency of his claim concerning the reporting."
+   ],
+   "gap": "Production by the estate establishes the source of the released copy. The dismissal does not adjudicate the identity of the author or authenticate the signature.",
+   "people": [
+    "trump"
+   ],
+   "sources": [
+    {
+     "title": "Records provided by the Epstein estate",
+     "outlet": "House Oversight · September 2025",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-records-provided-by-the-epstein-estate-chairman-comer-provides-statement/"
+    },
+    {
+     "title": "Decision in the Wall Street Journal case",
+     "outlet": "Los Angeles Times · October 2026",
+     "url": "https://www.latimes.com/world-nation/story/2026-10-31/trump-lawsuit-against-wall-street-journal-over-epstein-birthday-letter-is-dismissed"
+    },
+    {
+     "title": "Trump lawsuit over Epstein birthday letter dismissed with prejudice",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-lawsuit-wall-street-journal-epstein-birthday-letter-dismissed/"
+    }
+   ],
+   "related": [
+    "clinton-island",
+    "gates-drafts"
+   ],
+   "answer": "The estate produced the album. Authorship of the disputed page remains unresolved.",
+   "clips": []
+  },
+  {
+   "id": "clinton-island",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Does the record establish that Bill Clinton visited Little St. James?",
+   "claim": "Whether the record establishes a visit by Bill Clinton to Little Saint James, including the assertion of 28 visits.",
+   "shows": [
+    "Clinton acknowledges travel aboard Epstein’s aircraft and denies visiting the island. FactCheck.org identified multiple itineraries in the flight logs and no flight carrying Clinton to the Virgin Islands.",
+    "A memoir unsealed in litigation and an account by former aide Doug Band place Clinton on the island. Epstein denied a visit in correspondence disputing an accuser’s account. His interest in the dispute bears on the weight of that denial."
+   ],
+   "gap": "The flight records do not resolve the conflicting accounts of an island visit. The assertion of 28 visits lacks independent substantiation in the materials cited.",
+   "people": [
+    "clinton"
+   ],
+   "sources": [
+    {
+     "title": "Trump offers no evidence for claim about Bill Clinton and Epstein island",
+     "outlet": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/08/trump-offers-no-evidence-for-claim-about-bill-clinton-and-epstein-island/"
+    },
+    {
+     "title": "Epstein email denying the visit (EFTA01747689)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01747689.pdf",
+     "doc": "EFTA01747689"
+    }
+   ],
+   "related": [
+    "trump-345",
+    "birthday-letter"
+   ],
+   "answer": "The accounts conflict. The cited records do not establish the claimed number of visits.",
+   "clips": []
+  },
+  {
+   "id": "gates-drafts",
+   "topic": "Public figures",
+   "status": "unproven",
+   "title": "Do Epstein’s drafts substantiate the allegations concerning Bill Gates?",
+   "claim": "Whether two July 2013 emails independently substantiate allegations concerning Bill Gates.",
+   "shows": [
+    "Both messages bear the date July 18, 2013. One addresses Bill. The other is framed as a resignation written in the voice of another person.",
+    "Gates denied the allegations and expressed regret concerning his association with Epstein."
+   ],
+   "gap": "The messages establish what Epstein recorded and sent to himself. They do not establish adoption, receipt or transmission by another person, or the occurrence of the events alleged.",
+   "people": [
+    "gates"
+   ],
+   "sources": [
+    {
+     "title": "Draft note (EFTA00965766)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00965766.pdf",
+     "doc": "EFTA00965766"
+    },
+    {
+     "title": "Draft note (EFTA01965732)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01965732.pdf",
+     "doc": "EFTA01965732"
+    },
+    {
+     "title": "Gates responds to the drafts",
+     "outlet": "ABC News · February 2026",
+     "url": "https://abcnews.com/US/foolish-bill-gates-denies-wrongdoing-after-latest-release/story?id=129845144"
+    }
+   ],
+   "clips": [
+    {
+     "video": "lNgOSCAGMRg",
+     "at": 459,
+     "note": "The host introduces the accusations and then discusses who drafted the message."
+    }
+   ],
+   "related": [
+    "birthday-letter",
+    "4chan-death"
+   ],
+   "answer": "Both copies identify Epstein as sender and recipient. The allegations lack independent corroboration in those records."
+  },
+  {
+   "id": "nassar-letter",
+   "topic": "The files",
+   "status": "unproven",
+   "title": "Did Epstein write the letter addressed to Larry Nassar?",
+   "claim": "Whether the letter appearing in the release can be attributed to Epstein.",
+   "shows": [
+    "The Department characterized the letter as fabricated, citing apparent handwriting discrepancies, an inconsistent return address and the absence of an inmate number.",
+    "The postmark bears a date three days after Epstein’s death. It dates postal processing and does not independently establish the date of composition."
+   ],
+   "gap": "The public materials cited include a request for handwriting comparison. The request does not establish the laboratory’s conclusion or identify the author.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Mail handling and the disputed attribution",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/fact-check/epstein-nassar-letter/"
+    },
+    {
+     "title": "What DOJ said and the request for handwriting analysis",
+     "outlet": "Lead Stories · December 2025",
+     "url": "https://leadstories.com/hoax-alert/2025/12/fact-check-doj-denies-epstein-letter-to-larry-nassar-mentioning-our-president-is-real.html"
+    }
+   ],
+   "related": [
+    "fake-photos",
+    "page-gap"
+   ],
+   "answer": "The Justice Department disputes the attribution. The cited records do not establish authorship.",
+   "clips": []
+  },
+  {
+   "id": "temple",
+   "topic": "The properties",
+   "status": "unproven",
+   "title": "Does the striped building establish ritual use?",
+   "claim": "Whether the plans or appearance of the structure establish a ritual purpose.",
+   "shows": [
+    "An amendment request referencing the October 2010 land permit identifies a proposed 3,500-square-foot music pavilion on page 3. A separate facilities plan lists site, floor and roof drawings for the pavilion.",
+    "ABC Australia associates those plans with the striped building on Little Saint James and reports a proposal to install a grand piano."
+   ],
+   "gap": "A proposed use does not establish the building’s final configuration or the activities conducted inside. Its appearance and informal designation as a temple do not resolve those questions.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Land permit amendment, pp. 1 and 3 · EFTA01155890",
+     "doc": "EFTA01155890",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01155890.pdf"
+    },
+    {
+     "title": "Little St. James facilities plan · EFTA01222528",
+     "doc": "EFTA01222528",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01222528.pdf"
+    },
+    {
+     "title": "What the plans say about the striped building",
+     "outlet": "ABC Australia · December 2025",
+     "url": "https://www.abc.net.au/news/2025-12-04/what-is-known-about-epstein-island/106027098"
+    }
+   ],
+   "clips": [
+    {
+     "video": "PkU8FTafNQU",
+     "at": 1410,
+     "note": "The explorers approach the striped building they call the temple. The name is theirs."
+    },
+    {
+     "video": "n4EERIf2Y2s",
+     "at": 1867,
+     "note": "The narration considers a piano room and then speculates about the purpose of the door hardware."
+    }
+   ],
+   "related": [
+    "sulfuric-acid",
+    "tunnels"
+   ],
+   "answer": "The planning records describe a music pavilion. The building’s actual use remains undetermined."
+  },
+  {
+   "id": "tunnels",
+   "topic": "The properties",
+   "status": "unproven",
+   "title": "Do the island recordings establish a network of tunnels?",
+   "claim": "Whether the recorded features establish a tunnel network connecting buildings on Little Saint James.",
+   "shows": [
+    "In the second SideQuest Drew video, the participants describe a sealed feature. Elsewhere in the recording, they discuss a search for a possible entrance near the main residence. The recording does not connect the two locations.",
+    "The facilities plan identifies a music pavilion, a pool cabana and other site work. It depicts no continuous route of the kind alleged."
+   ],
+   "gap": "The plan has a limited scope. A survey, an as-built drawing or continuous footage with a verifiable location could establish where an opening leads. The sealed feature alone cannot.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Facilities plan and drawing index · EFTA01222528",
+     "doc": "EFTA01222528",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01222528.pdf"
+    },
+    {
+     "title": "Scope of the proposed work, pp. 1–3 · EFTA01155890",
+     "doc": "EFTA01155890",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01155890.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "PkU8FTafNQU",
+     "at": 1325,
+     "note": "The group says it wants to find tunnels. This is a statement of intent."
+    },
+    {
+     "video": "-IFtTSyeFcE",
+     "at": 129,
+     "note": "In the follow-up, a feature described as a bunker is said to be welded shut."
+    },
+    {
+     "video": "-IFtTSyeFcE",
+     "at": 1298,
+     "note": "Later the group sets out to check a different reported entrance near the main house."
+    }
+   ],
+   "related": [
+    "temple",
+    "island-bones"
+   ],
+   "answer": "The cited footage and plans do not establish a continuous underground passage."
+  },
+  {
+   "id": "sulfuric-acid",
+   "topic": "The properties",
+   "status": "partly",
+   "title": "Was sulfuric acid ordered to destroy evidence?",
+   "claim": "Whether a request for six drums of sulfuric acid establishes an intent to destroy evidence.",
+   "shows": [
+    "In May 2013, staff forwarded a recommendation for a sulfuric acid feed pump to regulate pH at the water plant. A February 2014 service report documents replacement of tubing on the installed pump.",
+    "A February 2017 requisition lists two 55-gallon drums of sulfuric acid among reverse osmosis supplies. A December 2018 wire request lists six 55-gallon drums, probe supplies and a pH component. It identifies the island plant and a seawater systems supplier."
+   ],
+   "gap": "The records document an established use at the plant. The payment request does not trace delivery or the disposition of individual drums. No cited record connects the purchase to destruction of evidence.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Water chemistry correspondence, pp. 1–2 · EFTA01972795",
+     "doc": "EFTA01972795",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01972795.pdf"
+    },
+    {
+     "title": "Service report, p. 7 · EFTA01109916",
+     "doc": "EFTA01109916",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01109916.pdf"
+    },
+    {
+     "title": "Supply request, p. 2 · EFTA01052552",
+     "doc": "EFTA01052552",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01052552.pdf"
+    },
+    {
+     "title": "Wire transfer request, December 6, 2018 · EFTA01223565",
+     "doc": "EFTA01223565",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01223565.pdf"
+    }
+   ],
+   "related": [
+    "temple"
+   ],
+   "answer": "Water treatment records document a prior operational use. The cited requisition does not establish a criminal purpose.",
+   "clips": []
+  },
+  {
+   "id": "island-bones",
+   "topic": "The properties",
+   "status": "false",
+   "title": "Did investigators report recovering children’s remains on the island?",
+   "claim": "Whether federal investigators announced finding children’s remains on Little Saint James in August 2019.",
+   "shows": [
+    "Federal authorities conducted a search of the island. PolitiFact traced the subsequent account of a discovery of bones to a publisher of invented reports.",
+    "The review identified no corresponding agency announcement or evidence from the search substantiating the published account."
+   ],
+   "gap": "A separate allegation concerning property in New Mexico relates to a different site and investigation. It cannot corroborate the alleged discovery on Little Saint James.",
+   "people": [],
+   "sources": [
+    {
+     "title": "No, the 'bones of children' were not discovered",
+     "outlet": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2019/sep/04/facebook-posts/no-bones-children-were-not-discovered-jeffrey-epst/"
+    }
+   ],
+   "related": [
+    "tunnels",
+    "zorro-graves"
+   ],
+   "answer": "The account of an official discovery originated with a publisher of fabricated stories.",
+   "clips": []
+  },
+  {
+   "id": "zorro-graves",
+   "topic": "The properties",
+   "status": "unproven",
+   "title": "Have investigators corroborated the Zorro Ranch burial allegation?",
+   "claim": "Whether investigators confirmed an anonymous account of two deaths and burials near Zorro Ranch.",
+   "shows": [
+    "The allegation originated in a 2019 email to a radio host. The New Mexico Department of Justice confirmed a search on March 9, 2026. ITV reported on March 24 that the search yielded no remains.",
+    "On August 5, the state announced litigation seeking federal records in connection with the investigation."
+   ],
+   "gap": "The decision to search and the filing of a request for records establish investigative steps. Neither constitutes a finding that a burial occurred.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Statement confirming the search",
+     "outlet": "New Mexico Department of Justice · March 9, 2026",
+     "url": "https://nmdoj.gov/press-release/statement-from-new-mexico-department-of-justice-spokesperson-regarding-todays-search-of-the-former-zorro-ranch/"
+    },
+    {
+     "title": "Mystery persists at Epstein's New Mexico ranch",
+     "outlet": "ITV News",
+     "url": "https://www.itv.com/news/2026-03-24/mystery-persists-at-epsteins-new-mexico-ranch-after-search-for-human-remains"
+    },
+    {
+     "title": "State seeks investigative records",
+     "outlet": "New Mexico Department of Justice · August 5, 2026",
+     "url": "https://nmdoj.gov/press-release/new-mexico-sues-doj-for-blocking-access-to-unredacted-epstein-investigative-files-in-zorro-ranch-criminal-probe/"
+    }
+   ],
+   "related": [
+    "island-bones",
+    "dna-ranch"
+   ],
+   "answer": "New Mexico authorities confirmed a search of the property. The burial allegation remains unsubstantiated.",
+   "clips": []
+  },
+  {
+   "id": "dna-ranch",
+   "topic": "The properties",
+   "status": "partly",
+   "title": "Did Epstein implement the reported reproductive proposal?",
+   "claim": "Whether Epstein implemented a reported proposal for women to bear his children at the ranch.",
+   "shows": [
+    "In 2019, The New York Times cited four individuals in reporting that Epstein discussed the proposal with scientists and others. The reporting identified no evidence that he carried it out.",
+    "Live Science subsequently summarized the Times account. Its article draws on the same underlying reporting."
+   ],
+   "gap": "Accounts of the discussions bear on whether Epstein expressed the idea. Proof of implementation would require separate evidence of acts taken to carry it out.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Epstein dreamed of a baby-making ranch",
+     "outlet": "Live Science",
+     "url": "https://www.livescience.com/66072-jeffrey-epstein-dna-eugenics.html"
+    }
+   ],
+   "related": [
+    "zorro-graves"
+   ],
+   "answer": "The reporting supports a finding that Epstein discussed the proposal. It does not establish implementation.",
+   "clips": []
+  },
+  {
+   "id": "watch",
+   "topic": "His death",
+   "status": "false",
+   "title": "Was Epstein on suicide watch at the time of his death?",
+   "claim": "Whether Epstein remained on continuous suicide watch at the time of his death at MCC New York.",
+   "shows": [
+    "A psychology department communication dated July 24 records the change in status. The inspector general identified July 30 as the end of psychological observation.",
+    "A separate requirement that Epstein have a cellmate remained in force on August 9. Staff did not assign a replacement after the other occupant’s transfer."
+   ],
+   "gap": "The failure to provide a cellmate concerned a continuing custodial requirement. It does not establish that either prior level of observation remained in effect.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Psychology department message, July 24, p. 2 · EFTA01687787",
+     "doc": "EFTA01687787",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01687787.pdf"
+    },
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "LJ3rZvtXYgI",
+     "at": 3297,
+     "note": "The episode places removal from watch on July 29. The custody timeline distinguishes two levels of observation."
+    }
+   ],
+   "related": [
+    "will"
+   ],
+   "answer": "Suicide watch ended on July 24. The subsequent period of psychological observation ended on July 30."
+  },
+  {
+   "id": "jail-rounds",
+   "topic": "His death",
+   "status": "documented",
+   "title": "Did officers miss required rounds and make inaccurate entries?",
+   "claim": "Whether staff omitted required checks and made inaccurate entries concerning supervision.",
+   "shows": [
+    "The inspector general identified discrepancies between the checks required of staff and the counts and rounds they recorded.",
+    "The report places Epstein alone and unmonitored in his cell from approximately 10:40 p.m. on August 9 until staff discovered him at approximately 6:30 a.m. on August 10, 2019."
+   ],
+   "gap": "The findings establish failures of supervision and recordkeeping. The evidence cited does not establish that staff assisted an intruder.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "vLVSB5fqgdE",
+     "at": 2033,
+     "note": "The interview raises doubts about what guards did that night. The inspector general documents the missed checks."
+    }
+   ],
+   "related": [
+    "orange",
+    "missing-minute"
+   ],
+   "answer": "The Justice Department’s inspector general found missed rounds and inaccurate entries in custody records."
+  },
+  {
+   "id": "camera-failure",
+   "topic": "His death",
+   "status": "false",
+   "title": "Did every camera at the facility cease operating that night?",
+   "claim": "Whether every surveillance camera ceased operating immediately before Epstein’s death.",
+   "shows": [
+    "The inspector general dated a recorder malfunction to July 29, 2019. Personnel discovered the malfunction on August 8. Some cameras continued to transmit images without preserving them.",
+    "One surviving view depicts part of a common area and stairs. The camera did not depict the cell interior. CBS identified additional limits on the view of access to the tier."
+   ],
+   "gap": "The availability of a live feed, preservation of a recording and coverage of a particular location are separate factual questions.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    },
+    {
+     "title": "Investigation of Epstein jail video reveals new discrepancies",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-jail-video-investigation/"
+    }
+   ],
+   "clips": [
+    {
+     "video": "Y4HCaRkGzEE",
+     "at": 74,
+     "note": "A street interview compresses several failures into the claim that the cameras did not work."
+    }
+   ],
+   "related": [
+    "will",
+    "orange"
+   ],
+   "answer": "The inspector general reported continued live feeds and recording by approximately half the cameras."
+  },
+  {
+   "id": "orange",
+   "topic": "His death",
+   "status": "unproven",
+   "title": "Does the orange figure establish that an intruder entered the tier?",
+   "claim": "Whether the movement visible at approximately 10:39 p.m. establishes that an intruder approached or entered Epstein’s cell.",
+   "shows": [
+    "CBS compared a log referring to a possible inmate with an interpretation involving a person carrying bedding. The inspector general described an unidentified officer returning to view at approximately 10:41 p.m.",
+    "The movement preceded the gap near midnight in a later public copy by approximately 80 minutes. The two events occurred at different times."
+   ],
+   "gap": "The accounts interpret a common recording. They cannot be counted as independent eyewitness observations. The visible movement does not establish entry into the cell.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Conflicting descriptions of the stairs at 10:39 p.m.",
+     "outlet": "CBS News · February 2026",
+     "url": "https://www.cbsnews.com/news/epstein-files-jail-cell-death-video-logs/"
+    },
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "related": [
+    "camera-failure",
+    "jail-rounds"
+   ],
+   "answer": "The recording does not establish the identity of the person or object depicted, or entry into the cell.",
+   "clips": []
+  },
+  {
+   "id": "missing-minute",
+   "topic": "His death",
+   "status": "partly",
+   "title": "Was footage deliberately removed to conceal a crime?",
+   "claim": "Whether the omitted interval near midnight establishes deliberate concealment of a criminal act.",
+   "shows": [
+    "The July 2025 version advances from 11:58:58 p.m. to midnight. CBS attributed the gap to preparation of a screen capture from two files and separately reported earlier destruction of a master copy.",
+    "In September 2025, Congress released another version containing the interval. CBS reported no unusual event visible during those 62 seconds. The gap itself did not establish a routine nightly reset."
+   ],
+   "gap": "The later copy permits review of the interval within that camera’s field of view. It cannot supply images beyond the camera’s coverage or reconstruct events that were never recorded.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Mystery of the missing minute from Epstein jail video solved",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/mystery-of-the-missing-minute-from-epstein-jail-solved/"
+    },
+    {
+     "title": "Investigation of Epstein jail video reveals new discrepancies",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-jail-video-investigation/"
+    }
+   ],
+   "related": [
+    "jail-rounds",
+    "4chan-death"
+   ],
+   "answer": "A subsequent release includes the interval. The cited record does not establish intentional concealment.",
+   "clips": []
+  },
+  {
+   "id": "will",
+   "topic": "His death",
+   "status": "documented",
+   "title": "Did Epstein execute a will two days before his death?",
+   "claim": "Whether, two days before his death, Epstein executed a will directing the residue of his estate to a trust.",
+   "shows": [
+    "Reporting on the court filing placed the value of the estate above $577 million. The will identifies the trust as the recipient of the residuary estate.",
+    "Epstein died on August 10, two days after execution. The will and the trust instrument are separate documents."
+   ],
+   "gap": "The timing does not establish Epstein’s motive or expectations concerning his detention. The testamentary transfer alone does not disclose the trust’s terms of distribution.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Last will and testament, copy of the filing",
+     "outlet": "Estate filing · August 2019",
+     "url": "https://fm.cnbc.com/applications/cnbc.com/resources/editorialfiles/2019/8/23/082019422423833-Jeffrey-Epstein-will.pdf"
+    },
+    {
+     "title": "The signing date and estate filing",
+     "outlet": "CBS News · August 2019",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-signed-will-two-days-before-death-in-nyc-manhattan-jail-2019-08-19/"
+    },
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "Q-pVBw7zo20",
+     "at": 444,
+     "note": "The narration links the timing of the trust paperwork to speculation about the death."
+    }
+   ],
+   "related": [
+    "watch",
+    "camera-failure"
+   ],
+   "answer": "The will bears an execution date of August 8, 2019, and directs the residue to the 1953 Trust."
+  },
+  {
+   "id": "fractures",
+   "topic": "His death",
+   "status": "false",
+   "title": "Does a hyoid fracture establish homicide?",
+   "claim": "Whether the reported fracture excludes hanging and independently establishes homicide.",
+   "shows": [
+    "Dr. Michael Baden, retained by Epstein’s family, considered the combination of injuries more consistent with strangulation. The New York City medical examiner maintained her original determination.",
+    "Other forensic specialists cited in the reporting explained that a hyoid fracture can occur in a hanging and that its likelihood increases with age. Epstein was 66."
+   ],
+   "gap": "The dispute concerns the weight assigned to multiple findings. The materials cited do not support a categorical conclusion from a single fracture.",
+   "people": [],
+   "sources": [
+    {
+     "title": "The examiner’s ruling and the pathologists’ disagreement",
+     "outlet": "Associated Press via ABC Australia · October 2019",
+     "url": "https://www.abc.net.au/news/2019-10-31/medical-examiner-dismisses-doubts-about-jeffrey-epstein-autopsy/11656936"
+    },
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "3TCHMAHMhZs",
+     "at": 522,
+     "note": "The conversation invokes Michael Baden’s assessment. The disagreement is narrower than the short exchange suggests."
+    }
+   ],
+   "related": [
+    "4chan-death",
+    "murdered"
+   ],
+   "answer": "The reported fracture, considered in isolation, does not establish homicide."
+  },
+  {
+   "id": "murdered",
+   "topic": "His death",
+   "status": "unproven",
+   "title": "Does the available evidence establish homicide in custody?",
+   "claim": "Whether the custodial failures and disputed interpretation of the autopsy establish homicide.",
+   "shows": [
+    "The chief medical examiner determined the cause and manner of death to be hanging and suicide. The Justice Department’s inspector general reported that the FBI identified no criminal conduct causing the death and that its own review disclosed no contrary evidence.",
+    "The inspector general separately documented serious failures in supervision. A pathologist retained by Epstein’s family disputed the interpretation of the medical findings."
+   ],
+   "gap": "The deficiencies limit any reconstruction of events in the cell. Those limitations and the competing medical opinion do not establish that another person caused the death.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    },
+    {
+     "title": "The examiner’s ruling and the pathologists’ disagreement",
+     "outlet": "Associated Press via ABC Australia · October 2019",
+     "url": "https://www.abc.net.au/news/2019-10-31/medical-examiner-dismisses-doubts-about-jeffrey-epstein-autopsy/11656936"
+    }
+   ],
+   "clips": [
+    {
+     "video": "vLVSB5fqgdE",
+     "at": 2045,
+     "note": "The documentary introduces the family’s theory and attributes it to Epstein’s brother."
+    }
+   ],
+   "related": [
+    "fractures",
+    "alive"
+   ],
+   "answer": "The New York City medical examiner determined that Epstein died by suicide. The cited evidence does not establish homicide."
+  },
+  {
+   "id": "4chan-death",
+   "topic": "His death",
+   "status": "partly",
+   "title": "Does the anonymous post establish prior knowledge of Epstein’s death?",
+   "claim": "Whether the timing of a 4chan post establishes that its author knew of Epstein’s death before staff discovered him.",
+   "shows": [
+    "Staff discovered Epstein at approximately 6:30 a.m. New York time. The anonymous post appeared at 8:16 a.m. ABC News reported the death at 8:54 a.m.",
+    "The Independent reported that investigators could not identify the author. The chronology permits the possibility that information circulated before public confirmation."
+   ],
+   "gap": "Publication before a news report does not establish knowledge before the death or participation in a plan to cause it.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    },
+    {
+     "title": "What investigators could establish about the early post",
+     "outlet": "The Independent",
+     "url": "https://www.the-independent.com/news/world/americas/crime/fbi-4chan-jeffrey-epstein-death-b2929226.html"
+    },
+    {
+     "title": "News coverage collected in the files, p. 596 · EFTA00056410",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00056410.pdf",
+     "doc": "EFTA00056410"
+    },
+    {
+     "title": "News summary, p. 2 · EFTA00161051",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00161051.pdf",
+     "doc": "EFTA00161051"
+    }
+   ],
+   "related": [
+    "missing-minute",
+    "fractures",
+    "page-gap",
+    "gates-drafts"
+   ],
+   "answer": "The post preceded a widely cited news report by 38 minutes and followed the reported discovery by approximately 106 minutes.",
+   "clips": []
+  },
+  {
+   "id": "alive",
+   "topic": "His death",
+   "status": "false",
+   "title": "Do the photograph and gaming account establish that Epstein survived?",
+   "claim": "Whether a photograph and online account activity establish that Epstein was alive after August 2019.",
+   "shows": [
+    "PolitiFact traced the purported Tel Aviv photograph to an AI-generated image. The uncropped version displayed a Gemini mark.",
+    "Fortnite reported that an existing player adopted a different username after the release of the records. A displayed name does not establish the identity of the account holder."
+   ],
+   "gap": "The medical examiner’s determination and the custody investigation document Epstein’s death in 2019. The two items offered to dispute those records do not identify Epstein after that date.",
+   "people": [],
+   "sources": [
+    {
+     "title": "PolitiFact examines the uncropped Tel Aviv image",
+     "outlet": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2026/feb/06/social-media/jeffrey-epstein-tel-aviv-fake-image-ai/"
+    },
+    {
+     "title": "Viral claims about the files and the Fortnite response",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-conspiracy-theories/"
+    },
+    {
+     "title": "Report 23-085 on custody at MCC New York",
+     "outlet": "DOJ inspector general · June 2023",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    }
+   ],
+   "clips": [
+    {
+     "video": "Y4HCaRkGzEE",
+     "at": 86,
+     "note": "The presenter introduces competing stories about where Epstein supposedly went."
+    },
+    {
+     "video": "Q-pVBw7zo20",
+     "at": 455,
+     "note": "Harlowe frames the survival claim as a recurring internet joke before discussing the speculation."
+    }
+   ],
+   "related": [
+    "murdered"
+   ],
+   "answer": "Neither item supports the identification. The image was synthetic and an existing player changed the account name."
+  },
+  {
+   "id": "pol",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Did Epstein induce Christopher Poole to create the /pol/ board?",
+   "claim": "Whether Epstein prompted the creation of 4chan’s /pol/ board through a meeting with its founder.",
+   "shows": [
+    "On October 24, 2011, Epstein replied to a question about meeting Poole and described giving him a ride. A later email quotes that exchange. An October 31 follow-up identifies Chris Poole in the discussion of “moot.” A November reminder lists dates in New York.",
+    "Poole told The Verge that he had made the decision weeks earlier and that the board was operating before their first encounter. Some early accounts reversed the sequence."
+   ],
+   "gap": "The date of the reply does not necessarily establish the date of the ride. Reproduction of the original exchange supplies no independent corroboration of who proposed the board.",
+   "people": [
+    "poole"
+   ],
+   "sources": [
+    {
+     "title": "Email about meeting Poole, October 24, 2011 · EFTA01852812",
+     "doc": "EFTA01852812",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01852812.pdf"
+    },
+    {
+     "title": "Later thread containing the same message · EFTA01853136",
+     "doc": "EFTA01853136",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01853136.pdf"
+    },
+    {
+     "title": "Follow-up about the introduction, October 31 · EFTA01849194",
+     "doc": "EFTA01849194",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01849194.pdf"
+    },
+    {
+     "title": "New York reminder, November 7 · EFTA02180924",
+     "doc": "EFTA02180924",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02180924.pdf"
+    },
+    {
+     "title": "Poole’s response and the timeline",
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/877903/jeffrey-epstein-4chan-pol-moot"
+    }
+   ],
+   "related": [
+    "maxwellhill"
+   ],
+   "answer": "The correspondence documents contact with Christopher Poole. It does not attribute the decision to create the board to Epstein.",
+   "clips": []
+  },
+  {
+   "id": "maxwellhill",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Did Ghislaine Maxwell operate the MaxwellHill account?",
+   "claim": "Whether the available account records establish that Ghislaine Maxwell operated the MaxwellHill Reddit account.",
+   "shows": [
+    "A lapse in public posts around the time of Maxwell’s July 2020 arrest prompted the proposed identification. Vice reported that another moderator disputed it.",
+    "An evidence inventory lists a screenshot of a post. The inventory establishes collection of the screenshot and supplies no authentication of the account holder."
+   ],
+   "gap": "The cited sources include no verified registration or platform confirmation linking the account to Maxwell. A similar display name and a gap in posting are insufficient.",
+   "people": [
+    "maxwell"
+   ],
+   "sources": [
+    {
+     "title": "Reporting on the account theory and moderator response",
+     "outlet": "Vice",
+     "url": "https://www.vice.com/en/article/incoherent-conspiracy-suggests-ghislaine-maxwell-is-a-powerful-redditor/"
+    },
+    {
+     "title": "Is Ghislaine Maxwell secretly one of the most powerful Redditors?",
+     "outlet": "Inverse",
+     "url": "https://www.inverse.com/input/culture/is-ghislaine-maxwell-secretly-one-of-the-most-powerful-redditors-of-all-time"
+    },
+    {
+     "title": "FBI evidence list, page 11 (EFTA01730634)",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01730634.pdf",
+     "doc": "EFTA01730634"
+    }
+   ],
+   "related": [
+    "pol",
+    "jerky"
+   ],
+   "answer": "The available record does not establish the operator’s identity.",
+   "clips": []
+  },
+  {
+   "id": "pizza",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Does the correspondence establish the use of “pizza” as a code?",
+   "claim": "Whether the frequency of the term “pizza” establishes a coded meaning or corroborates the Pizzagate allegation.",
+   "shows": [
+    "A Mother Jones reporter examined approximately 1,500 references and reported finding no basis for the proposed interpretation. Quoted replies and duplicate messages may repeat a single reference.",
+    "A reliable interpretation would require consistent usage across independent exchanges and corroboration of the events the alleged code describes."
+   ],
+   "gap": "The review establishes no connection to Pizzagate. A keyword search alone cannot resolve the intent of every correspondent.",
+   "people": [],
+   "sources": [
+    {
+     "title": "I analyzed 1,500 \"pizza\" mentions in the Epstein files",
+     "outlet": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/03/epstein-files-pizzagate-conspiracy-investigation-bannon-clinton/"
+    },
+    {
+     "title": "Is \"pizza\" an alleged code, or online delusion?",
+     "outlet": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/pizza-alleged-code-extreme-crimes-against-children-online-delusion-1777747"
+    }
+   ],
+   "clips": [
+    {
+     "video": "Y4HCaRkGzEE",
+     "at": 446,
+     "note": "The narrator suggests the food reference has a hidden meaning without supplying a way to test it."
+    },
+    {
+     "video": "0PXDxk4DNw0",
+     "at": 1555,
+     "note": "An interviewee questions sweeping readings of the food references and flags incomplete context."
+    }
+   ],
+   "related": [
+    "jerky",
+    "cannibalism"
+   ],
+   "answer": "The frequency of the term does not establish the proposed meaning."
+  },
+  {
+   "id": "jerky",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Does the correspondence establish the use of “jerky” as a code for abuse?",
+   "claim": "Whether the cited references to “jerky” establish a code for abuse.",
+   "shows": [
+    "An email dated September 11, 2012, refers expressly to testing a beef jerky sample. A subsequent acknowledgment reproduces the request. The two records reflect a single exchange.",
+    "An April 2013 kitchen email separately addresses the dryer, a fattier cut of steak and adjustments to ginger and lemongrass. A chef interviewed by Snopes stated that the jerky in the message put to him was beef."
+   ],
+   "gap": "The acknowledgment does not establish a test result. That question requires the underlying attachment. The chef’s account concerns his own work and cannot establish the meaning of every unrelated message.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Nutrition test email, September 11, 2012 · EFTA00405427",
+     "doc": "EFTA00405427",
+     "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00405427.pdf"
+    },
+    {
+     "title": "Reply repeating the email, September 11, 2012 · EFTA02160574",
+     "doc": "EFTA02160574",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02160574.pdf"
+    },
+    {
+     "title": "Kitchen discussion, April 5, 2013 · EFTA01896810",
+     "doc": "EFTA01896810",
+     "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01896810.pdf"
+    },
+    {
+     "title": "A former chef responds to the food-code theory",
+     "outlet": "Snopes",
+     "url": "https://mail.snopes.com/p/snopes-digest-120-epstein-s-former-chef-on-jerky-claims-fundraiser-vetting-tips-and-more"
+    }
+   ],
+   "clips": [
+    {
+     "video": "Q-pVBw7zo20",
+     "at": 5898,
+     "note": "Harlowe discusses the request for nutritional testing and distinguishes the email from the unseen results."
+    }
+   ],
+   "related": [
+    "maxwellhill",
+    "pizza"
+   ],
+   "answer": "The cited correspondence describes nutritional testing and food preparation. It supplies no corroboration for the alleged code."
+  },
+  {
+   "id": "cannibalism",
+   "topic": "Online",
+   "status": "false",
+   "title": "Do the disclosed records substantiate ritual sacrifice or cannibalism?",
+   "claim": "Whether inclusion in the released files constitutes official confirmation of allegations of ritual sacrifice or cannibalism.",
+   "shows": [
+    "Snopes identified references to the allegations in the released material and distinguished those references from verification of the events described.",
+    "The Justice Department cautioned that the production included submissions from members of the public that could be false. CBS separately reported no support for a claim based on a video of Epstein."
+   ],
+   "gap": "This assessment concerns the representation that investigators verified the allegations. Recording or releasing a report does not establish its truth.",
+   "people": [],
+   "sources": [
+    {
+     "title": "What the references in the files mean",
+     "outlet": "Snopes · February 5, 2026",
+     "url": "https://mail.snopes.com/p/new-post-0756"
+    },
+    {
+     "title": "Publication totals, exclusions and public submissions",
+     "outlet": "Department of Justice · January 30, 2026",
+     "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    },
+    {
+     "title": "Viral claims about the files and the Fortnite response",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-conspiracy-theories/"
+    }
+   ],
+   "related": [
+    "pizza",
+    "fake-photos"
+   ],
+   "answer": "The files record allegations. The cited materials contain no official finding substantiating them.",
+   "clips": []
+  },
+  {
+   "id": "fake-photos",
+   "topic": "Online",
+   "status": "false",
+   "title": "Did the eight disputed photographs originate in the January release?",
+   "claim": "Whether eight widely circulated images of Epstein with public figures were authentic photographs from the January 2026 production.",
+   "shows": [
+    "Snopes examined eight specific images circulated as part of the January 2026 release. Its analysis identified fabricated material, including images generated by artificial intelligence.",
+    "The finding applies to the eight items examined. Other, authentic photographs of Epstein with public figures exist."
+   ],
+   "gap": "Each image requires separate authentication. A genuine photograph may establish that individuals appeared together without establishing either person’s knowledge of criminal conduct.",
+   "people": [],
+   "sources": [
+    {
+     "title": "8 fake images of Epstein with prominent figures we've debunked",
+     "outlet": "Snopes",
+     "url": "https://www.snopes.com/collections/fake-epstein-images/"
+    }
+   ],
+   "related": [
+    "cannibalism",
+    "nassar-letter",
+    "jonbenet-ramsey-photo"
+   ],
+   "answer": "Snopes identified the eight images attributed to the production as fabrications.",
+   "clips": []
+  },
+  {
+   "id": "jonbenet-ramsey-photo",
+   "topic": "Online",
+   "status": "unproven",
+   "title": "Does the Ramsey photograph establish the woman’s identity as Maxwell?",
+   "claim": "Whether the evidence identifies the woman behind JonBenét Ramsey in the bouquet photograph as Ghislaine Maxwell.",
+   "shows": [
+    "Rolling Stone traced a public appearance of the bouquet photograph to an A&E documentary broadcast in April 2019. The broadcast date does not establish when the photograph was taken. Marie Claire Australia described the partial profile visible behind JonBenét.",
+    "Neither account supplies a contemporaneous caption or eyewitness identification. A separate claim concerning a framed shoulder portrait circulated in 2026 and was examined by CBS News. John Ramsey rejected the broader account when contacted by TMZ. His response does not identify the woman in the bouquet photograph."
+   ],
+   "gap": "A caption of established origin, the photographer’s account or corroborated testimony from a person present could bear on identification. The cited record establishes no connection between Maxwell and the Ramsey family. Presence in a photograph alone would not establish involvement in a crime.",
+   "people": [],
+   "sources": [
+    {
+     "title": "How the bouquet photograph circulated",
+     "outlet": "Rolling Stone Australia · July 2020",
+     "url": "https://au.rollingstone.com/culture/culture-news/ghislaine-maxwell-jonbenet-ramsey-murder-epstein-14132/"
+    },
+    {
+     "title": "Description of the background figure and the social media claim",
+     "outlet": "Marie Claire Australia · July 2020",
+     "url": "https://www.marieclaire.com.au/latest-news/ghislaine-maxwell-jonbenet-ramsey/"
+    },
+    {
+     "title": "A check of the separate framed photograph",
+     "outlet": "CBS News · 2026",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-conspiracy-theories/"
+    },
+    {
+     "title": "John Ramsey’s response to the viral video",
+     "outlet": "TMZ · January 2026",
+     "url": "https://www.tmz.com/2026/01/27/john-bennett-denies-jonbenet-ramsey-jeffrey-epstein-connection/"
+    }
+   ],
+   "clips": [],
+   "related": [
+    "fake-photos",
+    "maxwellhill"
+   ],
+   "answer": "The photograph and the cited accounts do not establish the woman’s identity."
+  }
+ ]
+}

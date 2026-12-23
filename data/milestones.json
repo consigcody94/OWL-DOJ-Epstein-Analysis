@@ -1,0 +1,23 @@
+{
+  "note": "Court and case dates used beside the archive chart. Each was read in the linked source on December 22, 2026.",
+  "sources": {
+    "opr": {"title": "DOJ Office of Professional Responsibility, executive summary, November 2020", "url": "https://www.justice.gov/opr/page/file/1336471/dl"},
+    "charged": {"title": "U.S. Attorney, Southern District of New York, July 2, 2020", "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-charged-manhattan-federal-court-conspiring-jeffrey-epstein-sexually"},
+    "sentenced": {"title": "U.S. Attorney, Southern District of New York, June 28, 2022", "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"},
+    "oig": {"title": "DOJ Inspector General report 23-085", "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"},
+    "act": {"title": "Congress.gov, H.R. 4405", "url": "https://www.congress.gov/bill/119th-congress/house-bill/4405"}
+  },
+  "events": [
+    {"date": "2005", "text": "Palm Beach police open an investigation after the parents of a 14-year-old girl complain.", "source": "opr"},
+    {"date": "2006-07-19", "text": "A Palm Beach County grand jury indicts Epstein for felony solicitation of prostitution.", "source": "opr"},
+    {"date": "2007-09-24", "text": "Epstein and federal prosecutors in Florida sign the non-prosecution agreement.", "source": "opr"},
+    {"date": "2008-06-30", "text": "Epstein pleads guilty to two Florida state charges and starts his sentence.", "source": "opr"},
+    {"date": "2009-07-22", "text": "Epstein is released to home detention after less than 13 months.", "source": "opr"},
+    {"date": "2019-07-06", "text": "Epstein is arrested on federal sex-trafficking charges from New York.", "source": "opr"},
+    {"date": "2019-08-10", "text": "Epstein dies in federal custody in New York before trial.", "source": "oig"},
+    {"date": "2020-07-02", "text": "Ghislaine Maxwell is arrested and charged.", "source": "charged"},
+    {"date": "2021-12-29", "text": "A federal jury finds Maxwell guilty.", "source": "sentenced"},
+    {"date": "2022-06-28", "text": "Maxwell is sentenced to 20 years in prison.", "source": "sentenced"},
+    {"date": "2025-11-19", "text": "The Epstein Files Transparency Act becomes law.", "source": "act"}
+  ]
+}

@@ -28,3 +28,7 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+# Local corpus and reading work (large, and raw text can name victims; never commit)
+/corpus/
+/reads/

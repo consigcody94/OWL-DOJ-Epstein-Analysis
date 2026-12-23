@@ -30,19 +30,23 @@
         "18 U.S.C. § 371 - Conspiracy",
         "18 U.S.C. § 2422 - Enticement of Minor"
       ],
-      "verdict": "GUILTY - All Counts",
+      "verdict": "Never tried on the 2019 federal charges; died in custody August 10, 2019. Pleaded guilty to two Florida state charges in 2008.",
       "key_evidence": [
         {
           "quote": "The younger, the better.",
-          "source": "FBI Agent Testimony, Grand Jury, May 2007",
+          "source": "FBI agent, federal grand jury in West Palm Beach, May 8, 2007",
           "document_id": "EFTA00009550",
-          "significance": "Direct evidence of age preference"
+          "url": "https://www.justice.gov/epstein/files/DataSet%207/EFTA00009550.pdf",
+          "significance": "Testimony about age preference",
+          "note": "The agent was repeating what a girl told investigators Epstein had said to her."
         },
         {
-          "quote": "[One girl] told Mr. Epstein that she was in high school, and actually told him her true age, which was under 18.",
-          "source": "Grand Jury Transcript",
+          "quote": "this girl told Mr. Epstein that she was in high school, and actually told him her true age, which was under 18.",
+          "source": "FBI agent, federal grand jury in West Palm Beach, May 8, 2007",
           "document_id": "EFTA00009550",
-          "significance": "Proof of age knowledge"
+          "url": "https://www.justice.gov/epstein/files/DataSet%207/EFTA00009550.pdf",
+          "significance": "Testimony that Epstein was told her age",
+          "note": "The agent was summarizing what witnesses told investigators."
         }
       ],
       "key_documents": [
@@ -115,9 +119,11 @@
       "key_evidence": [
         {
           "quote": "MAXWELL played a critical role in the grooming and abuse of minor victims that took place in locations including New York, Florida, and New Mexico.",
-          "source": "SDNY Indictment",
+          "source": "U.S. Attorney, Southern District of New York, press release, July 2, 2020",
           "document_id": "EFTA00027850",
-          "significance": "Establishes role in conspiracy"
+          "significance": "Prosecutors' summary of the charges",
+          "url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00027850.pdf",
+          "note": "Announcement of the charges, not the indictment itself. She was convicted on five of six counts in December 2021."
         }
       ],
       "key_documents": [
@@ -169,10 +175,11 @@
       "document_count": 1201,
       "key_evidence": [
         {
-          "quote": "when will the 'wildest party on your island' be?",
-          "source": "2012 Email from Musk to Epstein",
-          "document_id": "EFTA[Jan30-2026]",
-          "significance": "Email correspondence about island parties"
+          "quote": "Probably just Talulah and me. What day/night will be the wildest party on your island?",
+          "source": "Email from Elon Musk to Jeffrey Epstein, November 25, 2012",
+          "document_id": "EFTA01977056",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01977056.pdf",
+          "note": "Musk was answering Epstein, who had asked how many people would be coming by helicopter. The email does not show whether a visit took place."
         }
       ],
       "context": "Email correspondence between Musk and Epstein revealed in Jan 30, 2026 release",
@@ -194,22 +201,14 @@
         "2026_revelation"
       ],
       "document_count": 2766,
-      "key_evidence": [
-        {
-          "quote": "sex with Russian girls that gave him a sexually transmitted infection which required antibiotics to treat",
-          "source": "2013 Email from Epstein to himself",
-          "document_id": "EFTA[Jan30-2026]",
-          "significance": "Alleged compromising information"
-        }
-      ],
       "2026_revelations": [
         "Visited Epstein's NYC house October 2009 (with Jeff Bezos, per Peggy Siegal email)",
-        "Two 2013 emails from Epstein to himself alleging STI from 'Russian girls'",
+        "July 18, 2013: drafts Epstein emailed to himself, written in the voice of a departing Gates adviser, claim Gates had an STD and sex with 'russian girls' (EFTA00965766, EFTA01965732). Unverified; nothing in them shows they were sent to Gates.",
         "Multiple photographs with Epstein released",
         "June 2026: testified before the House Oversight Committee about his relationship with Epstein (reported)"
       ],
       "context": "Gates previously acknowledged 'meetings' with Epstein for philanthropic discussions, expressed regret",
-      "notes": "Allegations in emails are unverified self-correspondence from Epstein.",
+      "notes": "The claims come from Epstein's drafts to himself. They are not evidence that the events happened.",
       "photo": "images/people/gates.jpg",
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/330px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
@@ -278,14 +277,15 @@
       "document_count": 753,
       "key_evidence": [
         {
-          "quote": "It was really nice seeing you yesterday...Anytime you're in the area would love to see you. As long as you bring your harem!",
-          "source": "2013 Email from Branson to Epstein",
-          "document_id": "EFTA[Jan30-2026]",
-          "significance": "Troubling language suggesting knowledge of Epstein's activities"
+          "quote": "It was really nice seeing you yesterday. The boys in Watersports can't stop speaking about it! Any time you're in the area would love to see you. As long as you bring your harem!",
+          "source": "Email from Richard Branson to Jeffrey Epstein, September 11, 2013",
+          "document_id": "EFTA00717415",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00717415.pdf",
+          "note": "In the same email Branson suggests how Epstein might address his conviction publicly."
         }
       ],
       "context": "Branson has not publicly commented on this email",
-      "notes": "The phrase 'bring your harem' raises serious questions about Branson's awareness.",
+      "notes": "Branson wrote the \"harem\" line. The email does not say who he meant.",
       "photo": "images/people/branson.jpg",
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg/330px-Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_%2821783214958%29_%28cropped%29.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
@@ -340,206 +340,6 @@
         "Nov 9, 2026: a federal judge ordered the handwritten FBI notes behind those summaries published; the order was stayed for appeal and the allegation is unadjudicated",
         "Nov 10, 2026: House Oversight majority report said the facts it gathered do not suggest he was implicated in Epstein's crimes; committee Democrats called the report incomplete",
         "Dec 16-17, 2026: vetoed the Epstein Files Transparency Act II; Congress overrode the veto 415-5 and 98-1"
-      ],
-      "key_evidence": [
-        {
-          "quote": "Documented photo file tied to Trump, Epstein, Maxwell, and Melania was temporarily removed from the release site and restored after review.",
-          "source": "Time reporting on DOJ source-management update, Dec. 22, 2025",
-          "document_id": "EFTA00000468",
-          "source_file_path": "VOL00001/IMAGES/0001/EFTA00000468.pdf",
-          "backup_url": "https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf",
-          "page_anchor": "single-page PDF; PDF /Count marker verified as 1",
-          "significance": "Source-management and image-context anchor; image presence is not proof of wrongdoing."
-        },
-        {
-          "quote": "Flight-record review reported Trump appearing on Epstein aircraft records at least eight times between 1993 and 1996.",
-          "source": "Time and Guardian reporting on Jan. 7, 2020 internal email / flight-record review",
-          "document_id": "EFTA00016732",
-          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016732.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md",
-          "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
-          "significance": "Flight-log anchor; passenger presence is documented context, not a criminal finding."
-        },
-        {
-          "quote": "January 2020 complaint file is treated as an unverified allegation and kept separate from documented travel, photos, and official-source context.",
-          "source": "Time reporting on Dec. 23, 2025 release",
-          "document_id": "EFTA00019101",
-          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019101.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md",
-          "page_anchor": "OCR markdown internal marker EFTA00019103; complaint paragraph 17",
-          "significance": "Allegation-review anchor; do not present as proven fact without corroborating records."
-        },
-        {
-          "quote": "October 2020 FBI case-file material includes a redacted rape allegation involving Trump and Epstein.",
-          "source": "Time reporting on Dec. 23, 2025 release",
-          "document_id": "EFTA00020518",
-          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020517.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md",
-          "page_anchor": "OCR markdown file EFTA00020517.md; internal page marker EFTA00020518",
-          "significance": "Unverified allegation-review anchor; names are redacted and the site should not treat the allegation as established fact."
-        },
-        {
-          "quote": "Another FBI case-file reference mentions an allegation that Trump hosted a party for sex workers.",
-          "source": "Time reporting on Dec. 23, 2025 release",
-          "document_id": "EFTA00020508",
-          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020508.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
-          "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
-          "significance": "Unverified allegation-review anchor; use only as a source-hunting lead until file-level review is complete."
-        },
-        {
-          "quote": "A second OCR copy of the flight-record email repeats the eight-flight Trump review signal.",
-          "source": "GitHub OCR backup of Jan. 8, 2020 internal email",
-          "document_id": "EFTA00028716",
-          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028716.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028716.md",
-          "page_anchor": "OCR markdown page EFTA00028716; subject line RE: Epstein flight records",
-          "significance": "Duplicate/parallel anchor for flight-record review; compare with EFTA00016732 before citing as separate support."
-        },
-        {
-          "quote": "A July 2019 New York Times clipping preserves the 2002 Trump/Epstein quote as media context.",
-          "source": "GitHub OCR backup of NYT clipping in SDNY/USANYS email",
-          "document_id": "EFTA00028308",
-          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028308.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028308.md",
-          "page_anchor": "Internal marker EFTA00028309 within OCR markdown EFTA00028308-EFTA00028310",
-          "significance": "Media-reference anchor; not primary evidence and not proof of wrongdoing."
-        },
-        {
-          "quote": "A Rolling Stone clipping treats Maxwell as a social-context node and mentions Trump in that background frame.",
-          "source": "GitHub OCR text backup of Rolling Stone clipping",
-          "document_id": "EFTA00029524",
-          "source_file_path": "DataSet 8/VOL00008/IMAGES/0006/EFTA00029524.txt",
-          "backup_url": "https://github.com/LovenSar/Epstein_case_leaked_OCR_results/blob/main/DataSet%208/VOL00008/IMAGES/0006/EFTA00029524.txt",
-          "page_anchor": "OCR text page 1-2; EFTA00029524 marker between pages",
-          "significance": "Background/social-context lead only; requires source-image review before reuse."
-        },
-        {
-          "quote": "A July 2019 Acosta/Epstein opinion clipping preserves Trump public-defense context around Acosta.",
-          "source": "GitHub OCR backup of NYT opinion clipping",
-          "document_id": "EFTA00018174",
-          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018174.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md",
-          "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein",
-          "significance": "Media-context lead; keep separate from official records and allegations."
-        },
-        {
-          "quote": "A July 2019 SDNY note-to-file records Cohen's lawyers saying Cohen had heard Trump say things about Epstein, while giving no details.",
-          "source": "GitHub OCR backup of SDNY note-to-file, July 17, 2019",
-          "document_id": "EFTA00016171",
-          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016171.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016171.md",
-          "page_anchor": "OCR markdown page EFTA00016171; subject Note to file - Call with Mike Monico",
-          "significance": "Internal note lead only; hearsay/no-details posture, not a claim finding."
-        },
-        {
-          "quote": "A July 2019 NY Mag/The Cut clipping anchors the Mar-a-Lago video context.",
-          "source": "GitHub OCR backup of NY Mag/The Cut clipping email",
-          "document_id": "EFTA00016747",
-          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016747.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016747.md",
-          "page_anchor": "OCR markdown page EFTA00016747; subject RE: NY Mag piece; date 2019-07-17",
-          "significance": "Media/video-context anchor; not evidence of wrongdoing."
-        },
-        {
-          "quote": "An August 2020 FBI NTOC intake records a caller's claim about alleged tapes involving prominent figures including Trump, Clinton, Epstein, and Maxwell.",
-          "source": "GitHub OCR backup of FBI NTOC intake, Aug. 20, 2020",
-          "document_id": "EFTA00020493",
-          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020493.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020493.md",
-          "page_anchor": "OCR markdown page EFTA00020493; date 2020-08-20; internal continuation EFTA00020494",
-          "significance": "Unverified third-party FBI intake lead; do not present as established fact."
-        },
-        {
-          "quote": "An October 2020 forwarded voicemail note says a foreign caller referenced Trump, Jeffrey Epstein, Lisa Marie Presley, and the British Royal Family.",
-          "source": "GitHub OCR backup of forwarded civilian voicemail note",
-          "document_id": "EFTA00022329",
-          "source_file_path": "VOL00008/IMAGES/0004/EFTA00022329.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00022329.md",
-          "page_anchor": "OCR markdown page EFTA00022329; subject Voicemails from Civilian possibly about Epstein",
-          "significance": "Unverified foreign-caller lead; source-review only."
-        },
-        {
-          "quote": "An August 2020 SDNY press-clips email collects public coverage of Trump's Epstein-death comments and Maxwell remarks.",
-          "source": "GitHub OCR backup of SDNY press clips, Aug. 4, 2020",
-          "document_id": "EFTA00021168",
-          "source_file_path": "VOL00008/IMAGES/0004/EFTA00021168.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00021168.md",
-          "page_anchor": "OCR markdown page EFTA00021168; subject SDNY Press Clippings, August 4, 2020",
-          "significance": "Press-clips context only; does not establish any underlying claim."
-        },
-        {
-          "quote": "A 2023 FBI online tip from Mark Epstein alleged Trump authorized Jeffrey Epstein's murder.",
-          "source": "GitHub OCR backup of FBI NTOC2023 online tip",
-          "document_id": "EFTA00038986",
-          "source_file_path": "VOL00008/IMAGES/0011/EFTA00038986.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0011/EFTA00038986.md",
-          "page_anchor": "OCR markdown page EFTA00038986; subject NTOC2023 - ETIP; date 2023-02-23",
-          "significance": "Unverified allegation/tip; no corroboration in this anchor and not a finding."
-        },
-        {
-          "quote": "A Reuters clipping about Prince Andrew cooperation notes Epstein had socialized with Trump and Clinton.",
-          "source": "GitHub OCR backup of Reuters clipping",
-          "document_id": "EFTA00014243",
-          "source_file_path": "VOL00008/IMAGES/0002/EFTA00014243.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014243.md",
-          "page_anchor": "OCR markdown page EFTA00014243; Reuters Prince Andrew cooperation clipping",
-          "significance": "Association/media context only; not evidence of wrongdoing."
-        },
-        {
-          "quote": "A grand-jury presentation OCR page includes a phone-message slip line for M. Donald Trump.",
-          "source": "GitHub OCR backup of United States v. Jeffrey Epstein June 18, 2019 presentation",
-          "document_id": "EFTA00008599",
-          "source_file_path": "DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
-          "page_anchor": "OCR markdown file EFTA00008599; Trump name appears in the phone-message slip section following early GM_GJ_SDNY image/page markers",
-          "significance": "Message-slip context; shows a name/phone-message record in presentation material, not wrongdoing."
-        },
-        {
-          "quote": "A witness/contact-book note says Donald Trump's name appeared in Epstein and Maxwell address books with contact information fields.",
-          "source": "GitHub OCR backup of address-book witness note",
-          "document_id": "EFTA00016590",
-          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016590.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016590.md",
-          "page_anchor": "OCR markdown page EFTA00016590; address-book recollection section",
-          "significance": "Contact-book context; establishes a source anchor for address-book presence, not conduct."
-        },
-        {
-          "quote": "A 2002 profile clipping names Donald Trump among Epstein's social circle.",
-          "source": "GitHub OCR backup of New York Magazine / Landon Thomas Jr. profile clipping",
-          "document_id": "EFTA00013640",
-          "source_file_path": "VOL00008/IMAGES/0001/EFTA00013640.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013640.md",
-          "page_anchor": "OCR markdown page EFTA00013640; article title Jeffrey Epstein: International Moneyman of Mystery",
-          "significance": "Media/social-context anchor only; not evidence of wrongdoing."
-        },
-        {
-          "quote": "A court flight-log exhibit lists JE, Donald Trump, Marla, Tiffany, and a nanny on 1990s flight-log rows.",
-          "source": "GitHub OCR backup of flight log released in United States v. Maxwell",
-          "document_id": "MAXWELL-FLIGHT-LOG-B",
-          "source_file_path": "misc/B. Flight Log Released in US v. Maxwell, 1.20-cr-00330 (SDNY 2020).md",
-          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/misc/B.%20Flight%20Log%20Released%20in%20US%20v.%20Maxwell%2C%201.20-cr-00330%20%28SDNY%202020%29.md",
-          "page_anchor": "OCR markdown flight-log rows 516-517; DCA-TEB and TEB-JFK legs",
-          "significance": "Court-exhibit flight-log context; passenger listing is not a criminal finding."
-        },
-        {
-          "quote": "A deposition transcript excerpt says Donald Trump had been to Jeffrey Epstein's home and was seen there.",
-          "source": "GitHub OCR backup of lawsuit filing exhibit",
-          "document_id": "LAWSUIT-001-04",
-          "source_file_path": "foia_and_lawsuits/lawsuits/001-04.md",
-          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/001-04.md",
-          "page_anchor": "Case 1:17-mc-00025-RWS Document 1-4; deposition page 517",
-          "significance": "Deposition-context anchor; establishes a witnessed home-visit statement, not wrongdoing."
-        },
-        {
-          "quote": "A lawsuit filing says Trump was among people Edwards intended to subpoena, while stating those named had no connection with the allegations.",
-          "source": "GitHub OCR backup of lawsuit filing",
-          "document_id": "LAWSUIT-010-17",
-          "source_file_path": "foia_and_lawsuits/lawsuits/010-17.md",
-          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/foia_and_lawsuits/lawsuits/010-17.md",
-          "page_anchor": "OCR markdown paragraphs 38-39",
-          "significance": "Legal-process context; subpoena target status is not evidence of misconduct."
-        }
       ],
       "key_documents": [
         {
@@ -1056,7 +856,207 @@
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
       "document_count_previous": 274,
-      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
+      "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6).",
+      "file_notes": [
+        {
+          "text": "Documented photo file tied to Trump, Epstein, Maxwell, and Melania was temporarily removed from the release site and restored after review.",
+          "source": "Time reporting on DOJ source-management update, Dec. 22, 2025",
+          "document_id": "EFTA00000468",
+          "source_file_path": "VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "backup_url": "https://raw.githubusercontent.com/furcalor/epstein/main/VOL00001/IMAGES/0001/EFTA00000468.pdf",
+          "page_anchor": "single-page PDF; PDF /Count marker verified as 1",
+          "significance": "Source-management and image-context anchor; image presence is not proof of wrongdoing."
+        },
+        {
+          "text": "Flight-record review reported Trump appearing on Epstein aircraft records at least eight times between 1993 and 1996.",
+          "source": "Time and Guardian reporting on Jan. 7, 2020 internal email / flight-record review",
+          "document_id": "EFTA00016732",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016732.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016732.md",
+          "page_anchor": "OCR markdown page EFTA00016732; subject line RE: Epstein flight records",
+          "significance": "Flight-log anchor; passenger presence is documented context, not a criminal finding."
+        },
+        {
+          "text": "January 2020 complaint file is treated as an unverified allegation and kept separate from documented travel, photos, and official-source context.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00019101",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00019101.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00019101.md",
+          "page_anchor": "OCR markdown internal marker EFTA00019103; complaint paragraph 17",
+          "significance": "Allegation-review anchor; do not present as proven fact without corroborating records."
+        },
+        {
+          "text": "October 2020 FBI case-file material includes a redacted rape allegation involving Trump and Epstein.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00020518",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020517.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020517.md",
+          "page_anchor": "OCR markdown file EFTA00020517.md; internal page marker EFTA00020518",
+          "significance": "Unverified allegation-review anchor; names are redacted and the site should not treat the allegation as established fact."
+        },
+        {
+          "text": "Another FBI case-file reference mentions an allegation that Trump hosted a party for sex workers.",
+          "source": "Time reporting on Dec. 23, 2025 release",
+          "document_id": "EFTA00020508",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020508.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020508.md",
+          "page_anchor": "OCR markdown page EFTA00020508; FBI NTOC intake dated 2020-10-09",
+          "significance": "Unverified allegation-review anchor; use only as a source-hunting lead until file-level review is complete."
+        },
+        {
+          "text": "A second OCR copy of the flight-record email repeats the eight-flight Trump review signal.",
+          "source": "GitHub OCR backup of Jan. 8, 2020 internal email",
+          "document_id": "EFTA00028716",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028716.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028716.md",
+          "page_anchor": "OCR markdown page EFTA00028716; subject line RE: Epstein flight records",
+          "significance": "Duplicate/parallel anchor for flight-record review; compare with EFTA00016732 before citing as separate support."
+        },
+        {
+          "text": "A July 2019 New York Times clipping preserves the 2002 Trump/Epstein quote as media context.",
+          "source": "GitHub OCR backup of NYT clipping in SDNY/USANYS email",
+          "document_id": "EFTA00028308",
+          "source_file_path": "VOL00008/IMAGES/0006/EFTA00028308.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0006/EFTA00028308.md",
+          "page_anchor": "Internal marker EFTA00028309 within OCR markdown EFTA00028308-EFTA00028310",
+          "significance": "Media-reference anchor; not primary evidence and not proof of wrongdoing."
+        },
+        {
+          "text": "A Rolling Stone clipping treats Maxwell as a social-context node and mentions Trump in that background frame.",
+          "source": "GitHub OCR text backup of Rolling Stone clipping",
+          "document_id": "EFTA00029524",
+          "source_file_path": "DataSet 8/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "backup_url": "https://github.com/LovenSar/Epstein_case_leaked_OCR_results/blob/main/DataSet%208/VOL00008/IMAGES/0006/EFTA00029524.txt",
+          "page_anchor": "OCR text page 1-2; EFTA00029524 marker between pages",
+          "significance": "Background/social-context lead only; requires source-image review before reuse."
+        },
+        {
+          "text": "A July 2019 Acosta/Epstein opinion clipping preserves Trump public-defense context around Acosta.",
+          "source": "GitHub OCR backup of NYT opinion clipping",
+          "document_id": "EFTA00018174",
+          "source_file_path": "VOL00008/IMAGES/0003/EFTA00018174.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0003/EFTA00018174.md",
+          "page_anchor": "OCR markdown page EFTA00018174; subject Gail Collins on Acosta and Epstein",
+          "significance": "Media-context lead; keep separate from official records and allegations."
+        },
+        {
+          "text": "A July 2019 SDNY note-to-file records Cohen's lawyers saying Cohen had heard Trump say things about Epstein, while giving no details.",
+          "source": "GitHub OCR backup of SDNY note-to-file, July 17, 2019",
+          "document_id": "EFTA00016171",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016171.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016171.md",
+          "page_anchor": "OCR markdown page EFTA00016171; subject Note to file - Call with Mike Monico",
+          "significance": "Internal note lead only; hearsay/no-details posture, not a claim finding."
+        },
+        {
+          "text": "A July 2019 NY Mag/The Cut clipping anchors the Mar-a-Lago video context.",
+          "source": "GitHub OCR backup of NY Mag/The Cut clipping email",
+          "document_id": "EFTA00016747",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016747.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016747.md",
+          "page_anchor": "OCR markdown page EFTA00016747; subject RE: NY Mag piece; date 2019-07-17",
+          "significance": "Media/video-context anchor; not evidence of wrongdoing."
+        },
+        {
+          "text": "An August 2020 FBI NTOC intake records a caller's claim about alleged tapes involving prominent figures including Trump, Clinton, Epstein, and Maxwell.",
+          "source": "GitHub OCR backup of FBI NTOC intake, Aug. 20, 2020",
+          "document_id": "EFTA00020493",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00020493.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00020493.md",
+          "page_anchor": "OCR markdown page EFTA00020493; date 2020-08-20; internal continuation EFTA00020494",
+          "significance": "Unverified third-party FBI intake lead; do not present as established fact."
+        },
+        {
+          "text": "An October 2020 forwarded voicemail note says a foreign caller referenced Trump, Jeffrey Epstein, Lisa Marie Presley, and the British Royal Family.",
+          "source": "GitHub OCR backup of forwarded civilian voicemail note",
+          "document_id": "EFTA00022329",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00022329.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00022329.md",
+          "page_anchor": "OCR markdown page EFTA00022329; subject Voicemails from Civilian possibly about Epstein",
+          "significance": "Unverified foreign-caller lead; source-review only."
+        },
+        {
+          "text": "An August 2020 SDNY press-clips email collects public coverage of Trump's Epstein-death comments and Maxwell remarks.",
+          "source": "GitHub OCR backup of SDNY press clips, Aug. 4, 2020",
+          "document_id": "EFTA00021168",
+          "source_file_path": "VOL00008/IMAGES/0004/EFTA00021168.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0004/EFTA00021168.md",
+          "page_anchor": "OCR markdown page EFTA00021168; subject SDNY Press Clippings, August 4, 2020",
+          "significance": "Press-clips context only; does not establish any underlying claim."
+        },
+        {
+          "text": "A 2023 FBI online tip from Mark Epstein alleged Trump authorized Jeffrey Epstein's murder.",
+          "source": "GitHub OCR backup of FBI NTOC2023 online tip",
+          "document_id": "EFTA00038986",
+          "source_file_path": "VOL00008/IMAGES/0011/EFTA00038986.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0011/EFTA00038986.md",
+          "page_anchor": "OCR markdown page EFTA00038986; subject NTOC2023 - ETIP; date 2023-02-23",
+          "significance": "Unverified allegation/tip; no corroboration in this anchor and not a finding."
+        },
+        {
+          "text": "A Reuters clipping about Prince Andrew cooperation notes Epstein had socialized with Trump and Clinton.",
+          "source": "GitHub OCR backup of Reuters clipping",
+          "document_id": "EFTA00014243",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00014243.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00014243.md",
+          "page_anchor": "OCR markdown page EFTA00014243; Reuters Prince Andrew cooperation clipping",
+          "significance": "Association/media context only; not evidence of wrongdoing."
+        },
+        {
+          "text": "A grand-jury presentation OCR page includes a phone-message slip line for M. Donald Trump.",
+          "source": "GitHub OCR backup of United States v. Jeffrey Epstein June 18, 2019 presentation",
+          "document_id": "EFTA00008599",
+          "source_file_path": "DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/DataSet6/VOL00006/IMAGES/0001/EFTA00008599.md",
+          "page_anchor": "OCR markdown file EFTA00008599; Trump name appears in the phone-message slip section following early GM_GJ_SDNY image/page markers",
+          "significance": "Message-slip context; shows a name/phone-message record in presentation material, not wrongdoing."
+        },
+        {
+          "text": "A witness/contact-book note says Donald Trump's name appeared in Epstein and Maxwell address books with contact information fields.",
+          "source": "GitHub OCR backup of address-book witness note",
+          "document_id": "EFTA00016590",
+          "source_file_path": "VOL00008/IMAGES/0002/EFTA00016590.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0002/EFTA00016590.md",
+          "page_anchor": "OCR markdown page EFTA00016590; address-book recollection section",
+          "significance": "Contact-book context; establishes a source anchor for address-book presence, not conduct."
+        },
+        {
+          "text": "A 2002 profile clipping names Donald Trump among Epstein's social circle.",
+          "source": "GitHub OCR backup of New York Magazine / Landon Thomas Jr. profile clipping",
+          "document_id": "EFTA00013640",
+          "source_file_path": "VOL00008/IMAGES/0001/EFTA00013640.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/VOL00008/IMAGES/0001/EFTA00013640.md",
+          "page_anchor": "OCR markdown page EFTA00013640; article title Jeffrey Epstein: International Moneyman of Mystery",
+          "significance": "Media/social-context anchor only; not evidence of wrongdoing."
+        },
+        {
+          "text": "A court flight-log exhibit lists JE, Donald Trump, Marla, Tiffany, and a nanny on 1990s flight-log rows.",
+          "source": "GitHub OCR backup of flight log released in United States v. Maxwell",
+          "document_id": "MAXWELL-FLIGHT-LOG-B",
+          "source_file_path": "misc/B. Flight Log Released in US v. Maxwell, 1.20-cr-00330 (SDNY 2020).md",
+          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/misc/B.%20Flight%20Log%20Released%20in%20US%20v.%20Maxwell%2C%201.20-cr-00330%20%28SDNY%202020%29.md",
+          "page_anchor": "OCR markdown flight-log rows 516-517; DCA-TEB and TEB-JFK legs",
+          "significance": "Court-exhibit flight-log context; passenger listing is not a criminal finding."
+        },
+        {
+          "text": "A deposition transcript excerpt says Donald Trump had been to Jeffrey Epstein's home and was seen there.",
+          "source": "GitHub OCR backup of lawsuit filing exhibit",
+          "document_id": "LAWSUIT-001-04",
+          "source_file_path": "foia_and_lawsuits/lawsuits/001-04.md",
+          "backup_url": "https://raw.githubusercontent.com/pdennis/epstein_markdown/c0409a30de759f948955349e9db5b3773f81b4aa/foia_and_lawsuits/lawsuits/001-04.md",
+          "page_anchor": "Case 1:17-mc-00025-RWS Document 1-4; deposition page 517",
+          "significance": "Deposition-context anchor; establishes a witnessed home-visit statement, not wrongdoing."
+        },
+        {
+          "text": "A lawsuit filing says Trump was among people Edwards intended to subpoena, while stating those named had no connection with the allegations.",
+          "source": "GitHub OCR backup of lawsuit filing",
+          "document_id": "LAWSUIT-010-17",
+          "source_file_path": "foia_and_lawsuits/lawsuits/010-17.md",
+          "backup_url": "https://github.com/pdennis/epstein_markdown/blob/main/foia_and_lawsuits/lawsuits/010-17.md",
+          "page_anchor": "OCR markdown paragraphs 38-39",
+          "significance": "Legal-process context; subpoena target status is not evidence of misconduct."
+        }
+      ]
     },
     {
       "id": "modi",
@@ -1071,14 +1071,15 @@
       "document_count": 42,
       "key_evidence": [
         {
-          "quote": "The Indian Prime Minister Modi took advice. and danced and sang in Israel for the benefit of the US president. They had met a few weeks ago. IT WORKED",
-          "source": "2017 Email from Epstein",
-          "document_id": "EFTA[Jan30-2026]",
-          "significance": "Epstein claimed to have advised Modi on Israel visit"
+          "quote": "The Indian Prime minisiter modi took advice. =nd danced and sang in israel for the benefit of the US=C2 president. they had met a few weeks ago.",
+          "source": "Email from Jeffrey Epstein to \"Jabor Y.\", July 6, 2017",
+          "document_id": "EFTA02644070",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02644070.pdf",
+          "note": "Epstein wrote this to a third person. Nothing from Modi or his office confirms it. The = signs are scanning or encoding damage in the released file."
         }
       ],
-      "context": "2017 email suggests Epstein advised Modi to visit Israel for political purposes",
-      "notes": "Email is Epstein's claim; no evidence Modi solicited or acted on advice. May be Epstein self-aggrandizement.",
+      "context": "In a July 2017 email to a third person, Epstein claimed Modi \"took advice\" about a visit to Israel",
+      "notes": "The email is Epstein's claim. It does not say whose advice, and there is no evidence Modi asked for or acted on advice from Epstein.",
       "photo": "images/people/modi.jpg",
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
@@ -1239,10 +1240,11 @@
       "document_count": 109,
       "key_evidence": [
         {
-          "quote": "missed her and wished to see her in a tight leather outfit, while Maxwell offered Wasserman a massage that can 'drive a man wild'",
-          "source": "2003 Email correspondence between Maxwell and Wasserman",
-          "document_id": "EFTA[Jan30-2026]",
-          "significance": "Inappropriate sexual communication with convicted sex trafficker"
+          "quote": "I think of you all the time... So what do I have to do to see you in a tight leather outfit?",
+          "source": "Email from Casey Wasserman to Ghislaine Maxwell, March 16, 2003",
+          "document_id": "EFTA02333622",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333622.pdf",
+          "note": "Quoted inside Maxwell's reply. Two days earlier Maxwell had joked about wearing a \"tight leather flying outfit\"."
         }
       ],
       "2026_revelations": [
@@ -1598,7 +1600,6 @@
       "death_date": "2022-02",
       "context": "French modeling agent charged in France with rape of minors",
       "notes": "Found dead in prison in February 2022 before trial.",
-      "photo": "https://upload.wikimedia.org/wikipedia/en/0/03/Jean-Luc_Brunel_2001.jpg",
       "document_count_previous": 22,
       "document_count_note": "Documents in the published files whose machine-read text contains the name phrase(s) searched; counted 2026-12-20 from a third-party full-text index (rhowardstone/Epstein-research-data v6)."
     },
@@ -1813,27 +1814,27 @@
       "document_count": 119,
       "key_evidence": [
         {
-          "quote": "I'm all for indoctrinating kids into an economy",
-          "source": "Email from Epstein to Kotick",
-          "document_id": "EFTA[Feb-2026]",
-          "significance": "Discussion about children and economic indoctrination"
+          "quote": "the girls and i are going to see elon musk at space x tomorrow, are you around,",
+          "source": "Email from Jeffrey Epstein to Bobby Kotick, February 24, 2013",
+          "document_id": "EFTA01901154",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01901154.pdf",
+          "note": "The email does not say who \"the girls\" are."
         },
         {
-          "quote": "The girls and I are going to see Elon Musk at SpaceX tomorrow. Are you around?",
-          "source": "Email from Epstein to Kotick",
-          "document_id": "EFTA[Feb-2026]",
-          "significance": "Epstein coordinating with Kotick involving 'girls'"
+          "quote": "X prize is a good idea but key is real world rewards. Learn to read: =arn cell phone minutes, iphone credits, virtual items in games.",
+          "source": "Message from Bobby Kotick, forwarded by Jeffrey Epstein to Pablos Holman, May 3, 2013",
+          "document_id": "EFTA01762201",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01762201.pdf",
+          "note": "Holman replied to Epstein: \"I'm all for indoctrinating kids into an economy.\" An earlier version of this page wrongly credited that line to Epstein."
         }
       ],
       "2026_revelations": [
-        "Multiple email exchanges with Epstein",
-        "Epstein to Kotick: 'I'm all for indoctrinating kids into an economy'",
-        "Discussion about real-world rewards for children: cell phone minutes, iPhone credits, virtual items",
-        "Email: 'The girls and I are going to see Elon Musk at SpaceX tomorrow. Are you around?'",
-        "Kotick response: 'Thanks, but rather see you. Taking girls after to Bair.'"
+        "Multiple email exchanges with Epstein in 2012 and 2013, mostly about arranging meetings",
+        "May 2013: Kotick suggested real-world rewards for children learning to read, such as phone minutes, iPhone credits and game items (EFTA01762201)",
+        "February 24, 2013: Epstein said he was visiting SpaceX the next day. Kotick offered his helicopter; Epstein declined and wrote 'Thanks, but rather see you. Taking girls after to bel air' (EFTA01901154)"
       ],
-      "context": "Extensive email correspondence discussing children, gaming economics, and coordinating meetings with Epstein",
-      "notes": "No public comment from Kotick on disclosed emails. Nature of 'girls' references unclear but concerning given Epstein's activities.",
+      "context": "Emails about meetings and dinners, and one 2013 exchange about rewarding children for learning to read",
+      "notes": "No public comment from Kotick on the emails is recorded here. The emails do not say who \"the girls\" were.",
       "photo": "images/people/kotick.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bobby_Kotick_executive_photo.jpg/330px-Bobby_Kotick_executive_photo.jpg",
@@ -1854,29 +1855,31 @@
       "profession": "Physician specializing in longevity medicine",
       "key_evidence": [
         {
-          "quote": "Got a fresh shipment",
-          "source": "Email subject line to Epstein",
-          "document_id": "EFTA[Feb-2026]",
-          "significance": "Ambiguous communication with concerning context"
+          "quote": "See you next time, hopefully JE in town when I'm back in 2 weeks. I go into JE withdrawal when I don't see him...",
+          "source": "Email from Peter Attia to Epstein's office (name redacted), January 21, 2016",
+          "document_id": "EFTA02062573",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02062573.pdf",
+          "note": "Written to a member of Epstein's staff, not to Epstein. Attia had been staying in an apartment the office arranged."
         },
         {
-          "quote": "I go into Jeffrey Epstein withdrawal when I don't see him",
-          "source": "Email from Attia to Epstein",
-          "document_id": "EFTA[Feb-2026]",
-          "significance": "Shows close relationship despite Epstein's conviction"
+          "quote": "Please tell you found that picture on line...bastard.",
+          "source": "Email from Peter Attia to Jeffrey Epstein, June 24, 2015",
+          "document_id": "EFTA01745447",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01745447.pdf",
+          "note": "The subject line was \"Got a fresh shipment\". Epstein had answered \"me too\" with an image that is withheld in the released file. Attia says the shipment was metformin and the image showed an adult woman."
         }
       ],
       "2026_revelations": [
-        "Subject: 'Got a fresh shipment' → Epstein responds 'me too' with redacted image",
-        "Attia: 'Please tell me you found that picture online.' Epstein: 'Afraid not.'",
-        "Attia: 'You know the biggest problem with becoming friends with you. The life you lead is so outrageous yet I can't tell a soul.'",
-        "Attia: 'I go into Jeffrey Epstein withdrawal when I don't see him'",
-        "Attia: 'I think you might have a more interesting life than the Dos Equis guy'",
+        "June 24, 2015: subject 'Got a fresh shipment.' Epstein responds 'me too' with an image that is withheld (EFTA01745447)",
+        "Attia: 'Please tell you found that picture on line...bastard.' Epstein: 'fraid not' (EFTA02496403)",
+        "Attia: 'You the biggest problem with becoming friends with you? The life you lead is so outrageous, and yet I can't tell a soul...' (EFTA02496403)",
+        "January 21, 2016: Attia to Epstein's staff: 'I go into JE withdrawal when I don't see him' (EFTA02062573)",
+        "Attia: 'I think you might have a more interesting life than the Dos Equis guy...' (EFTA02496403)",
         "July 11, 2017: Infant son had medical emergency; wife called from ambulance",
         "Stayed in NY for 'important work' instead of going home",
-        "2 days later (July 13): coordinating with Epstein: 'Sure. What time?' '9:30' 'Sure, I can come earlier.'",
+        "July 12-13, 2017: Attia arranges to see Epstein: 'Sure. I can come earlier, also, if you have a hard stop at 10.' (EFTA01040705)",
         "Stayed in NY 10 days instead of going to family — some of that time with Epstein",
-        "December 2018 emails show Attia asking 'What's the fallout from the recent story?' after Miami Herald exposé"
+        "December 4, 2018: after the Miami Herald series, Attia asks 'What is fallout from recent story?' Epstein: 'same as usual, just tougher' (EFTA01014453)"
       ],
       "attia_response": {
         "claims": [
@@ -1913,29 +1916,28 @@
       "document_count": 376,
       "key_evidence": [
         {
-          "quote": "There's a cool guy kid that you should meet, Christopher P. He is only 23.",
-          "source": "Email from Epstein",
-          "document_id": "EFTA 01992938",
-          "significance": "Epstein expressing interest in meeting 4chan creator"
+          "quote": "There is a cool guy (KID) that you should meet. http://en.wikipedia.org/wiki/Christopher_Poole he is only 23 – read his bio.",
+          "source": "Email from Boris Nikolic to Jeffrey Epstein, October 20, 2011",
+          "document_id": "EFTA01992938",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01992938.pdf",
+          "note": "Written by Nikolic. An earlier version of this page credited it to Epstein."
         },
         {
-          "quote": "I like Moot a lot. I drove him home. He is very bright.",
-          "source": "Email from Epstein",
-          "document_id": "EFTA 01992938",
-          "significance": "Epstein's follow-up after meeting Poole"
+          "quote": "i liked mmot alot. i drove him home, he is very bright",
+          "source": "Email from Jeffrey Epstein to Boris Nikolic, October 24, 2011",
+          "document_id": "EFTA01852812",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01852812.pdf",
+          "note": "Answering Nikolic's question \"How did you like moot?\""
         }
       ],
       "2026_revelations": [
-        "EFTA 01992938: Epstein email Oct 20, 2011: 'Last night and this morning fun. Also met some cool people. There's a cool guy kid that you should meet, Christopher P. He is only 23.'",
-        "Meeting date: October 20, 2011",
-        "/pol/ (Politically Incorrect board) created: October 23, 2011 — 3 DAYS LATER",
-        "Boris to Jeffrey: 'Yes, he is great. I had no clue who he was when we met. He'll be a friend.'",
-        "Jeffrey: 'I like Moot a lot. I drove him home. He is very bright.'",
+        "October 20, 2011: Boris Nikolic told Epstein he should meet Poole (EFTA01992938)",
+        "October 24, 2011: Epstein told Nikolic he liked him and had driven him home (EFTA01852812). The emails do not give the date they met.",
+        "October 24, 2011: Nikolic replies 'He will be a friend.' (EFTA02024168)",
         "Defcon organizer (DarkTangent) clarified: Epstein approached for free badges, was warned away"
       ],
-      "timeline_significance": "Meeting with Epstein occurred 3 days before creation of /pol/, one of the internet's most influential political discussion boards",
-      "context": "Creator of 4chan met with Epstein in October 2011. Epstein expressed admiration and drove him home.",
-      "notes": "No allegations of wrongdoing. Meeting context suggests networking/tech interest. Timing with /pol/ creation is coincidental but notable.",
+      "context": "Creator of 4chan. Met Epstein by October 24, 2011, after an introduction from Boris Nikolic.",
+      "notes": "No allegations of wrongdoing. Earlier versions of this page linked the meeting to the creation of a 4chan board; the documents do not support any link.",
       "photo": "images/people/poole.jpg",
       "photo_credit": "Wikimedia Commons (free licence; see source file page)",
       "photo_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Christopher_Poole_at_XOXO_Festival_September_2012_%28increased_brilliance%29.jpg/330px-Christopher_Poole_at_XOXO_Festival_September_2012_%28increased_brilliance%29.jpg",

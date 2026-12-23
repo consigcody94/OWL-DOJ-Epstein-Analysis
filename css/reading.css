@@ -1,0 +1,83 @@
+/* The reading edition works with or without scripting. */
+.reading .wrap { width: min(74rem, 100% - var(--gutter) * 2); }
+.reading .mast { border-bottom: 1px solid var(--line); }
+.reading .mast .wrap, .reading nav, .reading .badges, .reading footer,
+.reading .label, .reading .numbers { display: flex; align-items: center; flex-wrap: wrap; }
+.reading .mast .wrap { padding-block: .75rem; gap: 1.65rem; }
+.reading .bar-name { display: inline-flex; color: var(--ink); text-decoration: none; }
+.reading nav { gap: .45rem 1.6rem; }
+.reading nav a, .reading .back, .reading .trail a { text-decoration: none; }
+.reading .mast nav a { color: var(--ink-2); font-size: 1.16rem; padding: .65rem 0; }
+.reading .mast nav a[aria-current] { color: var(--ink); box-shadow: 0 2px var(--gold); }
+.reading .mast a:hover, .reading .check-line:hover b { color: var(--stamp); }
+.reading .back { margin-left: auto; color: var(--stamp); font-weight: 550; }
+.reading .trail, .reading .label, .reading .by, .reading .chronology time { font: .9rem/1.55 var(--mono); color: var(--ink-2); }
+.reading .trail { margin: clamp(1.7rem,4vw,3.6rem) 0 1rem; }
+.reading main { overflow-wrap: anywhere; }
+.reading h1 { font-size: clamp(2.25rem, 4.9vw, 4.65rem); line-height: 1.04; letter-spacing: -.029em; font-weight: 595; text-wrap: balance; max-width: 25ch; }
+.reading .intro, .reading .answer { margin: 1.3rem 0; font-size: clamp(1.17rem, 2vw, 1.55rem); line-height: 1.4; color: var(--ink-2); max-width: 63ch; }
+.reading .answer { font: 500 clamp(1.38rem,2vw,1.74rem)/1.33 var(--display); color: var(--ink); }
+.reading .columns article { font: 425 clamp(1.16rem,1.36vw,1.3rem)/1.52 var(--display); }
+.reading .claim-box p { font-style: italic; }
+.reading .columns .label { font: 600 .92rem/1.4 var(--display); letter-spacing: .075em; }
+.reading .by { display: flex; flex-wrap: wrap; column-gap: .65rem; margin-top: 1rem; }
+.reading .by span { color: var(--gold); }
+.reading h2, .reading caption { font: 595 clamp(1.55rem, 2.25vw, 2rem)/1.18 var(--display); letter-spacing: -.025em; text-align: left; margin: 2rem 0 .9rem; }
+.reading .columns, .reading .guide-group { display: grid; grid-template-columns: minmax(0, 1.68fr) minmax(0, 1fr); gap: clamp(1.5rem,5vw,5rem); margin-top: 2.3rem; padding: 2rem 0 0; border-top: 1px solid var(--line); }
+.reading .columns > * > :first-child, .reading caption { margin-top: 0; }
+.reading article { font-size: 1.12rem; line-height: 1.62; }
+.reading aside { padding-left: 2rem; border-left: 1px solid var(--rule); }
+.reading .label { color: var(--gold); gap: 1rem; text-transform: uppercase; letter-spacing: .05em; }
+.reading .claim-box { background: var(--sheet); border-left: 3px solid var(--mark); padding: 1rem 1.4rem; }
+.reading .claim-box p { margin: .65rem 0 0; }
+.reading .refs, .reading .checks, .reading .chronology { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+.reading .refs { font-size: 1rem; }
+.reading .refs li { padding: .83rem 0; border-bottom: 1px solid var(--rule); }
+.reading small, .reading .muted, .reading footer p { display: block; color: var(--ink-2); margin: .35rem 0 0; font-size: .94rem; line-height: 1.45; }
+.reading .go { display: inline-block; background: var(--stamp); color: var(--paper); border-radius: .45rem; font-size: 1rem; font-weight: 660; text-decoration: none; padding: .82rem 1.1rem; margin: .75rem 0; }
+.reading .go:hover { background: var(--ink); }
+.reading .badges { gap: .65rem; margin: 1.55rem 0 1rem; }
+.reading .jump { margin: 1.4rem 0; gap: .5rem; }
+.reading .jump a { border: 1px solid var(--line); padding: .5rem .8rem; border-radius: .35rem; font-size: .95rem; }
+.reading .jump a:hover { background: var(--sheet); }
+.reading .guide-group { grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr); }
+.reading .guide-group h2 { margin-top: .85rem; }
+.reading .guide-group p { color: var(--ink-2); }
+.reading .check-line { display: flex; align-items: center; gap: 1.5rem; justify-content: space-between; border-bottom: 1px solid var(--rule); padding: 1rem 0; text-decoration: none; }
+.reading .check-line b { color: var(--ink); font: 590 1.24rem/1.25 var(--display); }
+.reading .check-line span:last-child { color: var(--gold); font-size: 1.07rem; }
+.reading .chronology li { padding: 1.35rem 0; display: grid; grid-template-columns: 10rem minmax(0,1fr); border-bottom: 1px solid var(--rule); }
+.reading .chronology time { color: var(--gold); }
+.reading .chronology p { margin: 0; font-size: 1.18rem; }
+.reading .chronology a { display: block; margin-top: .5rem; font-size: 1rem; }
+.reading .numbers { gap: 1.1rem 3.3rem; color: var(--ink-2); font-size: .96rem; }
+.reading .numbers b { display: block; font-size: clamp(1.55rem,3vw,2rem); color: var(--stamp); }
+.reading table { width: 100%; border-collapse: collapse; font-size: 1rem; text-align: left; }
+.reading td, .reading th { border-bottom: 1px solid var(--rule); padding: .55rem .3rem .55rem 0; }
+.reading td, .reading th:not(:first-child) { text-align: right; font: .96rem var(--mono); }
+.reading tbody th { font-weight: 420; }
+.reading thead { color: var(--stamp); }
+.reading footer { border-top: 1px solid var(--line); margin-top: 4rem; padding: 2rem 0 3rem; gap: .75rem 2rem; }
+.reading footer p { margin: 0; flex-basis: 100%; }
+@media (max-width: 980px) {
+  .reading .mast .wrap { gap: .45rem; }
+  .reading .mast nav { order: 3; width: 100%; gap: .12rem 1.2rem; }
+  .reading .mast nav a { font-size: 1.04rem; padding: .28rem 0; }
+}
+@media (max-width: 740px) {
+  .reading .columns, .reading .guide-group, .reading .chronology li { grid-template-columns: minmax(0,1fr); gap: .85rem; }
+  .reading .columns, .reading .guide-group { margin-top: 1.5rem; padding-top: 1.5rem; }
+  .reading aside { padding: 1.25rem 0 0; border: 0; border-top: 1px solid var(--rule); }
+  .reading article { font-size: 1.04rem; }
+  .reading .back { font-size: .93rem; }
+  .reading .numbers { gap: 1rem; }
+  .reading .checks { margin-bottom: .5rem; }
+  .reading .claim-box { padding: 1rem; }
+  .reading .mast nav { gap: .3rem .35rem; justify-content: space-between; }
+  .reading .mast nav a { font-size: clamp(.9rem,3.86vw,1.08rem); padding-block: .58rem; }
+  .reading .columns .label { gap: .4rem .8rem; font-size: .84rem; }
+  .reading .by { font: 460 .98rem/1.4 var(--display); gap: .1rem .45rem; }
+}
+@media (max-width: 359px) {
+  .reading .mast nav { justify-content: center; column-gap: 1.6rem; }
+}

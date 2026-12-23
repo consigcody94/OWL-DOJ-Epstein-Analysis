@@ -1,0 +1,4577 @@
+{
+  "files": {
+    "epstein": {
+      "number": 1,
+      "subject": "Federal and state proceedings",
+      "source": "plea",
+      "lead": "Epstein pleaded guilty to state charges in Florida in 2008.",
+      "limit": "The separate 2019 federal indictment remained untried at his death.",
+      "limit_source": "death"
+    },
+    "maxwell": {
+      "number": 2,
+      "subject": "Federal criminal proceedings",
+      "source": "appeal",
+      "lead": "The Second Circuit affirmed the judgment against Maxwell. It held that the Florida agreement did not bar her prosecution in New York.",
+      "limit": "The court decided Maxwell’s appeal. Its ruling does not determine the liability of any other person."
+    },
+    "musk": {
+      "number": 3,
+      "subject": "Correspondence on proposed travel",
+      "source": "EFTA01977056",
+      "lead": "Musk asked Epstein about the timing of a party on the island.",
+      "limit": "A question about arrangements cannot establish that a trip occurred."
+    },
+    "gates": {
+      "number": 4,
+      "subject": "Meeting invitations and correspondence",
+      "source": "EFTA00640504",
+      "lead": "A calendar invitation concerns a meeting between Gates and Epstein proposed for July 2011.",
+      "limit": "An invitation documents a plan. The entry alone cannot establish attendance."
+    },
+    "barak": {
+      "number": 5,
+      "subject": "Company presentation",
+      "source": "EFTA02626244",
+      "lead": "Barak circulated a presentation concerning Carbyne and copied Epstein on the message.",
+      "limit": "The distribution list alone establishes no investment by a recipient."
+    },
+    "ambani": {
+      "number": 6,
+      "subject": "Correspondence on policy organizations",
+      "source": "EFTA02655668",
+      "lead": "Ambani sought Epstein’s opinion on two policy organizations, CSIS and the Aspen Strategy Group.",
+      "limit": "The inquiry does not establish that Ambani joined either organization."
+    },
+    "branson": {
+      "number": 7,
+      "subject": "Introduction and sporting event",
+      "source": "EFTA02124052",
+      "lead": "Branson introduced Epstein to a tennis professional in a correspondence chain concerning the Necker Cup.",
+      "limit": "The invitation alone supplies no proof of attendance."
+    },
+    "clinton": {
+      "number": 8,
+      "subject": "Travel records and testimony",
+      "source": "EFTA02795902",
+      "lead": "In civil testimony, Maxwell denied flying Clinton by helicopter or otherwise.",
+      "limit": "That account concerns who piloted an aircraft. It does not resolve every question about travel."
+    },
+    "trump": {
+      "number": 9,
+      "subject": "Passenger records and litigation",
+      "source": "EFTA00016732",
+      "lead": "A federal prosecutor reported that flight records listed Trump on at least eight flights from 1993 to 1996.",
+      "limit": "The email summarizes passenger entries. It does not establish an island visit or misconduct."
+    },
+    "modi": {
+      "number": 10,
+      "subject": "References in third-party correspondence",
+      "source": "EFTA01000174",
+      "lead": "Puri discussed the Indian government’s policy agenda in an email exchange that included Epstein.",
+      "limit": "The reference to Modi supplies no evidence that Modi sent or received the message."
+    },
+    "jagland": {
+      "number": 11,
+      "subject": "Correspondence on proposed financing",
+      "source": "EFTA02344136",
+      "lead": "Jagland wrote to Epstein about a potential apartment purchase in Oslo and the financing he would need.",
+      "limit": "The email alone does not establish that any funds changed hands."
+    },
+    "mette_marit": {
+      "number": 12,
+      "subject": "Conference and event listings",
+      "source": "EFTA02707384",
+      "lead": "The January 2013 World Economic Forum participant list includes an entry for Mette-Marit.",
+      "limit": "Inclusion in a list supplies no evidence of a meeting with another listed person."
+    },
+    "lajcak": {
+      "number": 13,
+      "subject": "Request for an introduction",
+      "source": "EFTA00956549",
+      "lead": "Lajčák sought Epstein’s advice or an introduction on behalf of a film producer.",
+      "limit": "The request does not establish that an introduction took place."
+    },
+    "lutnick": {
+      "number": 14,
+      "subject": "Lunch arrangements",
+      "source": "EFTA00398724",
+      "lead": "Groff relayed an invitation from Epstein to Lutnick. The reply discussed a date for lunch.",
+      "limit": "This correspondence documents arrangements. Proof of attendance requires further evidence."
+    },
+    "mandelson": {
+      "number": 15,
+      "subject": "Personal correspondence",
+      "source": "EFTA00580646",
+      "lead": "A message from Mandelson to the account identified as G Max discusses his health and plans in Blackpool.",
+      "limit": "The message states the sender’s account of the proposed arrangements."
+    },
+    "mitchell": {
+      "number": 16,
+      "subject": "Flight records, schedules and civil proceedings",
+      "source": "log-529",
+      "lead": "Four entries in pilot David Rodgers’s log name George Mitchell. A fifth lists the senator and his wife by title on the return from Kissimmee. The five legs span four dates in 1994–95.",
+      "limit": "Two of these flights landed in the Washington area. On both dates the aircraft continued to Teterboro without a Mitchell entry. The log does not establish who disembarked, the purpose of travel or a complete itinerary.",
+      "flight_review": {
+        "log": "log-529",
+        "log_pages": [
+          28,
+          32,
+          35,
+          38
+        ],
+        "testimony": "rodgers-logbook",
+        "key": "Rodgers identified JE as Jeffrey Epstein and GM as Ghislaine Maxwell. He used PAX for unnamed passengers. “Adjacent” marks a comparison flight with no Mitchell listed.",
+        "scope": "OWL checked the handwritten pages against other releases of the same log, including EFTA01251826 and EFTA02846460. Copies count once. Searches covered names, aircraft, airports and date variants within three days either side of each flight date. No contemporaneous email, calendar entry or independently kept manifest confirming these legs was located. Only three records in the search index carry email dates in 1994–95. Handwriting and gaps in coverage limit any negative inference. The FAA index identifies the airports. The 2013 correspondence below was checked against the released page text and concerns a separate period.",
+        "comparisons": [
+          {
+            "doc": "FAA · Location identifiers",
+            "url": "https://www.faa.gov/documentLibrary/media/Order/7350.9Z_LID_dtd_12-2-21_FINAL.pdf",
+            "page": 222,
+            "also": [
+              267,
+              396,
+              423,
+              429
+            ]
+          },
+          {
+            "doc": "EFTA01251826",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01251826.pdf",
+            "page": 28,
+            "also": [
+              32,
+              35,
+              38
+            ]
+          },
+          {
+            "doc": "EFTA02846460",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02846460.pdf",
+            "page": 28,
+            "also": [
+              32,
+              35,
+              38
+            ]
+          }
+        ]
+      }
+    },
+    "wasserman": {
+      "number": 17,
+      "subject": "Correspondence on a rental inquiry",
+      "source": "EFTA02333856",
+      "lead": "Maxwell sought Wasserman’s advice about a prospective Malibu rental, attributing the request to “JE.”",
+      "limit": "The inquiry does not establish a lease or occupancy."
+    },
+    "rothschild": {
+      "number": 18,
+      "subject": "Letter agreement on advisory services",
+      "source": "EFTA00310331",
+      "lead": "A September 2015 letter describes risk analysis and estate planning services for de Rothschild and others.",
+      "limit": "A contractual provision alone cannot establish performance or payment."
+    },
+    "kamen": {
+      "number": 19,
+      "subject": "Travel and scheduling records",
+      "source": "EFTA02142471",
+      "lead": "Groff contacted Kamen’s assistant about a proposed invitation for Richard Branson.",
+      "limit": "The exchange does not establish that any of the proposed visits occurred."
+    },
+    "sinofsky": {
+      "number": 20,
+      "subject": "Employment negotiations",
+      "source": "EFTA00950889",
+      "lead": "Sinofsky sent Epstein proposed terms concerning restrictions involving Microsoft.",
+      "limit": "The correspondence does not establish which restrictions the parties ultimately accepted."
+    },
+    "tisch": {
+      "number": 21,
+      "subject": "Invitation and scheduling",
+      "source": "EFTA02575892",
+      "lead": "Tisch offered Epstein two tickets to a New York Giants game.",
+      "limit": "An offer of tickets does not establish their use."
+    },
+    "ariely": {
+      "number": 22,
+      "subject": "Introduction by email",
+      "source": "EFTA02387291",
+      "lead": "Ariely introduced Epstein and Noel Biderman by email and proposed a meeting in New York.",
+      "limit": "The introduction does not establish a later meeting."
+    },
+    "wexner": {
+      "number": 23,
+      "subject": "References in reporting and court records",
+      "source": "EFTA02810791",
+      "lead": "A Vanity Fair profile described Wexner as a mentor to Epstein. A copy appears in the released court records.",
+      "limit": "The filing of an article supplies no independent judicial confirmation of its account."
+    },
+    "acosta": {
+      "number": 24,
+      "subject": "Negotiations and victim notice",
+      "source": "EFTA00014116",
+      "lead": "Acosta set out his recollection of the decision to proceed without prior consultation with victims.",
+      "limit": "The email records his explanation. It is distinct from the Department’s subsequent review."
+    },
+    "dershowitz": {
+      "number": 25,
+      "subject": "Legal expenses and correspondence",
+      "source": "EFTA01183077",
+      "lead": "Dershowitz forwarded a bill from his counsel and asked Epstein to send payment.",
+      "limit": "The request alone establishes neither payment nor the amount paid."
+    },
+    "andrew": {
+      "number": 26,
+      "subject": "Correspondence on press coverage",
+      "source": "EFTA00905376",
+      "lead": "A message signed by the Duke of York discusses proposed responses to press coverage with Epstein.",
+      "limit": "The correspondence records the writer’s position on the coverage."
+    },
+    "richardson": {
+      "number": 27,
+      "subject": "Scheduling and counsel’s statements",
+      "source": "EFTA02186386",
+      "lead": "An exchange between offices concerns Richardson’s availability during a proposed visit by Epstein to New Mexico.",
+      "limit": "The scheduling inquiry alone does not establish a meeting."
+    },
+    "kellen": {
+      "number": 28,
+      "subject": "Florida agreement and appellate record",
+      "source": "npa",
+      "lead": "The 2007 agreement expressly named Kellen in its conditional undertaking concerning potential co-conspirators.",
+      "limit": "The designation in the agreement was not a conviction. The later appeal decided Maxwell’s case.",
+      "limit_source": "appealnames"
+    },
+    "groff": {
+      "number": 29,
+      "subject": "Office administration and correspondence",
+      "source": "EFTA00284266",
+      "lead": "Groff sent Darren Indyke a list of pending matters for Epstein, including property work and hiring.",
+      "limit": "The list identifies assignments. It does not establish their completion."
+    },
+    "marcinkova": {
+      "number": 30,
+      "subject": "Florida agreement and appellate record",
+      "source": "npa",
+      "lead": "The 2007 agreement expressly named Marcinkova in its conditional undertaking concerning potential co-conspirators.",
+      "limit": "Inclusion in that provision did not adjudicate her conduct. The later appeal decided Maxwell’s case.",
+      "limit_source": "appealnames"
+    },
+    "brunel": {
+      "number": 31,
+      "subject": "Personal correspondence",
+      "source": "EFTA02505619",
+      "lead": "Epstein thanked Brunel for a visit and offered assistance.",
+      "limit": "The message does not specify what assistance, if any, followed."
+    },
+    "lefkowitz": {
+      "number": 32,
+      "subject": "Defense proposals and plea terms",
+      "source": "EFTA02756517",
+      "lead": "Lefkowitz and a federal prosecutor exchanged views on state sentencing terms and civil damages language.",
+      "limit": "A negotiating proposal does not establish the final terms."
+    },
+    "starr": {
+      "number": 33,
+      "subject": "Defense correspondence",
+      "source": "EFTA01659874",
+      "lead": "A fax bearing Starr’s name on the cover transmitted the defense position on the Florida agreement.",
+      "limit": "The copy ends before the signature. The cover sheet alone cannot establish sole authorship."
+    },
+    "rodgers": {
+      "number": 34,
+      "subject": "Flight operations",
+      "source": "EFTA02192442",
+      "lead": "Rodgers asked staff about possible ground transportation for Epstein in Doha or Riyadh.",
+      "limit": "A logistical inquiry alone cannot establish a flight or arrival."
+    },
+    "visoski": {
+      "number": 35,
+      "subject": "Pilot correspondence",
+      "source": "EFTA01761434",
+      "lead": "Visoski wrote to Epstein about an encounter at Teterboro airport.",
+      "limit": "The email does not establish that the persons mentioned traveled together."
+    },
+    "black": {
+      "number": 36,
+      "subject": "Sentencing correspondence",
+      "source": "EFTA00233188",
+      "lead": "Black wrote to federal prosecutors about Epstein’s transition from confinement to community control.",
+      "limit": "The letter states counsel’s position. It does not establish the disposition of a request."
+    },
+    "strauss": {
+      "number": 37,
+      "subject": "Federal prosecution correspondence",
+      "source": "EFTA00039884",
+      "lead": "Strauss and a prosecutor discussed preparation for Maxwell’s bail hearing.",
+      "limit": "The correspondence reflects the prosecution’s work. A judicial order would establish the court’s decision."
+    },
+    "shuliak": {
+      "number": 38,
+      "subject": "Conditional trust provisions",
+      "source": "trustgift",
+      "lead": "The August 2019 trust identifies Shuliak as a beneficiary of a conditional $50 million bequest.",
+      "limit": "A testamentary direction does not establish receipt of property or its eventual value."
+    },
+    "dubin_eva": {
+      "number": 39,
+      "subject": "Successor trustee provision",
+      "source": "trustee",
+      "lead": "Section 6.1 of the August 2019 trust lists “Eva Dubin” in a sequence of potential successor trustees.",
+      "limit": "The instrument uses that shorter name. The clause alone establishes neither acceptance nor service as trustee."
+    },
+    "dubin_celina": {
+      "number": 40,
+      "subject": "Conditional trust provisions",
+      "source": "janranch",
+      "lead": "The January 2019 trust names Celina Edith Dubin in a conditional provision concerning the interest in Zorro Ranch.",
+      "limit": "The provision does not establish a distribution, possession of the property or involvement in its operation."
+    },
+    "kotick": {
+      "number": 41,
+      "subject": "References in correspondence",
+      "source": "EFTA00881417",
+      "lead": "Epstein told Maxwell that Kotick had asked about a pilot and described making a referral.",
+      "limit": "The message records Epstein’s account. It does not establish a hiring decision."
+    },
+    "attia": {
+      "number": 42,
+      "subject": "Accommodation arrangements",
+      "source": "EFTA00331312",
+      "lead": "Groff and Attia exchanged messages concerning temporary accommodation.",
+      "limit": "The exchange concerns arrangements and gives no basis for inferring the purpose of a visit."
+    },
+    "poole": {
+      "number": 43,
+      "subject": "Introduction and meeting requests",
+      "source": "EFTA00638384",
+      "lead": "Groff extended an invitation on Epstein’s behalf and Poole replied about his travel plans.",
+      "limit": "The exchange does not address editorial decisions on 4chan."
+    }
+  },
+  "references": [
+    {
+      "a": "acosta",
+      "b": "lefkowitz",
+      "source": "EFTA00214673",
+      "category": "Correspondence",
+      "text": "Acosta and Lefkowitz exchanged proposed times for a telephone call."
+    },
+    {
+      "a": "ambani",
+      "b": "epstein",
+      "source": "EFTA02655668",
+      "category": "Correspondence",
+      "text": "Ambani asked Epstein to compare two policy organizations."
+    },
+    {
+      "a": "andrew",
+      "b": "epstein",
+      "source": "HOUSE_OVERSIGHT_030603",
+      "category": "Correspondence and third-party report",
+      "text": "Nikolic discussed his own proposed meeting with Andrew in an exchange with Epstein, then reported that they had met. In separate correspondence, a message signed by the Duke addressed press coverage with Epstein.",
+      "additional": "EFTA00905376"
+    },
+    {
+      "a": "ariely",
+      "b": "epstein",
+      "source": "EFTA02387291",
+      "category": "Introduction",
+      "text": "Ariely introduced Epstein to Noel Biderman by email."
+    },
+    {
+      "a": "attia",
+      "b": "groff",
+      "source": "EFTA00331312",
+      "category": "Correspondence",
+      "text": "Groff offered accommodation and Attia replied about the proposed stay."
+    },
+    {
+      "a": "barak",
+      "b": "epstein",
+      "source": "EFTA02626244",
+      "category": "Copy recipient",
+      "text": "Barak copied Epstein on a company presentation."
+    },
+    {
+      "a": "black",
+      "b": "epstein",
+      "source": "EFTA00233188",
+      "category": "Legal correspondence",
+      "text": "Black wrote to prosecutors concerning Epstein’s sentence."
+    },
+    {
+      "a": "branson",
+      "b": "epstein",
+      "source": "EFTA02124052",
+      "category": "Introduction",
+      "text": "Branson introduced Epstein to a tennis professional."
+    },
+    {
+      "a": "brunel",
+      "b": "epstein",
+      "source": "EFTA02505619",
+      "category": "Flight record and correspondence",
+      "text": "The pilot listed JE and Jean Luc Brunel on the Rome to Madrid leg and again on the following flight to New York. In separate correspondence, Epstein thanked Brunel for visiting.",
+      "additional": "rome-aircraft"
+    },
+    {
+      "a": "clinton",
+      "b": "maxwell",
+      "source": "HOUSE_OVERSIGHT_030590",
+      "category": "Press inquiry and testimony",
+      "text": "The Mail on Sunday asked Maxwell to address a claim that she had flown Clinton by helicopter. Maxwell denied flying him in civil testimony. The inquiry records an allegation. The deposition records her denial.",
+      "additional": "EFTA02795902"
+    },
+    {
+      "a": "dershowitz",
+      "b": "epstein",
+      "source": "EFTA01183077",
+      "category": "Payment request",
+      "text": "Dershowitz asked Epstein to pay a legal bill. The request alone cannot establish payment."
+    },
+    {
+      "a": "gates",
+      "b": "epstein",
+      "source": "EFTA00640504",
+      "category": "Proposed meeting",
+      "text": "An invitation names Gates and Epstein. Attendance remains unconfirmed by this entry."
+    },
+    {
+      "a": "groff",
+      "b": "epstein",
+      "source": "npa",
+      "category": "Agreement and office record",
+      "text": "The conditional undertaking in Epstein’s agreement expressly named Groff. It made no finding against her. A separate office record lists matters Groff was handling for Epstein.",
+      "additional": "EFTA00284266"
+    },
+    {
+      "a": "jagland",
+      "b": "epstein",
+      "source": "EFTA02344136",
+      "category": "Correspondence",
+      "text": "Jagland raised possible financing with Epstein. The email establishes no payment."
+    },
+    {
+      "a": "kamen",
+      "b": "groff",
+      "source": "EFTA02142471",
+      "category": "Scheduling",
+      "text": "Groff wrote to Kamen’s assistant about an invitation."
+    },
+    {
+      "a": "kamen",
+      "b": "branson",
+      "source": "EFTA02142471",
+      "category": "Proposed visit",
+      "text": "An assistant’s message discusses a prospective visit by Kamen to Branson."
+    },
+    {
+      "a": "kotick",
+      "b": "maxwell",
+      "source": "EFTA00881417",
+      "category": "Third-party account",
+      "text": "Epstein described a conversation with Kotick in a message to G Max."
+    },
+    {
+      "a": "kotick",
+      "b": "epstein",
+      "source": "EFTA00881417",
+      "category": "Third-party account",
+      "text": "Epstein reported a request from Kotick regarding a pilot."
+    },
+    {
+      "a": "lajcak",
+      "b": "epstein",
+      "source": "EFTA00956549",
+      "category": "Correspondence",
+      "text": "Lajčák requested advice or an introduction for a film producer."
+    },
+    {
+      "a": "lefkowitz",
+      "b": "epstein",
+      "source": "HOUSE_OVERSIGHT_020822",
+      "category": "Legal representation",
+      "text": "Lefkowitz forwarded questions from a journalist to Epstein in March 2011. Separate legal correspondence addresses proposed terms for resolution of Epstein’s case.",
+      "additional": "EFTA02756517"
+    },
+    {
+      "a": "lutnick",
+      "b": "groff",
+      "source": "EFTA00398724",
+      "category": "Scheduling",
+      "text": "Groff and Lutnick exchanged messages about lunch."
+    },
+    {
+      "a": "lutnick",
+      "b": "epstein",
+      "source": "EFTA00398724",
+      "category": "Invitation",
+      "text": "Groff relayed an invitation from Epstein to Lutnick."
+    },
+    {
+      "a": "mandelson",
+      "b": "maxwell",
+      "source": "EFTA00580646",
+      "category": "Correspondence",
+      "text": "Mandelson addressed a message about personal plans to the G Max account."
+    },
+    {
+      "a": "maxwell",
+      "b": "epstein",
+      "source": "EFTA00906503",
+      "category": "Forwarded message",
+      "text": "Maxwell forwarded a message about press coverage to Epstein."
+    },
+    {
+      "a": "mette_marit",
+      "b": "barak",
+      "source": "EFTA02707384",
+      "category": "Shared listing",
+      "text": "The World Economic Forum list names Barak on page 6 and Mette-Marit on page 47. It provides no evidence they met."
+    },
+    {
+      "a": "mitchell",
+      "b": "groff",
+      "source": "EFTA02368830",
+      "category": "Office correspondence",
+      "text": "Groff discussed a directory entry for Mitchell in 2011. In November 2013, she separately asked for confirmation of his email address after the scheduled appointment time.",
+      "additional": "EFTA02122726"
+    },
+    {
+      "a": "modi",
+      "b": "epstein",
+      "source": "EFTA01000174",
+      "category": "Third-party reference",
+      "text": "Puri mentioned Modi in correspondence with Epstein. This does not show communication between Modi and Epstein."
+    },
+    {
+      "a": "musk",
+      "b": "epstein",
+      "source": "EFTA01977056",
+      "category": "Correspondence",
+      "text": "Musk asked Epstein about the timing of a party. The exchange does not establish a visit."
+    },
+    {
+      "a": "poole",
+      "b": "groff",
+      "source": "EFTA00638384",
+      "category": "Scheduling",
+      "text": "Poole replied to a request from Groff about his availability."
+    },
+    {
+      "a": "poole",
+      "b": "epstein",
+      "source": "EFTA00638384",
+      "category": "Invitation",
+      "text": "Groff conveyed Epstein’s invitation to Poole."
+    },
+    {
+      "a": "richardson",
+      "b": "epstein",
+      "source": "EFTA02186386",
+      "category": "Scheduling",
+      "text": "Staff discussed Richardson’s availability during Epstein’s proposed visit to New Mexico."
+    },
+    {
+      "a": "rodgers",
+      "b": "epstein",
+      "source": "EFTA02192442",
+      "category": "Travel planning",
+      "text": "Rodgers asked staff about arrangements for Epstein."
+    },
+    {
+      "a": "rothschild",
+      "b": "epstein",
+      "source": "EFTA00310331",
+      "category": "Letter agreement",
+      "text": "The letter describes work by Epstein’s company involving de Rothschild."
+    },
+    {
+      "a": "sinofsky",
+      "b": "epstein",
+      "source": "EFTA00950889",
+      "category": "Correspondence",
+      "text": "Sinofsky forwarded proposed employment restrictions to Epstein."
+    },
+    {
+      "a": "sinofsky",
+      "b": "lefkowitz",
+      "source": "EFTA00950889",
+      "category": "Copy recipient",
+      "text": "The forwarded legal correspondence concerning Sinofsky lists Lefkowitz as a copy recipient."
+    },
+    {
+      "a": "starr",
+      "b": "acosta",
+      "source": "EFTA01659874",
+      "category": "Fax cover sheet",
+      "text": "The cover sheet identifies Starr and Acosta. It does not resolve authorship of the enclosed letter."
+    },
+    {
+      "a": "starr",
+      "b": "epstein",
+      "source": "EFTA01659874",
+      "category": "Defense submission",
+      "text": "A fax bearing Starr’s name transmitted a letter about Epstein’s Florida agreement."
+    },
+    {
+      "a": "strauss",
+      "b": "maxwell",
+      "source": "EFTA00039884",
+      "category": "Prosecution record",
+      "text": "An internal exchange involving Strauss concerned Maxwell’s bail hearing."
+    },
+    {
+      "a": "tisch",
+      "b": "epstein",
+      "source": "EFTA02575892",
+      "category": "Invitation",
+      "text": "Tisch offered Epstein two game tickets."
+    },
+    {
+      "a": "trump",
+      "b": "epstein",
+      "source": "EFTA00016732",
+      "category": "Prosecutor’s account",
+      "text": "A prosecutor summarized passenger records listing Trump on Epstein’s aircraft."
+    },
+    {
+      "a": "trump",
+      "b": "maxwell",
+      "source": "EFTA00016732",
+      "category": "Passenger references",
+      "text": "The prosecutor reported that Maxwell also appeared on at least four of the flights listing Trump."
+    },
+    {
+      "a": "trump",
+      "b": "clinton",
+      "source": "EFTA02775446",
+      "category": "Deposition request",
+      "text": "Counsel discussed a fax seeking separate deposition dates for Trump, Wexner and Clinton. This supplies no evidence of a meeting."
+    },
+    {
+      "a": "wexner",
+      "b": "trump",
+      "source": "EFTA02775446",
+      "category": "Deposition request",
+      "text": "A fax referenced in testimony requested dates for proposed depositions of both men."
+    },
+    {
+      "a": "visoski",
+      "b": "epstein",
+      "source": "EFTA01761434",
+      "category": "Correspondence",
+      "text": "Visoski sent Epstein a message about an encounter at Teterboro."
+    },
+    {
+      "a": "wasserman",
+      "b": "maxwell",
+      "source": "DOJ-OGR-00013542",
+      "category": "Shipping record and correspondence",
+      "text": "A witness identified Maxwell and Casey Wasserman in the sender and recipient fields of an October 2002 transaction. The testimony does not identify the contents. A separate 2003 email concerned a rental inquiry.",
+      "additional": "EFTA02333856"
+    },
+    {
+      "a": "wexner",
+      "b": "epstein",
+      "source": "EFTA02810791",
+      "category": "Press account",
+      "text": "A profile filed in court described Wexner as a mentor to Epstein. The characterization belongs to the publication."
+    },
+    {
+      "a": "kellen",
+      "b": "epstein",
+      "source": "npa",
+      "category": "Agreement",
+      "text": "The conditional undertaking in Epstein’s agreement expressly named Kellen."
+    },
+    {
+      "a": "marcinkova",
+      "b": "epstein",
+      "source": "npa",
+      "category": "Agreement",
+      "text": "The conditional undertaking in Epstein’s agreement expressly named Marcinkova."
+    },
+    {
+      "a": "kellen",
+      "b": "marcinkova",
+      "source": "npa",
+      "category": "Same provision",
+      "text": "The Florida agreement names both individuals in its provision on potential co-conspirators. Their inclusion does not establish any joint act."
+    },
+    {
+      "a": "kellen",
+      "b": "groff",
+      "source": "npa",
+      "category": "Same provision",
+      "text": "The Florida agreement names both individuals in its provision on potential co-conspirators. Their inclusion does not establish any joint act."
+    },
+    {
+      "a": "marcinkova",
+      "b": "groff",
+      "source": "npa",
+      "category": "Same provision",
+      "text": "The Florida agreement names both individuals in its provision on potential co-conspirators. Their inclusion does not establish any joint act."
+    },
+    {
+      "a": "maxwell",
+      "b": "kellen",
+      "source": "appealnames",
+      "category": "Judicial opinion",
+      "text": "The opinion on Maxwell’s appeal reproduces the provision naming Kellen."
+    },
+    {
+      "a": "maxwell",
+      "b": "marcinkova",
+      "source": "appealnames",
+      "category": "Judicial opinion",
+      "text": "The opinion on Maxwell’s appeal reproduces the provision naming Marcinkova."
+    },
+    {
+      "a": "shuliak",
+      "b": "epstein",
+      "source": "trustgift",
+      "category": "Trust instrument",
+      "text": "Epstein’s August instrument contains a conditional bequest to Shuliak."
+    },
+    {
+      "a": "dubin_eva",
+      "b": "epstein",
+      "source": "trustee",
+      "category": "Trust instrument",
+      "text": "Epstein’s trust lists “Eva Dubin” among possible successor trustees."
+    },
+    {
+      "a": "dubin_celina",
+      "b": "epstein",
+      "source": "janranch",
+      "category": "Trust instrument",
+      "text": "Epstein’s January instrument names Celina Edith Dubin in a conditional gift in trust."
+    },
+    {
+      "a": "acosta",
+      "b": "epstein",
+      "source": "EFTA00013721",
+      "category": "Prosecutorial correspondence",
+      "text": "Acosta circulated a defense lawyer’s message about civil litigation against Epstein."
+    },
+    {
+      "a": "andrew",
+      "b": "maxwell",
+      "source": "EFTA02780119",
+      "category": "Civil testimony",
+      "text": "A witness described Andrew and Maxwell as friends. This characterization is the witness’s account."
+    },
+    {
+      "a": "attia",
+      "b": "epstein",
+      "source": "EFTA00340366",
+      "category": "Proposed appointment",
+      "text": "Epstein’s assistant and Attia arranged a time for a visit. The exchange does not establish attendance."
+    },
+    {
+      "a": "black",
+      "b": "lefkowitz",
+      "source": "EFTA00211513",
+      "category": "Legal representation",
+      "text": "A memorandum identifies Black and Lefkowitz as counsel for Epstein in the federal investigation."
+    },
+    {
+      "a": "clinton",
+      "b": "epstein",
+      "source": "EFTA00179613",
+      "category": "Discovery response",
+      "text": "The government denied having records of Clinton contacting the Justice Department on Epstein’s behalf during the period specified in the request."
+    },
+    {
+      "a": "clinton",
+      "b": "andrew",
+      "source": "HOUSE_OVERSIGHT_030603",
+      "category": "Separate meetings reported",
+      "text": "Nikolic told Epstein he had met Clinton and planned to meet Andrew. A later message in the same thread reports a meeting with Andrew. He describes separate occasions. The DOJ copy repeats the account of the proposed meeting.",
+      "additional": "EFTA00744802"
+    },
+    {
+      "a": "groff",
+      "b": "maxwell",
+      "source": "appealnames",
+      "category": "Appellate record",
+      "text": "The court reviewing Maxwell’s case quoted an agreement naming Groff. The opinion resolved Maxwell’s appeal."
+    },
+    {
+      "a": "jagland",
+      "b": "groff",
+      "source": "EFTA00449009",
+      "category": "Correspondence",
+      "text": "Groff requested that Jagland’s party leave the Palm Beach residence and described alternative accommodation. Jagland acknowledged the request."
+    },
+    {
+      "a": "kamen",
+      "b": "epstein",
+      "source": "EFTA00392567",
+      "category": "Travel arrangements",
+      "text": "Kamen’s assistant requested contact information for Epstein in preparing Kamen’s itinerary. The request does not establish a meeting."
+    },
+    {
+      "a": "kotick",
+      "b": "musk",
+      "source": "EFTA01901154",
+      "category": "Proposed visit",
+      "text": "On 24 February 2013, Epstein told Kotick he planned to see Musk at SpaceX the following day. A separate calendar lists a 1 p.m. lunch with Musk at SpaceX under 25 February. The records agree on the plan. Neither establishes attendance or contact between Kotick and Musk.",
+      "additional": "EFTA00299816"
+    },
+    {
+      "a": "lajcak",
+      "b": "barak",
+      "source": "EFTA02240105",
+      "category": "Dinner invitation",
+      "text": "The dinner invitation to Lajčák lists Barak among the proposed guests on page 3. On page 1, Lajčák’s office reports a canceled flight and refers to alternative plans."
+    },
+    {
+      "a": "lutnick",
+      "b": "trump",
+      "source": "EFTA02445658",
+      "category": "Third-party account",
+      "text": "A message to Epstein described a proposed visit by Trump to Lutnick’s home. The record does not confirm the visit."
+    },
+    {
+      "a": "mandelson",
+      "b": "epstein",
+      "source": "EFTA02436300",
+      "category": "Correspondence",
+      "text": "Epstein asked about a newspaper retraction. Mandelson described his recourse to a press complaints body."
+    },
+    {
+      "a": "mandelson",
+      "b": "clinton",
+      "source": "EFTA00580646",
+      "category": "Third-party account",
+      "text": "Mandelson told Maxwell that he did not expect to see Clinton in Blackpool."
+    },
+    {
+      "a": "mitchell",
+      "b": "epstein",
+      "source": "log-529",
+      "category": "Travel and proposed conference",
+      "text": "Rodgers recorded JE and Senator George Mitchell on flight 529 to Washington National. Years later Epstein listed Mitchell as a prospective conference participant. No acceptance appears in the proposal.",
+      "additional": "EFTA00880738"
+    },
+    {
+      "a": "mitchell",
+      "b": "maxwell",
+      "source": "DOJ-OGR-00015950",
+      "category": "Shared flight entries and later account",
+      "text": "The Kissimmee entries include GM and the Mitchells. Maxwell later recalled a separate trip to Rome with Epstein and the Mitchells. The interview provides no date, and OWL could not independently place the Mitchells on the 2003 Rome flights.",
+      "additional": "maxwell-travel"
+    },
+    {
+      "a": "mitchell",
+      "b": "barak",
+      "source": "EFTA00880738",
+      "category": "Proposed conference",
+      "text": "Epstein listed Mitchell and Barak for the same proposed conference. The list establishes no meeting or agreement to participate."
+    },
+    {
+      "a": "richardson",
+      "b": "groff",
+      "source": "EFTA01746489",
+      "category": "Relayed message",
+      "text": "Groff forwarded to Epstein a message that an aide attributed to Richardson."
+    },
+    {
+      "a": "rodgers",
+      "b": "maxwell",
+      "source": "EFTA02838256",
+      "category": "Sentencing submission",
+      "text": "Maxwell’s counsel described a role for her in processing pilots’ expenses and payroll, including Rodgers’s. The statement is a defense submission."
+    },
+    {
+      "a": "rodgers",
+      "b": "visoski",
+      "source": "EFTA01110271",
+      "category": "Civil testimony",
+      "text": "A former crew member testified about meeting Visoski and Rodgers in Columbus when they flew for another company."
+    },
+    {
+      "a": "sinofsky",
+      "b": "barak",
+      "source": "EFTA02402751",
+      "category": "Email introduction",
+      "text": "Barak wrote to Sinofsky following an introduction by Epstein and proposed a conversation. The email does not establish that the conversation took place."
+    },
+    {
+      "a": "strauss",
+      "b": "epstein",
+      "source": "EFTA00027727",
+      "category": "Subpoena request",
+      "text": "Strauss approved a subpoena concerning a settlement agreement from a civil suit against Epstein."
+    },
+    {
+      "a": "visoski",
+      "b": "groff",
+      "source": "EFTA02289984",
+      "category": "Correspondence",
+      "text": "Visoski asked Groff about apartment availability. She confirmed a reservation without identifying the intended occupant."
+    },
+    {
+      "a": "wasserman",
+      "b": "epstein",
+      "source": "EFTA02333856",
+      "category": "Relayed request",
+      "text": "Maxwell attributed the rental inquiry to “JE.” The initials are consistent with Epstein’s name. The message does not spell out the name or establish a lease."
+    },
+    {
+      "a": "clinton",
+      "b": "dershowitz",
+      "source": "HOUSE_OVERSIGHT_017935",
+      "category": "Statement in litigation",
+      "text": "In two letters filed with a civil complaint, Dershowitz invoked Clinton’s travel history to challenge an allegation. The references do not document contact between the two men."
+    },
+    {
+      "a": "mitchell",
+      "b": "rodgers",
+      "source": "DOJ-OGR-00015916",
+      "category": "Signed log and sworn testimony",
+      "text": "Rodgers signed the page listing George and Heather Mitchell on flight 763. He testified that his log covered only flights on which he served as crew.",
+      "additional": "rodgers-logbook"
+    },
+    {
+      "a": "maxwell",
+      "b": "wexner",
+      "source": "DOJ-OGR-00014748",
+      "category": "Sentencing statement",
+      "text": "A speaker recalled Maxwell describing her employer’s friendship with Wexner. The account concerns a statement attributed to Maxwell and makes no allegation against Wexner."
+    },
+    {
+      "a": "mitchell",
+      "b": "visoski",
+      "source": "visoski-recollection",
+      "category": "Pilot’s recollection",
+      "text": "Visoski recalled Mitchell flying on Epstein’s aircraft. His answer identifies no specific flight and does not establish that he piloted any particular leg."
+    },
+    {
+      "a": "brunel",
+      "b": "maxwell",
+      "source": "rome-aircraft",
+      "category": "Rome flight records",
+      "text": "The company analysis and the pilot’s log both place Maxwell and Brunel on the May 20, 2003 flight from Rome to Madrid. This establishes no shared activity after landing or at the Vatican."
+    }
+  ],
+  "supplement": {
+    "npa": {
+      "persons": [
+        "epstein",
+        "kellen",
+        "marcinkova",
+        "groff"
+      ],
+      "date": "2007-09-24",
+      "kind": "Non-prosecution agreement",
+      "doc": "S.D. Fla. · 08-80736 · Doc. 435",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-9_08-cv-80736/pdf/USCOURTS-flsd-9_08-cv-80736-1.pdf",
+      "page": 8,
+      "summary": "The Florida agreement conditioned the federal undertaking on Epstein’s performance. The provision concerning potential co-conspirators expressly lists Kellen, Ross, Groff and Marcinkova.",
+      "note": "The 2019 order recounts the agreement on pages 7–8. The language did not determine any named person’s guilt.",
+      "also": [
+        7
+      ]
+    },
+    "order": {
+      "persons": [
+        "kellen",
+        "marcinkova"
+      ],
+      "date": "2019-02-21",
+      "kind": "District court order",
+      "doc": "S.D. Fla. · 08-80736 · Doc. 435",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-9_08-cv-80736/pdf/USCOURTS-flsd-9_08-cv-80736-1.pdf",
+      "page": 8,
+      "summary": "The district court reproduced the provision in its account of the negotiations and notice to victims.",
+      "note": "This is the source for the 2007 entry. Repetition of the clause is not independent corroboration."
+    },
+    "plea": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2008-06-30",
+      "kind": "State plea",
+      "doc": "DOJ OPR · Executive summary",
+      "url": "https://www.justice.gov/opr/page/file/1336471/dl",
+      "page": 3,
+      "summary": "Epstein pleaded guilty in Florida state court under the terms of the negotiated resolution. The Department’s review distinguishes the state plea from the federal undertaking."
+    },
+    "indict": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2019-07-08",
+      "kind": "Federal charging announcement",
+      "doc": "SDNY · 19 Cr. 490 · Charging announcement",
+      "url": "https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors",
+      "page": null,
+      "summary": "The Southern District of New York announced charges of sex trafficking of minors and conspiracy. An indictment states allegations."
+    },
+    "death": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2019-08-10",
+      "kind": "Custody record",
+      "doc": "DOJ OIG · Report 23-085",
+      "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf",
+      "page": 2,
+      "summary": "Epstein died at the Metropolitan Correctional Center in New York while awaiting trial. The federal charges did not result in a trial verdict."
+    },
+    "charge": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2020-07-02",
+      "kind": "Federal charging announcement",
+      "doc": "SDNY · 20 Cr. 330 · Charging announcement",
+      "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-charged-manhattan-federal-court-conspiring-jeffrey-epstein-sexually",
+      "page": null,
+      "summary": "Federal prosecutors announced Maxwell’s arrest and the charges in the original indictment."
+    },
+    "verdict": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2021-12-29",
+      "kind": "Jury verdict",
+      "doc": "SDNY · 20 Cr. 330 · Sentencing announcement",
+      "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse",
+      "page": null,
+      "summary": "A federal jury returned guilty verdicts, including on a charge of sex trafficking of a minor. The Department recorded the verdict date in its sentencing announcement."
+    },
+    "sentence": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2022-06-28",
+      "kind": "Sentence",
+      "doc": "SDNY · 20 Cr. 330 · Sentencing announcement",
+      "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse",
+      "page": null,
+      "summary": "Judge Alison J. Nathan sentenced Maxwell to 240 months in prison."
+    },
+    "appeal": {
+      "persons": [
+        "maxwell",
+        "epstein"
+      ],
+      "date": "2024-09-17",
+      "kind": "Appellate decision",
+      "doc": "2d Cir. · 22-1426-cr",
+      "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/22-1426_opn.pdf",
+      "page": 10,
+      "summary": "The Second Circuit held that the Florida agreement did not bind the federal prosecutors in the Southern District of New York. It affirmed the judgment against Maxwell.",
+      "note": "See the discussion of the agreement and the disposition on page 26.",
+      "also": [
+        26
+      ]
+    },
+    "appealnames": {
+      "persons": [
+        "kellen",
+        "marcinkova",
+        "groff"
+      ],
+      "date": "2024-09-17",
+      "kind": "Appellate decision",
+      "doc": "2d Cir. · 22-1426-cr",
+      "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/22-1426_opn.pdf",
+      "page": 6,
+      "summary": "The Second Circuit quoted the provision naming Kellen, Ross, Groff and Marcinkova in its review of Maxwell’s prosecution.",
+      "note": "The court addressed the reach of the agreement in New York. It did not adjudicate charges against the persons listed in that provision.",
+      "also": [
+        10
+      ]
+    },
+    "jan": {
+      "persons": [
+        "dubin_celina",
+        "epstein"
+      ],
+      "date": "2019-01-18",
+      "kind": "Trust agreement",
+      "doc": "EFTA00098341",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00098341.pdf",
+      "page": 1,
+      "summary": "The instrument titled “Jeffrey E. Epstein 2019 Trust” bears this date. Its opening page identifies Jeffrey E. Epstein as a party."
+    },
+    "aug": {
+      "persons": [
+        "epstein",
+        "shuliak",
+        "dubin_eva"
+      ],
+      "date": "2019-08-08",
+      "kind": "Trust agreement",
+      "doc": "EFTA00099303",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00099303.pdf",
+      "page": 1,
+      "summary": "The instrument titled “The 1953 Trust” bears this date. Its opening page identifies Jeffrey E. Epstein as a party."
+    },
+    "janranch": {
+      "persons": [
+        "dubin_celina"
+      ],
+      "date": "2019-01-18",
+      "kind": "Conditional bequest",
+      "doc": "EFTA00098341",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00098341.pdf",
+      "page": 10,
+      "summary": "Subject to survival, the January agreement directs that the interest in Zorro Ranch be held in a separate trust for Celina Edith Dubin.",
+      "note": "The clause describes a prospective transfer. It does not establish present ownership."
+    },
+    "janisland": {
+      "persons": [
+        "dubin_celina"
+      ],
+      "date": "2019-01-18",
+      "kind": "Conditional bequest",
+      "doc": "EFTA00098341",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00098341.pdf",
+      "page": 11,
+      "summary": "The following page addresses the interest in Little St. James under a separate trust provision naming Celina Edith Dubin.",
+      "note": "The disposition of an interest in an entity is separate from physical presence at a property."
+    },
+    "trustgift": {
+      "persons": [
+        "shuliak"
+      ],
+      "date": "2019-08-08",
+      "kind": "General bequest",
+      "doc": "EFTA00099303",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00099303.pdf",
+      "page": 3,
+      "summary": "The instrument provides for a $50 million bequest to Shuliak if she survives Epstein.",
+      "note": "The instrument alone does not establish the amount, if any, distributed by the estate."
+    },
+    "trustproperty": {
+      "persons": [
+        "shuliak"
+      ],
+      "date": "2019-08-08",
+      "kind": "Specific bequests",
+      "doc": "EFTA00099303",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00099303.pdf",
+      "page": 10,
+      "summary": "A separate clause identifies interests in real property, including Zorro Ranch and Little St. James, subject to the stated conditions."
+    },
+    "trustee": {
+      "persons": [
+        "dubin_eva"
+      ],
+      "date": "2019-08-08",
+      "kind": "Successor trustee clause",
+      "doc": "EFTA00099303",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00099303.pdf",
+      "page": 25,
+      "summary": "Article VI, section 6.1 lists “Eva Dubin” after other candidates in the succession provision. The clause applies if a vacancy arises and the specified predecessors do not serve.",
+      "note": "The text does not establish that the contingency occurred or that she accepted the office."
+    },
+    "EFTA00016732": {
+      "persons": [
+        "trump"
+      ],
+      "date": "2020-01-08",
+      "kind": "Prosecutor correspondence",
+      "doc": "EFTA00016732",
+      "url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00016732.pdf",
+      "page": 1,
+      "summary": "A prosecutor’s email summarizes passenger records for 1993–1996. It reports at least eight flights listing Trump, including at least four also listing Maxwell.",
+      "note": "The date is that of the email. It is not the date of a flight. The account does not establish an island visit."
+    },
+    "EFTA01977056": {
+      "persons": [
+        "musk"
+      ],
+      "date": "2012-11-25",
+      "kind": "Correspondence",
+      "doc": "EFTA01977056",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01977056.pdf",
+      "page": 1,
+      "summary": "Musk asked Epstein which night a party on the island would be busiest. The thread discusses proposed travel."
+    },
+    "EFTA00717415": {
+      "persons": [
+        "branson"
+      ],
+      "date": "2013-09-11",
+      "kind": "Correspondence",
+      "doc": "EFTA00717415",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00717415.pdf",
+      "page": 1,
+      "summary": "Branson referred to seeing Epstein the preceding day and discussed how Epstein might respond publicly to his conviction."
+    },
+    "EFTA02644070": {
+      "persons": [
+        "modi"
+      ],
+      "date": "2017-07-06",
+      "kind": "Correspondence",
+      "doc": "EFTA02644070",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02644070.pdf",
+      "page": 1,
+      "summary": "Epstein made a statement about Modi to a third party. The email contains no confirmation from Modi or his office."
+    },
+    "EFTA01762201": {
+      "persons": [
+        "kotick"
+      ],
+      "date": "2013-05-03",
+      "kind": "Correspondence",
+      "doc": "EFTA01762201",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01762201.pdf",
+      "page": 1,
+      "summary": "Epstein forwarded a message attributed to Kotick concerning incentives and rewards. Statements in the reply belong to the respondent."
+    },
+    "EFTA02062573": {
+      "persons": [
+        "attia"
+      ],
+      "date": "2016-01-21",
+      "kind": "Correspondence",
+      "doc": "EFTA02062573",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02062573.pdf",
+      "page": 2,
+      "summary": "Attia wrote to a staff member concerning a later visit. The message was addressed to the office."
+    },
+    "EFTA01745447": {
+      "persons": [
+        "attia"
+      ],
+      "date": "2015-06-24",
+      "kind": "Correspondence",
+      "doc": "EFTA01745447",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01745447.pdf",
+      "page": 1,
+      "summary": "Attia asked Epstein about the origin of an image. The cited text does not establish its contents."
+    },
+    "EFTA01992938": {
+      "persons": [
+        "poole"
+      ],
+      "date": "2011-10-20",
+      "kind": "Correspondence",
+      "doc": "EFTA01992938",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01992938.pdf",
+      "page": 1,
+      "summary": "Boris Nikolic proposed an introduction and included a link referring to Christopher Poole."
+    },
+    "EFTA01852812": {
+      "persons": [
+        "poole"
+      ],
+      "date": "2011-10-24",
+      "kind": "Correspondence",
+      "doc": "EFTA01852812",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01852812.pdf",
+      "page": 1,
+      "summary": "Epstein replied to Nikolic’s inquiry about “moot” and described giving him a ride. This is Epstein’s account."
+    },
+    "DOJ-OGR-00015947": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1995-01-08",
+      "kind": "Palm Beach to Washington Dulles · N908JE",
+      "summary": "On flight 637, Rodgers again listed Mitchell on the Washington-bound leg. This time the airport was Dulles (IAD). On the onward leg to Teterboro the list changes.",
+      "note": "The handwritten spellings of Biddle and Pashcow are tentative. On this same sheet, flight 628 on December 10 and flight 633 on December 21, 1994, appear to repeat the Biddle and Pashcow entries respectively. Both December flights went from Teterboro to Palm Beach. The recurring labels do not identify the two unnamed passengers or establish that they continued to New Jersey.",
+      "scans": [
+        "DOJ-OGR-00015947",
+        "DOJ-OGR-00015916"
+      ],
+      "legs": [
+        {
+          "number": 637,
+          "route": "PBI → IAD",
+          "status": "Named",
+          "remarks": "JE, Senator George Mitchell, apparently Sophie Biddle, “Joel Pashcow & father” and “2 PAX.” The father is unnamed."
+        },
+        {
+          "number": 638,
+          "route": "IAD → TEB",
+          "status": "Adjacent",
+          "remarks": "JE, Sophie, what appears to be Joel Pashcow and father, and “2 PAX.” Sophie appears by first name only."
+        }
+      ],
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 32
+        }
+      ]
+    },
+    "DOJ-OGR-00015950": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1995-05-29",
+      "kind": "Miami to Kissimmee and back · N908JE",
+      "summary": "Of four flights on the 29th, only the middle two list the Mitchells. The aircraft came from Palm Beach and later continued from Miami to Teterboro.",
+      "note": "Page 34 supplies the May heading. Page 35 places all four rows before June 1. ISM identifies Kissimmee Gateway Airport. Neither travel beyond the airport nor the identities of the two unnamed passengers on either leg can be established from these rows.",
+      "scans": [
+        "DOJ-OGR-00015950",
+        "DOJ-OGR-00015949"
+      ],
+      "legs": [
+        {
+          "number": 704,
+          "route": "PBI → MIA",
+          "status": "Adjacent",
+          "remarks": "JE and GM."
+        },
+        {
+          "number": 705,
+          "route": "MIA → ISM",
+          "status": "Named",
+          "remarks": "JE, GM, Senator George Mitchell, what appears to read Heather Mitchell across the ruled line, and “2 PAX.”"
+        },
+        {
+          "number": 706,
+          "route": "ISM → MIA",
+          "status": "By title",
+          "remarks": "JE, GM, “Senator + Mrs Mitchell” and “2 PAX.” The paired outbound entry supports the identification."
+        },
+        {
+          "number": 707,
+          "route": "MIA → TEB",
+          "status": "Adjacent",
+          "remarks": "JE, GM and a name that appears to read Andy Stewart."
+        }
+      ],
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 35,
+          "also": [
+            34
+          ]
+        }
+      ]
+    },
+    "log-529": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1994-06-07",
+      "kind": "Teterboro to Washington National · N988JE",
+      "doc": "DOJ · 662-RR",
+      "url": "https://www.justice.gov/ag/media/1391276/dl",
+      "page": 28,
+      "summary": "The earlier Washington flight went to National (DCA). Rodgers recorded a return to New Jersey the same day. Only the first entry names Mitchell.",
+      "note": "The June heading starts at flight 526. Ditto marks carry the aircraft identification down the page. The log records flight time without a clock time for arrival.",
+      "legs": [
+        {
+          "number": 529,
+          "route": "TEB → DCA",
+          "status": "Named",
+          "remarks": "JE and Senator George Mitchell."
+        },
+        {
+          "number": 530,
+          "route": "DCA → TEB",
+          "status": "Adjacent",
+          "remarks": "JE alone in the remarks column."
+        }
+      ]
+    },
+    "senate-june-7": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "1994-06-07",
+      "kind": "Independent date check · Senate proceedings",
+      "doc": "140 Cong. Rec. 12108",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1994-pt9/pdf/GPO-CRECB-1994-pt9-2-1.pdf",
+      "page": 1,
+      "summary": "The Senate convened at 1:30 p.m. After the prayer, the presiding officer recognized the majority leader. Under “Schedule,” Mitchell announced the order of business and said there would be no roll call votes that day.",
+      "note": "The floor proceedings place Mitchell in Washington on the date of flight 529. They supply no arrival time, mode of transport or reason for the flight."
+    },
+    "manifest-1902": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2006-09-01",
+      "kind": "Pilot identification · comparison only",
+      "doc": "HOUSE_OVERSIGHT_007146",
+      "url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/house-oversight-epstein-documents-combined.pdf",
+      "page": 5,
+      "summary": "On Hyperion Air’s manifest for trip 1902, the name Jim Worden is handwritten in the pilots field beside the printed crew names. Dave Rodgers is underlined. The passenger list occupies a separate part of the form.",
+      "note": "This was a different aircraft (N909JE), eleven years later. The form supports a possible crew reading of the 1995 margin entry. OWL does not count Worden as a confirmed passenger or pilot on flight 763."
+    },
+    "EFTA00974829": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-05",
+      "kind": "Office itinerary · two separate Mitchell entries",
+      "doc": "EFTA00974829",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00974829.pdf",
+      "page": 1,
+      "summary": "A November 5 email includes the next day’s New York schedule. It lists David Mitchell at 9 a.m. and Senator George Mitchell at 10:30 a.m. The morning schedule circulated on November 6 repeats both entries.",
+      "note": "The two appointments involve different names. A surname search alone would conflate them.",
+      "support": [
+        {
+          "doc": "EFTA02122888",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122888.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "EFTA02122640": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-06",
+      "kind": "Google Calendar · appointment reminder",
+      "doc": "EFTA02122640",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122640.pdf",
+      "page": 1,
+      "summary": "The calendar reminder specifies Senator George Mitchell and reserves 10:30 to 11:30 a.m. Eastern on November 6. The start time matches the October 30 exchange and the November 5 itinerary.",
+      "note": "This was a scheduled hour. The reminder gives no attendance record and has no bearing on the 1990s routes."
+    },
+    "EFTA02122726": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2013-11-06",
+      "kind": "Correspondence after the scheduled hour",
+      "doc": "EFTA02122726",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02122726.pdf",
+      "page": 1,
+      "summary": "In the quoted 11:51 a.m. message, Lesley Groff requested Senator Mitchell’s email address, saying she had heard him give it to the recipient. A reply confirmed her reading. A separate message that day addressed Senator Mitchell in its salutation and referred to a conversation.",
+      "note": "The second message appears in two releases. One copy shows “Jeffrey” in the recipient field despite the salutation. The correspondence supports contact with the office, but does not establish delivery to Mitchell, who attended the scheduled meeting or what was discussed.",
+      "support": [
+        {
+          "doc": "EFTA01948639",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01948639.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00975873",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00975873.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "visoski-recollection": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2021-11-30",
+      "kind": "Trial testimony · Larry Visoski",
+      "doc": "S.D.N.Y. · 20 Cr. 330 · Doc. 743",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.743.0.pdf",
+      "page": 106,
+      "summary": "On cross-examination in United States v. Maxwell, pilot Larry Visoski recalled former Senator George Mitchell flying on Epstein’s plane.",
+      "note": "Transcript page 234. Visoski did not specify a date, route or fellow passenger in this answer. His recollection corroborates travel in general only."
+    },
+    "rodgers-logbook": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2021-12-08",
+      "kind": "Trial testimony · reading David Rodgers’s log",
+      "doc": "S.D.N.Y. · 20 Cr. 330 · Doc. 755",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+      "page": 115,
+      "also": [
+        116,
+        119,
+        122,
+        124,
+        125
+      ],
+      "summary": "Rodgers identified his logbook and explained that he recorded flights on which he served as crew. He sometimes lacked passengers’ names. In discussing sample entries, he explained “PAX” and identified the initials JE and GM.",
+      "note": "Transcript pages 1820–21, 1824, 1827 and 1829–30. His examples explain the shorthand. They do not independently identify everyone on the Mitchell legs. A passenger could have traveled before first appearing by name."
+    },
+    "maxwell-travel": {
+      "persons": [
+        "mitchell"
+      ],
+      "date": "2025-07-24",
+      "kind": "DOJ interview · Maxwell’s account",
+      "doc": "DOJ · Maxwell interview · July 24",
+      "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf",
+      "page": 199,
+      "also": [
+        200
+      ],
+      "summary": "Maxwell recalled traveling with George Mitchell and developing a separate friendship with Heather. Asked about other travel, she recalled going to Rome with Epstein and the Mitchells.",
+      "note": "Todd Blanche named all four travelers in his question. Maxwell agreed from memory. She gave no travel date and did not say they met the pope. A separate 2003 flight sheet names neither Mitchell in its visible text."
+    },
+    "rome-aircraft": {
+      "persons": [
+        "epstein",
+        "maxwell",
+        "brunel"
+      ],
+      "date": "2003-05-20",
+      "kind": "Rome to Madrid · trip 198",
+      "doc": "DOJ · 662-RR",
+      "url": "https://www.justice.gov/ag/media/1391276/dl",
+      "page": 102,
+      "support": [
+        {
+          "doc": "HOUSE_OVERSIGHT_006426",
+          "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+        }
+      ],
+      "summary": "The handwritten log for N908JE lists JE, GM and Jean Luc Brunel among the entries from Rome Ciampino to Madrid. JEGE’s typed analysis names Ghislaine Maxwell and uses variant spellings for Brunel on the May 18 arrival and May 20 departure.",
+      "note": "The aircraft’s Rome stop is documented. Neither George nor Heather Mitchell is named in the visible entries. The records do not place any passenger at a Vatican event."
+    },
+    "pope-photo-offer": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2001-09-18",
+      "kind": "Correspondence · offer to exchange photographs",
+      "doc": "EFTA00581831",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581831.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA00580413",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580413.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00582464",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582464.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00580428",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580428.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "A message from “G. Max” to Philip Levine offers a photograph of the sender with the pope. An August 3 record shows Levine using both Ghislaine Maxwell’s full name and the shortened form. The attribution is an inference from the correspondence.",
+      "note": "The September message predates the May 2003 Rome flights. It contains no photograph, date of exposure, location or reference to the Mitchells."
+    },
+    "levine-trade": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2001-09-18",
+      "kind": "Correspondence · Santa Monica photograph",
+      "doc": "EFTA00581833",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581833.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA00580430",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580430.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00581834",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581834.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA02335477",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02335477.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "A second message from “G. Max” to Philip Levine refers to a picture and a helicopter landing in Santa Monica. Levine asks who the pilot was. A later email quotes both messages together.",
+      "note": "The exchange concerns flying. No image appears in the released correspondence, and Levine does not acknowledge receiving the photograph with the pope."
+    },
+    "geneva-photos": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2018-06-21",
+      "kind": "Correspondence · Photograph at a residence",
+      "doc": "EFTA00966454",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA02573820",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+          "page": 1
+        },
+        {
+          "doc": "Holy See · Geneva Mass",
+          "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html"
+        }
+      ],
+      "summary": "A correspondent using the name “balerina Simona” recalls a photograph of Jeffrey with a pope in his home and describes attending Mass in Geneva. The June 22 reply reads “great.”",
+      "note": "The sender names no residence. The released email lists three JPEGs but shows none of them. The reply does not identify a picture."
+    },
+    "island-photos": {
+      "persons": [
+        "epstein"
+      ],
+      "date": "2018-07-31",
+      "kind": "Correspondence · Island maintenance photographs",
+      "doc": "EFTA01004333",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA02600027",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA02600177",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+          "page": 1,
+          "also": [
+            2
+          ]
+        },
+        {
+          "doc": "EFTA02600237",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+          "page": 1,
+          "also": [
+            2
+          ]
+        },
+        {
+          "doc": "EFTA02601546",
+          "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "Cashkim Bussue sent Epstein and other recipients photo lists concerning the main dock and work on a library and rusted strips. Three image numbers also appear in the June correspondence about Geneva.",
+      "note": "The July records list filenames. None identifies a photograph of a pope or establishes that the June and July images were the same."
+    }
+  },
+  "pins": {
+    "EFTA00014116": {
+      "person": "acosta",
+      "page": 1,
+      "digest": "2bb7cf748aee0957"
+    },
+    "EFTA00189263": {
+      "person": "acosta",
+      "page": 2,
+      "digest": "6537f3c185cf3872"
+    },
+    "EFTA00214673": {
+      "person": "acosta",
+      "page": 1,
+      "digest": "2e4ab23bf5f7a5fc"
+    },
+    "EFTA00013721": {
+      "person": "acosta",
+      "page": 1,
+      "digest": "a12b003032ca0ced"
+    },
+    "EFTA00013602": {
+      "person": "acosta",
+      "page": 1,
+      "digest": "d797d9ec7c6ec2f9"
+    },
+    "EFTA00013678": {
+      "person": "acosta",
+      "page": 1,
+      "digest": "986bc8029a684751"
+    },
+    "EFTA00209047": {
+      "person": "acosta",
+      "page": 33,
+      "digest": "545e2d43db3c479b"
+    },
+    "EFTA00235751": {
+      "person": "acosta",
+      "page": 15,
+      "digest": "bc4bbd7eeda3d21d"
+    },
+    "EFTA01399507": {
+      "person": "acosta",
+      "page": 3,
+      "digest": "32f5b4e7b8463441",
+      "also": [
+        1
+      ]
+    },
+    "EFTA02655668": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "8dab0f48d58ae993"
+    },
+    "HOUSE_OVERSIGHT_033230": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "78cab0d6f0d5bbc0",
+      "url": "https://media-cdn.rollcall.com/epstein-files/House_Oversight_033230.pdf"
+    },
+    "EFTA02656493": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "1c6203fe7478403d"
+    },
+    "EFTA01045387": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "91204b3e0326380c"
+    },
+    "EFTA02285160": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "bae7cd66113de8c8"
+    },
+    "EFTA00495653": {
+      "person": "ambani",
+      "page": 1,
+      "digest": "4149e3548b89c315"
+    },
+    "EFTA00905376": {
+      "person": "andrew",
+      "page": 2,
+      "digest": "f6b46816bf53e862"
+    },
+    "EFTA00735518": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "521cb5edda793c09"
+    },
+    "EFTA00018922": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "f0e33621d49f8a29"
+    },
+    "EFTA00667516": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "cdd5aea8898880a5"
+    },
+    "EFTA01813198": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "27eab8d6d1aabd61"
+    },
+    "EFTA01791919": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "3b7309bea82b139b"
+    },
+    "EFTA02780119": {
+      "person": "andrew",
+      "page": 19,
+      "digest": "ae29ec2fe2457496"
+    },
+    "EFTA01779205": {
+      "person": "andrew",
+      "page": 1,
+      "digest": "c763e788875ce7f9"
+    },
+    "EFTA02687672": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "3ed9a601769d113d"
+    },
+    "EFTA02387291": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "d675cf875a0f56e3"
+    },
+    "EFTA01738450": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "73b30ce3e620f39f"
+    },
+    "EFTA02597054": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "bd5fd53c77b06c82"
+    },
+    "EFTA02398561": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "38c0362dbb39aed4"
+    },
+    "EFTA02428632": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "d382ae118d9f1bc3"
+    },
+    "EFTA02145471": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "fc1831f26d8cb913"
+    },
+    "EFTA02497463": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "4d54607ec54aa194"
+    },
+    "EFTA02632940": {
+      "person": "ariely",
+      "page": 1,
+      "digest": "10cd10c16d3c08eb"
+    },
+    "EFTA02040172": {
+      "person": "attia",
+      "page": 2,
+      "digest": "da19435f273fc792"
+    },
+    "EFTA00340366": {
+      "person": "attia",
+      "page": 1,
+      "digest": "046c01a7836564f2"
+    },
+    "EFTA00331312": {
+      "person": "attia",
+      "page": 1,
+      "digest": "8ac0f1a615a64259"
+    },
+    "EFTA02059048": {
+      "person": "attia",
+      "page": 2,
+      "digest": "4ec80dcf00b45310"
+    },
+    "EFTA00823807": {
+      "person": "attia",
+      "page": 2,
+      "digest": "b3d45214ee63f9c9"
+    },
+    "EFTA01061133": {
+      "person": "attia",
+      "page": 1,
+      "digest": "f69543a2981cce9a"
+    },
+    "EFTA02196982": {
+      "person": "attia",
+      "page": 1,
+      "digest": "eda7b99c658d03dc"
+    },
+    "EFTA00990333": {
+      "person": "attia",
+      "page": 1,
+      "digest": "c7f8954f4594bb16"
+    },
+    "EFTA00495100": {
+      "person": "attia",
+      "page": 1,
+      "digest": "3f7dd3a553de6e39"
+    },
+    "EFTA02626244": {
+      "person": "barak",
+      "page": 1,
+      "digest": "2c108ffef3abec17"
+    },
+    "EFTA02612708": {
+      "person": "barak",
+      "page": 2,
+      "digest": "c9972b765c51d0f6"
+    },
+    "EFTA02470862": {
+      "person": "barak",
+      "page": 1,
+      "digest": "a468bb9c42609164"
+    },
+    "EFTA01172829": {
+      "person": "barak",
+      "page": 3,
+      "digest": "d5b2003a3602693c"
+    },
+    "EFTA02592691": {
+      "person": "barak",
+      "page": 1,
+      "digest": "f39fbb5fbabfe808"
+    },
+    "EFTA00635841": {
+      "person": "barak",
+      "page": 1,
+      "digest": "371757863d41f731"
+    },
+    "EFTA01045077": {
+      "person": "barak",
+      "page": 1,
+      "digest": "575628202a37d9d9"
+    },
+    "EFTA02318081": {
+      "person": "barak",
+      "page": 1,
+      "digest": "7bebcbc4a913200e"
+    },
+    "EFTA02814627": {
+      "person": "barak",
+      "page": 96,
+      "digest": "293525024ad8ef1b"
+    },
+    "EFTA00215579": {
+      "person": "black",
+      "page": 1,
+      "digest": "90d4f418cf2845e0"
+    },
+    "EFTA00216018": {
+      "person": "black",
+      "page": 1,
+      "digest": "956bf2ab2ef0ec32"
+    },
+    "EFTA00212847": {
+      "person": "black",
+      "page": 1,
+      "digest": "47a4ae69119258ab"
+    },
+    "EFTA00233188": {
+      "person": "black",
+      "page": 1,
+      "digest": "d7c334fcef9411b2"
+    },
+    "EFTA00213292": {
+      "person": "black",
+      "page": 1,
+      "digest": "1169a88006ce970f",
+      "note": "Black describes the extent to which he withdrew the statement in his earlier letter."
+    },
+    "EFTA00205288": {
+      "person": "black",
+      "page": 1,
+      "digest": "6792583e33528b09"
+    },
+    "EFTA00188608": {
+      "person": "black",
+      "page": 1,
+      "digest": "4767bc33444b4cfb"
+    },
+    "HOUSE_OVERSIGHT_033361": {
+      "person": "black",
+      "page": 1,
+      "digest": "a9b8444c5bcd0327",
+      "url": "https://media-cdn.rollcall.com/epstein-files/House_Oversight_033361.pdf",
+      "note": "The reporter's name is blank."
+    },
+    "EFTA00211513": {
+      "person": "black",
+      "page": 2,
+      "digest": "a0440c6e106c14c6"
+    },
+    "EFTA02142631": {
+      "person": "branson",
+      "page": 1,
+      "digest": "aadfbf796355080a"
+    },
+    "EFTA00392476": {
+      "person": "branson",
+      "page": 1,
+      "digest": "5779d0b799eff24a"
+    },
+    "EFTA00392275": {
+      "person": "branson",
+      "page": 1,
+      "digest": "c67710846c31f5fc",
+      "summary": "Epstein’s assistant invited Branson to Epstein’s island and offered helicopter transportation. The invitation does not establish acceptance."
+    },
+    "EFTA02124052": {
+      "person": "branson",
+      "page": 1,
+      "digest": "14af4b3c6bfe0712"
+    },
+    "EFTA02125035": {
+      "person": "branson",
+      "page": 2,
+      "digest": "11de483328cb047c",
+      "also": [
+        1
+      ],
+      "note": "The correspondence does not establish that the proposed visit took place."
+    },
+    "EFTA01754387": {
+      "person": "branson",
+      "page": 1,
+      "digest": "5cb876ca28e3c232"
+    },
+    "EFTA02518638": {
+      "person": "branson",
+      "page": 1,
+      "digest": "a5d4110f1ea0e17b"
+    },
+    "EFTA02049677": {
+      "person": "branson",
+      "page": 1,
+      "digest": "aa960770621adbaa"
+    },
+    "EFTA02048512": {
+      "person": "branson",
+      "page": 1,
+      "digest": "cf55791f3f04c40a",
+      "note": "The cited passage does not reproduce the response."
+    },
+    "EFTA02434138": {
+      "person": "brunel",
+      "page": 1,
+      "digest": "5fcd0fec91daffe4"
+    },
+    "EFTA00635580": {
+      "person": "brunel",
+      "page": 1,
+      "digest": "a378dfbbc87150c6"
+    },
+    "EFTA02505619": {
+      "person": "brunel",
+      "page": 1,
+      "digest": "fd5cf0e8b384625d"
+    },
+    "EFTA02505789": {
+      "person": "brunel",
+      "page": 1,
+      "digest": "5659b52012b08ad4"
+    },
+    "EFTA01107970": {
+      "person": "brunel",
+      "page": 21,
+      "digest": "c4f9efef77107d77"
+    },
+    "EFTA00182418": {
+      "person": "brunel",
+      "page": 9,
+      "digest": "9a6e9dc42d3b9861"
+    },
+    "EFTA02809437": {
+      "person": "brunel",
+      "page": 32,
+      "digest": "e5e096ea179e1a38"
+    },
+    "EFTA01657738": {
+      "person": "clinton",
+      "page": 6,
+      "digest": "ff25b4bd116d3d71"
+    },
+    "EFTA00179613": {
+      "person": "clinton",
+      "page": 138,
+      "digest": "4fe06a49f333a6f3"
+    },
+    "EFTA02795902": {
+      "person": "clinton",
+      "page": 60,
+      "digest": "073432fdf91928ae",
+      "also": [
+        2
+      ]
+    },
+    "EFTA01104320": {
+      "person": "clinton",
+      "page": 3,
+      "digest": "edf749a81cfc9a98"
+    },
+    "EFTA00744802": {
+      "person": "clinton",
+      "page": 2,
+      "digest": "db910a1efc6d2a43"
+    },
+    "EFTA02726638": {
+      "person": "clinton",
+      "page": 67,
+      "digest": "94512a30bd103660"
+    },
+    "EFTA00013834": {
+      "person": "dershowitz",
+      "page": 1,
+      "digest": "fc4d659f7616968c"
+    },
+    "EFTA00013605": {
+      "person": "dershowitz",
+      "page": 1,
+      "digest": "e8ee55f778926a6f"
+    },
+    "EFTA00207026": {
+      "person": "dershowitz",
+      "page": 1,
+      "digest": "2e53758e0150caa9"
+    },
+    "EFTA00616760": {
+      "person": "dershowitz",
+      "page": 3,
+      "digest": "67a7b089bd944e56"
+    },
+    "EFTA00867542": {
+      "person": "dershowitz",
+      "page": 1,
+      "digest": "18c5667b9d06a10e"
+    },
+    "EFTA01183077": {
+      "person": "dershowitz",
+      "page": 1,
+      "digest": "81b348f238b7245c"
+    },
+    "EFTA01191873": {
+      "person": "dershowitz",
+      "page": 31,
+      "digest": "e5a5540d36745d73",
+      "note": "Counsel describes deposition questions and the witnesses’ refusal to answer. The questions alone establish no underlying conduct by Dershowitz."
+    },
+    "EFTA01142581": {
+      "person": "gates",
+      "page": 1,
+      "digest": "aeb05bd0de3d02af"
+    },
+    "EFTA02528817": {
+      "person": "gates",
+      "page": 1,
+      "digest": "a57c1de80f2d06cc"
+    },
+    "EFTA00640504": {
+      "person": "gates",
+      "page": 1,
+      "digest": "ae3c89977a363ecb"
+    },
+    "EFTA01756693": {
+      "person": "gates",
+      "page": 1,
+      "digest": "31b3f27e4532c8c9"
+    },
+    "EFTA01958193": {
+      "person": "gates",
+      "page": 1,
+      "digest": "5b1ef5c210c762bf"
+    },
+    "EFTA01921904": {
+      "person": "gates",
+      "page": 1,
+      "digest": "41983cc70a4666ba"
+    },
+    "EFTA02606561": {
+      "person": "gates",
+      "page": 1,
+      "digest": "4b16b3f2a5786298",
+      "note": "The email does not state the purpose of the reimbursement."
+    },
+    "EFTA00304706": {
+      "person": "gates",
+      "page": 1,
+      "digest": "a01cee2fdf0ef249"
+    },
+    "EFTA00030938": {
+      "person": "gates",
+      "page": 1,
+      "digest": "0bc97ea02a269d08"
+    },
+    "EFTA00284266": {
+      "person": "groff",
+      "page": 2,
+      "digest": "3cd57b0491113c2d",
+      "also": [
+        1
+      ]
+    },
+    "EFTA00403121": {
+      "person": "groff",
+      "page": 5,
+      "digest": "57f1aaba6007a35d"
+    },
+    "EFTA02164318": {
+      "person": "groff",
+      "page": 1,
+      "digest": "4e4846a760cdfe33"
+    },
+    "EFTA02150829": {
+      "person": "groff",
+      "page": 1,
+      "digest": "76401e79e9062250"
+    },
+    "EFTA00340625": {
+      "person": "groff",
+      "page": 2,
+      "digest": "5c8fc4b073671f8b",
+      "also": [
+        1
+      ],
+      "summary": "A correspondent asked Groff to prepare an application for Epstein’s visitor visa for Belarus. Groff asked about passports, dates and travel details and completed the form."
+    },
+    "EFTA00333479": {
+      "person": "groff",
+      "page": 1,
+      "digest": "696ff38389896399"
+    },
+    "EFTA00331737": {
+      "person": "groff",
+      "page": 2,
+      "digest": "92fb840e65cc5651"
+    },
+    "EFTA01451089": {
+      "person": "groff",
+      "page": 1,
+      "digest": "89563742d2e395c8"
+    },
+    "EFTA02283503": {
+      "person": "groff",
+      "page": 4,
+      "digest": "2e8fc50b1e40266e"
+    },
+    "EFTA00974322": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "ded98ea482f65022"
+    },
+    "EFTA01935153": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "f6db221d38576ce0"
+    },
+    "EFTA00371643": {
+      "person": "jagland",
+      "page": 4,
+      "digest": "a001c832876d910f",
+      "also": [
+        3,
+        1
+      ]
+    },
+    "EFTA02344136": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "cd40b7456a721b88",
+      "note": "The request alone does not establish any subsequent action by Epstein."
+    },
+    "EFTA02043365": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "eb89f619881d8a84"
+    },
+    "EFTA00449009": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "38718ecbc7f504cd"
+    },
+    "HOUSE_OVERSIGHT_033233": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "511e6effd504b2ae",
+      "url": "https://media-cdn.rollcall.com/epstein-files/House_Oversight_033233.pdf"
+    },
+    "EFTA00997059": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "bf2e7f3a79527126"
+    },
+    "EFTA00498319": {
+      "person": "jagland",
+      "page": 1,
+      "digest": "308ca8ff08384ccc",
+      "note": "The cited message establishes no response by Jagland."
+    },
+    "EFTA02189572": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "f55bbf5c12a05a3a"
+    },
+    "EFTA00392567": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "32b9fad02e3c9b61"
+    },
+    "EFTA02142471": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "9031e1abe3e0df82"
+    },
+    "EFTA00287420": {
+      "person": "kamen",
+      "page": 4,
+      "digest": "6e9a4ed2a1ef13a0"
+    },
+    "EFTA00721373": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "d39406c8a10118a0",
+      "note": "The sender’s name and identifying details are redacted."
+    },
+    "EFTA00844524": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "9fc4ffe54da66169"
+    },
+    "EFTA00699076": {
+      "person": "kamen",
+      "page": 1,
+      "digest": "4fdb415656274eef"
+    },
+    "EFTA02826077": {
+      "person": "kamen",
+      "page": 99,
+      "digest": "fb61576198638055",
+      "omit_excerpt": true,
+      "note": "The entry is handwritten. The transcription is uncertain. The certification line repeats throughout the log."
+    },
+    "EFTA02332882": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "af138491d0b1cc71"
+    },
+    "EFTA00881417": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "cd6412c99f4de1bf"
+    },
+    "EFTA02155539": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "ef2766fa78f0808c",
+      "note": "A subsequent message, EFTA00401486, reports that Kotick could not change the date and that dinner remained scheduled for Saturday."
+    },
+    "EFTA00948241": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "cc349a981e2791fa",
+      "note": "Epstein describes the dinner in his own words. The statement has no independent corroboration within this message."
+    },
+    "EFTA01796305": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "b794a9e5b0d60795"
+    },
+    "EFTA01901154": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "4b3f38d88d5c316e",
+      "note": "The exchange quotes a message dated 24 February. The header of the latest reply bears the date 25 February."
+    },
+    "EFTA01902917": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "b7395bc0be61e153"
+    },
+    "EFTA00959650": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "33c087359cf750a4"
+    },
+    "EFTA00960339": {
+      "person": "kotick",
+      "page": 1,
+      "digest": "8add1d351fe17bba",
+      "note": "The message does not identify the author of the text reproduced in it."
+    },
+    "EFTA02226954": {
+      "person": "lajcak",
+      "page": 1,
+      "digest": "df2418912de6abe5"
+    },
+    "EFTA00956549": {
+      "person": "lajcak",
+      "page": 1,
+      "digest": "7a8c0615f9b2e780",
+      "note": "The sender field is blank. The signature block identifies Lajčák and his ministry."
+    },
+    "EFTA02231748": {
+      "person": "lajcak",
+      "page": 1,
+      "digest": "5bc92d43817a27c1"
+    },
+    "EFTA01619666": {
+      "person": "lajcak",
+      "page": 6,
+      "digest": "40278a384890324a",
+      "note": "The dates of the individual entries in this message log are difficult to read."
+    },
+    "EFTA02506343": {
+      "person": "lajcak",
+      "page": 1,
+      "digest": "20862be52b538526"
+    },
+    "EFTA01619673": {
+      "person": "lajcak",
+      "page": 2,
+      "digest": "eb032f367fd5f0f8"
+    },
+    "EFTA02240105": {
+      "person": "lajcak",
+      "page": 1,
+      "digest": "bf4b078560f35dc6",
+      "also": [
+        3
+      ],
+      "note": "Page 3 contains the invitation. Page 1 records the change of plans. Copies of the correspondence appear in EFTA02240164 and EFTA02240098."
+    },
+    "EFTA01006012": {
+      "person": "lajcak",
+      "page": 2,
+      "digest": "0c5cdfb982ce6758"
+    },
+    "EFTA02607465": {
+      "person": "lajcak",
+      "page": 2,
+      "digest": "070f637435e600d6",
+      "also": [
+        1
+      ]
+    },
+    "EFTA00225920": {
+      "person": "lefkowitz",
+      "page": 1,
+      "digest": "acb74e51d8aa25a7"
+    },
+    "EFTA00215235": {
+      "person": "lefkowitz",
+      "page": 1,
+      "digest": "f2b09a25799a6ba3"
+    },
+    "EFTA02756517": {
+      "person": "lefkowitz",
+      "page": 2,
+      "digest": "e8d18f235df15495"
+    },
+    "EFTA00214984": {
+      "person": "lefkowitz",
+      "page": 1,
+      "digest": "5d27aae682fe553e"
+    },
+    "EFTA00224940": {
+      "person": "lefkowitz",
+      "page": 1,
+      "digest": "0037d9677761df30",
+      "note": "The quoted words are the prosecutor's view, written to a colleague."
+    },
+    "EFTA00234570": {
+      "person": "lefkowitz",
+      "page": 61,
+      "digest": "169bef5a1d3e1b63"
+    },
+    "EFTA00216098": {
+      "person": "lefkowitz",
+      "page": 2,
+      "digest": "ae5e2c3ae6ee4be1"
+    },
+    "EFTA00731201": {
+      "person": "lefkowitz",
+      "page": 1,
+      "digest": "fe74aab753025a45"
+    },
+    "EFTA01778023": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "1fe9e23a46e1df60"
+    },
+    "EFTA00401048": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "06089d06e09e52a8"
+    },
+    "EFTA00399317": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "01e4c980952b9621"
+    },
+    "EFTA00398724": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "d43b339efabe4b10",
+      "note": "Groff relays Epstein’s reply. The correspondence does not establish that lunch took place."
+    },
+    "EFTA00462650": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "a201428512e03aba"
+    },
+    "EFTA00475742": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "464c99760b21e8a0"
+    },
+    "EFTA00474455": {
+      "person": "lutnick",
+      "page": 1,
+      "digest": "472cf5e2b72a3154"
+    },
+    "EFTA02445658": {
+      "person": "lutnick",
+      "page": 12,
+      "digest": "49a0a3136d08a1e8",
+      "note": "A third party made the statement recorded in the log. The entry does not establish that the visit occurred."
+    },
+    "EFTA00580646": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "29171cdac28ee3a7"
+    },
+    "EFTA00578812": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "9515e2ae44ec7c3c",
+      "note": "The exchange records travel plans. The messages alone do not establish the itinerary actually followed."
+    },
+    "EFTA00694619": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "2202acc559b35b00",
+      "note": "A second message dated 7 October 2008, EFTA00694620, sets out topics Epstein suggested Mandelson raise."
+    },
+    "EFTA02436300": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "23c6c24db9485b8e"
+    },
+    "EFTA02428126": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "ef5d33218aa714cd"
+    },
+    "EFTA02808649": {
+      "person": "mandelson",
+      "page": 14,
+      "digest": "57bfbf7c0f966c63",
+      "note": "The cited passage presents a litigant’s account of emails. The filing bears a confidentiality marking."
+    },
+    "EFTA01878650": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "74240291a8a81318"
+    },
+    "EFTA02393469": {
+      "person": "mandelson",
+      "page": 1,
+      "digest": "18924592fe134fd9",
+      "note": "The correspondents suggest different locations. The exchange alone cannot establish where the photograph was taken."
+    },
+    "EFTA00581194": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "26e691c095f5a598"
+    },
+    "EFTA00582376": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "90cf33bb75a4f77c"
+    },
+    "EFTA00906503": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "45ab86aba41e2d55"
+    },
+    "EFTA01913143": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "47fea9e1c50cbe15"
+    },
+    "EFTA00644862": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "9177dc5574d853ef",
+      "also": [
+        2
+      ]
+    },
+    "EFTA00239747": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "74f45b18a5a46d2a"
+    },
+    "EFTA00031256": {
+      "person": "maxwell",
+      "page": 1,
+      "digest": "2a978d837b64cdee"
+    },
+    "EFTA00774846": {
+      "person": "mette_marit",
+      "page": 3,
+      "digest": "6a47b43d70321f22"
+    },
+    "EFTA01204217": {
+      "person": "mette_marit",
+      "page": 1,
+      "digest": "247d3c4126b48c2b",
+      "omit_excerpt": true,
+      "note": "The invitation lists names in separate capacities. Inclusion does not establish attendance."
+    },
+    "EFTA02686105": {
+      "person": "mette_marit",
+      "page": 38,
+      "digest": "ab98e0b7e1c05f6b",
+      "omit_excerpt": true,
+      "note": "The list is dated 19 January 2011. The entry spans two lines.",
+      "summary": "The World Economic Forum’s 2011 participant list includes an entry for Mette-Marit, Crown Princess of Norway."
+    },
+    "EFTA02707384": {
+      "person": "mette_marit",
+      "page": 47,
+      "digest": "988632b673fe219a",
+      "also": [
+        6
+      ],
+      "omit_excerpt": true,
+      "note": "The entry appears on PDF page 47. The list establishes no contact with Epstein."
+    },
+    "EFTA00880738": {
+      "person": "mitchell",
+      "page": 2,
+      "digest": "b71b979084910f44",
+      "also": [
+        1
+      ]
+    },
+    "EFTA02368830": {
+      "person": "mitchell",
+      "page": 1,
+      "digest": "c6d52b607f334719"
+    },
+    "EFTA02183850": {
+      "person": "mitchell",
+      "page": 1,
+      "digest": "a26b5235cd0513a2"
+    },
+    "EFTA01774702": {
+      "person": "mitchell",
+      "page": 1,
+      "digest": "21eac8b4a4902a25"
+    },
+    "EFTA00380471": {
+      "person": "mitchell",
+      "page": 1,
+      "digest": "4974a8605dc6dabd",
+      "note": "The reply concerns the proposed examination. The office continued to list the Mitchell appointment in the November 5 and 6 schedules."
+    },
+    "EFTA00601154": {
+      "person": "mitchell",
+      "page": 171,
+      "digest": "c2b8a60d020349f9"
+    },
+    "EFTA01182998": {
+      "person": "mitchell",
+      "page": 58,
+      "digest": "26c04725ded58fff",
+      "omit_excerpt": true,
+      "note": "A party’s witness disclosure does not establish the truth of its characterization or that testimony was given."
+    },
+    "EFTA01000174": {
+      "person": "modi",
+      "page": 1,
+      "digest": "2435087fa3bcc91b"
+    },
+    "EFTA00675613": {
+      "person": "modi",
+      "page": 18,
+      "digest": "a3deac876ab3eb3a"
+    },
+    "EFTA00684003": {
+      "person": "modi",
+      "page": 15,
+      "digest": "d5a5f5d9300c4d6c"
+    },
+    "EFTA02105379": {
+      "person": "modi",
+      "page": 7,
+      "digest": "204ac60742390cbc"
+    },
+    "EFTA00695813": {
+      "person": "modi",
+      "page": 8,
+      "digest": "41ef7241a6ebc3d3"
+    },
+    "EFTA00772248": {
+      "person": "musk",
+      "page": 1,
+      "digest": "b853164a5679f65b"
+    },
+    "EFTA02001042": {
+      "person": "musk",
+      "page": 1,
+      "digest": "f2c6d6d69a55a454"
+    },
+    "EFTA02011072": {
+      "person": "musk",
+      "page": 1,
+      "digest": "1fe0161391ee01a3"
+    },
+    "EFTA00299816": {
+      "person": "musk",
+      "page": 9,
+      "digest": "a7a467e19de9e68b",
+      "also": [
+        8
+      ],
+      "note": "The heading for Monday, 25 February 2013 appears on page 8. The lunch entry continues on page 9. A calendar entry does not establish attendance."
+    },
+    "EFTA01752199": {
+      "person": "musk",
+      "page": 1,
+      "digest": "80a140bd6361b4a6"
+    },
+    "EFTA01752182": {
+      "person": "musk",
+      "page": 1,
+      "digest": "6fff163325d95678"
+    },
+    "EFTA00634392": {
+      "person": "musk",
+      "page": 3,
+      "digest": "04cf3ceb43ca62ad",
+      "note": "The calendar entry itself questions whether the trip would proceed.",
+      "also": [
+        1
+      ]
+    },
+    "EFTA02492633": {
+      "person": "musk",
+      "page": 1,
+      "digest": "77e37d44b3b670f2"
+    },
+    "EFTA02604782": {
+      "person": "musk",
+      "page": 1,
+      "digest": "b9f8c65d320fda62",
+      "note": "Epstein's words."
+    },
+    "EFTA00638384": {
+      "person": "poole",
+      "page": 1,
+      "digest": "bf9f6317ad4fa9b4",
+      "note": ""
+    },
+    "EFTA02179913": {
+      "person": "poole",
+      "page": 1,
+      "digest": "e64a00072b2a829f"
+    },
+    "EFTA02179769": {
+      "person": "poole",
+      "page": 1,
+      "digest": "c1a7735079f40bcb"
+    },
+    "EFTA00924324": {
+      "person": "poole",
+      "page": 1,
+      "digest": "1e114733ef1c0372"
+    },
+    "EFTA02177450": {
+      "person": "poole",
+      "page": 1,
+      "digest": "fb24990050e60dcd"
+    },
+    "EFTA02177307": {
+      "person": "poole",
+      "page": 1,
+      "digest": "4e3556d80e7880e1"
+    },
+    "EFTA00304799": {
+      "person": "poole",
+      "page": 3,
+      "digest": "7b41546a965da932"
+    },
+    "EFTA02175369": {
+      "person": "poole",
+      "page": 1,
+      "digest": "a9462d12cb108134"
+    },
+    "EFTA00419119": {
+      "person": "poole",
+      "page": 1,
+      "digest": "c1803e90c845f7c2",
+      "note": ""
+    },
+    "EFTA01249726": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "e8e94a3abeaf281e"
+    },
+    "EFTA01249727": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "4522071825418ba8"
+    },
+    "EFTA02186386": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "69d9defa9cd9fec6"
+    },
+    "EFTA02142085": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "0fb5ac50dba78f52",
+      "note": "The assistants relayed the request. Their exchange does not establish acceptance."
+    },
+    "EFTA01746489": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "a4564a889a68b4b1"
+    },
+    "EFTA02451685": {
+      "person": "richardson",
+      "page": 1,
+      "digest": "5746ab1780aa59a8"
+    },
+    "EFTA02239906": {
+      "person": "richardson",
+      "page": 2,
+      "digest": "0f3234ff153fe205",
+      "note": "The correspondence does not establish that the meeting took place. Compare EFTA00470468, EFTA00470465 and EFTA02238612."
+    },
+    "EFTA01098984": {
+      "person": "richardson",
+      "page": 46,
+      "digest": "7db34183c10456ca"
+    },
+    "EFTA01296377": {
+      "person": "richardson",
+      "page": 3,
+      "digest": "95ca23e93dc3c4b8"
+    },
+    "EFTA00491723": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "1e14582b1d73bfaa",
+      "note": "The flight notice records a proposed itinerary. It does not identify who actually traveled.",
+      "summary": "Rodgers sent staff a schedule for an afternoon flight on aircraft N212JE from West Palm Beach to Teterboro."
+    },
+    "EFTA02192442": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "c2e9d1e550a21e72"
+    },
+    "EFTA02070034": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "385107b575220c7d"
+    },
+    "EFTA00390140": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "f37ff304f6e529ef"
+    },
+    "EFTA02646501": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "ed360f23151d7c5f"
+    },
+    "EFTA01023572": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "e75bfe41cce78f24"
+    },
+    "EFTA02636653": {
+      "person": "rodgers",
+      "page": 1,
+      "digest": "62d2050aa023dfbf"
+    },
+    "EFTA02838256": {
+      "person": "rodgers",
+      "page": 21,
+      "digest": "31606b2567a19d2a"
+    },
+    "EFTA01110271": {
+      "person": "rodgers",
+      "page": 16,
+      "digest": "696ee0365c0de2bf",
+      "also": [
+        17
+      ]
+    },
+    "EFTA00702421": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "fd8669ddc4f52445"
+    },
+    "EFTA00310331": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "3fe00d9a852b92ae"
+    },
+    "EFTA00584887": {
+      "person": "rothschild",
+      "page": 6,
+      "digest": "4a4c1b0bd023037b"
+    },
+    "EFTA00677942": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "39cc397c1c5ecd54"
+    },
+    "EFTA00845466": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "4a1b0b2b38b1f905"
+    },
+    "EFTA00670842": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "d932284566141c8c"
+    },
+    "EFTA00637037": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "a5f07d3134c9bf95"
+    },
+    "EFTA02595805": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "c9108e1525cb9c48"
+    },
+    "EFTA00383088": {
+      "person": "rothschild",
+      "page": 1,
+      "digest": "c8cd6e17bc12a4da"
+    },
+    "EFTA02031184": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "90b83871dbdfb017"
+    },
+    "EFTA01914004": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "f975df92443e2560"
+    },
+    "EFTA00950889": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "c8ed6d63ace39839"
+    },
+    "EFTA00950906": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "9dc4820a6b4af2ca"
+    },
+    "EFTA00584554": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "2bf9020e61b6242d"
+    },
+    "EFTA01758049": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "073b49cb8a000ff6"
+    },
+    "EFTA02569640": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "c87fcef5361cd853"
+    },
+    "EFTA02402751": {
+      "person": "sinofsky",
+      "page": 1,
+      "digest": "494a6a9a8e010c12",
+      "note": "The message does not establish a response from Sinofsky."
+    },
+    "EFTA00829763": {
+      "person": "sinofsky",
+      "page": 2,
+      "digest": "1e1622de62d48afb",
+      "also": [
+        1
+      ]
+    },
+    "EFTA01659874": {
+      "person": "starr",
+      "page": 2,
+      "digest": "46157d7102893f94",
+      "also": [
+        1
+      ]
+    },
+    "EFTA00769567": {
+      "person": "starr",
+      "page": 1,
+      "digest": "fd14f3f865f33636"
+    },
+    "EFTA00764361": {
+      "person": "starr",
+      "page": 1,
+      "digest": "86d49b6745b5b84f"
+    },
+    "EFTA02425898": {
+      "person": "starr",
+      "page": 1,
+      "digest": "4c1a50be69def88b"
+    },
+    "EFTA00551508": {
+      "person": "starr",
+      "page": 1,
+      "digest": "6bacd604454e3e17"
+    },
+    "EFTA00638267": {
+      "person": "starr",
+      "page": 1,
+      "digest": "706b0efb4bbb48ad"
+    },
+    "EFTA02668762": {
+      "person": "starr",
+      "page": 1,
+      "digest": "b6d9d99ceae33a91"
+    },
+    "EFTA02633711": {
+      "person": "starr",
+      "page": 1,
+      "digest": "acaaa39396ca237b"
+    },
+    "EFTA02633176": {
+      "person": "starr",
+      "page": 1,
+      "digest": "94ede2248649b258"
+    },
+    "EFTA00106084": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "6ec89b10d67a0e95"
+    },
+    "EFTA00065060": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "6dfb32cf9006513d"
+    },
+    "EFTA00083400": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "7923cef9c81172b4"
+    },
+    "EFTA00027727": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "685e9c182d5a870f"
+    },
+    "EFTA00071653": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "2dcb6d1b32f52e47"
+    },
+    "EFTA00039884": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "829ae2585f5c3de4"
+    },
+    "EFTA00078076": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "e72d60e3c718f2cc"
+    },
+    "EFTA00015846": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "e9ddb13d289fc59e"
+    },
+    "EFTA00102017": {
+      "person": "strauss",
+      "page": 1,
+      "digest": "526d2abe1bf3d6bb"
+    },
+    "EFTA01898047": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "24e8aa7cf5b1f4fd"
+    },
+    "EFTA02405670": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "eceba974b9d80679"
+    },
+    "EFTA02569481": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "21d24b2980de2eac"
+    },
+    "EFTA01974228": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "b2e824f54feda1ef"
+    },
+    "EFTA01972020": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "799e6822e7c35934"
+    },
+    "EFTA00677016": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "c95b5bf0a8096439"
+    },
+    "EFTA00962202": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "e47ca00a8ed3e5da"
+    },
+    "EFTA02575892": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "c810499128a3472d"
+    },
+    "EFTA00695109": {
+      "person": "tisch",
+      "page": 1,
+      "digest": "0f8650bee6b85ef5"
+    },
+    "EFTA01304659": {
+      "person": "trump",
+      "page": 16,
+      "digest": "b96f6d8cf2a8c085",
+      "summary": "One of four message slips on the page carries the name Donald Trump. The slips concern separate callers."
+    },
+    "EFTA00157548": {
+      "person": "trump",
+      "page": 12,
+      "digest": "f9054540388f31da"
+    },
+    "EFTA02773746": {
+      "person": "trump",
+      "page": 5,
+      "digest": "59ee617db86c3c15",
+      "also": [
+        4
+      ]
+    },
+    "EFTA00597791": {
+      "person": "trump",
+      "page": 6,
+      "digest": "03b186426cd297e1"
+    },
+    "EFTA02775446": {
+      "person": "trump",
+      "page": 230,
+      "digest": "f81b661dd0cf2841",
+      "note": "Witness name is redacted."
+    },
+    "EFTA00828503": {
+      "person": "trump",
+      "page": 1,
+      "digest": "a0032d8381e66742"
+    },
+    "EFTA02467490": {
+      "person": "trump",
+      "page": 1,
+      "digest": "17c022bb29de533a"
+    },
+    "EFTA00344652": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "343dab21aa972d36"
+    },
+    "EFTA00818214": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "f5e7ffbbcf917a6f"
+    },
+    "EFTA00683537": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "fd96d57c0716a97b"
+    },
+    "EFTA01761434": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "db32eefc254e7816"
+    },
+    "EFTA01110326": {
+      "person": "visoski",
+      "page": 55,
+      "digest": "9435ea54e962474b"
+    },
+    "EFTA02185756": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "a7f150f69c0ed0eb"
+    },
+    "EFTA02419914": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "f54d0d6c342c073e"
+    },
+    "EFTA02289984": {
+      "person": "visoski",
+      "page": 1,
+      "digest": "f4c53c0b745324e1"
+    },
+    "EFTA01334599": {
+      "person": "visoski",
+      "page": 113,
+      "digest": "475150ebb8e9fa33",
+      "summary": "Indyke wrote to an aircraft title company concerning escrow and closing documents for aircraft N722JE. The correspondence lists Visoski as a copy recipient."
+    },
+    "EFTA02333856": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "5c40c5124ed254f2",
+      "summary": "In an exchange with Wasserman, Maxwell attributed a request for a Malibu rental to “JE” and sought a recommendation for an agent. Wasserman suggested an agent."
+    },
+    "EFTA02332534": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "f6b6469e8a171c14"
+    },
+    "EFTA00578887": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "75ac889b9febdfb2"
+    },
+    "EFTA00581610": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "c2613e5b74c7d93d"
+    },
+    "EFTA00579835": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "d8a529c5d609a710"
+    },
+    "EFTA00578828": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "f4f9995147f5377a"
+    },
+    "EFTA00578861": {
+      "person": "wasserman",
+      "page": 1,
+      "digest": "28387e5b3fc99fc8"
+    },
+    "EFTA02810791": {
+      "person": "wexner",
+      "page": 20,
+      "digest": "49d083932b096f05"
+    },
+    "EFTA01837341": {
+      "person": "wexner",
+      "page": 1,
+      "digest": "361196338e8c8c8c"
+    },
+    "EFTA00696156": {
+      "person": "wexner",
+      "page": 1,
+      "digest": "beb4a8b4e2d0acc3",
+      "note": "The notes identify no recipient and do not explain the phrases used."
+    },
+    "EFTA02777546": {
+      "person": "wexner",
+      "page": 12,
+      "digest": "eda19c7c4be0df29"
+    },
+    "EFTA00181380": {
+      "person": "wexner",
+      "page": 10,
+      "digest": "dc40c3d59244fb9d"
+    },
+    "EFTA02770799": {
+      "person": "wexner",
+      "page": 5,
+      "digest": "aacd7493dcaa8dd0"
+    },
+    "HOUSE_OVERSIGHT_030603": {
+      "person": "andrew",
+      "scans": [
+        "HOUSE_OVERSIGHT_030603",
+        "HOUSE_OVERSIGHT_030602"
+      ],
+      "digest": "06eb022639884ab1"
+    },
+    "HOUSE_OVERSIGHT_012035": {
+      "person": "brunel",
+      "scans": [
+        "HOUSE_OVERSIGHT_012035"
+      ],
+      "digest": "c6955cafedd3a023"
+    },
+    "HOUSE_OVERSIGHT_030590": {
+      "person": "clinton",
+      "scans": [
+        "HOUSE_OVERSIGHT_030590",
+        "HOUSE_OVERSIGHT_030589"
+      ],
+      "digest": "3507e5495b27e5a6",
+      "compare": "EFTA02795902"
+    },
+    "HOUSE_OVERSIGHT_018038": {
+      "person": "dershowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_018038",
+        "HOUSE_OVERSIGHT_017935"
+      ],
+      "digest": "adc5cf0dd11f7a58"
+    },
+    "HOUSE_OVERSIGHT_029501": {
+      "person": "dershowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_029501"
+      ],
+      "digest": "f2d3b75c72a0a186"
+    },
+    "HOUSE_OVERSIGHT_020822": {
+      "person": "lefkowitz",
+      "scans": [
+        "HOUSE_OVERSIGHT_020822"
+      ],
+      "digest": "05db6928fe8f2f2d"
+    },
+    "HOUSE_OVERSIGHT_033184": {
+      "person": "mandelson",
+      "scans": [
+        "HOUSE_OVERSIGHT_033184"
+      ],
+      "digest": "537ff0c726c98476"
+    },
+    "DOJ-OGR-00015916": {
+      "person": "mitchell",
+      "scans": [
+        "DOJ-OGR-00015953",
+        "DOJ-OGR-00015916"
+      ],
+      "digest": "ebd6e0621098ea2c",
+      "kind": "Teterboro to Palm Beach · N908JE",
+      "legs": [
+        {
+          "number": 762,
+          "route": "PBI → TEB",
+          "status": "Adjacent",
+          "remarks": "September 25. JE and GM, with the separate notation at right."
+        },
+        {
+          "number": 763,
+          "route": "TEB → PBI",
+          "status": "Named",
+          "remarks": "September 28. JE, GM, George Mitchell and Heather Mitchell. The separate notation recurs."
+        },
+        {
+          "number": 764,
+          "route": "PBI → TEB",
+          "status": "Adjacent",
+          "remarks": "October 4. JE and Gene. The log supplies only a first name."
+        }
+      ],
+      "note": "The September heading applies to the 28th. October starts on the next line. The margin entry also appears on earlier flights 699–703 on page 35. The 2006 manifest below bears on the spelling and possible role, but cannot settle who crewed flight 763.",
+      "support": [
+        {
+          "doc": "DOJ · 662-RR",
+          "url": "https://www.justice.gov/ag/media/1391276/dl",
+          "page": 38,
+          "also": [
+            35
+          ]
+        }
+      ]
+    },
+    "HOUSE_OVERSIGHT_031578": {
+      "person": "modi",
+      "scans": [
+        "HOUSE_OVERSIGHT_031578",
+        "HOUSE_OVERSIGHT_031569"
+      ],
+      "digest": "5e45062d8152081a"
+    },
+    "HOUSE_OVERSIGHT_031579": {
+      "person": "modi",
+      "scans": [
+        "HOUSE_OVERSIGHT_031579",
+        "HOUSE_OVERSIGHT_031578",
+        "HOUSE_OVERSIGHT_031569"
+      ],
+      "digest": "51ff22e5d97fb58e"
+    },
+    "HOUSE_OVERSIGHT_022275": {
+      "person": "trump",
+      "scans": [
+        "HOUSE_OVERSIGHT_022275"
+      ],
+      "digest": "a7773bf64bf1b11b"
+    },
+    "HOUSE_OVERSIGHT_030519": {
+      "person": "trump",
+      "scans": [
+        "HOUSE_OVERSIGHT_030519"
+      ],
+      "digest": "667671019cea6b24"
+    },
+    "DOJ-OGR-00013542": {
+      "person": "wasserman",
+      "edition": "SDNY · 20 Cr. 330 · Doc. 757",
+      "page": 33,
+      "also": [
+        32,
+        39,
+        40
+      ],
+      "digest": "832f82b13c8a6b5c"
+    },
+    "DOJ-OGR-00014748": {
+      "person": "wexner",
+      "edition": "SDNY · 20 Cr. 330 · Doc. 779",
+      "page": 74,
+      "also": [
+        1
+      ],
+      "digest": "6eaa61b7463dfdf3"
+    },
+    "DOJ-OGR-00022656": {
+      "person": "wexner",
+      "edition": "DOJ · Maxwell interview · July 24",
+      "page": 63,
+      "also": [
+        64
+      ],
+      "digest": "a2c38b3d86db8f14"
+    },
+    "HOUSE_OVERSIGHT_022217": {
+      "person": "wexner",
+      "scans": [
+        "HOUSE_OVERSIGHT_022217",
+        "HOUSE_OVERSIGHT_022216"
+      ],
+      "digest": "cfd6ba486a6bd646"
+    },
+    "HOUSE_OVERSIGHT_017935": {
+      "person": "clinton",
+      "scans": [
+        "HOUSE_OVERSIGHT_017986",
+        "HOUSE_OVERSIGHT_017983",
+        "HOUSE_OVERSIGHT_017935"
+      ],
+      "digest": "2181c34e461ea407"
+    }
+  },
+  "related": {
+    "EFTA00214190": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00214190.pdf",
+    "EFTA02648910": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02648910.pdf",
+    "EFTA00285790": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00285790.pdf",
+    "EFTA01779183": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01779183.pdf",
+    "EFTA02518985": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02518985.pdf",
+    "EFTA02628004": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02628004.pdf",
+    "EFTA00687968": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00687968.pdf",
+    "EFTA01809527": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01809527.pdf",
+    "EFTA00373024": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00373024.pdf",
+    "EFTA02589873": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02589873.pdf",
+    "EFTA00781516": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00781516.pdf",
+    "EFTA01869703": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01869703.pdf",
+    "EFTA00579125": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579125.pdf",
+    "EFTA00748557": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00748557.pdf",
+    "EFTA00401486": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00401486.pdf",
+    "EFTA02146212": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146212.pdf",
+    "EFTA00959671": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00959671.pdf",
+    "EFTA01973535": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01973535.pdf",
+    "EFTA02240164": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02240164.pdf",
+    "EFTA02240098": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02240098.pdf",
+    "EFTA02601170": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601170.pdf",
+    "EFTA02604049": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02604049.pdf",
+    "EFTA00307015": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00307015.pdf",
+    "EFTA02151240": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02151240.pdf",
+    "EFTA02568733": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02568733.pdf",
+    "EFTA00474452": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00474452.pdf",
+    "EFTA00694620": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00694620.pdf",
+    "EFTA02186449": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02186449.pdf",
+    "EFTA00470468": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00470468.pdf",
+    "EFTA00470465": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00470465.pdf",
+    "EFTA02238612": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02238612.pdf",
+    "EFTA02193422": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02193422.pdf",
+    "EFTA00337681": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00337681.pdf",
+    "EFTA01191842": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01191842.pdf",
+    "EFTA00626257": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00626257.pdf",
+    "EFTA00383363": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00383363.pdf",
+    "EFTA01121301": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01121301.pdf",
+    "EFTA02569979": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02569979.pdf",
+    "EFTA00214768": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00214768.pdf",
+    "EFTA02164103": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02164103.pdf",
+    "EFTA00027860": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00027860.pdf",
+    "EFTA00015360": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00015360.pdf",
+    "EFTA02568504": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02568504.pdf",
+    "EFTA01975712": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01975712.pdf",
+    "EFTA02674477": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02674477.pdf",
+    "EFTA01955890": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01955890.pdf",
+    "EFTA00382502": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00382502.pdf",
+    "EFTA01037911": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01037911.pdf",
+    "EFTA01837768": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01837768.pdf",
+    "EFTA01129575": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01129575.pdf"
+  },
+  "scans": {
+    "HOUSE_OVERSIGHT_030603": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADKmmnKdtXluFm36V6F77hU/IMAGES/011/HOUSE_OVERSIGHT_030603.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030602",
+      "length": 4
+    },
+    "HOUSE_OVERSIGHT_030602": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AIrevDenMai7Q0CMCxwi3KM/IMAGES/011/HOUSE_OVERSIGHT_030602.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030602",
+      "length": 4
+    },
+    "HOUSE_OVERSIGHT_012035": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/APPqoWn_ixe8SaiYds3xelg/IMAGES/001/HOUSE_OVERSIGHT_012035.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_011908",
+      "length": 129
+    },
+    "HOUSE_OVERSIGHT_030590": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABJyj6T4xsQr-b0fP14LaJY/IMAGES/011/HOUSE_OVERSIGHT_030590.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030589",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_030589": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ADe2JyeFjTkcKOcGWlruefo/IMAGES/011/HOUSE_OVERSIGHT_030589.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030589",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_018038": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AFcUq0wuhdxAi5XNjn4kVPE/IMAGES/004/HOUSE_OVERSIGHT_018038.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_017935": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAnJStQi0Cxa_M5OjTqst78/IMAGES/004/HOUSE_OVERSIGHT_017935.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_029501": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOfDcxcTRymB4_mA3SOwKhk/IMAGES/010/HOUSE_OVERSIGHT_029501.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_029501",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_020822": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHxQDGfRrlw5D-eYlYFCjEU/IMAGES/006/HOUSE_OVERSIGHT_020822.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_020822",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_033184": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/ABxv3EglTDAgNfmuWX41idA/IMAGES/012/HOUSE_OVERSIGHT_033184.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_033184",
+      "length": 3
+    },
+    "DOJ-OGR-00015953": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ALr2-6V3wsjXrugkgH7bX7k/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015953.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015916": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ACfuNOoGnqbJyPB00I6R7TI/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015916.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "HOUSE_OVERSIGHT_031578": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AOzJBzNRF4N0M3sam3Vie9Y/IMAGES/011/HOUSE_OVERSIGHT_031578.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_031569": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAd_F4A3HB-BgQBxq6zT5iI/IMAGES/011/HOUSE_OVERSIGHT_031569.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_031579": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJDMfQi20wv6TdwdNreMnnI/IMAGES/011/HOUSE_OVERSIGHT_031579.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_031569",
+      "length": 22
+    },
+    "HOUSE_OVERSIGHT_022275": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AArwvXew5JcFwexxne8oJps/IMAGES/006/HOUSE_OVERSIGHT_022275.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022275",
+      "length": 2
+    },
+    "HOUSE_OVERSIGHT_030519": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AHru87FTkoanTTjSkU3BoyM/IMAGES/011/HOUSE_OVERSIGHT_030519.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_030519",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_022217": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJ97s74JahzAYknwc_uG7Zc/IMAGES/006/HOUSE_OVERSIGHT_022217.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022216",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_022216": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AJHmlexJGb5qNwUV9-6buzU/IMAGES/006/HOUSE_OVERSIGHT_022216.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_022216",
+      "length": 3
+    },
+    "HOUSE_OVERSIGHT_017986": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAB21oeb0pE8pYpPHzMQgnI/IMAGES/004/HOUSE_OVERSIGHT_017986.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "HOUSE_OVERSIGHT_017983": {
+      "url": "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/AAs_LobU6nk1a8NIMQmAa0I/IMAGES/004/HOUSE_OVERSIGHT_017983.jpg?rlkey=3s6ggcjihou9nt8srsn2qt1n7&dl=0",
+      "first": "HOUSE_OVERSIGHT_017935",
+      "length": 110
+    },
+    "DOJ-OGR-00015947": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/AKoO1QoL7RPLuxPcSRQO554/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015947.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015950": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/ABhD66FDaxwzPjBfiG2TAls/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015950.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    },
+    "DOJ-OGR-00015949": {
+      "url": "https://www.dropbox.com/scl/fo/98fthv8otekjk28lcrnc5/AIeD9-LWLkH95ZEWUWobC_U/Prod%2001_%2020250822/VOL00001/IMAGES/IMAGES006/DOJ-OGR-00015949.jpg?rlkey=m7p8e9omml96fgxl13kr2nuyt&dl=0",
+      "first": "DOJ-OGR-00015916",
+      "length": 118
+    }
+  },
+  "inquiry": {
+    "owner": "mitchell",
+    "id": "rome",
+    "tab": "Rome",
+    "heading": "Can the Rome trip be dated?",
+    "link_text": "Read the Rome flight and photograph review",
+    "links": [
+      "maxwell-travel",
+      "rome-aircraft",
+      "pope-photo-offer",
+      "levine-trade",
+      "geneva-photos",
+      "island-photos"
+    ],
+    "answer": "The aircraft records support a Rome stop on May 18–20, 2003. The visible entries name neither George nor Heather Mitchell. A 2001 email mentions a photograph with the pope. The records reviewed do not show that Philip Levine received it or that it was the picture displayed in Epstein’s home.",
+    "scope": "OWL checked indexed correspondence, manifests, schedules, photograph references, 1,034 records classified as flight logs and 3,438 classified as calendars. Catalogue counts include duplicates and misclassified pages. The email index returned no messages dated July 6–9, 2000 or June 25–26, 2001, and only two dated May 12–24, 2003. Neither of those two established the itinerary. The absence of an indexed message says little about travel. Redactions, handwritten entries, incomplete releases and travel by other means limit the comparison.",
+    "sections": [
+      {
+        "label": "July 24, 2025",
+        "title": "What Maxwell recalled",
+        "finding": "Maxwell first mentioned Italy and then Rome. Deputy Attorney General Todd Blanche supplied the four names in a follow-up question. Maxwell agreed that she recalled traveling with Epstein, George Mitchell and Heather Mitchell.",
+        "limit": "Asked why they went, Maxwell described a visit to the Vatican archives and a document about Henry VIII’s marriage. She did not specify the purpose of the journey, date it, identify a host or say that the four met the pope. See page 200, lines 3–20.",
+        "sources": [
+          "maxwell-travel"
+        ],
+        "chapter": [
+          "rome-dates",
+          "May 2003 evidence"
+        ]
+      },
+      {
+        "label": "May 2003",
+        "title": "The aircraft’s route",
+        "finding": "JEGE, Inc.’s 2003 Air Trip Analysis fills a gap in David Rodgers’s log. His pages 101 and 102 jump from trip 195 to 198 for the Boeing 727. The typed sheet supplies trips 196 and 197. Rodgers identified JE as Jeffrey Epstein and GM as Ghislaine Maxwell. Times are as printed, without adjustment for time zones.",
+        "limit": "The company labels its last column “Additional Passenger/Comments.” Redactions prevent a complete count. The records establish aircraft movements and recorded names. They do not show where anyone went after landing.",
+        "sources": [
+          {
+            "doc": "HOUSE_OVERSIGHT_006426",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+          },
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 101,
+            "also": [
+              102
+            ]
+          },
+          {
+            "doc": "Rodgers · Doc. 755",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+            "page": 124,
+            "also": [
+              125
+            ]
+          }
+        ],
+        "route": [
+          {
+            "number": 196,
+            "date": "2003-05-15",
+            "sector": "New York → Paris",
+            "codes": "JFK → LFPB",
+            "record": "The company records JE on the flight to Le Bourget. This row supplies no basis to place either Mitchell on board."
+          },
+          {
+            "number": 197,
+            "date": "2003-05-18",
+            "sector": "Paris → Rome",
+            "codes": "LFPB → LIRA",
+            "record": "2:36 p.m. to 4:15 p.m. The sheet lists JE, Ghislaine Maxwell and “Jean Lok Brunnel.” Some entries are obscured."
+          },
+          {
+            "number": 198,
+            "date": "2003-05-20",
+            "sector": "Rome → Madrid",
+            "codes": "LIRA → LEMD",
+            "record": "1:47 p.m. to 3:50 p.m. The sheet lists JE, Ghislaine Maxwell, “Jean Luk Brunnel,” one unnamed male and one unnamed female, with other text redacted."
+          },
+          {
+            "number": 199,
+            "date": "2003-05-21",
+            "sector": "Madrid → New York",
+            "codes": "LEMD → JFK",
+            "record": "JE and Jean Luc Brunel appear on both records. Maxwell and the Mitchells are not listed on this leg."
+          }
+        ]
+      },
+      {
+        "label": "Record conflict",
+        "title": "Why May 18 needs a qualification",
+        "finding": "The same sheet assigns May 18 to trip 189 from St. Thomas to São Paulo and to trip 197 from Paris to Rome. The Brazil entry sits between March 27 and April 5. Rodgers placed trip 189 under April 2 on page 100.",
+        "limit": "The Rome arrival fits the sequence between Paris and Madrid. It rests on the company sheet alone in this comparison. The May 20 departure from Rome appears in both records. Nothing establishes how the conflicting date arose.",
+        "sources": [
+          {
+            "doc": "HOUSE_OVERSIGHT_006426",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+          },
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 100,
+            "also": [
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Passenger comparison",
+        "title": "Who else appears",
+        "finding": "Rodgers wrote Jean Luc Brunel on trips 198 and 199. The route, trip numbers and following entry support reading the two spelling variants on the company sheet as Brunel. No record cited here places Brunel at the Vatican.",
+        "limit": "The log also appears to read AM and JK on trip 198. The documents give no reliable way to match those initials to the unnamed passengers. A separate boxed notation appears to read Pete Rathgeb. A February 2005 manifest lists that name under “Pilots” on another aircraft. His role in May 2003 remains unconfirmed.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 102
+          },
+          {
+            "doc": "HOUSE_OVERSIGHT_007926",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_007926.jpg"
+          },
+          {
+            "doc": "HOUSE_OVERSIGHT_005846",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_005846.jpg"
+          },
+          {
+            "doc": "Rodgers · Doc. 755",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+            "page": 122,
+            "also": [
+              124,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "label": "September 17–18, 2001",
+        "title": "Did Philip Levine receive the photograph?",
+        "finding": "Levine wrote about getting close to the pope. The next day, “G. Max” offered him a picture of the sender with the pope in exchange for one involving “Bill.” Levine wrote “Deal!” to the same display name.",
+        "limit": "The August 3 correspondence supports attributing “G. Max” to Ghislaine Maxwell. Levine’s reply does not identify an image or acknowledge delivery. The offer gives no date or place for the picture and mentions neither Epstein nor the Mitchells.",
+        "sources": [
+          "pope-photo-offer"
+        ],
+        "chapter": [
+          "levine",
+          "Levine correspondence"
+        ]
+      },
+      {
+        "label": "September 18 · 11:28:21",
+        "title": "The attachment field is blank",
+        "finding": "Two scans preserve a second email header below an unrelated message. Its date, time to the second, sender and recipient match the offer. In both copies, the line marked “X-Attachments” has no filename.",
+        "limit": "The matching details tie this header to the offer by inference. The two scans repeat the same evidence. A blank field cannot establish that no picture was ever sent, whether in that message or separately.",
+        "sources": [
+          {
+            "doc": "EFTA00581831",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581831.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580834",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580834.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334576",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334576.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "September 18 · 11:34:44",
+        "title": "The next picture concerns a helicopter",
+        "finding": "Six minutes and 23 seconds separate the two displayed “G. Max” times. The second message mentions a picture, then describes landing a helicopter in Santa Monica. Levine asks, “Where is the real pilot?” The reply quotes both the question and the landing account.",
+        "limit": "This is the clearest link between a picture and a response from Levine. It supports a conversation about flying. The released pages do not show what the picture depicted or whether a file arrived.",
+        "sources": [
+          "levine-trade"
+        ]
+      },
+      {
+        "label": "Reconstruction",
+        "title": "Why the quoted reply matters",
+        "finding": "The standalone pilot question displays 15:21:46 +0000. The quoted version shows 11:21 a.m. at −0400, consistent to the minute. Yet the response enclosing that question displays 12:00:23 +0000, earlier than the question on a common clock.",
+        "limit": "The quotation establishes which message Levine answered. The printed times alone cannot establish the order in which he received the two proposals. The later discussion of seats and luggage does not identify a papal portrait.",
+        "sources": [
+          {
+            "doc": "EFTA00580430",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580430.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581834",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581834.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581835",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581835.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581836",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581836.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Duplicate records",
+        "title": "Why seven hits count once",
+        "finding": "Six additional copies of the offer carry January 1, 4501 in the date field. The phrasing, parties and reference to a newspaper cutting recur across the copies. OWL treats them as versions of one message and uses the September 2001 header on EFTA00581831.",
+        "limit": "The year 4501 is unusable as a historical date. A separate offer to email pictures also carries that year and lacks a readable sender. It cannot independently date the picture.",
+        "sources": [
+          {
+            "doc": "EFTA00580119",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580119.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580429",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580429.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581265",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581265.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333941",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333941.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334233",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334233.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334865",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334865.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580426",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580426.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "January 21–22, 2002",
+        "title": "Two filenames belong to a later exchange",
+        "finding": "Two copies of an email header list max.jpg and max2.jpg. The inner header reads January 21, 2002 at 22:49:59. EFTA00582003 matches that second, sender and recipient. Its text asks about a sleeping partner. Levine subsequently praises photos and mentions Duchess.",
+        "limit": "This comparison shows that the same kind of header can preserve filenames. The January text does not identify the pope. Neither file is embedded in those pages, and Levine does not name either file.",
+        "sources": [
+          {
+            "doc": "EFTA00579391",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579391.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333240",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333240.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00582003",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582003.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580440",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580440.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "February–March 2002",
+        "title": "Other photo references",
+        "finding": "Two February 5 messages run from Levine to a recipient listed as “Ghislaine Maxell.” Each labels its attachment “unnamed.” A March message suggests sending a picture with the pope, but the visible addressing fields do not identify the parties.",
+        "limit": "The February messages run in the opposite direction from the proposed trade. The March wording is a suggestion. It cannot establish who sent or received a photograph.",
+        "sources": [
+          {
+            "doc": "EFTA00582465",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582465.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00582466",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582466.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00579656",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579656.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333482",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333482.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Attachment review",
+        "title": "What survives in the releases",
+        "finding": "OWL examined 42 PDFs covering the offers, replies, matching headers and helicopter discussion, including duplicate copies. Their 44 pages contain no visible photograph or embedded file. The wider check covered 161 PDFs and 165 pages in all.",
+        "limit": "A filename on the same page can belong to another message. In EFTA00580837 a new header starts after the Levine exchange. Its time and subject match EFTA00581840. The review cannot account for missing mail or images stored separately without a link to their parent message.",
+        "sources": [
+          {
+            "doc": "EFTA00580837",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580837.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333943",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333943.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581840",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581840.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Photographic record",
+        "title": "Can the house photograph be matched?",
+        "finding": "In a May 2016 deposition, a witness recalled a picture of Maxwell with the pope at the Palm Beach residence. TF1 identified an image of John Paul II, Epstein and Maxwell in DOJ file EFTA00000468 and traced the reported 2003 date to press coverage.",
+        "limit": "Maxwell’s 2001 offer does not say whether anyone else was in the picture. Without the offered image, a print number or a dated original, the records permit neither a visual match nor an exclusion. The offer predates the recorded May 2003 trip by about 20 months.",
+        "sources": [
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 1320-12",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.1320.12.pdf",
+            "page": 105,
+            "also": [
+              106
+            ]
+          },
+          {
+            "doc": "TF1 · File 468 review",
+            "url": "https://www.tf1info.fr/international/verif-affaire-jeffrey-epstein-ces-photos-du-pape-jean-paul-ii-du-couple-donald-trump-melania-et-de-bill-clinton-sont-elles-reelles-2414243.html"
+          },
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "house-photo",
+          "House photograph"
+        ]
+      },
+      {
+        "label": "June 21–22, 2018",
+        "title": "What did the sender actually describe?",
+        "finding": "The sender, “balerina Simona,” recalls a picture seen in Jeffrey’s home, referring to the pope by the transposed name “Paul John II.” She then describes Mass with Francis in Geneva. The email lists three JPEGs and three text files. Jeffrey’s reply says “great.”",
+        "limit": "The sender gives no caption for any attachment and names no residence. The reply does not say which part of the message it addresses. No recovered image ties this exchange to the framed photograph, the 2001 offer or the Mitchells.",
+        "sources": [
+          "geneva-photos",
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "geneva",
+          "2018 email and photos"
+        ]
+      },
+      {
+        "label": "Attribution",
+        "title": "Who used the display name?",
+        "finding": "Lithuanian public broadcaster LRT attributes two earlier exchanges to Simona Petreikė. The July 2009 discussion of a $1,031 airfare and an October 2009 offer to pay for French classes match the records below. Both use “balerina simona.”",
+        "limit": "That correspondence supports a possible identification. The June 2018 email and its reply give no surname. The records reviewed do not independently establish who operated the account in June 2018.",
+        "sources": [
+          {
+            "doc": "LRT · Earlier correspondence",
+            "url": "https://www.lrt.lt/naujienos/lietuvoje/2/2828449/surask-man-asistente-ka-atskleidzia-petreikes-ir-epsteino-susirasinejimai"
+          },
+          {
+            "doc": "EFTA01780535",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01780535.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00740670",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00740670.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Time comparison",
+        "title": "Why the date changes in the reply",
+        "finding": "The original header shows June 21 at 22:04:37 UTC. Swiss summer time adds two hours. That gives June 22 at 00:04:37 in Geneva, matching the reply’s quotation of the message at 12:04 a.m. to the minute.",
+        "limit": "The Holy See scheduled Mass at Palexpo for 17:30 on June 21 and published the homily. The timing fits the account. It does not establish the sender’s location or when any photograph was taken.",
+        "sources": [
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02573820",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Swiss time · METAS",
+            "url": "https://www.metas.admin.ch/en/swiss-time"
+          },
+          {
+            "doc": "Holy See · Geneva programme",
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/05/15/180515b.html"
+          },
+          {
+            "doc": "Holy See · Geneva Mass",
+            "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html"
+          }
+        ]
+      },
+      {
+        "label": "Attachment inventory",
+        "title": "Three filenames, no recovered images",
+        "finding": "Across 24 records and 47 pages, only the June email lists all three JPEG names together. OWL counted a name once per document, including duplicate records, after allowing for capitalization, spaces and line breaks.",
+        "limit": "The counts overlap. They measure references to filenames, not distinct pictures. The email also lists ATT00001.txt, ATT00002.txt and ATT00003.txt. The scans contain no extractable copy of any of the six files.",
+        "sources": [
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1
+          }
+        ],
+        "attachments": [
+          {
+            "name": "IMG_8452.jpg",
+            "count": 11,
+            "context": "Main dock"
+          },
+          {
+            "name": "IMG_8474.jpg",
+            "count": 12,
+            "context": "Main dock"
+          },
+          {
+            "name": "IMG_8508.JPG",
+            "count": 5,
+            "context": "Library work"
+          }
+        ]
+      },
+      {
+        "label": "July 31, 2018",
+        "title": "The same names recur in property emails",
+        "finding": "A different sender lists IMG_8452.JPG and IMG_8474.JPG among photographs of the main dock. Three messages about reorganizing a library and replacing rusted strips list IMG_8508.JPG. The message headers place all of these lists on July 31.",
+        "limit": "The later records give the filenames a different context. No common file identifier or image data establishes that any July item was the corresponding June attachment. The filenames cannot tell us what Simona sent.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Duplicate records",
+        "title": "Why one search misses an underscore",
+        "finding": "OWL compared three public copies of each page. For each record, the PDFs differed in file size but produced identical page images at 120 dpi. One searchable text layer reads “IMG 8508.JPG” where the visible page shows “IMG_8508.JPG.”",
+        "limit": "Each PDF contains one image of the printed email and no embedded attachment. The matching scans represent one message and one reply. They supply no photograph for a visual comparison with the frame.",
+        "sources": [
+          {
+            "doc": "Epstein Data · EFTA00966454",
+            "url": "https://epstein-data.com/pdf/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Roll Call · EFTA00966454",
+            "url": "https://media-cdn.rollcall.com/epstein-files/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Kino · EFTA00966454",
+            "url": "https://assets.getkino.com/documents/EFTA00966454.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Epstein Data · EFTA02573820",
+            "url": "https://epstein-data.com/pdf/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Roll Call · EFTA02573820",
+            "url": "https://media-cdn.rollcall.com/epstein-files/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Kino · EFTA02573820",
+            "url": "https://assets.getkino.com/documents/EFTA02573820.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Scope of review",
+        "title": "Which messages belong together?",
+        "finding": "The reply repeats the subject and display name and quotes a matching time. Two other June 22 records under that name concern scheduling. One forwards a scheduling message to Epstein. Neither quotes the photograph account or lists these images.",
+        "limit": "OWL checked the indexed text, the released scans and available attachment and image indexes. No file could be linked to the June email for comparison. The original message with its attachments or a reliable file link would resolve what the scans omit.",
+        "sources": [
+          {
+            "doc": "EFTA02573820",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573820.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00922932",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00922932.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00477002",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00477002.pdf",
+            "page": 1
+          },
+          {
+            "doc": "DOJ · Search limitations",
+            "url": "https://www.justice.gov/epstein"
+          }
+        ]
+      },
+      {
+        "label": "July 31, 2018 · Sender",
+        "title": "Who sent the island photo lists?",
+        "finding": "The five records name Cashkim Bussue as sender and include Jeffrey Epstein among the recipients. Two carry the subject “LSJ Main Dock.” The other three concern reorganizing a library and replacing rusted strips. They do not name a photographer.",
+        "limit": "These are records of property correspondence. The headers establish neither who took the pictures nor where each was taken. No record cited here places George Mitchell in this correspondence.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "island-photos",
+          "Island photo lists"
+        ]
+      },
+      {
+        "label": "Main dock · Two records",
+        "title": "Which dock filenames recur?",
+        "finding": "The Data Set 9 record displays 19:39:02 UTC and lists 21 names from IMG_8452.JPG through IMG_8474.JPG, with gaps at 8454 and 8469. The Data Set 11 record displays 7:38 p.m. and has 19 readable numbers. Both include 8452 and 8474, the first two JPEG numbers in the June message.",
+        "limit": "The second text also lacks readable entries for 8453 and 8472. The time and text differences do not establish two independent sends or the deletion of any files.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00966454",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00966454.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Library · Three records",
+        "title": "Where does IMG_8508.JPG appear?",
+        "finding": "The 7:47 and 7:52 p.m. records each list 25 consecutive numbers, 8504 through 8528. In each, 8508 is fifth. The 8:43 p.m. text yields 23 readable numbers, including 8508. It lacks legible entries for 8505 and 8513. Times follow the printed headers.",
+        "limit": "The first two lists have the same order but different link text at every position. Some links are garbled in the release. Neither the links nor the two tasks named in the subject establish what 8508 depicts.",
+        "sources": [
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Comparison · Adjacent numbers",
+        "title": "What comes immediately before and after?",
+        "finding": "A plant bed wall update ends at 8503. The two complete library and rusted strip lists run from 8504 to 8528. The gym bathroom floor update begins at 8529. All carry Bussue’s name and the same date. The bathroom message displays 7:36 p.m. and the wall message 8:03 p.m.",
+        "limit": "Sorting by number places the library lists between two other maintenance jobs. Sorting by the displayed times reverses those outer entries. Neither order establishes when the pictures were taken, a route through the property or a common camera.",
+        "sources": [
+          {
+            "doc": "EFTA02600506",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600506.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02599993",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02599993.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "August 1, 2018 · Reply",
+        "title": "What does a reply tied to a filename look like?",
+        "finding": "Two July 31 flagpole and pool updates list IMG_8566.JPG. On August 1, Epstein’s message with the subject “???” names that file as an inline image. A reply quoting the filename describes a conduit pit by the flagpole cabana, open for checks on electrical and fiber lines. The parallel record names Brice Gordon as the respondent. Epstein answered “ok.”",
+        "limit": "The reply supplies a description for 8566 in the August exchange. It does not authenticate a July file as the same image. OWL found no comparable reply describing 8508 in the library correspondence.",
+        "sources": [
+          {
+            "doc": "EFTA02600400",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600400.pdf",
+            "page": 2
+          },
+          {
+            "doc": "EFTA02601199",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601199.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004392",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004392.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004444",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004444.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600722",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600722.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA01004450",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004450.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600975",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600975.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Examination of copies",
+        "title": "Is the framed photograph visible in the library?",
+        "finding": "OWL compared three public copies of each of the five records. For each record, all three copies reproduced the same scanned pages. None contained an embedded photograph or a working PDF attachment. Fifteen readable file references tested without signing in returned errors. None yielded an image for comparison.",
+        "limit": "The scans cannot establish whether the framed photograph was in the library. A failed link does not establish deletion. A dated room view or an original image reliably tied to one of these messages would permit a visual comparison.",
+        "sources": [
+          {
+            "doc": "EFTA01004333",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01004333.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600027",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600027.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02600177",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600177.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02600237",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600237.pdf",
+            "page": 1,
+            "also": [
+              2
+            ]
+          },
+          {
+            "doc": "EFTA02601546",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02601546.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00000468",
+            "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000468.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Through August 31, 2001",
+        "title": "Was there an earlier Rome flight?",
+        "finding": "OWL reviewed the departure and arrival columns on pages 1–86 of the pilot log through the August 2001 entries and compared the flight table filed in Giuffre v. Maxwell. No leg could be verified to or from Rome before September 2001.",
+        "limit": "The search included Rome, Roma, Fiumicino, Ciampino, LIRF, LIRA, FCO and CIA. Some handwriting is faint. A pilot log records aircraft movements and cannot establish every passenger’s whereabouts between flights.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 1,
+            "also": [
+              75,
+              84,
+              85,
+              86
+            ]
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 22,
+            "also": [
+              27
+            ]
+          },
+          {
+            "doc": "ENAV · Italian airports",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          }
+        ],
+        "chapter": [
+          "early-flights",
+          "Earlier flights"
+        ]
+      },
+      {
+        "label": "July 6–9, 2000",
+        "title": "Paris to Olbia, then Marrakech",
+        "finding": "Flights 1360 and 1361 place the aircraft at Olbia in Sardinia. The pilot entered JE and GM on both legs. Rows 195 and 196 of the civil exhibit identify Jeffrey Epstein and Ghislaine Maxwell. The inbound flight came from Paris on July 6. The outbound flight left for Marrakech on July 9.",
+        "limit": "The court table interprets the pilot’s log. It is not a second passenger manifest. The Holy See’s public notices for those days do not name the pair. No reviewed record connects the interval at Olbia to onward travel to Rome or a papal audience.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 75
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 22
+          },
+          {
+            "doc": "ENAV · Olbia",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          },
+          {
+            "doc": "Holy See · July calendar",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07.html"
+          },
+          {
+            "doc": "July 7 · Audiences",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/07/0432.pdf",
+            "page": 1
+          },
+          {
+            "doc": "July 8 · Audiences",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/08/0433.pdf",
+            "page": 1
+          },
+          {
+            "doc": "July 9 · Rome",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/07/09/0434/01566.html"
+          }
+        ]
+      },
+      {
+        "label": "June 25–26, 2001",
+        "title": "Milan or Marseille?",
+        "finding": "The handwritten destination for flight 1520 from Nice reads LIML, Milan Linate. The next line starts flight 1521 at LFML, Marseille. The court table gives Marseille as the destination on June 25 and the origin of the Paris flight on June 26.",
+        "limit": "The table lists Epstein, Maxwell and an unnamed passenger on flight 1520. It does not explain the change in airport code. Neither reading places the aircraft in Rome. The discrepancy alone cannot establish an additional flight.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 84
+          },
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 153-2",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.153.2.pdf",
+            "page": 27
+          },
+          {
+            "doc": "ENAV · Milan Linate",
+            "url": "https://www.enav.it/en/people/looking-up/enav-sites"
+          },
+          {
+            "doc": "French aviation authority · Codes",
+            "url": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/FRANCE/AIRAC-2026-11-26/pdf/FR-GEN-2.4-fr-FR.pdf",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "label": "Independent date check",
+        "title": "John Paul II was in Ukraine",
+        "finding": "The Holy See’s itinerary covers June 23–27, 2001. The published homilies place John Paul II in Kyiv on June 25 and Lviv on June 26. Those are the two dates implicated by the Milan and Marseille entries.",
+        "limit": "The papal itinerary rules out a meeting with John Paul II in Rome on those two days. It leaves other dates open. Maxwell’s later account of visiting the Vatican with the Mitchells describes viewing a document and does not say they met the pope.",
+        "sources": [
+          {
+            "doc": "Holy See · Ukraine itinerary",
+            "url": "https://www.vatican.va/news_services/press/servizio/documents/viaggi/0094ucra/viaggi_santo_padre_0094ucra_itinerario_en.html"
+          },
+          {
+            "doc": "June 25 · Kyiv",
+            "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2001/documents/hf_jp-ii_hom_20010625_ucraina.html"
+          },
+          {
+            "doc": "June 26 · Lviv",
+            "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2001/documents/hf_jp-ii_hom_20010626_ucraina-beat.html"
+          },
+          "maxwell-travel"
+        ]
+      },
+      {
+        "label": "Holy See bulletins",
+        "title": "The Vatican calendar",
+        "finding": "The May 18 canonization began at 10 a.m., before the company’s 4:15 p.m. arrival entry. The May 19 audience list names Poland’s president with his wife and entourage, and groups of pilgrims attending the canonizations. The May 20 bulletin gives a calendar for June.",
+        "limit": "None of these notices identifies the four travelers. The notices are not exhaustive visitor registers. They cannot exclude a private visit or establish that the party attended an event.",
+        "sources": [
+          {
+            "doc": "Holy See · No. 0260",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/18/0260.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Holy See · No. 0262",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/19/0262.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Holy See · No. 0264",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/20/0264.pdf",
+            "page": 1
+          }
+        ],
+        "chapter": [
+          "vatican",
+          "Vatican records"
+        ]
+      },
+      {
+        "label": "Archive catalogue",
+        "title": "The Henry VIII document",
+        "finding": "The Vatican Apostolic Archive describes a surviving appeal to Clement VII dated July 13, 1530. English lords sought the annulment of Henry VIII’s marriage. The archive also describes a facsimile.",
+        "limit": "The subject resembles Maxwell’s description. The signatories were English lords. The interview supplies no catalogue number, so the item she remembered cannot be identified as this document, an original or a reproduction.",
+        "sources": [
+          {
+            "doc": "Vatican Apostolic Archive · Causa Anglica",
+            "url": "https://www.archivioapostolicovaticano.va/content/aav/en/attivita/ricerca-e-conservazione/progetti/edizioni-di-fonti/exemplaria-praetiosa.html"
+          },
+          {
+            "doc": "DOJ · July 24 interview",
+            "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf",
+            "page": 200
+          }
+        ]
+      },
+      {
+        "label": "Other dates tested",
+        "title": "Later Rome references",
+        "finding": "A February 2011 email estimates flight times via Rome as part of a proposed itinerary. In September 2015 a pilot asked about arranging a Rome stop. The subsequent office message reports that Epstein declined it.",
+        "limit": "One calendar page mentions the film To Rome With Love and separately names David Mitchell. It concerns neither a flight to Rome nor Senator George Mitchell. These references do not supply the missing date.",
+        "sources": [
+          {
+            "doc": "EFTA01797689",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01797689.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02072997",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02072997.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00411232",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00411232.pdf",
+            "page": 3
+          }
+        ]
+      }
+    ]
+  }
+}

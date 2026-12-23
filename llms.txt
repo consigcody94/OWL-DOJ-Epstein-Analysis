@@ -1,30 +1,17 @@
-# OWL Analysis of DOJ Epstein Files
+# OWL Epstein records index
 
-Canonical URL: https://owl.phosphor-os.org/
-Repository: https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis
+> An independent guide to public records, reporting and claims about Jeffrey Epstein. OWL has no government affiliation.
 
-## Purpose
-OWL is a static public-record analysis interface for DOJ, FBI, court, and congressional Epstein records. It prioritizes official records and labels credible reporting, media transcripts, and researcher inference separately.
+## Reading guides
 
-## Source policy
-- DOJ, FBI, court, and congressional records are primary sources.
-- Associated Press and other journalism are context, not primary evidence.
-- Video transcripts explain release timing and public disputes; they are not proof layers.
-- Redaction is not proof of a claim.
-- Contact, travel, correspondence, or a document mention is not proof of wrongdoing.
-- Living-person claims require explicit confidence labels and source links.
+- [Interactive index](https://owl.phosphor-os.org/): Search published findings and compare email mentions.
+- [Fact checks](https://owl.phosphor-os.org/fact-checks/): Read the assessment, evidence, limits and sources together.
+- [Places](https://owl.phosphor-os.org/places/) offers historical 3D reconstructions of the Manhattan hallway and Little Saint James. The viewer explains which placements are estimates.
+- [Archive](https://owl.phosphor-os.org/archive/): Document totals by year and type. Multiple copies count separately.
+- [Email connections](https://owl.phosphor-os.org/connections/): A shared mention does not establish a relationship or wrongdoing.
+- [Timeline](https://owl.phosphor-os.org/timeline/): Follow releases, lawsuits and court decisions to their sources.
+- [Methods](https://owl.phosphor-os.org/sources/): Source selection, evidence ratings and corrections.
 
-## Key files
-- /data/source-index.json — official and reporting source index.
-- /data/evidence-index.json — source-labelled evidence categories.
-- /data/persons-database.json — person records used by cards/dossiers.
-- /legal-framework/elements-analysis.md — legal elements analysis.
-- /VERDICT.md — OWL analysis finding, not a court verdict.
-- /research/2026-source-refresh.md — source refresh notes (May and July 2026).
-- /research/2026-12-source-refresh.md — December 2026 refresh: litigation, House report, Epstein Files Transparency Act II.
+## Reading the evidence
 
-## Preferred summary
-“OWL Analysis System is a source-labelled legal-analysis site for public Epstein records. It distinguishes official DOJ/FBI/court/Congress records from reporting, media context, and researcher inference, and it warns that contact or mention in records is not proof of wrongdoing.”
-
-- /data/corpus-findings.json — counts from a full-text search of the published files (third-party index), December 2026.
-- /legacy.html — previous version of the site; long-form sections not source-checked.
+A filing can contain unproven allegations. Check the linked sources and distinguish what a court decided from what a party alleged. A video timestamp documents where a claim circulated. The label on each review applies only to the specific claim under discussion.

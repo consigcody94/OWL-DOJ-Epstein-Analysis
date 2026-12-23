@@ -1,4 +1,9 @@
+import { prepareFile } from './cases.js?v=20261223a';
 // OWL records index: renders people, timeline, sources and document findings from /data.
+import { initExplorer, initConnections } from './explore.js?v=20261223b';
+import { initArchive, initPalette } from './archive.js?v=20261222h';
+import { initClaims } from './claims.js?v=20261222h';
+import { initOverview } from './overview.js?v=20261222h';
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -33,13 +38,7 @@ const portrait = (p, eager) => {
   img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
   return img;
 };
-const statusTag = (p) => {
-  if (p.tags.includes('convicted')) return el('span', { class: 'tag court', text: `Convicted, ${p.sentence || 'sentenced'}` });
-  if (/deceased/i.test(p.status)) return el('span', { class: 'tag died', text: 'Deceased' });
-  return null;
-};
-
-let PEOPLE = [], group = 'all', query = '', FIND = null;
+let PEOPLE = [], group = 'all', query = '', FIND = null, READS = null;
 
 function renderPeople() {
   const test = GROUPS.find((g) => g[0] === group)[2];
@@ -47,47 +46,88 @@ function renderPeople() {
   const list = PEOPLE.filter((p) => test(p) && (!q || `${p.name} ${p.role}`.toLowerCase().includes(q)));
   const grid = $('#people-grid');
   grid.replaceChildren(...list.map((p, i) => el('li', {},
-    el('button', { class: 'person', type: 'button', 'data-id': p.id, 'aria-haspopup': 'dialog' },
+    el('a', { class: 'person', href: filePath(p.id), 'data-id': p.id, 'aria-haspopup': 'dialog' },
       el('div', { class: 'frame' }, portrait(p, i < 6)),
-      el('b', { text: p.name }), el('small', { text: p.role }), statusTag(p)))));
+      el('b', { text: p.name }), el('small', { text: 'Open file ' + String(PEOPLE.indexOf(p) + 1).padStart(2, '0') + ' ↗' })))));
   if (!list.length) grid.append(el('li', { class: 'empty', text: 'No one matches. Clear the search or choose Everyone.' }));
 }
 
-function section(title, kids) { return kids && kids.length ? [el('h3', { text: title }), ...kids] : []; }
-function listOf(items) { return [el('ul', {}, items.map((t) => el('li', { text: typeof t === 'string' ? t : JSON.stringify(t) })))]; }
-
-function openDossier(id) {
-  const p = PEOPLE.find((x) => x.id === id); if (!p) return;
+// One checked finding: what it is, what it says, the quote, and the DOJ original.
+const docLink = (id, url) => (safeUrl(url) ? el('a', { class: 'id', href: url, rel: 'noopener', text: id }) : el('span', { class: 'id', text: id }));
+function readItem(i) {
+  const who = [i.from && `From ${i.from}`, i.to && `to ${i.to}`].filter(Boolean).join(' ');
+  return el('article', { class: 'read' },
+    el('p', { class: 'read-meta' }, el('time', { text: i.date || 'No date shown' }), ` ${i.kind || 'document'}`, who ? `. ${who.charAt(0).toUpperCase()}${who.slice(1)}` : ''),
+    el('p', { text: i.summary }),
+    i.quote ? el('blockquote', { text: `“${i.quote}”` }) : null,
+    i.note ? el('p', { class: 'read-note', text: i.note }) : null,
+    el('p', { class: 'read-doc' }, docLink(i.citation || i.doc, i.url),
+      ...(i.pointers || []).map(ref => [' · ', docLink(ref.label, ref.url)])));
+}
+function readsBody(r) {
+  const n = r.items.length;
+  return [
+    r.overview ? el('p', { text: r.overview }) : null,
+    el('p', { class: 'asof', text: `${n} finding${n === 1 ? '' : 's'} from a sample of ${r.docs_read} documents. OWL used AI to prepare the summaries and software to compare each excerpt with the scanned text. The sample may omit relevant material.${r.held ? ` ${r.held} more ${r.held === 1 ? 'is' : 'are'} held for human review.` : ''}` }),
+    ...r.items.map(readItem),
+    r.caveats ? el('p', { class: 'read-note', text: `Scope of the sample. ${r.caveats}` }) : null,
+  ].filter(Boolean);
+}
+function showDialog(...kids) {
   const d = $('#dossier');
-  const quotes = (p.key_evidence || []).map((q) => el('blockquote', {}, el('div', { text: `“${q.quote}”` }),
-    el('footer', {}, q.source || '', q.document_id ? el('span', { class: 'id', text: `  ${q.document_id}` }) : null)));
-  const docs = (p.key_documents || []).map((k) => el('li', {}, el('span', { class: 'id', text: k.id }), ` ${k.title || ''}`));
-  const c = FIND && FIND.people && FIND.people[p.id];
-  const corpus = c ? [el('p', {}, `${c.documents.toLocaleString('en-US')} documents in the published files contain this name in machine-read text`, c.pages ? ` (${c.pages.toLocaleString('en-US')} pages).` : '.', ' A count of mentions says nothing about conduct.'),
-    c.share_2009_on != null ? el('p', { text: `Of ${c.dated_emails.toLocaleString('en-US')} dated emails that mention the name, ${c.share_2009_on}% are from 2009 or later, most of them in ${c.peak_year}. The published email record itself mostly begins in 2009.` }) : null,
-    c.samples && c.samples.length ? el('p', {}, 'Documents with the most mentions (not reviewed by OWL): ', ...c.samples.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'id', text: s })])) : null] : [];
-  const caution = p.tags.includes('convicted') ? null
-    : el('p', { class: 'caution', text: p.tags.includes('principal')
-        ? 'Epstein died before his 2019 federal charges were tried. The 2008 Florida plea is his only conviction.'
-        : 'Not charged with a crime in connection with Epstein unless stated here. Appearing in records, contact lists or reporting is not evidence of wrongdoing.' });
-  d.replaceChildren(
-    el('button', { class: 'close', type: 'button', text: 'Close' }),
-    el('div', { class: 'dos' },
-      el('div', {}, el('div', { class: 'frame' }, portrait(p, true)),
-        p.photo ? el('p', { class: 'credit' }, 'Photo: ', safeUrl(p.photo_source) ? el('a', { href: p.photo_source, rel: 'noopener', text: 'Wikimedia Commons' }) : 'Wikimedia Commons') : el('p', { class: 'credit', text: 'No freely licensed photo found.' })),
-      el('div', {},
-        el('h2', { id: 'dos-name', text: p.name }),
-        el('p', { class: 'role', text: [p.role, /deceased/i.test(p.status) ? 'Deceased' : p.status].filter(Boolean).join(', ') }),
-        statusTag(p), caution,
-        ...section('Convicted of', p.charges_convicted && listOf(p.charges_convicted)),
-        ...section('Role described in court records', p.role_in_enterprise && listOf(p.role_in_enterprise)),
-        ...section('What the records and reporting say', (p['2026_revelations'] || p.key_facts) && listOf(p['2026_revelations'] || p.key_facts)),
-        ...section('Context', [p.context, p.notes].filter(Boolean).map((t) => el('p', { text: t }))),
-        ...section('Quoted in the record', quotes),
-        ...section('Key documents', docs.length ? [el('ul', {}, docs)] : null),
-        ...section('In the published files', corpus.filter(Boolean)))));
+  d.classList.toggle('case-view', kids[0]?.classList.contains('case-file') || false);
+  d.replaceChildren(el('button', { class: 'close', type: 'button', text: 'Close' }), ...kids);
   $('.close', d).addEventListener('click', () => d.close());
-  d.showModal(); d.scrollTop = 0;
+  if (!d.open) d.showModal();
+  d.scrollTop = 0;
+}
+function openTopic(id) {
+  const t = READS && READS.topics.find((x) => x.id === id); if (!t) return;
+  showDialog(el('div', { class: 'dos dos-topic' }, el('div', {}, el('h2', { id: 'dos-name', text: t.title }), ...readsBody(t))));
+}
+function openFinding(i) {
+  showDialog(el('div', { class: 'dos dos-topic' }, el('div', {}, el('h2', { id: 'dos-name', text: 'Finding' }), readItem(i),
+    el('p', { class: 'chips' }, i.tags.map((t) => {
+      const b = el('button', { type: 'button', class: 'chip', text: t.label });
+      b.addEventListener('click', () => (t.type === 'person' ? openDossier(t.id) : openTopic(t.id)));
+      return b;
+    })))));
+}
+function renderTopics() {
+  if (!READS || !READS.topics.length) return;
+  $('#topics').hidden = false;
+  $('#topics-method').textContent = READS.method;
+  $('#topic-grid').replaceChildren(...READS.topics.map((t) => el('article', { class: 'finding' },
+    el('h3', { text: t.title }), el('p', { class: 'docs', text: `${t.docs_read} documents read${t.held ? `, ${t.held} finding${t.held === 1 ? '' : 's'} held for human review` : ''}` }),
+    t.overview ? el('p', { text: t.overview }) : null,
+    el('button', { type: 'button', 'data-topic': t.id, 'aria-haspopup': 'dialog', 'aria-label': `Read ${t.items.length} findings: ${t.title}`, text: `Read ${t.items.length} findings` }))));
+  $('#topic-grid').addEventListener('click', (e) => { const b = e.target.closest('[data-topic]'); if (b) openTopic(b.dataset.topic); });
+}
+
+const filePath = id => '/people/' + id.replaceAll('_', '-') + '/';
+async function openDossier(id) {
+  const p = PEOPLE.find(x => x.id === id);
+  if (!p) return;
+  history.replaceState(null, '', '#person-' + id);
+  const d = $('#dossier');
+  const pending = el('p', { class: 'cf-loading', id: 'dos-name', role: 'status', text: 'Opening file for ' + p.name + '…' });
+  showDialog(pending);
+  const current = () => d.open && pending.isConnected;
+  try {
+    const response = await fetch(filePath(id));
+    if (!response.ok || response.redirected) throw new Error('File unavailable');
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const file = page.querySelector('main > .case-file');
+    if (!file || file.dataset.person !== id) throw new Error('File mismatch');
+    if (!current()) return;
+    const copy = document.importNode(file, true);
+    prepareFile(copy, true);
+    d.classList.add('case-view');
+    pending.replaceWith(copy);
+    d.scrollTop = 0;
+  } catch {
+    if (current()) pending.replaceChildren('Quick view unavailable. ', el('a', { href: filePath(id), text: 'Open the full case file' }));
+  }
 }
 
 function renderLedger(s) {
@@ -102,9 +142,11 @@ function renderLedger(s) {
   const more = $('#ledger-more');
   if (rows.length > 12) { more.hidden = false; more.addEventListener('click', () => { rows.forEach((r) => (r.hidden = false)); more.hidden = true; }); }
   const item = (x, sub) => el('li', {}, safeUrl(x.url) ? el('a', { href: x.url, rel: 'noopener', text: x.title }) : x.title, el('small', { text: sub }));
-  $('#src-official').replaceChildren(...s.official_sources.map((x) => item(x, x.agency || x.source_type || '')));
+  const official = s.official_sources.filter(x => safeUrl(x.url) && new URL(x.url).hostname.endsWith('.gov'));
+  const thirdParty = [...s.official_sources.filter(x => !official.includes(x)), ...(s.external_sources || [])];
+  $('#src-official').replaceChildren(...official.map((x) => item(x, x.agency || x.source_type || '')));
   $('#src-reporting').replaceChildren(...s.credible_reporting.map((x) => item(x, [x.outlet, x.published].filter(Boolean).join(', '))));
-  $('#src-external').replaceChildren(...(s.external_sources || []).map((x) => item(x, x.main_caution || x.source_type || '')));
+  $('#src-external').replaceChildren(...thirdParty.map((x) => item(x, x.main_caution || x.source_type || '')));
 }
 
 function renderFindings(f) {
@@ -119,27 +161,57 @@ function renderFindings(f) {
   if (f.people) {
     const rows = PEOPLE.filter((p) => f.people[p.id]).sort((a, b) => f.people[b.id].documents - f.people[a.id].documents);
     const t = $('#counts'); t.hidden = false;
-    t.replaceChildren(el('caption', { class: 'asof', text: 'How often each tracked name appears in the machine-read text. Mentions measure paperwork, not conduct.' }),
+    t.replaceChildren(el('caption', { class: 'asof', text: 'The table reports indexed documents and pages containing each search term. A match alone supports no inference about conduct.' }),
       el('thead', {}, el('tr', {}, el('th', { text: 'Name' }), el('th', { text: 'Documents' }), el('th', { text: 'Pages' }), el('th', { text: 'Search used' }))),
       el('tbody', {}, rows.map((p) => { const c = f.people[p.id]; return el('tr', {}, el('td', { text: p.name }), el('td', { class: 'n', text: c.documents.toLocaleString('en-US') }), el('td', { class: 'n', text: (c.pages ?? '').toLocaleString('en-US') }), el('td', { class: 'id', text: c.query || '' })); })));
   }
 }
 
 async function main() {
-  const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json')]);
-  FIND = await getJSON('data/corpus-findings.json').catch(() => null);
+  const [pd, si] = await Promise.all([getJSON('data/persons-database.json'), getJSON('data/source-index.json?v=20261222h')]);
+  [FIND, READS] = await Promise.all(['data/corpus-findings.json?v=20261222h', 'data/document-reads.json?v=20261223c'].map((u) => getJSON(u).catch(() => null)));
   PEOPLE = pd.persons;
   const filters = $('#filters');
   filters.append(...GROUPS.map(([id, label, test]) => el('button', { type: 'button', 'data-g': id, 'aria-pressed': String(id === group), text: `${label} ${PEOPLE.filter(test).length}` })),
     el('input', { type: 'search', placeholder: 'Search by name or role', 'aria-label': 'Search people' }));
   filters.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; group = b.dataset.g; filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderPeople(); });
   $('input', filters).addEventListener('input', (e) => { query = e.target.value; renderPeople(); });
-  $('#people-grid').addEventListener('click', (e) => { const b = e.target.closest('.person'); if (b) openDossier(b.dataset.id); });
+  $('#people-grid').addEventListener('click', e => {
+    const b = e.target.closest('.person');
+    if (!b || e.ctrlKey || e.shiftKey || e.metaKey || e.altKey) return;
+    e.preventDefault();
+    openDossier(b.dataset.id);
+  });
   $('#dossier').addEventListener('click', (e) => { if (e.target.id === 'dossier') e.target.close(); });
+  $('#dossier').addEventListener('close', () => { if (location.hash.startsWith('#person-')) history.replaceState(null, '', location.pathname + location.search); });
   renderPeople();
   const missing = PEOPLE.filter((p) => !p.photo).length;
-  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} people have no portrait because no freely licensed photo of them exists. Most are private individuals.`; }
+  if (missing) { const n = $('#nophoto-note'); n.hidden = false; n.textContent = `${missing} profiles omit portraits because OWL could not locate a freely licensed photograph.`; }
   renderLedger(si);
   renderFindings(FIND);
+  renderTopics();
+  const [NET, CLAIMS, ARCHIVE, MILESTONES] = await Promise.all(['network', 'claims', 'archive', 'milestones'].map((n) => `data/${n}.json?v=20261222h`).map((u) => getJSON(u).catch(() => null)));
+  const ctx = { $, el, PEOPLE, READS, NET, CLAIMS, ARCHIVE, MILESTONES, readItem, docLink, safeUrl, openDossier, openTopic, openFinding };
+  const explorer = initExplorer(ctx);
+  initArchive(ctx, explorer);
+  const focusPair = initConnections(ctx, explorer);
+  const filterClaims = initClaims(ctx);
+  initOverview(ctx, explorer, filterClaims);
+  initPalette(ctx, explorer);
+  if (NET) {
+    import('./globe.js?v=20261222h').then(({ initGlobe }) => initGlobe(ctx, focusPair)).catch(e => {
+      console.warn('Network preview unavailable', e);
+      $('#globe').hidden = true;
+    });
+  } else $('#globe').hidden = true;
+  // Shared links: #person-gates opens that dossier.
+  const openShared = () => { if (location.hash.startsWith('#person-')) openDossier(location.hash.slice(8)); };
+  window.addEventListener('hashchange', openShared);
+  openShared();
+  // A section can be hidden while the initial data loads on a direct visit.
+  const entry = document.getElementById(location.hash.slice(1));
+  if (entry?.matches('main > section:not([hidden]), #compare') && !window.scrollY) {
+    entry.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }
 }
-main().catch((e) => { console.error(e); $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });
+main().catch((e) => { console.error(e); $('#load-error').hidden = false; $('#load-error').textContent = 'The index failed to load. Try reloading the page.'; $('#people-grid').append(el('li', { class: 'empty', text: 'The data did not load. Reload the page to try again.' })); });

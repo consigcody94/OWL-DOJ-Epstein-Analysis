@@ -3,77 +3,245 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OWL | Epstein records index</title>
-<meta name="description" content="A source-labelled index of the Epstein records: what DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
-<meta name="theme-color" content="#eef0f2">
-<link rel="icon" type="image/svg+xml" href="assets/owl-metal-logo.svg">
+<title>Jeffrey Epstein Files Archive and Fact Checks | OWL</title>
+<meta name="description" content="Search 1,416,707 indexed Epstein records and examine 43 claims in light of court decisions, public filings, flight logs and correspondence.">
+<link rel="canonical" href="https://owl.phosphor-os.org/">
+<meta name="theme-color" content="#0b162b">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/jpeg" href="/assets/owl-civic-seal.jpg">
+<meta property="og:site_name" content="OWL">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OWL | Epstein records index">
-<meta property="og:description" content="What DOJ has published and withheld, who appears in the files, and what courts and Congress have done since.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261220">
+<meta property="og:url" content="https://owl.phosphor-os.org/">
+<meta property="og:title" content="Jeffrey Epstein Files Archive and Fact Checks | OWL">
+<meta property="og:description" content="Search 1,416,707 indexed Epstein records and examine 43 claims in light of court decisions, public filings, flight logs and correspondence.">
+<meta property="og:image" content="https://owl.phosphor-os.org/assets/owl-civic-seal.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="OWL seal with an owl and the scales of justice">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jeffrey Epstein Files Archive and Fact Checks | OWL">
+<meta name="twitter:description" content="Search 1,416,707 indexed Epstein records and examine 43 claims in light of court decisions, public filings, flight logs and correspondence.">
+<meta name="twitter:image" content="https://owl.phosphor-os.org/assets/owl-civic-seal.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://owl.phosphor-os.org/#publisher","name":"OWL","url":"https://owl.phosphor-os.org/","logo":"https://owl.phosphor-os.org/assets/owl-civic-seal.jpg"},{"@type":"WebSite","@id":"https://owl.phosphor-os.org/#website","name":"OWL","alternateName":"OWL Epstein Records Index","url":"https://owl.phosphor-os.org/","publisher":{"@id":"https://owl.phosphor-os.org/#publisher"},"inLanguage":"en"},{"@type":"CollectionPage","name":"Jeffrey Epstein Files Archive and Fact Checks","@id":"https://owl.phosphor-os.org/#webpage","url":"https://owl.phosphor-os.org/","description":"Search 1,416,707 indexed Epstein records and examine 43 claims in light of court decisions, public filings, flight logs and correspondence.","inLanguage":"en","isPartOf":{"@id":"https://owl.phosphor-os.org/#website"}}]}</script>
+<link rel="preload" as="font" type="font/woff2" href="assets/type/geist.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/type/newsreader.woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=20261222h">
+<link rel="stylesheet" href="css/cases.css?v=20261223f">
+<style>.update-date .places-link{color:var(--gold);font-weight:650;white-space:nowrap}.update-date{flex-wrap:wrap} @media(min-width:1041px) and (max-width:1260px){#nav{gap:1.45vw}}</style>
+<noscript><style>
+#hero-search, #globe, #nav, #nav-toggle, #metrics, #timeline, #people, #sources .cols, .hero-actions, .overview-foot a { display:none; }
+.hero-grid { display:block; }
+</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="bar-name" href="#top">OWL <span>Epstein records index</span></a>
-  <nav aria-label="Sections">
-    <a href="#changes">What changed</a>
-    <a href="#people">People</a>
-    <a href="#documents">In the documents</a>
-    <a href="#timeline">Timeline</a>
-    <a href="#record">Court record</a>
-    <a href="#sources">Sources</a>
-  </nav>
+  <div class="wrap bar-in">
+    <a class="bar-name" href="#top" aria-label="OWL home">
+      <img class="seal" src="assets/owl-civic-seal.jpg" alt="" width="52" height="52" decoding="async">OWL
+    </a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#top" aria-current="location">Overview</a>
+      <a href="#archive">Archive</a>
+      <a href="/places/">Places</a>
+      <a href="#people">People</a>
+      <a href="#connections">Connections</a>
+      <a href="#claims">Claims</a>
+      <a href="#timeline">Timeline</a>
+      <details id="more-nav">
+        <summary>More <svg viewBox="0 0 20 20" width="16" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg></summary>
+        <div>
+          <a href="#changes">Release updates</a><a href="#explore">Search findings</a>
+          <a href="#compare">Compare people</a><a href="#documents">Documents</a><a href="#topics">Topics</a>
+          <a href="#record">Court record</a><a href="#sources">Sources</a>
+        </div>
+      </details>
+    </nav>
+    <button type="button" id="palette-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.25" cy="10.25" r="7.25"/><path d="m15.5 15.5 5.75 5.75"/></svg>Search <kbd>Ctrl K</kbd></button>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.75 5.75h18.5M2.75 12h18.5M2.75 18.25h13"/></svg></button>
+  </div>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
+<section id="top" class="hero">
   <div class="wrap">
-    <h1>Six million pages gathered. Four in ten still withheld.</h1>
-    <div class="strip" role="img" aria-label="Of roughly 6 million pages gathered, about 3.5 million are published and about 2.5 million are withheld.">
-      <div class="strip-pub"></div>
-      <div class="strip-held"></div>
+    <div class="hero-grid">
+      <div class="hero-title">
+        <h1>Epstein records <span>index</span></h1>
+        <p>An independent analysis of court decisions, pleadings and public records concerning Jeffrey Epstein.</p>
+        <div class="hero-actions">
+          <button type="button" id="hero-search" aria-haspopup="dialog" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.25" cy="10.25" r="7.25"/><path d="m15.5 15.5 5.75 5.75"/></svg>Search records</button>
+          <a href="#claims">Review claims <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></a>
+        </div>
+        <noscript><a href="/fact-checks/">Browse the fact checks</a> · <a href="/archive/">View archive totals</a> · <a href="/timeline/">Release timeline</a></noscript>
+        <div class="update-date">Updated <time datetime="2026-12-22">Dec 22, 2026</time> <span>·</span> <a href="#changes">Release updates</a> <span>·</span> <a class="places-link" href="/places/">Explore 3D places ↗</a></div>
+      </div>
+      <figure id="globe">
+        <div class="universe">
+          <canvas id="orbit" tabindex="0" role="group" aria-label="Shared email mentions. Drag to rotate. Use arrow keys to select a person and Enter to see their connections." aria-describedby="globe-legend"></canvas>
+          <div class="orbit-tag people-tag"><span id="globe-people"></span></div>
+          <div class="orbit-tag links-tag"><span id="globe-links"></span></div>
+          <div id="node-readout" hidden></div>
+          <div class="orbit-options">
+            <button type="button" id="orbit-motion" aria-label="Pause rotation" title="Pause rotation" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+            <select id="orbit-years" aria-label="Globe year"><option value="">All years</option></select>
+          </div>
+          <span class="globe-hint">Select a dot</span>
+          <a class="globe-map" href="#connections">Full map ↗</a>
+        </div>
+        <figcaption>
+          <span>Shared email mentions · No location data</span>
+          <details id="orbit-help">
+            <summary>Globe key</summary>
+            <div id="globe-legend">Each dot is a tracked person named in indexed emails. The network excludes Epstein. Larger dots mean more emails. Darker, heavier lines indicate more shared references, starting at three emails per pair. Dot size and line weight use logarithmic scales. The rings and tick marks are guides. Positions help separate the names and have no geographic meaning. Rotation changes the viewing angle. Use the year filter to change the data. All years includes undated records. Copies and forwarded articles count. Drag to rotate. Select a dot for counts and a dossier. Shared mentions alone establish no relationship or wrongdoing. <a href="data/network.json">Network data</a></div>
+          </details>
+        </figcaption>
+      </figure>
     </div>
-    <div class="strip-key">
-      <div><strong>About 3.5 million published</strong><span>In the DOJ Epstein Library, released December 2025 to March 2026</span></div>
-      <div><strong>About 2.5 million withheld</strong><span>DOJ calls them duplicates, unrelated, privileged or victim-protected. That is contested in court.</span></div>
+    <div id="metrics" aria-label="Index totals">
+      <a href="#archive"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 2.5h13l7 7v20H6zM18.5 3v7H26M10.5 15H21m-10.5 4.5H21m-10.5 4.5H17"/></svg><div><b id="m-docs">1,416,707</b><span>Indexed documents</span></div></a>
+      <a href="#explore"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.75 10 16 2.75 30.25 10 16 17.25zM5.5 14.25l-3.75 1.9L16 23.4l14.25-7.25-3.75-1.9M5.5 20.4l-3.75 1.9L16 29.55l14.25-7.25-3.75-1.9"/></svg><div><b id="m-findings">376</b><span>Findings</span></div></a>
+      <a href="#people"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11.5" cy="9.5" r="5.7"/><path d="M2.5 28.4v-3.2a6.7 6.7 0 0 1 6.7-6.7h4.6a6.7 6.7 0 0 1 6.7 6.7v3.2zm18-24.1a5.25 5.25 0 0 1 0 10.5m3 4a6.7 6.7 0 0 1 6 6.7v2.9h-5"/></svg><div><b id="m-people">43</b><span>People</span></div></a>
+      <a href="#claims"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.25c4 2.5 7.75 3.6 12 4.25v8.1c0 7.05-4.4 11.7-12 15.15C8.4 26.3 4 21.65 4 14.6V6.5c4.25-.65 8-1.75 12-4.25ZM10.75 15.85l3.65 3.65 7.3-7.6"/></svg><div><b id="m-claims">43</b><span>Claims checked</span></div></a>
     </div>
-    <p class="lede">The figures are the Justice Department's own, from a court filing on July 2, 2026. No new bulk release has been confirmed since. A law enacted over a veto on December 17 now lets survivors, states and members of Congress sue for the rest.</p>
-    <p class="asof">Last updated December 20, 2026. Being named in a record is not evidence of wrongdoing.</p>
+    <p id="load-error" role="alert" hidden></p>
+  </div>
+</section>
+<section id="highlights">
+  <div class="wrap">
+    <div class="assessment-head">
+      <h2>Questions presented</h2>
+      <div id="distribution" role="group" aria-label="All claims by rating"></div>
+    </div>
+    <div class="brief-row brief-header" aria-hidden="true"><span>Question</span><span>OWL assessment</span><span>Evidence</span><span>Topic</span><span></span></div>
+    <div id="brief-items">
+      <a class="brief-row" href="/fact-checks/jail-rounds/"><span class="headline" data-nosnippet>Did officers miss required rounds and make inaccurate entries?</span>
+        <span class="rating tone-documented">Documented</span><span>1 source</span>
+        <span>His death</span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a>
+      <a class="brief-row" href="/fact-checks/immunity/"><span class="headline" data-nosnippet>Did the Florida agreement bar prosecution in every federal district?</span>
+        <span class="rating tone-partly">Mixed</span><span>2 sources</span>
+        <span>Power and money</span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a>
+      <a class="brief-row" href="/fact-checks/tunnels/"><span class="headline" data-nosnippet>Do the island recordings establish a network of tunnels?</span>
+        <span class="rating tone-unproven">Unproven</span><span>2 sources</span>
+        <span>The properties</span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a>
+      <a class="brief-row" href="/fact-checks/harvard-gift/"><span class="headline" data-nosnippet>Did Harvard receive $25 million for a single program?</span>
+        <span class="rating tone-false">False</span><span>1 source</span>
+        <span>Power and money</span><span aria-hidden="true" class="row-link"><svg viewBox="0 0 24 24"><path d="M2.75 12h18.5m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></span></a>
+    </div>
+    <div class="overview-foot"><span>OWL assesses each proposition on the record cited. A person’s name in a record, standing alone, establishes no wrongdoing.</span><a href="#claims">Browse all claims →</a></div>
+    <nav class="read-nav" aria-label="Research guides">
+      <strong>Reading guides</strong>
+      <a href="/places/">3D reconstructions</a>
+      <a href="/people/">Case files by person</a>
+      <a href="/fact-checks/">Epstein files fact checks</a>
+      <a href="/archive/">Archive by year</a>
+      <a href="/connections/">Email map guide</a>
+      <a href="/timeline/">Release timeline</a>
+      <a href="/sources/">Sources and methods</a>
+    </nav>
   </div>
 </section>
 
 <section id="changes">
   <div class="wrap">
-    <h2>What changed since July</h2>
-    <div class="changes">
-      <article><h3>A second transparency law</h3><p>Congress overrode a veto 415–5 and 98–1 on December 17. Survivors can demand their own unredacted records, and survivors, states and members of Congress can sue over withheld ones. DOJ says it will challenge parts of the law.</p></article>
-      <article><h3>Three suits in two days</h3><p>One survivor suit in Washington, a survivor class action in New York, and the State of Oklahoma. Complaints state claims. None has been decided.</p></article>
-      <article><h3>FBI notes ordered out, then frozen</h3><p>A judge ordered handwritten FBI interview notes published in November. An appeal has kept them unpublished, according to an independent tracker.</p></article>
-      <article><h3>The House report</h3><p>The Oversight majority's 137-page report, November 10, describes decades of federal failure and redactions that exposed survivors. Committee Democrats call it incomplete.</p></article>
-      <article><h3>Records that may be missing</h3><p>A newspaper analysis on December 9 listed dozens of records referenced in the files but not found in the library. DOJ disputes it; one item was later located.</p></article>
-      <article><h3>Still open</h3><p>The DOJ inspector general's review, New Mexico's Zorro Ranch investigation, and cases in the United Kingdom and Norway.</p></article>
+    <h2>Scope of the federal disclosures</h2>
+    <p class="lede">In a July 2, 2026 filing in <i>Phang v. Blanche</i>, the Justice Department reported collecting approximately six million pages and publishing about 3.5 million. The Department counted pages. The archive below counts documents.</p>
+    <div class="strip" role="img" aria-label="Of roughly 6 million pages gathered, about 3.5 million are published and the difference is about 2.5 million, including duplicates.">
+      <div class="strip-pub"></div>
+      <div class="strip-held"></div>
     </div>
-    <p class="more"><a href="#timeline">See each event with its source</a></p>
+    <div class="strip-key">
+      <div><strong>About 3.5 million published</strong><span>In the DOJ Epstein Library, released December 2025 to March 2026</span></div>
+      <div><strong>About 2.5 million pages excluded</strong><span>The balance includes duplicates, unrelated material and records withheld from disclosure. <a href="/fact-checks/page-gap/">Analysis of the discrepancy</a></span></div>
+    </div>
+    <h3 class="changes-heading">Subsequent proceedings and disclosures</h3>
+    <div class="changes">
+      <article><h3>Enactment over presidential veto</h3><p>On December 17, 2026, Congress overrode the veto of the Epstein Files Transparency Act II. The Act provides a procedure for survivors to obtain their own unredacted records and authorizes specified parties to sue for disclosure. The Department announced its intent to challenge certain provisions.</p></article>
+      <article><h3>Civil actions for disclosure</h3><p>Survivors filed actions in Washington and New York, including a proposed class action. Oklahoma filed a separate action on December 18. The complaints set out the plaintiffs’ allegations and the relief they seek.</p></article>
+      <article><h3>Stay of disclosure order</h3><p>On November 9, Judge Sullivan ordered publication of handwritten FBI interview notes. An independent tracker reported that publication remained suspended pending appeal as of mid-December.</p></article>
+      <article><h3>Congressional findings</h3><p>The November 10 report of the House Oversight majority staff described longstanding federal failures and redactions that exposed survivors’ identities. Committee Democrats disputed the completeness of the report.</p></article>
+      <article><h3>Disputed omissions</h3><p>On December 9, The New York Times reported that it could not locate dozens of referenced records in the public library. The Department disputed the analysis. One item was subsequently located under a redacted name.</p></article>
+      <article><h3>Other proceedings</h3><p>The matters under review include the Inspector General’s examination of federal compliance, the New Mexico investigation concerning Zorro Ranch and proceedings in the United Kingdom and Norway. Their inclusion implies no determination of liability.</p></article>
+    </div>
+    <p class="more"><a href="/timeline/">Chronology and supporting sources</a></p>
   </div>
 </section>
 
 <section id="people">
   <div class="wrap">
-    <h2>People in the files</h2>
-    <p class="lede">Forty-three people this site tracks, from the two principals to staff, lawyers, officials and contacts. Most are not accused of a crime. Open a name for what the records and reporting say, and what they do not.</p>
+    <h2>Individual case files</h2>
+    <p class="lede">The <a href="/people/">directory of 43 research files</a> provides a chronology, cross-references and an exhibit register for each person. The documents identify people in different capacities. A reference alone establishes no wrongdoing.</p>
     <div class="tools" id="filters" role="group" aria-label="Filter people"></div>
     <ul class="people" id="people-grid" aria-live="polite"></ul>
     <p class="nophoto-note" id="nophoto-note" hidden></p>
   </div>
 </section>
 
+<section id="archive" hidden>
+  <div class="wrap">
+    <h2>Document inventory</h2>
+    <p class="lede">The inventory classifies indexed records by date and document type. Select a year, a range of years or a document type to narrow the results.</p>
+    <div id="archive-years"></div>
+    <p class="asof" id="archive-dated"></p>
+    <div class="archive-head"><p class="count" id="archive-count" aria-live="polite"></p><button type="button" id="archive-reset" hidden>Clear choices</button></div>
+    <div class="cols archive-cols">
+      <div><h3>Document types</h3><ul class="net-rows" id="archive-kinds"></ul></div>
+      <div><h3>Case chronology</h3><ul class="plain" id="archive-events"></ul></div>
+      <div><h3>Related findings</h3><div id="archive-found"></div></div>
+    </div>
+    <h3 class="redact-title">Incidence of redactions</h3>
+    <p>Each percentage represents the share of examined documents with at least one apparent redaction. It does not measure the amount of text withheld. <span id="redact-kind"></span></p>
+    <ul class="redact" id="redact-list"></ul>
+    <p class="caution">OWL compared eight emails with the Justice Department originals. All four flagged emails contained redactions. Two of the four unflagged emails also contained redactions. The index may therefore understate their frequency. Some redactions concern only an email address or telephone number.</p>
+    <p class="asof" id="archive-method"></p>
+  </div>
+</section>
+
+<section id="explore" hidden>
+  <div class="wrap">
+    <h2>Search the findings</h2>
+    <p class="lede">These entries summarize a sample of published records. Software compared the quoted passages with third-party transcriptions. Consult the original document to verify the wording and context.</p>
+    <div class="tools tools-left" id="explore-tools" role="group" aria-label="Filter findings"></div>
+    <div id="explore-years"></div>
+    <p class="count" id="explore-count" aria-live="polite"></p>
+    <div class="reads" id="explore-list"></div>
+    <p class="more"><button type="button" id="explore-more" hidden>Show more</button></p>
+  </div>
+</section>
+
+<section id="connections" hidden>
+  <div class="wrap">
+    <h2>Shared references in correspondence</h2>
+    <p class="lede">Select a name to identify other persons referenced in the same emails. Line thickness and grid darkness reflect the number of shared references. Point size reflects the number of emails naming each person. The comparison excludes Epstein because his name appears throughout the correspondence.</p>
+    <p class="caution">A shared reference alone establishes neither a personal relationship nor wrongdoing. Forwarded press accounts and routine staff correspondence may account for repeated references.</p>
+    <div class="tools tools-left" id="net-tools" role="group" aria-label="Map settings"></div>
+    <div class="tools tools-left net-time" id="net-time" role="group" aria-label="Year"></div>
+    <p class="chart-note">The index includes pairs named together in at least three emails across all years. The slider applies a threshold to the selected period. Dimmed names have no recorded references for that year.</p>
+    <p class="map-scroll">Swipe across the map to see all names, or use the person menu above.</p>
+    <div class="net"><div id="net-map" tabindex="0" role="region" aria-label="Shared emails by person"></div><div id="net-panel" tabindex="-1" aria-live="polite"></div></div>
+    <div id="compare">
+      <h3>Compare two people</h3>
+      <p>Compare the dates of individual and joint references, then examine the published summaries that mention both persons.</p>
+      <div class="tools tools-left" id="cmp-tools" role="group" aria-label="People to compare"></div>
+      <div id="cmp-out" aria-live="polite"></div>
+    </div>
+    <p class="asof" id="net-method"></p>
+  </div>
+</section>
+
+<section id="claims" hidden>
+  <div class="wrap">
+    <h2>Analysis of disputed claims</h2>
+    <p class="lede">Each <a href="/fact-checks/">memorandum</a> identifies the question presented, states a short answer and explains the limits of the evidence. Ratings express OWL’s assessment of the proposition under review.</p>
+    <div id="claims-tools"></div>
+    <div id="claims-list"></div>
+    <p class="empty" id="claims-empty" hidden>No claims match. Clear the filters or try another term.</p>
+  </div>
+</section>
+
 <section id="documents" hidden>
   <div class="wrap">
-    <h2>In the documents</h2>
+    <h2>Full-text search results</h2>
     <p class="lede" id="documents-lede"></p>
     <div class="findings" id="findings"></div>
     <div class="table-scroll"><table class="counts" id="counts" hidden></table></div>
@@ -81,10 +249,19 @@
   </div>
 </section>
 
+<section id="topics" hidden>
+  <div class="wrap">
+    <h2>Documentary evidence by subject</h2>
+    <p class="lede">Each subject draws on a sample of records. Entries include an excerpt and, where available, a link to the Justice Department original.</p>
+    <div class="findings" id="topic-grid"></div>
+    <p class="asof" id="topics-method"></p>
+  </div>
+</section>
+
 <section id="timeline">
   <div class="wrap">
     <h2>Release and litigation timeline</h2>
-    <p class="lede">Newest first. Each entry says what kind of source it rests on.</p>
+    <p class="lede">Entries appear in reverse chronological order and identify the basis for each account.</p>
     <ol class="ledger" id="ledger"></ol>
     <p class="more"><button type="button" id="ledger-more" hidden>Show earlier entries</button></p>
   </div>
@@ -92,25 +269,25 @@
 
 <section id="record">
   <div class="wrap">
-    <h2>What courts have decided</h2>
+    <h2>Procedural history and disposition</h2>
     <div class="cols">
       <div>
         <h3>Ghislaine Maxwell</h3>
-        <p>Convicted by a federal jury on December 29, 2021 on five counts, including sex trafficking of a minor, and sentenced to 20 years. A judge rejected her habeas petition on August 25, 2026.</p>
+        <p>On December 29, 2021, a federal jury returned guilty verdicts on five counts, including sex trafficking of a minor. The district court sentenced Maxwell to 20 years in prison. The <a href="https://law.justia.com/cases/federal/appellate-courts/ca2/22-1426/22-1426-2024-09-17.html">Second Circuit affirmed the judgment</a> in 2024. On August 25, 2026, the district court <a href="https://hallapproved.com/ny/cases/federal/district/2026/10979810/">denied relief under 28 U.S.C. § 2255</a>.</p>
       </div>
       <div>
         <h3>Jeffrey Epstein</h3>
-        <p>Pleaded guilty to two Florida state charges in 2008 under a federal non-prosecution agreement. Indicted in New York on federal sex-trafficking charges in July 2019 and died in custody on August 10, 2019, before trial. Those federal charges were never tried.</p>
+        <p>In 2008, Epstein pleaded guilty to two Florida state offenses pursuant to a <a href="/fact-checks/immunity/">federal non-prosecution agreement</a>. In July 2019, a federal grand jury in New York <a href="https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors">indicted Epstein</a> for sex trafficking of minors and conspiracy. He died in custody on August 10, 2019, before trial. No verdict was rendered on those charges.</p>
       </div>
       <div>
-        <h3>Everyone else</h3>
-        <p>No other person has been convicted in a United States court in connection with Epstein's crimes. Arrests and charges abroad in 2026 are unresolved.</p>
+        <h3>Other persons named</h3>
+        <p>An indictment states criminal charges. A civil complaint states a plaintiff’s allegations. Neither establishes liability. Any disposition reported here applies only to the parties and issues the court addressed.</p>
       </div>
     </div>
     <div class="cols">
       <div>
-        <h3>OWL's own analysis</h3>
-        <p>These documents are this project's reading of the evidence against the statutes. They are analysis, not court findings, and predate the 2026 releases.</p>
+        <h3>Prior statutory analysis</h3>
+        <p>These memoranda set out OWL’s interpretation of the statutes and the materials then available. They predate the 2026 disclosures and carry no judicial authority.</p>
         <ul class="plain">
           <li><a href="VERDICT.md">Assessment of the evidence</a></li>
           <li><a href="findings/prosecution-case.md">The prosecution case</a></li>
@@ -134,7 +311,7 @@
 <section id="sources">
   <div class="wrap">
     <h2>Sources</h2>
-    <p class="lede">Official records come first. Reporting gives context. Third-party indexes help find documents and prove nothing by themselves.</p>
+    <p class="lede">OWL relies principally on official records. Reporting supplies context. Third-party indexes assist in locating material but cannot independently verify the underlying assertions.</p>
     <div class="cols">
       <div><h3>Official records</h3><ul class="plain" id="src-official"></ul></div>
       <div><h3>Reporting</h3><ul class="plain" id="src-reporting"></ul></div>
@@ -145,10 +322,17 @@
 </main>
 
 <footer class="site">
-  <p>OWL is an independent public-record project. It is not affiliated with any government body. Analysis is licensed CC BY-NC 4.0; portraits are from Wikimedia Commons under their own free licences. Corrections: open an issue on the <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub repository</a>.</p>
+  <div class="wrap identity">
+    <a href="assets/owl-civic-seal.jpg" aria-label="View the O.W.L. seal"><img class="seal" src="assets/owl-civic-seal.jpg" alt="O.W.L. Where law fails, evidence speaks" width="140" height="140" loading="lazy"></a>
+    <div>
+      <strong>Where law fails, evidence speaks.</strong>
+      <p>OWL is an independent research project with no government affiliation. Its assessments constitute editorial analysis and carry no judicial authority. OWL does not provide legal advice. Analysis is licensed CC BY-NC 4.0. Portraits are from Wikimedia Commons under their own free licences. For corrections, open an issue on the <a href="https://github.com/consigcody94/OWL-DOJ-Epstein-Analysis">GitHub repository</a>.</p>
+    </div>
+  </div>
 </footer>
 
+<dialog id="palette" aria-label="Search everything"></dialog>
 <dialog id="dossier" aria-labelledby="dos-name"></dialog>
-<script type="module" src="js/site.js?v=20261220"></script>
+<script type="module" src="js/site.js?v=20261223c"></script>
 </body>
 </html>
