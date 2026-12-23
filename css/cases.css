@@ -71,6 +71,30 @@ a.person { text-decoration:none; }
 .cf-flight-guide { border-left:3px solid var(--gold); padding:1rem 1.2rem; margin-bottom:1.5rem; background:var(--sheet); font-size:.95rem; }
 .cf-flight-guide h3 { font:600 1.3rem/1.3 var(--display); margin-bottom:.35rem; }
 .cf-flight-guide summary { cursor:pointer; color:var(--stamp); font-weight:550; margin:.65rem 0 .35rem; }
+.cf-inquiry .cf-conclusion { margin:1rem 0 1.6rem; padding:.3rem 0 .3rem 1rem; border-left:3px solid var(--gold); max-width:76ch; font:500 1.32rem/1.4 var(--display); }
+.cf-question { border-block-start:1px solid var(--rule); display:grid; grid-template-columns:minmax(10rem,23%) minmax(0,1fr); gap:2rem; padding:1.6rem 0; }
+.cf-question h3 { font:600 1.55rem/1.13 var(--display); margin-top:.38rem; text-wrap:balance; }
+.cf-question span, .cf-route small { font:500 .78rem/1.45 var(--mono); display:block; color:var(--stamp); }
+.cf-question span { letter-spacing:.07em; text-transform:uppercase; }
+.cf-question .cf-qualification { margin-top:.65rem; color:var(--ink-2); font-size:.94rem; }
+.cf-route { margin:1.05rem 0; padding:0; list-style:none; background:var(--sheet); border-block:1px solid var(--rule); }
+.cf-route li { display:grid; grid-template-columns:7.5rem 10.4rem minmax(0,1fr); gap:.75rem; padding:.95rem .8rem; font-variant-numeric:tabular-nums; }
+.cf-route li + li { border-block-start:1px solid var(--rule); }
+.cf-route time, .cf-route b { font:600 1.12rem/1.35 var(--display); }
+.cf-route p { font-size:.91rem; line-height:1.45; }
+.cf-route small { margin-top:.28rem; }
+@media (max-width:980px) {
+  .cf-question { grid-template-columns:minmax(0,1fr); gap:.75rem; }
+  .cf-question h3 { margin-top:.2rem; }
+}
+@media (max-width:700px) {
+  .cf-route li { grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:.6rem; }
+  .cf-route p { grid-column:1/-1; }
+  .cf-route time, .cf-route b { font-size:1.03rem; }
+  .cf-tabs:has(a:nth-child(4)) { display:grid; grid-template-columns:minmax(0,1fr) .8fr 1.3fr 1fr; }
+  .case-file .cf-tabs:has(a:nth-child(4)) a { flex-direction:column; padding-inline:.05rem; gap:.22rem; font-size:clamp(.72rem,3vw,.9rem); }
+  .case-file .cf-tabs:has(a:nth-child(4)) span { display:none; }
+}
 .cf-legs { margin:.85rem 0; border-block:1px solid var(--rule); }
 .cf-leg { display:grid; grid-template-columns:10rem minmax(0,1fr); gap:.85rem; padding:.65rem .8rem; font-size:.95rem; background:var(--sheet); }
 .cf-leg + .cf-leg { border-top:1px solid var(--rule); }
@@ -176,4 +200,11 @@ a.person { text-decoration:none; }
   .cf-leg { grid-template-columns:9rem minmax(0,1fr); padding:.35rem .55rem; }
   .cf-flight-guide { margin-bottom:.6rem; padding:.55rem .95rem; }
   .cf-flight-guide summary { list-style:none; }
+  .cf-inquiry { break-before:page; }
+  .cf-inquiry .cf-conclusion { font-size:12pt; margin-bottom:.75rem; }
+  .cf-question { break-inside:avoid; padding:.78rem 0; gap:.4rem; grid-template-columns:1fr; }
+  .cf-question h3 { margin:.1rem 0 0; font-size:14pt; }
+  .cf-route { margin:.6rem 0; }
+  .cf-route li { padding:.55rem; }
+  .cf-route p, .cf-question .cf-qualification { font-size:9.5pt; }
 }

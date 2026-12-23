@@ -412,8 +412,9 @@
       "a": "brunel",
       "b": "epstein",
       "source": "EFTA02505619",
-      "category": "Correspondence",
-      "text": "Epstein thanked Brunel for visiting."
+      "category": "Flight record and correspondence",
+      "text": "The pilot listed JE and Jean Luc Brunel on the Rome to Madrid leg and again on the following flight to New York. In separate correspondence, Epstein thanked Brunel for visiting.",
+      "additional": "rome-aircraft"
     },
     {
       "a": "clinton",
@@ -862,7 +863,7 @@
       "b": "maxwell",
       "source": "DOJ-OGR-00015950",
       "category": "Shared flight entries and later account",
-      "text": "The two Kissimmee legs list GM and the Mitchells. Maxwell later recalled traveling with George and a separate friendship with Heather. Her recollection of Rome supplies no date for a comparison.",
+      "text": "The Kissimmee entries include GM and the Mitchells. Maxwell later recalled a separate trip to Rome with Epstein and the Mitchells. The interview provides no date, and OWL could not independently place the Mitchells on the 2003 Rome flights.",
       "additional": "maxwell-travel"
     },
     {
@@ -949,6 +950,13 @@
       "source": "visoski-recollection",
       "category": "Pilot’s recollection",
       "text": "Visoski recalled Mitchell flying on Epstein’s aircraft. His answer identifies no specific flight and does not establish that he piloted any particular leg."
+    },
+    {
+      "a": "brunel",
+      "b": "maxwell",
+      "source": "rome-aircraft",
+      "category": "Rome flight records",
+      "text": "The company analysis and the pilot’s log both place Maxwell and Brunel on the May 20, 2003 flight from Rome to Madrid. This establishes no shared activity after landing or at the Vatican."
     }
   ],
   "supplement": {
@@ -1498,7 +1506,56 @@
         200
       ],
       "summary": "Maxwell recalled traveling with George Mitchell and developing a separate friendship with Heather. Asked about other travel, she recalled going to Rome with Epstein and the Mitchells.",
-      "note": "The interview supplies no date for Rome. None of the five domestic legs above describes that trip. This is a later recollection, distinct from the pilot’s contemporary entries."
+      "note": "Todd Blanche named all four travelers in his question. Maxwell agreed from memory. She gave no travel date and did not say they met the pope. A separate 2003 flight sheet names neither Mitchell in its visible text."
+    },
+    "rome-aircraft": {
+      "persons": [
+        "epstein",
+        "maxwell",
+        "brunel"
+      ],
+      "date": "2003-05-20",
+      "kind": "Rome to Madrid · trip 198",
+      "doc": "DOJ · 662-RR",
+      "url": "https://www.justice.gov/ag/media/1391276/dl",
+      "page": 102,
+      "support": [
+        {
+          "doc": "HOUSE_OVERSIGHT_006426",
+          "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+        }
+      ],
+      "summary": "The handwritten log for N908JE lists JE, GM and Jean Luc Brunel among the entries from Rome Ciampino to Madrid. JEGE’s typed analysis names Ghislaine Maxwell and uses variant spellings for Brunel on the May 18 arrival and May 20 departure.",
+      "note": "The aircraft’s Rome stop is documented. Neither George nor Heather Mitchell is named in the visible entries. The records do not place any passenger at a Vatican event."
+    },
+    "pope-photo-offer": {
+      "persons": [
+        "maxwell"
+      ],
+      "date": "2001-09-18",
+      "kind": "Correspondence · offer to exchange photographs",
+      "doc": "EFTA00581831",
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581831.pdf",
+      "page": 1,
+      "support": [
+        {
+          "doc": "EFTA00580413",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580413.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00582464",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582464.pdf",
+          "page": 1
+        },
+        {
+          "doc": "EFTA00580428",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580428.pdf",
+          "page": 1
+        }
+      ],
+      "summary": "A message from “G. Max” to Philip Levine offers a photograph of the sender with the pope. An August 3 record shows Levine using both Ghislaine Maxwell’s full name and the shortened form. The attribution is an inference from the correspondence.",
+      "note": "The September message predates the May 2003 Rome flights. It contains no photograph, date of exposure, location or reference to the Mitchells."
     }
   },
   "pins": {
@@ -3443,5 +3500,273 @@
       "first": "DOJ-OGR-00015916",
       "length": 118
     }
+  },
+  "inquiry": {
+    "owner": "mitchell",
+    "id": "rome",
+    "tab": "Rome",
+    "heading": "Can the Rome trip be dated?",
+    "link_text": "Read the Rome flight and photograph review",
+    "links": [
+      "maxwell-travel",
+      "rome-aircraft",
+      "pope-photo-offer"
+    ],
+    "answer": "The aircraft records point to May 18–20, 2003 for a Rome visit by Jeffrey Epstein and Ghislaine Maxwell. Neither George nor Heather Mitchell is named in the visible entries. The date and purpose of the four-person trip Maxwell described remain open.",
+    "scope": "OWL searched indexed text for names, alternate spellings, airport codes, aircraft registrations and dates. The search included 1,034 records classified as flight logs, 3,438 classified as calendars, and additional manifests, schedules, correspondence and photograph references. These are catalogue counts. They include duplicates and misclassified pages. Only two indexed emails bore dates from May 12 through May 24, 2003. Neither established the itinerary. Image review covered selected public scans and published photographs. Missing records, redactions and handwriting limit the search. A blank result cannot rule out travel on other aircraft or by other means.",
+    "sections": [
+      {
+        "label": "July 24, 2025",
+        "title": "What Maxwell recalled",
+        "finding": "Maxwell first mentioned Italy and then Rome. Deputy Attorney General Todd Blanche supplied the four names in a follow-up question. Maxwell agreed that she recalled traveling with Epstein, George Mitchell and Heather Mitchell.",
+        "limit": "Asked why they went, Maxwell described a visit to the Vatican archives and a document about Henry VIII’s marriage. She did not specify the purpose of the journey, date it, identify a host or say that the four met the pope. See page 200, lines 3–20.",
+        "sources": [
+          "maxwell-travel"
+        ]
+      },
+      {
+        "label": "May 2003",
+        "title": "The aircraft’s route",
+        "finding": "JEGE, Inc.’s 2003 Air Trip Analysis fills a gap in David Rodgers’s log. His pages 101 and 102 jump from trip 195 to 198 for the Boeing 727. The typed sheet supplies trips 196 and 197. Rodgers identified JE as Jeffrey Epstein and GM as Ghislaine Maxwell. Times are as printed, without adjustment for time zones.",
+        "limit": "The company labels its last column “Additional Passenger/Comments.” Redactions prevent a complete count. The records establish aircraft movements and recorded names. They do not show where anyone went after landing.",
+        "sources": [
+          {
+            "doc": "HOUSE_OVERSIGHT_006426",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+          },
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 101,
+            "also": [
+              102
+            ]
+          },
+          {
+            "doc": "Rodgers · Doc. 755",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+            "page": 124,
+            "also": [
+              125
+            ]
+          }
+        ],
+        "route": [
+          {
+            "number": 196,
+            "date": "2003-05-15",
+            "sector": "New York → Paris",
+            "codes": "JFK → LFPB",
+            "record": "The company records JE on the flight to Le Bourget. This row supplies no basis to place either Mitchell on board."
+          },
+          {
+            "number": 197,
+            "date": "2003-05-18",
+            "sector": "Paris → Rome",
+            "codes": "LFPB → LIRA",
+            "record": "2:36 p.m. to 4:15 p.m. The sheet lists JE, Ghislaine Maxwell and “Jean Lok Brunnel.” Some entries are obscured."
+          },
+          {
+            "number": 198,
+            "date": "2003-05-20",
+            "sector": "Rome → Madrid",
+            "codes": "LIRA → LEMD",
+            "record": "1:47 p.m. to 3:50 p.m. The sheet lists JE, Ghislaine Maxwell, “Jean Luk Brunnel,” one unnamed male and one unnamed female, with other text redacted."
+          },
+          {
+            "number": 199,
+            "date": "2003-05-21",
+            "sector": "Madrid → New York",
+            "codes": "LEMD → JFK",
+            "record": "JE and Jean Luc Brunel appear on both records. Maxwell and the Mitchells are not listed on this leg."
+          }
+        ]
+      },
+      {
+        "label": "Record conflict",
+        "title": "Why May 18 needs a qualification",
+        "finding": "The same sheet assigns May 18 to trip 189 from St. Thomas to São Paulo and to trip 197 from Paris to Rome. The Brazil entry sits between March 27 and April 5. Rodgers placed trip 189 under April 2 on page 100.",
+        "limit": "The Rome arrival fits the sequence between Paris and Madrid. It rests on the company sheet alone in this comparison. The May 20 departure from Rome appears in both records. Nothing establishes how the conflicting date arose.",
+        "sources": [
+          {
+            "doc": "HOUSE_OVERSIGHT_006426",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_006426.jpg"
+          },
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 100,
+            "also": [
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Passenger comparison",
+        "title": "Who else appears",
+        "finding": "Rodgers wrote Jean Luc Brunel on trips 198 and 199. The route, trip numbers and following entry support reading the two spelling variants on the company sheet as Brunel. No record cited here places Brunel at the Vatican.",
+        "limit": "The log also appears to read AM and JK on trip 198. The documents give no reliable way to match those initials to the unnamed passengers. A separate boxed notation appears to read Pete Rathgeb. A February 2005 manifest lists that name under “Pilots” on another aircraft. His role in May 2003 remains unconfirmed.",
+        "sources": [
+          {
+            "doc": "DOJ · 662-RR",
+            "url": "https://www.justice.gov/ag/media/1391276/dl",
+            "page": 102
+          },
+          {
+            "doc": "HOUSE_OVERSIGHT_007926",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_007926.jpg"
+          },
+          {
+            "doc": "HOUSE_OVERSIGHT_005846",
+            "url": "https://assets.getkino.com/documents/HOUSE_OVERSIGHT_005846.jpg"
+          },
+          {
+            "doc": "Rodgers · Doc. 755",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.755.0.pdf",
+            "page": 122,
+            "also": [
+              124,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "label": "September 17–18, 2001",
+        "title": "A photograph mentioned 20 months earlier",
+        "finding": "On September 17, Philip Levine wrote about getting close to the pope in a message quoting “G. Max.” At 11:28 UTC the next day, “G. Max” offered to trade a picture of the sender with the pope for a picture involving “Bill.” At 15:13 UTC Levine sent “Deal!” to the same display name.",
+        "limit": "An August email record contains both Ghislaine Maxwell’s full name and “G. Max.” The sequence supports attribution and a possible reply. It does not prove a photograph changed hands. The offer gives no place or date for the picture and names neither Epstein nor the Mitchells.",
+        "sources": [
+          "pope-photo-offer"
+        ]
+      },
+      {
+        "label": "Duplicate records",
+        "title": "Why seven hits count once",
+        "finding": "Six additional copies of the offer carry January 1, 4501 in the date field. The phrasing, parties and reference to a newspaper cutting recur across the copies. OWL treats them as versions of one message and uses the September 2001 header on EFTA00581831.",
+        "limit": "The year 4501 is unusable as a historical date. A separate offer to email pictures also carries that year and lacks a readable sender. It cannot independently date the picture.",
+        "sources": [
+          {
+            "doc": "EFTA00580119",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580119.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580429",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580429.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00581265",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00581265.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02333941",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02333941.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334233",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334233.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02334865",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02334865.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00580426",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00580426.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Photographic record",
+        "title": "Can the picture be identified?",
+        "finding": "In a May 2016 deposition, a witness recalled a photograph of Maxwell with the pope at the Palm Beach residence. TF1 later examined the framed image in DOJ file EFTA00000468 and reported that a 2003 date had circulated in the press.",
+        "limit": "Neither the recollection nor the displayed frame supplies an exposure date or a record of the Mitchells attending an audience. The 2001 offer may concern another photograph. Using the flight date to date the picture and then the picture to confirm the flight would count the same evidence twice.",
+        "sources": [
+          {
+            "doc": "Giuffre v. Maxwell · Doc. 1320-12",
+            "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.1320.12.pdf",
+            "page": 105,
+            "also": [
+              106
+            ]
+          },
+          {
+            "doc": "TF1 · File 468 review",
+            "url": "https://www.tf1info.fr/international/verif-affaire-jeffrey-epstein-ces-photos-du-pape-jean-paul-ii-du-couple-donald-trump-melania-et-de-bill-clinton-sont-elles-reelles-2414243.html"
+          }
+        ]
+      },
+      {
+        "label": "Holy See bulletins",
+        "title": "The Vatican calendar",
+        "finding": "The May 18 canonization began at 10 a.m., before the company’s 4:15 p.m. arrival entry. The May 19 audience list names Poland’s president with his wife and entourage, and groups of pilgrims attending the canonizations. The May 20 bulletin gives a calendar for June.",
+        "limit": "None of these notices identifies the four travelers. The notices are not exhaustive visitor registers. They cannot exclude a private visit or establish that the party attended an event.",
+        "sources": [
+          {
+            "doc": "Holy See · No. 0260",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/18/0260.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Holy See · No. 0262",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/19/0262.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Holy See · No. 0264",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/05/20/0264.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "label": "Archive catalogue",
+        "title": "The Henry VIII document",
+        "finding": "The Vatican Apostolic Archive describes a surviving appeal to Clement VII dated July 13, 1530. English lords sought the annulment of Henry VIII’s marriage. The archive also describes a facsimile.",
+        "limit": "The subject resembles Maxwell’s description. The signatories were English lords. The interview supplies no catalogue number, so the item she remembered cannot be identified as this document, an original or a reproduction.",
+        "sources": [
+          {
+            "doc": "Vatican Apostolic Archive · Causa Anglica",
+            "url": "https://www.archivioapostolicovaticano.va/content/aav/en/attivita/ricerca-e-conservazione/progetti/edizioni-di-fonti/exemplaria-praetiosa.html"
+          },
+          {
+            "doc": "DOJ · July 24 interview",
+            "url": "https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf",
+            "page": 200
+          }
+        ]
+      },
+      {
+        "label": "Other dates tested",
+        "title": "Later Rome references",
+        "finding": "A February 2011 email estimates flight times via Rome as part of a proposed itinerary. In September 2015 a pilot asked about arranging a Rome stop. The subsequent office message reports that Epstein declined it.",
+        "limit": "One calendar page mentions the film To Rome With Love and separately names David Mitchell. It concerns neither a flight to Rome nor Senator George Mitchell. These references do not supply the missing date.",
+        "sources": [
+          {
+            "doc": "EFTA01797689",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01797689.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA02072997",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA02072997.pdf",
+            "page": 1
+          },
+          {
+            "doc": "EFTA00411232",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00411232.pdf",
+            "page": 3
+          }
+        ]
+      }
+    ]
   }
 }

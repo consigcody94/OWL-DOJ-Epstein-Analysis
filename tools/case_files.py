@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSET_VERSION = '20261223a'
 EXT = 'target="_blank" rel="noopener noreferrer"'
 SHAPES = {
+    'pin': 'M12 22S4.5 14 4.5 9a7.5 7.5 0 1 1 15 0C19.5 14 12 22 12 22ZM12 6a3 3 0 1 0 .01 6A3 3 0 0 0 12 6Z',
     'page': 'M5 2.5h9l5 5v14H5zM14 3v5h5M8.5 12h7M8.5 16h5',
     'time': 'M6 3v18M10 6h11M10 12h7M10 18h11M3 6h3M3 12h3M3 18h3',
     'links': 'M10 6.5a3 3 0 1 1 0 .01M3 18a3 3 0 1 1 0 .01M16 18a3 3 0 1 1 0 .01M11.4 9l-4 6.4m7-6.4 3.5 6.4M9 18h7',
@@ -41,7 +42,16 @@ def validate(url):
     assert p.hostname in {'www.justice.gov', 'oig.justice.gov', 'www.govinfo.gov',
                           'ww3.ca2.uscourts.gov', 'media-cdn.rollcall.com',
                           'storage.courtlistener.com', 'www.dropbox.com',
-                          'www.faa.gov', 'static.foxnews.com'}
+                          'www.faa.gov', 'static.foxnews.com', 'assets.getkino.com',
+                          'press.vatican.va', 'www.archivioapostolicovaticano.va', 'www.tf1info.fr'}
+    if p.hostname == 'assets.getkino.com':
+        assert re.fullmatch(r'/documents/HOUSE_OVERSIGHT_\d{6}\.jpg', p.path)
+    if p.hostname == 'press.vatican.va':
+        assert p.path.startswith('/content/salastampa/it/bollettino/pubblico/')
+    if p.hostname == 'www.archivioapostolicovaticano.va':
+        assert p.path.startswith('/content/aav/en/')
+    if p.hostname == 'www.tf1info.fr':
+        assert p.path.startswith('/international/verif-affaire-jeffrey-epstein-')
     if p.hostname == 'static.foxnews.com':
         assert p.path == '/foxnews.com/content/uploads/2025/10/house-oversight-epstein-documents-combined.pdf'
     if p.hostname == 'www.faa.gov':
@@ -49,7 +59,7 @@ def validate(url):
     if p.hostname == 'www.dropbox.com':
         assert p.path.startswith('/scl/fo/') and p.path.endswith('.jpg')
     if p.hostname == 'storage.courtlistener.com':
-        assert p.path.startswith('/recap/gov.uscourts.nysd.539612/')
+        assert p.path.startswith(('/recap/gov.uscourts.nysd.539612/', '/recap/gov.uscourts.nysd.447706/'))
     return esc(url)
 
 
@@ -163,10 +173,41 @@ def load_sources(spec, reads):
     return records, owner
 
 
+def inquiry_panel(review, records, register):
+    """Render a comparison without counting possible matches as dated events."""
+    items = []
+    for block in review['sections']:
+        evidence = []
+        for ref in block['sources']:
+            item = records[ref] if isinstance(ref, str) else ref
+            register(item)
+            evidence.append(sources(item))
+        assert evidence
+        route = ''
+        if 'route' in block:
+            legs = []
+            for leg in block['route']:
+                assert type(leg['number']) is int
+                legs.append(f'''<li><div>{stamp(leg["date"])}<small>Trip {leg["number"]}</small></div>
+<div><b>{esc(leg["sector"])}</b><small>{esc(leg["codes"])}</small></div>
+<p>{esc(leg["record"])}</p></li>''')
+            route = f'<ol class="cf-route" aria-label="Aircraft movements">{"".join(legs)}</ol>'
+        items.append(f'''<section class="cf-question">
+<div><span>{esc(block["label"])}</span><h3>{esc(block["title"])}</h3></div>
+<div><p>{esc(block["finding"])}</p>{route}<p class="cf-qualification">{esc(block["limit"])}</p>
+<div class="cf-sources">{"".join(evidence)}</div></div></section>''')
+    return f'''<div id="{review['id']}" class="cf-panel cf-inquiry" data-nosnippet>
+<h2>{esc(review["heading"])}</h2><p class="cf-conclusion">{esc(review["answer"])}</p>
+{"".join(items)}<p class="cf-method">{esc(review["scope"])}</p></div>'''
+
+
 def build_cases(read, meta, titles):
     spec = json.loads((ROOT / 'tools/case_sources.json').read_bytes())
     people = {p['id']: p for p in read('persons-database')['persons']}
     files = spec['files']
+    report = spec['inquiry']
+    assert report['owner'] in files and re.fullmatch('[a-z-]+', report['id'])
+    report_url = route(report['owner']) + '#' + report['id']
     assert len(people) == 43 and people.keys() == files.keys()
     assert sorted(v['number'] for v in files.values()) == list(range(1, len(files)+1))
     records, owner = load_sources(spec, read('document-reads'))
@@ -261,6 +302,8 @@ def build_cases(read, meta, titles):
             if comparison:
                 assert m['compare'] in owner[person]
             note = f'<p class="cf-note">{clean(m["note"], spec["related"], comparison)}</p>' if m.get('note') else ''
+            if key in report['links']:
+                note += f'<p class="cf-note"><a href="{report_url}">{esc(report["link_text"])} {icon("arrow")}</a></p>'
             timeline.append(f'''<li class="cf-entry" id="record-{key.lower()}">
 <div class="cf-date">{stamp(date)}<span>Ex. {no}</span></div>
 <div class="cf-passage"><h3>{kind}</h3><p>{content}</p>{flight_rows(m)}{note}{excerpt}
@@ -283,6 +326,7 @@ def build_cases(read, meta, titles):
         if 'flight_review' in f:
             for item in f['flight_review']['comparisons']:
                 register_sources(item)
+        inquiry = inquiry_panel(report, records, register_sources) if person == report['owner'] else ''
         for url, no in exhibits.items():
             pages = citations[url]
             m = next(iter(pages.values()))
@@ -291,6 +335,10 @@ def build_cases(read, meta, titles):
                         'www.govinfo.gov':'Congressional Record · U.S. Senate' if '/GPO-CRECB-' in url else 'U.S. District Court · S.D. Florida',
                         'www.faa.gov':'Federal Aviation Administration',
                         'static.foxnews.com':'House Oversight · Fox News mirror',
+                        'assets.getkino.com':'House Oversight · Stamped scan via Kino',
+                        'press.vatican.va':'Holy See Press Office · Daily bulletin',
+                        'www.archivioapostolicovaticano.va':'Vatican Apostolic Archive · Catalogue',
+                        'www.tf1info.fr':'TF1 Info · Published photograph review',
                         'ww3.ca2.uscourts.gov':'U.S. Court of Appeals · Second Circuit',
                         'oig.justice.gov':'DOJ Office of the Inspector General',
                         'storage.courtlistener.com':'U.S. District Court · S.D.N.Y. · RECAP copy',
@@ -309,9 +357,14 @@ def build_cases(read, meta, titles):
         else:
             initials = ''.join(x[0] for x in (name.split()[0], name.split()[-1]))
             portrait = f'<div class="cf-monogram" aria-hidden="true">{initials}</div>'
-        tabs = ''.join(f'<a href="#{target}" data-panel="{target}">{icon(symbol)}{label} <span>{count}</span></a>'
-                       for target, symbol, label, count in [('chronology','time','Timeline',len(ordered)),
-                              ('references','links','Connections',len(peers)), ('exhibits','book','Exhibits',len(register))])
+        sections = [('chronology','time','Timeline',len(ordered)),
+                    ('references','links','Connections',len(peers)), ('exhibits','book','Exhibits',len(register))]
+        if inquiry:
+            sections.insert(1, (report['id'], 'pin', esc(report['tab']), None))
+        tabs = ''
+        for target, symbol, label, count in sections:
+            badge = f' <span>{count}</span>' if count is not None else ''
+            tabs += f'<a href="#{target}" data-panel="{target}">{icon(symbol)}{label}{badge}</a>'
         reviews = ''
         if related[person]:
             items = ''.join(f'<li><a href="/fact-checks/{i}/">{esc(titles[i])}</a></li>' for i in related[person])
@@ -345,7 +398,7 @@ def build_cases(read, meta, titles):
 <p class="cf-explain">Dates refer to the record or event described. A proposed date does not establish attendance. Undated records appear last.</p>
 {guide}<p class="cf-results" role="status"></p>
 <ol class="cf-timeline">{''.join(timeline)}</ol></div>
-<div class="cf-panel" id="references" data-nosnippet>
+{inquiry}<div class="cf-panel" id="references" data-nosnippet>
 <h2>Documented references</h2><p class="cf-explain">Each entry states how the two names appear in the record. Select a name to open the corresponding file. The same source may support several entries.</p>
 <ul class="cf-references">{''.join(connections)}</ul></div>
 <div class="cf-panel" id="exhibits"><h2>Exhibit register</h2>
@@ -355,7 +408,7 @@ def build_cases(read, meta, titles):
 <p class="cf-method">Selected public records only. OWL used AI to summarize sampled documents and matched excerpts against machine-read text. Transcription errors are possible. Consult the linked original before relying on a passage. <a href="/sources/">Research methods</a></p>
 </article>'''
         save(path, f'{profile["name"]} — OWL research file {number}', f'{f["subject"]}. Review the chronology, cross-references and cited documents in OWL’s public records file for {profile["name"]}.',brief,True,
-             '20261223c' if guide else ASSET_VERSION)
+             '20261223d' if inquiry else ASSET_VERSION)
     listing = '<h1>Case file directory</h1><p>Independent research files for the 43 people in OWL’s index. Select a name to examine the record, its limits and the source documents.</p>'
     listing += '<ul class="cf-directory">' + ''.join(html for _,html in sorted(directory)) + '</ul>'
     save('/people/', 'Epstein records by person', 'A directory of OWL’s 43 public research files, with document timelines, cross-references and exhibit registers.',listing)
